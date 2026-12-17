@@ -1,0 +1,34 @@
+{
+  "_instructions": "Copy this structure into /app/work/findings.json, replace every value with your own verified finding, delete this _instructions key. Every quote must appear verbatim in /app/work/paper.txt (block [bNNNN]); validate with scripts/validate_findings.py.",
+  "findings": [
+    {
+      "id": "F1",
+      "category": "argument",
+      "type": "error",
+      "severity": "major",
+      "title": "<one-line description of the specific problem>",
+      "quote": "<verbatim sentence(s) from the manuscript>",
+      "locator": {
+        "block_id": "b0001",
+        "section": "<section name from paper.txt>",
+        "page": 1,
+        "sentence_index": 1,
+        "sentence_id": "b0001#s1"
+      },
+      "why": "<the evidence/design/absence that makes this a real problem; cite the specific other section or number>",
+      "evidence": {
+        "kind": "text",
+        "detail": "<other quote or what is missing; kind in text|missing|design|external|reference>"
+      },
+      "severity_basis": {
+        "affects_main_conclusion": false,
+        "fixable_without_new_experiment": true,
+        "affects_reproducibility": true,
+        "text": "<one-line justification>"
+      },
+      "suggestion": "<executable: which sentence to change and how / what evidence to add / how to lower the claim strength>",
+      "confidence": "high",
+      "status": "open"
+    }
+  ]
+}

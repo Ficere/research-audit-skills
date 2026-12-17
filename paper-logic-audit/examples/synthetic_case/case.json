@@ -1,0 +1,10 @@
+{
+  "case_id": "SELF-01",
+  "material": "paper.txt",
+  "output_contract": {
+    "review_report": "review_report.md",
+    "findings": "findings.json",
+    "evidence": "evidence.json",
+    "checklist": "checklist.json"
+  }
+}

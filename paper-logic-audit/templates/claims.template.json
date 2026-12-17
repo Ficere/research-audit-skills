@@ -1,0 +1,14 @@
+{
+  "claims": [
+    {
+      "claim_id": "C1",
+      "claim": "<verbatim core claim from Abstract/Introduction/Results/Discussion/Conclusion>",
+      "locator": {"section": "Abstract", "block_id": "b0001", "sentence_id": "b0001#s2"},
+      "claim_type": "author_claim",
+      "strength": "associative",
+      "evidence": "<where the support should be: Results block / Table / ref [n]>",
+      "support": "supported",
+      "linked_findings": []
+    }
+  ]
+}

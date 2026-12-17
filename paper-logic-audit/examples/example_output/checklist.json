@@ -1,0 +1,77 @@
+{
+  "case_id": "SELF-01",
+  "generated_at": "2026-12-17T11:34:26Z",
+  "categories": [
+    {
+      "category": "fact",
+      "label": "事实核验",
+      "status": "checked_no_issue",
+      "findings": [],
+      "method": "full-text reading + signal scan",
+      "note": ""
+    },
+    {
+      "category": "citation",
+      "label": "引用支持",
+      "status": "issues_found",
+      "findings": [
+        "F4"
+      ],
+      "method": "full-text reading + signal scan",
+      "note": ""
+    },
+    {
+      "category": "method",
+      "label": "方法设计",
+      "status": "issues_found",
+      "findings": [
+        "F7"
+      ],
+      "method": "full-text reading + signal scan",
+      "note": ""
+    },
+    {
+      "category": "statistics",
+      "label": "统计报告",
+      "status": "issues_found",
+      "findings": [
+        "F5",
+        "F6"
+      ],
+      "method": "full-text reading + signal scan",
+      "note": ""
+    },
+    {
+      "category": "argument",
+      "label": "论证链",
+      "status": "issues_found",
+      "findings": [
+        "F1"
+      ],
+      "method": "full-text reading + signal scan",
+      "note": ""
+    },
+    {
+      "category": "norms",
+      "label": "学术规范",
+      "status": "issues_found",
+      "findings": [
+        "F8"
+      ],
+      "method": "full-text reading + signal scan",
+      "note": ""
+    },
+    {
+      "category": "consistency",
+      "label": "跨章节一致性",
+      "status": "issues_found",
+      "findings": [
+        "F2",
+        "F3"
+      ],
+      "method": "full-text reading + signal scan",
+      "note": ""
+    }
+  ],
+  "note": "not_recorded means no check record was produced for that category; do not read it as clean."
+}

@@ -1,0 +1,174 @@
+{
+  "case_id": "SELF-01",
+  "generated_at": "2026-12-17T11:34:26Z",
+  "status": "ok",
+  "source": {
+    "path": "work/_selfcheck/caseA/paper.txt",
+    "kind": "txt",
+    "extractor": "plain-text",
+    "sha256": "637d2d4c94769ab4ca5f3b6aac47cabecf64172e52adc2e47fde584a7ee07a79",
+    "pages": 1,
+    "bytes": 2722
+  },
+  "parse_status": "ok",
+  "evidence": [
+    {
+      "finding_id": "F1",
+      "quote": "Our findings demonstrate that short sleep causes impaired glucose tolerance.",
+      "quote_check": "verbatim(normalised)",
+      "locator": {
+        "block_id": "b0010",
+        "section": "Discussion",
+        "page": 1,
+        "sentence_index": 1,
+        "sentence_id": "b0010#s1"
+      },
+      "evidence": {
+        "kind": "design",
+        "detail": "Methods: cross-sectional survey of 412 adults; not randomised."
+      },
+      "why": "Methods report a cross-sectional survey with no randomisation or intervention, yet Discussion states that short sleep causes impaired glucose tolerance.",
+      "confidence": "high",
+      "status": "open"
+    },
+    {
+      "finding_id": "F2",
+      "quote": "We found that short sleep causes impaired glucose tolerance, and 63% of short sleepers reported daytime dysfunction.",
+      "quote_check": "verbatim(normalised)",
+      "locator": {
+        "block_id": "b0002",
+        "section": "Abstract",
+        "page": 1,
+        "sentence_index": 3,
+        "sentence_id": "b0002#s3"
+      },
+      "evidence": {
+        "kind": "text",
+        "detail": "Results: 'Among short sleepers, 58% reported daytime sleepiness.'"
+      },
+      "why": "The Abstract reports 63%, while Results state that 58% of short sleepers reported daytime sleepiness; the value 63% appears nowhere else in the text.",
+      "confidence": "high",
+      "status": "open"
+    },
+    {
+      "finding_id": "F3",
+      "quote": "In this study, we aimed to investigate whether sleep duration predicts incident diabetes over five years.",
+      "quote_check": "verbatim(normalised)",
+      "locator": {
+        "block_id": "b0004",
+        "section": "Introduction",
+        "page": 1,
+        "sentence_index": 4,
+        "sentence_id": "b0004#s4"
+      },
+      "evidence": {
+        "kind": "missing",
+        "detail": "No incident diabetes, follow-up, or five-year outcome appears in Methods or Results."
+      },
+      "why": "The Introduction promises a five-year incident diabetes analysis, but Methods and Results contain only a cross-sectional fasting-glucose analysis and no incident-diabetes outcome.",
+      "confidence": "high",
+      "status": "open"
+    },
+    {
+      "finding_id": "F4",
+      "quote": "This is consistent with previous reports [7], which found similar associations.",
+      "quote_check": "verbatim(normalised)",
+      "locator": {
+        "block_id": "b0010",
+        "section": "Discussion",
+        "page": 1,
+        "sentence_index": 3,
+        "sentence_id": "b0010#s3"
+      },
+      "evidence": {
+        "kind": "text",
+        "detail": "References section ends at [6]."
+      },
+      "why": "The reference list contains entries [1]-[6]; there is no entry [7], so the claim cannot be traced to a source.",
+      "confidence": "high",
+      "status": "open"
+    },
+    {
+      "finding_id": "F5",
+      "quote": "Short sleepers had higher fasting glucose than long sleepers (6.8 vs 5.9 mmol/L; p = 0.03).",
+      "quote_check": "verbatim(normalised)",
+      "locator": {
+        "block_id": "b0008",
+        "section": "Results",
+        "page": 1,
+        "sentence_index": 2,
+        "sentence_id": "b0008#s2"
+      },
+      "evidence": {
+        "kind": "missing",
+        "detail": "No t/F statistic or 95% CI reported in Results."
+      },
+      "why": "The comparison gives a p-value but no test name, test statistic, degrees of freedom, group sizes, or confidence interval; the analysis cannot be reproduced from the text.",
+      "confidence": "high",
+      "status": "open"
+    },
+    {
+      "finding_id": "F6",
+      "quote": "Sleep duration was significantly associated with fasting glucose in the fully adjusted model (p = 0.11).",
+      "quote_check": "verbatim(normalised)",
+      "locator": {
+        "block_id": "b0008",
+        "section": "Results",
+        "page": 1,
+        "sentence_index": 5,
+        "sentence_id": "b0008#s5"
+      },
+      "evidence": {
+        "kind": "text",
+        "detail": "Same sentence: p = 0.11."
+      },
+      "why": "The Results label the association 'significant' but report p = 0.11, which exceeds the 0.05 threshold; the wording contradicts the reported p-value.",
+      "confidence": "high",
+      "status": "open"
+    },
+    {
+      "finding_id": "F7",
+      "quote": "The strengths of this study include a large sample and objective measures of sleep.",
+      "quote_check": "verbatim(normalised)",
+      "locator": {
+        "block_id": "b0010",
+        "section": "Discussion",
+        "page": 1,
+        "sentence_index": 4,
+        "sentence_id": "b0010#s4"
+      },
+      "evidence": {
+        "kind": "text",
+        "detail": "Methods: 'Sleep duration was self-reported with a validated questionnaire.'"
+      },
+      "why": "Methods state that sleep duration was self-reported with a questionnaire, while the Discussion lists objective measures of sleep as a strength.",
+      "confidence": "high",
+      "status": "open"
+    },
+    {
+      "finding_id": "F8",
+      "quote": "We did not examine incident diabetes, which is a limitation.",
+      "quote_check": "verbatim(normalised)",
+      "locator": {
+        "block_id": "b0010",
+        "section": "Discussion",
+        "page": 1,
+        "sentence_index": 5,
+        "sentence_id": "b0010#s5"
+      },
+      "evidence": {
+        "kind": "missing",
+        "detail": "No 'Limitations', 'Data Availability', or 'Conflict of Interest' section detected."
+      },
+      "why": "Limitations are mentioned only in one sentence in the Discussion; the manuscript has no Limitations heading, no data availability statement, and no conflict-of-interest statement.",
+      "confidence": "high",
+      "status": "open"
+    }
+  ],
+  "pending_review": [],
+  "unchecked": [],
+  "limitations": [],
+  "reference_coverage": {
+    "references_parsed": 6
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "checks": [
+    {"category": "fact", "status": "checked_no_issue", "method": "compared abstract/results/discussion numbers", "note": ""},
+    {"category": "citation", "status": "issues_found", "method": "mapped every in-text citation to the reference list", "note": "F4"},
+    {"category": "method", "status": "checked_no_issue", "method": "design vs research question", "note": ""},
+    {"category": "statistics", "status": "issues_found", "method": "p-values vs wording and completeness", "note": "F5, F6"},
+    {"category": "argument", "status": "issues_found", "method": "claim strength vs design", "note": "F1"},
+    {"category": "norms", "status": "checked_no_issue", "method": "required declarations and abbreviations", "note": ""},
+    {"category": "consistency", "status": "issues_found", "method": "promises in intro/abstract vs results", "note": "F2, F3"}
+  ]
+}

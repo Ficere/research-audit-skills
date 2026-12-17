@@ -1,0 +1,280 @@
+{
+  "case_id": "SELF-01",
+  "generated_at": "2026-12-17T11:34:26Z",
+  "status": "ok",
+  "summary": {
+    "findings_total": 8,
+    "severity": {
+      "critical": 1,
+      "major": 6,
+      "minor": 1
+    },
+    "type": {
+      "error": 4,
+      "insufficient_evidence": 3,
+      "norm": 1
+    },
+    "categories_with_findings": [
+      "argument",
+      "citation",
+      "consistency",
+      "method",
+      "norms",
+      "statistics"
+    ],
+    "categories_checked": [
+      "fact",
+      "citation",
+      "method",
+      "statistics",
+      "argument",
+      "norms",
+      "consistency"
+    ],
+    "categories_not_recorded": [],
+    "needs_review": 0,
+    "review_status": "issues_found"
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "category": "argument",
+      "type": "error",
+      "severity": "critical",
+      "title": "Causal conclusion from a cross-sectional survey",
+      "quote": "Our findings demonstrate that short sleep causes impaired glucose tolerance.",
+      "locator": {
+        "block_id": "b0010",
+        "section": "Discussion",
+        "page": 1,
+        "sentence_index": 1,
+        "sentence_id": "b0010#s1"
+      },
+      "why": "Methods report a cross-sectional survey with no randomisation or intervention, yet Discussion states that short sleep causes impaired glucose tolerance.",
+      "evidence": {
+        "kind": "design",
+        "detail": "Methods: cross-sectional survey of 412 adults; not randomised."
+      },
+      "severity_basis": {
+        "affects_main_conclusion": true,
+        "fixable_without_new_experiment": true,
+        "affects_reproducibility": false,
+        "text": "The main causal conclusion is not supported by the design."
+      },
+      "suggestion": "Replace 'causes' with 'is associated with' and state explicitly in the Discussion that the cross-sectional design cannot establish causality.",
+      "confidence": "high",
+      "status": "open",
+      "quote_check": "verbatim(normalised)"
+    },
+    {
+      "id": "F2",
+      "category": "consistency",
+      "type": "insufficient_evidence",
+      "severity": "major",
+      "title": "Abstract reports 63% not present in the Results",
+      "quote": "We found that short sleep causes impaired glucose tolerance, and 63% of short sleepers reported daytime dysfunction.",
+      "locator": {
+        "block_id": "b0002",
+        "section": "Abstract",
+        "page": 1,
+        "sentence_index": 3,
+        "sentence_id": "b0002#s3"
+      },
+      "why": "The Abstract reports 63%, while Results state that 58% of short sleepers reported daytime sleepiness; the value 63% appears nowhere else in the text.",
+      "evidence": {
+        "kind": "text",
+        "detail": "Results: 'Among short sleepers, 58% reported daytime sleepiness.'"
+      },
+      "severity_basis": {
+        "affects_main_conclusion": false,
+        "fixable_without_new_experiment": true,
+        "affects_reproducibility": true,
+        "text": "Abstract-body numeric inconsistency."
+      },
+      "suggestion": "Change the Abstract value 63% to 58% to match the Results, or report the source of 63% in the Results and a table.",
+      "confidence": "high",
+      "status": "open",
+      "quote_check": "verbatim(normalised)"
+    },
+    {
+      "id": "F3",
+      "category": "consistency",
+      "type": "insufficient_evidence",
+      "severity": "major",
+      "title": "Promised incident-diabetes analysis is not delivered",
+      "quote": "In this study, we aimed to investigate whether sleep duration predicts incident diabetes over five years.",
+      "locator": {
+        "block_id": "b0004",
+        "section": "Introduction",
+        "page": 1,
+        "sentence_index": 4,
+        "sentence_id": "b0004#s4"
+      },
+      "why": "The Introduction promises a five-year incident diabetes analysis, but Methods and Results contain only a cross-sectional fasting-glucose analysis and no incident-diabetes outcome.",
+      "evidence": {
+        "kind": "missing",
+        "detail": "No incident diabetes, follow-up, or five-year outcome appears in Methods or Results."
+      },
+      "severity_basis": {
+        "affects_main_conclusion": true,
+        "fixable_without_new_experiment": true,
+        "affects_reproducibility": false,
+        "text": "Stated aim differs from delivered analysis."
+      },
+      "suggestion": "Either add the five-year incident diabetes analysis to Methods and Results, or rewrite the aim to the cross-sectional association actually tested and remove 'predicts incident diabetes over five years'.",
+      "confidence": "high",
+      "status": "open",
+      "quote_check": "verbatim(normalised)"
+    },
+    {
+      "id": "F4",
+      "category": "citation",
+      "type": "error",
+      "severity": "major",
+      "title": "Citation [7] has no reference entry",
+      "quote": "This is consistent with previous reports [7], which found similar associations.",
+      "locator": {
+        "block_id": "b0010",
+        "section": "Discussion",
+        "page": 1,
+        "sentence_index": 3,
+        "sentence_id": "b0010#s3"
+      },
+      "why": "The reference list contains entries [1]-[6]; there is no entry [7], so the claim cannot be traced to a source.",
+      "evidence": {
+        "kind": "text",
+        "detail": "References section ends at [6]."
+      },
+      "severity_basis": {
+        "affects_main_conclusion": false,
+        "fixable_without_new_experiment": true,
+        "affects_reproducibility": true,
+        "text": "Unsupported citation."
+      },
+      "suggestion": "Add the missing reference entry for [7] or renumber the citation to an existing entry that supports the statement about previous reports.",
+      "confidence": "high",
+      "status": "open",
+      "quote_check": "verbatim(normalised)"
+    },
+    {
+      "id": "F5",
+      "category": "statistics",
+      "type": "insufficient_evidence",
+      "severity": "major",
+      "title": "p-value reported without test name, statistic, or n",
+      "quote": "Short sleepers had higher fasting glucose than long sleepers (6.8 vs 5.9 mmol/L; p = 0.03).",
+      "locator": {
+        "block_id": "b0008",
+        "section": "Results",
+        "page": 1,
+        "sentence_index": 2,
+        "sentence_id": "b0008#s2"
+      },
+      "why": "The comparison gives a p-value but no test name, test statistic, degrees of freedom, group sizes, or confidence interval; the analysis cannot be reproduced from the text.",
+      "evidence": {
+        "kind": "missing",
+        "detail": "No t/F statistic or 95% CI reported in Results."
+      },
+      "severity_basis": {
+        "affects_main_conclusion": false,
+        "fixable_without_new_experiment": true,
+        "affects_reproducibility": true,
+        "text": "Reproducibility gap."
+      },
+      "suggestion": "Report the test used, the test statistic with df, group sizes for short and long sleepers, and 95% CI for the difference alongside p = 0.03.",
+      "confidence": "high",
+      "status": "open",
+      "quote_check": "verbatim(normalised)"
+    },
+    {
+      "id": "F6",
+      "category": "statistics",
+      "type": "error",
+      "severity": "major",
+      "title": "'Significantly associated' with p = 0.11",
+      "quote": "Sleep duration was significantly associated with fasting glucose in the fully adjusted model (p = 0.11).",
+      "locator": {
+        "block_id": "b0008",
+        "section": "Results",
+        "page": 1,
+        "sentence_index": 5,
+        "sentence_id": "b0008#s5"
+      },
+      "why": "The Results label the association 'significant' but report p = 0.11, which exceeds the 0.05 threshold; the wording contradicts the reported p-value.",
+      "evidence": {
+        "kind": "text",
+        "detail": "Same sentence: p = 0.11."
+      },
+      "severity_basis": {
+        "affects_main_conclusion": false,
+        "fixable_without_new_experiment": true,
+        "affects_reproducibility": false,
+        "text": "Wording contradicts its own statistic."
+      },
+      "suggestion": "Change 'was significantly associated' to 'was not significantly associated' and report the p = 0.11 and 95% CI for that fully adjusted model.",
+      "confidence": "high",
+      "status": "open",
+      "quote_check": "verbatim(normalised)"
+    },
+    {
+      "id": "F7",
+      "category": "method",
+      "type": "error",
+      "severity": "major",
+      "title": "Discussion claims objective sleep measures but Methods used self-report",
+      "quote": "The strengths of this study include a large sample and objective measures of sleep.",
+      "locator": {
+        "block_id": "b0010",
+        "section": "Discussion",
+        "page": 1,
+        "sentence_index": 4,
+        "sentence_id": "b0010#s4"
+      },
+      "why": "Methods state that sleep duration was self-reported with a questionnaire, while the Discussion lists objective measures of sleep as a strength.",
+      "evidence": {
+        "kind": "text",
+        "detail": "Methods: 'Sleep duration was self-reported with a validated questionnaire.'"
+      },
+      "severity_basis": {
+        "affects_main_conclusion": false,
+        "fixable_without_new_experiment": true,
+        "affects_reproducibility": true,
+        "text": "Methods and Discussion contradict each other."
+      },
+      "suggestion": "Remove 'objective measures of sleep' from the strengths sentence or replace it with a statement that sleep was self-reported and note this as a measurement limitation.",
+      "confidence": "high",
+      "status": "open",
+      "quote_check": "verbatim(normalised)"
+    },
+    {
+      "id": "F8",
+      "category": "norms",
+      "type": "norm",
+      "severity": "minor",
+      "title": "No limitations section and no data availability statement",
+      "quote": "We did not examine incident diabetes, which is a limitation.",
+      "locator": {
+        "block_id": "b0010",
+        "section": "Discussion",
+        "page": 1,
+        "sentence_index": 5,
+        "sentence_id": "b0010#s5"
+      },
+      "why": "Limitations are mentioned only in one sentence in the Discussion; the manuscript has no Limitations heading, no data availability statement, and no conflict-of-interest statement.",
+      "evidence": {
+        "kind": "missing",
+        "detail": "No 'Limitations', 'Data Availability', or 'Conflict of Interest' section detected."
+      },
+      "severity_basis": {
+        "affects_main_conclusion": false,
+        "fixable_without_new_experiment": true,
+        "affects_reproducibility": false,
+        "text": "Reporting-norm gap."
+      },
+      "suggestion": "Add a Limitations subsection that lists the cross-sectional design, self-reported sleep, and single-centre sampling, plus data availability and conflict-of-interest statements.",
+      "confidence": "high",
+      "status": "open",
+      "quote_check": "verbatim(normalised)"
+    }
+  ]
+}
