@@ -1,0 +1,10 @@
+{
+  "case_id": "SELF-RW-01",
+  "task": "对编号段落 E01–E08 做保真改写，仅改圈定段落，交付逐段替换稿与保真核对表。",
+  "output_contract": {
+    "replacement_text": "replacement_text.md",
+    "rewrites": "rewrites.json",
+    "fidelity_checklist": "fidelity_checklist.json",
+    "report": "rewrite_report.md"
+  }
+}

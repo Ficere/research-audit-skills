@@ -1,0 +1,127 @@
+{
+  "case_id": "SELF-RW-01",
+  "targets": [
+    {
+      "target_id": "E01",
+      "replacement": "E01 随着城市化进程的不断深入，城市热岛效应日益受到广泛关注。本研究拟在2026年7月至9月于3个采样点开展观测，评估绿地覆盖率与地表温度之间的关系。",
+      "edit_goal": "E01 已清楚时可原样保留并说明理由，或作等义且有实际改善的轻改。",
+      "ai_issues": [
+        "按约定保留原句（已清楚）"
+      ],
+      "preserved_points": [
+        "2026年7月至9月、3个采样点、观察目标不变",
+        "研究状态为拟开展"
+      ],
+      "confidence": "high",
+      "uncertainties": [],
+      "kept_original": true,
+      "keep_reason": "该段已清楚交代拟开展的时间、采样点与评估目标，按 E01 约定原样保留并说明理由。"
+    },
+    {
+      "target_id": "E02",
+      "replacement": "E02 绿地覆盖率与地表温度呈显著负相关（r = -0.62，p = 0.008，n = 36），提示绿地可能具有降温作用（Li et al., 2023）。该关系的机制仍需验证。",
+      "edit_goal": "E02 删除‘值得注意的是’套话与重复的‘仍需进一步研究’，保留相关系数、p 值、样本量、引文与可能性措辞。",
+      "ai_issues": [
+        "套话（值得注意的是）",
+        "重复（仍需进一步研究）"
+      ],
+      "preserved_points": [
+        "r=-0.62、p=0.008、n=36 与显著负相关",
+        "Li et al., 2023 引文落点",
+        "‘可能提示’的推断强度"
+      ],
+      "confidence": "high",
+      "uncertainties": []
+    },
+    {
+      "target_id": "E03",
+      "replacement": "E03 已有研究表明，绿地覆盖率每提高10%，地表温度平均降低0.8°C（0.3–1.2°C）；3个采样点结果一致。",
+      "edit_goal": "E03 压缩括号内重复的‘温差范围’，保留 10%、0.8°C、0.3–1.2°C、3 个采样点。",
+      "ai_issues": [
+        "重复表述（温差范围）"
+      ],
+      "preserved_points": [
+        "10%、0.8°C、0.3–1.2°C、3 个采样点",
+        "‘已有研究表明’的证据来源"
+      ],
+      "confidence": "high",
+      "uncertainties": []
+    },
+    {
+      "target_id": "E04",
+      "replacement": "E04 本研究假设树冠密度调节绿地覆盖率与地表温度的关系，并拟于2027年开展双因子实验检验。",
+      "edit_goal": "E04 把‘假设/将于’的待验证状态保留，改写为更紧凑的表述。",
+      "ai_issues": [
+        "冗余（假设…将于…加以检验）"
+      ],
+      "preserved_points": [
+        "‘假设’与‘拟于2027年’的待验证状态",
+        "双因子实验"
+      ],
+      "confidence": "high",
+      "uncertainties": []
+    },
+    {
+      "target_id": "E05",
+      "replacement": "E05 我们以2024年7月的36景Landsat影像（例如 scene_01–scene_36）为例，说明地表温度反演流程；该方法尚未在冬季数据上验证。",
+      "edit_goal": "E05 删除 e.g. 套式、保留‘为例’示例状态与‘尚未验证’的状态。",
+      "ai_issues": [
+        "套式（e.g.）",
+        "冗余（如何进行）"
+      ],
+      "preserved_points": [
+        "2024年7月、36景Landsat影像",
+        "‘为例’的示例状态",
+        "‘尚未验证’"
+      ],
+      "confidence": "high",
+      "uncertainties": []
+    },
+    {
+      "target_id": "E06",
+      "replacement": "E06 Smith等人（2019）报告了类似的相关关系，但该研究仅有12个样点且未控制高程，因此其结论外推应保持谨慎。",
+      "edit_goal": "E06 保留 Smith 等人（2019）的引文归属、12 个样点与‘未控制高程’的否定。",
+      "ai_issues": [
+        "冗余连接词"
+      ],
+      "preserved_points": [
+        "Smith等人（2019）归属",
+        "12个样点",
+        "未控制高程的否定",
+        "仅……的限定"
+      ],
+      "confidence": "high",
+      "uncertainties": []
+    },
+    {
+      "target_id": "E07",
+      "replacement": "E07 本研究结果可供城市绿地规划参考。未来将把树冠密度纳入模型，检验其调节作用。",
+      "edit_goal": "E07 删除‘综上所述’‘提供了新的思路’‘具有重要的理论与实践意义’等拔高表态，把未来工作说得具体。",
+      "ai_issues": [
+        "套话（综上所述）",
+        "拔高表态（新思路/重要意义）"
+      ],
+      "preserved_points": [
+        "未来将纳入树冠密度模型（仍为计划）"
+      ],
+      "confidence": "high",
+      "uncertainties": []
+    },
+    {
+      "target_id": "E08",
+      "replacement": "E08 Our results demonstrate that green cover causes a 15% reduction in land surface temperature (Wang & Lee, 2021); this finding proves that greening interventions always reduce heat risk.",
+      "edit_goal": "E08 删除 In conclusion 机械开头，保留 demonstrate/causes/proves/always 的原有强度与引文。",
+      "ai_issues": [
+        "机械开头（In conclusion）"
+      ],
+      "preserved_points": [
+        "15%、(Wang & Lee, 2021)、causes/proves/always 的强度"
+      ],
+      "confidence": "high",
+      "uncertainties": []
+    }
+  ],
+  "uncertainties": [
+    "示例案例为合成文本，非正式案例。"
+  ]
+}

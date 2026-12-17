@@ -1,0 +1,18 @@
+{
+  "_instructions": "Copy to /app/work/rewrites.json; one entry per E01-E08 target from doc.json. replacement is the full drop-in paragraph (keep the E## label). Delete this _instructions key. Run validate_rewrites.py before assemble_outputs.py.",
+  "case_id": "<from case.json>",
+  "targets": [
+    {
+      "target_id": "E01",
+      "replacement": "E01 <full replacement paragraph, keeping every number, unit, citation, hedge/strong wording, research status and negation>",
+      "kept_original": false,
+      "keep_reason": "",
+      "edit_goal": "<the edit instruction/objective for this target from the Word/task>",
+      "ai_issues": ["<boilerplate/overstatement/repetition/mechanical structure/nominalization that you removed>"],
+      "preserved_points": ["<protected data/claim/citation/condition/strength for this paragraph>"],
+      "confidence": "high",
+      "uncertainties": []
+    }
+  ],
+  "uncertainties": []
+}

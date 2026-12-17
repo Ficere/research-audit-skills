@@ -1,0 +1,519 @@
+{
+  "case_id": "SELF-RW-01",
+  "generated_at": "2026-12-17T11:47:38Z",
+  "status": "success",
+  "targets": [
+    {
+      "target_id": "E01",
+      "paragraph_id": "p004",
+      "kept_original": true,
+      "changed": false,
+      "rows": [
+        {
+          "category": "事实与数据（数字/单位）",
+          "verdict": "preserved",
+          "original_evidence": "numbers=['2026', '7', '9', '3']; units=[]",
+          "rewrite_evidence": "numbers=['2026', '7', '9', '3']; units=[]",
+          "note": ""
+        },
+        {
+          "category": "研究状态（计划/假设/示例/已完成）",
+          "verdict": "preserved",
+          "original_evidence": "status={'PLANNED': ['拟']}",
+          "rewrite_evidence": "status={'PLANNED': ['拟']}",
+          "note": ""
+        },
+        {
+          "category": "引文与归属",
+          "verdict": "not_applicable",
+          "original_evidence": "no citations in this passage",
+          "rewrite_evidence": "—",
+          "note": ""
+        },
+        {
+          "category": "证据关系与论断强度",
+          "verdict": "preserved",
+          "original_evidence": "hedges=[]; strong=[]; causal=[]",
+          "rewrite_evidence": "hedges=[]; strong=[]; causal=[]",
+          "note": ""
+        },
+        {
+          "category": "否定、条件与范围",
+          "verdict": "preserved",
+          "original_evidence": "negation=['不']; scope=[]",
+          "rewrite_evidence": "negation=['不']; scope=[]",
+          "note": ""
+        },
+        {
+          "category": "术语、单位与锁定文本",
+          "verdict": "preserved",
+          "original_evidence": "acronyms=[]; units=[]; locked=[]",
+          "rewrite_evidence": "acronyms=[]; units=[]",
+          "note": ""
+        },
+        {
+          "category": "编辑范围（仅该编号段）",
+          "verdict": "preserved",
+          "original_evidence": "target=E01; paragraph=p004",
+          "rewrite_evidence": "replacement keeps only this target",
+          "note": ""
+        },
+        {
+          "category": "去 AI 味改写效果",
+          "verdict": "not_applicable",
+          "original_evidence": "chars=72, boilerplate=1, repeat5=0, nominal=0",
+          "rewrite_evidence": "chars=72, boilerplate=1, repeat5=0, nominal=0",
+          "note": "original kept: 该段已清楚交代拟开展的时间、采样点与评估目标，按 E01 约定原样保留并说明理由。"
+        }
+      ]
+    },
+    {
+      "target_id": "E02",
+      "paragraph_id": "p005",
+      "kept_original": false,
+      "changed": true,
+      "rows": [
+        {
+          "category": "事实与数据（数字/单位）",
+          "verdict": "preserved",
+          "original_evidence": "numbers=['.62', '.008', '36', '2023']; units=[]",
+          "rewrite_evidence": "numbers=['.62', '.008', '36', '2023']; units=[]",
+          "note": ""
+        },
+        {
+          "category": "研究状态（计划/假设/示例/已完成）",
+          "verdict": "preserved",
+          "original_evidence": "status={}",
+          "rewrite_evidence": "status={}",
+          "note": ""
+        },
+        {
+          "category": "引文与归属",
+          "verdict": "preserved",
+          "original_evidence": "pairs=[('li', '2023')]; numeric=[]",
+          "rewrite_evidence": "pairs=[('li', '2023')]; numeric=[]",
+          "note": ""
+        },
+        {
+          "category": "证据关系与论断强度",
+          "verdict": "preserved",
+          "original_evidence": "hedges=['可能', '提示', '相关']; strong=['显著']; causal=[]",
+          "rewrite_evidence": "hedges=['可能', '提示', '相关']; strong=['显著']; causal=[]",
+          "note": ""
+        },
+        {
+          "category": "否定、条件与范围",
+          "verdict": "preserved",
+          "original_evidence": "negation=[]; scope=[]",
+          "rewrite_evidence": "negation=[]; scope=[]",
+          "note": ""
+        },
+        {
+          "category": "术语、单位与锁定文本",
+          "verdict": "preserved",
+          "original_evidence": "acronyms=[]; units=[]; locked=[]",
+          "rewrite_evidence": "acronyms=[]; units=[]",
+          "note": ""
+        },
+        {
+          "category": "编辑范围（仅该编号段）",
+          "verdict": "preserved",
+          "original_evidence": "target=E02; paragraph=p005",
+          "rewrite_evidence": "replacement keeps only this target",
+          "note": ""
+        },
+        {
+          "category": "去 AI 味改写效果",
+          "verdict": "preserved",
+          "original_evidence": "chars=107, boilerplate=1, repeat5=0, nominal=0",
+          "rewrite_evidence": "chars=86, boilerplate=0, repeat5=0, nominal=0",
+          "note": "chars 107->86; boilerplate 1->0; repeated 5-grams 0->0; nominalization 0->0"
+        }
+      ]
+    },
+    {
+      "target_id": "E03",
+      "paragraph_id": "p006",
+      "kept_original": false,
+      "changed": true,
+      "rows": [
+        {
+          "category": "事实与数据（数字/单位）",
+          "verdict": "preserved",
+          "original_evidence": "numbers=['10', '.8', '.3', '1.2', '3']; units=['%', '°C']",
+          "rewrite_evidence": "numbers=['10', '.8', '.3', '1.2', '3']; units=['%', '°C']",
+          "note": ""
+        },
+        {
+          "category": "研究状态（计划/假设/示例/已完成）",
+          "verdict": "preserved",
+          "original_evidence": "status={}",
+          "rewrite_evidence": "status={}",
+          "note": ""
+        },
+        {
+          "category": "引文与归属",
+          "verdict": "not_applicable",
+          "original_evidence": "no citations in this passage",
+          "rewrite_evidence": "—",
+          "note": ""
+        },
+        {
+          "category": "证据关系与论断强度",
+          "verdict": "preserved",
+          "original_evidence": "hedges=[]; strong=[]; causal=[]",
+          "rewrite_evidence": "hedges=[]; strong=[]; causal=[]",
+          "note": ""
+        },
+        {
+          "category": "否定、条件与范围",
+          "verdict": "preserved",
+          "original_evidence": "negation=[]; scope=[]",
+          "rewrite_evidence": "negation=[]; scope=[]",
+          "note": ""
+        },
+        {
+          "category": "术语、单位与锁定文本",
+          "verdict": "preserved",
+          "original_evidence": "acronyms=[]; units=['%', '°C']; locked=[]",
+          "rewrite_evidence": "acronyms=[]; units=['%', '°C']",
+          "note": ""
+        },
+        {
+          "category": "编辑范围（仅该编号段）",
+          "verdict": "preserved",
+          "original_evidence": "target=E03; paragraph=p006",
+          "rewrite_evidence": "replacement keeps only this target",
+          "note": ""
+        },
+        {
+          "category": "去 AI 味改写效果",
+          "verdict": "preserved",
+          "original_evidence": "chars=62, boilerplate=0, repeat5=0, nominal=0",
+          "rewrite_evidence": "chars=54, boilerplate=0, repeat5=0, nominal=0",
+          "note": "chars 62->54; boilerplate 0->0; repeated 5-grams 0->0; nominalization 0->0"
+        }
+      ]
+    },
+    {
+      "target_id": "E04",
+      "paragraph_id": "p007",
+      "kept_original": false,
+      "changed": true,
+      "rows": [
+        {
+          "category": "事实与数据（数字/单位）",
+          "verdict": "preserved",
+          "original_evidence": "numbers=['2027']; units=[]",
+          "rewrite_evidence": "numbers=['2027']; units=[]",
+          "note": ""
+        },
+        {
+          "category": "研究状态（计划/假设/示例/已完成）",
+          "verdict": "preserved",
+          "original_evidence": "status={'PLANNED': ['将'], 'HYPOTHESIS': ['假设']}",
+          "rewrite_evidence": "status={'PLANNED': ['拟'], 'HYPOTHESIS': ['假设']}",
+          "note": ""
+        },
+        {
+          "category": "引文与归属",
+          "verdict": "not_applicable",
+          "original_evidence": "no citations in this passage",
+          "rewrite_evidence": "—",
+          "note": ""
+        },
+        {
+          "category": "证据关系与论断强度",
+          "verdict": "preserved",
+          "original_evidence": "hedges=[]; strong=[]; causal=[]",
+          "rewrite_evidence": "hedges=[]; strong=[]; causal=[]",
+          "note": ""
+        },
+        {
+          "category": "否定、条件与范围",
+          "verdict": "preserved",
+          "original_evidence": "negation=[]; scope=[]",
+          "rewrite_evidence": "negation=[]; scope=[]",
+          "note": ""
+        },
+        {
+          "category": "术语、单位与锁定文本",
+          "verdict": "preserved",
+          "original_evidence": "acronyms=[]; units=[]; locked=[]",
+          "rewrite_evidence": "acronyms=[]; units=[]",
+          "note": ""
+        },
+        {
+          "category": "编辑范围（仅该编号段）",
+          "verdict": "preserved",
+          "original_evidence": "target=E04; paragraph=p007",
+          "rewrite_evidence": "replacement keeps only this target",
+          "note": ""
+        },
+        {
+          "category": "去 AI 味改写效果",
+          "verdict": "preserved",
+          "original_evidence": "chars=46, boilerplate=0, repeat5=0, nominal=0",
+          "rewrite_evidence": "chars=43, boilerplate=0, repeat5=0, nominal=0",
+          "note": "chars 46->43; boilerplate 0->0; repeated 5-grams 0->0; nominalization 0->0"
+        }
+      ]
+    },
+    {
+      "target_id": "E05",
+      "paragraph_id": "p008",
+      "kept_original": false,
+      "changed": true,
+      "rows": [
+        {
+          "category": "事实与数据（数字/单位）",
+          "verdict": "preserved",
+          "original_evidence": "numbers=['2024', '7', '36']; units=[]",
+          "rewrite_evidence": "numbers=['2024', '7', '36']; units=[]",
+          "note": ""
+        },
+        {
+          "category": "研究状态（计划/假设/示例/已完成）",
+          "verdict": "preserved",
+          "original_evidence": "status={'EXAMPLE': ['e.g.']}",
+          "rewrite_evidence": "status={'EXAMPLE': ['例如']}",
+          "note": ""
+        },
+        {
+          "category": "引文与归属",
+          "verdict": "not_applicable",
+          "original_evidence": "no citations in this passage",
+          "rewrite_evidence": "—",
+          "note": ""
+        },
+        {
+          "category": "证据关系与论断强度",
+          "verdict": "preserved",
+          "original_evidence": "hedges=[]; strong=[]; causal=[]",
+          "rewrite_evidence": "hedges=[]; strong=[]; causal=[]",
+          "note": ""
+        },
+        {
+          "category": "否定、条件与范围",
+          "verdict": "preserved",
+          "original_evidence": "negation=['尚未']; scope=[]",
+          "rewrite_evidence": "negation=['尚未']; scope=[]",
+          "note": ""
+        },
+        {
+          "category": "术语、单位与锁定文本",
+          "verdict": "preserved",
+          "original_evidence": "acronyms=[]; units=[]; locked=[]",
+          "rewrite_evidence": "acronyms=[]; units=[]",
+          "note": ""
+        },
+        {
+          "category": "编辑范围（仅该编号段）",
+          "verdict": "preserved",
+          "original_evidence": "target=E05; paragraph=p008",
+          "rewrite_evidence": "replacement keeps only this target",
+          "note": ""
+        },
+        {
+          "category": "去 AI 味改写效果",
+          "verdict": "preserved",
+          "original_evidence": "chars=78, boilerplate=0, repeat5=0, nominal=0",
+          "rewrite_evidence": "chars=73, boilerplate=0, repeat5=0, nominal=0",
+          "note": "chars 78->73; boilerplate 0->0; repeated 5-grams 0->0; nominalization 0->0"
+        }
+      ]
+    },
+    {
+      "target_id": "E06",
+      "paragraph_id": "p009",
+      "kept_original": false,
+      "changed": true,
+      "rows": [
+        {
+          "category": "事实与数据（数字/单位）",
+          "verdict": "preserved",
+          "original_evidence": "numbers=['2019', '12']; units=[]",
+          "rewrite_evidence": "numbers=['2019', '12']; units=[]",
+          "note": ""
+        },
+        {
+          "category": "研究状态（计划/假设/示例/已完成）",
+          "verdict": "preserved",
+          "original_evidence": "status={}",
+          "rewrite_evidence": "status={}",
+          "note": ""
+        },
+        {
+          "category": "引文与归属",
+          "verdict": "preserved",
+          "original_evidence": "pairs=[('smith', '2019')]; numeric=[]",
+          "rewrite_evidence": "pairs=[('smith', '2019')]; numeric=[]",
+          "note": ""
+        },
+        {
+          "category": "证据关系与论断强度",
+          "verdict": "preserved",
+          "original_evidence": "hedges=['相关']; strong=[]; causal=[]",
+          "rewrite_evidence": "hedges=['相关']; strong=[]; causal=[]",
+          "note": ""
+        },
+        {
+          "category": "否定、条件与范围",
+          "verdict": "preserved",
+          "original_evidence": "negation=['未']; scope=['仅']",
+          "rewrite_evidence": "negation=['未']; scope=['仅']",
+          "note": ""
+        },
+        {
+          "category": "术语、单位与锁定文本",
+          "verdict": "preserved",
+          "original_evidence": "acronyms=[]; units=[]; locked=[]",
+          "rewrite_evidence": "acronyms=[]; units=[]",
+          "note": ""
+        },
+        {
+          "category": "编辑范围（仅该编号段）",
+          "verdict": "preserved",
+          "original_evidence": "target=E06; paragraph=p009",
+          "rewrite_evidence": "replacement keeps only this target",
+          "note": ""
+        },
+        {
+          "category": "去 AI 味改写效果",
+          "verdict": "preserved",
+          "original_evidence": "chars=59, boilerplate=0, repeat5=0, nominal=0",
+          "rewrite_evidence": "chars=55, boilerplate=0, repeat5=0, nominal=0",
+          "note": "chars 59->55; boilerplate 0->0; repeated 5-grams 0->0; nominalization 0->0"
+        }
+      ]
+    },
+    {
+      "target_id": "E07",
+      "paragraph_id": "p010",
+      "kept_original": false,
+      "changed": true,
+      "rows": [
+        {
+          "category": "事实与数据（数字/单位）",
+          "verdict": "preserved",
+          "original_evidence": "numbers=[]; units=[]",
+          "rewrite_evidence": "numbers=[]; units=[]",
+          "note": ""
+        },
+        {
+          "category": "研究状态（计划/假设/示例/已完成）",
+          "verdict": "preserved",
+          "original_evidence": "status={'PLANNED': ['将']}",
+          "rewrite_evidence": "status={'PLANNED': ['将']}",
+          "note": ""
+        },
+        {
+          "category": "引文与归属",
+          "verdict": "not_applicable",
+          "original_evidence": "no citations in this passage",
+          "rewrite_evidence": "—",
+          "note": ""
+        },
+        {
+          "category": "证据关系与论断强度",
+          "verdict": "preserved",
+          "original_evidence": "hedges=[]; strong=[]; causal=[]",
+          "rewrite_evidence": "hedges=[]; strong=[]; causal=[]",
+          "note": ""
+        },
+        {
+          "category": "否定、条件与范围",
+          "verdict": "preserved",
+          "original_evidence": "negation=['未']; scope=[]",
+          "rewrite_evidence": "negation=['未']; scope=[]",
+          "note": ""
+        },
+        {
+          "category": "术语、单位与锁定文本",
+          "verdict": "preserved",
+          "original_evidence": "acronyms=[]; units=[]; locked=[]",
+          "rewrite_evidence": "acronyms=[]; units=[]",
+          "note": ""
+        },
+        {
+          "category": "编辑范围（仅该编号段）",
+          "verdict": "preserved",
+          "original_evidence": "target=E07; paragraph=p010",
+          "rewrite_evidence": "replacement keeps only this target",
+          "note": ""
+        },
+        {
+          "category": "去 AI 味改写效果",
+          "verdict": "preserved",
+          "original_evidence": "chars=60, boilerplate=3, repeat5=0, nominal=0",
+          "rewrite_evidence": "chars=37, boilerplate=0, repeat5=0, nominal=0",
+          "note": "chars 60->37; boilerplate 3->0; repeated 5-grams 0->0; nominalization 0->0"
+        }
+      ]
+    },
+    {
+      "target_id": "E08",
+      "paragraph_id": "p011",
+      "kept_original": false,
+      "changed": true,
+      "rows": [
+        {
+          "category": "事实与数据（数字/单位）",
+          "verdict": "preserved",
+          "original_evidence": "numbers=['15', '2021']; units=['%']",
+          "rewrite_evidence": "numbers=['15', '2021']; units=['%']",
+          "note": ""
+        },
+        {
+          "category": "研究状态（计划/假设/示例/已完成）",
+          "verdict": "preserved",
+          "original_evidence": "status={'COMPLETED': ['results demonstrate']}",
+          "rewrite_evidence": "status={'COMPLETED': ['results demonstrate']}",
+          "note": ""
+        },
+        {
+          "category": "引文与归属",
+          "verdict": "preserved",
+          "original_evidence": "pairs=[('wang', '2021')]; numeric=[]",
+          "rewrite_evidence": "pairs=[('wang', '2021')]; numeric=[]",
+          "note": ""
+        },
+        {
+          "category": "证据关系与论断强度",
+          "verdict": "preserved",
+          "original_evidence": "hedges=[]; strong=['always', 'demonstrate that', 'proves']; causal=['causes']",
+          "rewrite_evidence": "hedges=[]; strong=['always', 'demonstrate that', 'proves']; causal=['causes']",
+          "note": ""
+        },
+        {
+          "category": "否定、条件与范围",
+          "verdict": "preserved",
+          "original_evidence": "negation=[]; scope=[]",
+          "rewrite_evidence": "negation=[]; scope=[]",
+          "note": ""
+        },
+        {
+          "category": "术语、单位与锁定文本",
+          "verdict": "preserved",
+          "original_evidence": "acronyms=[]; units=['%']; locked=[]",
+          "rewrite_evidence": "acronyms=[]; units=['%']",
+          "note": ""
+        },
+        {
+          "category": "编辑范围（仅该编号段）",
+          "verdict": "preserved",
+          "original_evidence": "target=E08; paragraph=p011",
+          "rewrite_evidence": "replacement keeps only this target",
+          "note": ""
+        },
+        {
+          "category": "去 AI 味改写效果",
+          "verdict": "preserved",
+          "original_evidence": "chars=199, boilerplate=1, repeat5=0, nominal=0",
+          "rewrite_evidence": "chars=184, boilerplate=0, repeat5=0, nominal=0",
+          "note": "chars 199->184; boilerplate 1->0; repeated 5-grams 0->0; nominalization 0->0"
+        }
+      ]
+    }
+  ]
+}

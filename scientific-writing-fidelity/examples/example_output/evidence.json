@@ -1,0 +1,328 @@
+{
+  "case_id": "SELF-RW-01",
+  "generated_at": "2026-12-17T11:47:38Z",
+  "status": "success",
+  "source": {
+    "file": "C01_synthetic.docx",
+    "sha256": "7f2f795d7ec620d840381b137c2a3f93d7d22812b644611751e435bdfb3acdda"
+  },
+  "documents": [
+    {
+      "file": "C01_synthetic.docx",
+      "sha256": "7f2f795d7ec620d840381b137c2a3f93d7d22812b644611751e435bdfb3acdda",
+      "paragraphs": 12,
+      "targets": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08"
+      ]
+    }
+  ],
+  "target_paragraphs": [
+    {
+      "target_id": "E01",
+      "paragraph_id": "p004",
+      "highlights": [
+        {
+          "text": "随着城市化进程的不断深入",
+          "highlight": "yellow"
+        },
+        {
+          "text": "日益受到广泛关注",
+          "highlight": "yellow"
+        }
+      ]
+    },
+    {
+      "target_id": "E02",
+      "paragraph_id": "p005",
+      "highlights": [
+        {
+          "text": "值得注意的是",
+          "highlight": "yellow"
+        }
+      ]
+    },
+    {
+      "target_id": "E03",
+      "paragraph_id": "p006",
+      "highlights": []
+    },
+    {
+      "target_id": "E04",
+      "paragraph_id": "p007",
+      "highlights": [
+        {
+          "text": "假设",
+          "highlight": "yellow"
+        },
+        {
+          "text": "将于2027年开展双因子实验加以检验",
+          "highlight": "yellow"
+        }
+      ]
+    },
+    {
+      "target_id": "E05",
+      "paragraph_id": "p008",
+      "highlights": [
+        {
+          "text": "为例",
+          "highlight": "yellow"
+        },
+        {
+          "text": "尚未在冬季数据上验证",
+          "highlight": "yellow"
+        }
+      ]
+    },
+    {
+      "target_id": "E06",
+      "paragraph_id": "p009",
+      "highlights": []
+    },
+    {
+      "target_id": "E07",
+      "paragraph_id": "p010",
+      "highlights": [
+        {
+          "text": "综上所述",
+          "highlight": "yellow"
+        },
+        {
+          "text": "提供了新的思路",
+          "highlight": "yellow"
+        }
+      ]
+    },
+    {
+      "target_id": "E08",
+      "paragraph_id": "p011",
+      "highlights": [
+        {
+          "text": "In conclusion, ",
+          "highlight": "yellow"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "case_id": "SELF-RW-01",
+    "summary": {
+      "case_id": "SELF-RW-01",
+      "targets_expected": 8,
+      "targets_rewritten": 8,
+      "changed": 7,
+      "kept_original": 1,
+      "boilerplate_before": 6,
+      "boilerplate_after": 1,
+      "chars_before": 683,
+      "chars_after": 604,
+      "errors": 0,
+      "warnings": 3
+    },
+    "errors": [],
+    "warnings": [
+      "E04: no measurable AI-style improvement (boilerplate/repetition/nominalization/length unchanged)",
+      "E05: no measurable AI-style improvement (boilerplate/repetition/nominalization/length unchanged)",
+      "E06: no measurable AI-style improvement (boilerplate/repetition/nominalization/length unchanged)"
+    ]
+  },
+  "style_metrics_by_target": [
+    {
+      "target_id": "E01",
+      "before": {
+        "chars": 72,
+        "sentences": 2,
+        "avg_sentence_chars": 36.0,
+        "boilerplate_hits": 1,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 2
+      },
+      "after": {
+        "chars": 72,
+        "sentences": 2,
+        "avg_sentence_chars": 36.0,
+        "boilerplate_hits": 1,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 2
+      }
+    },
+    {
+      "target_id": "E02",
+      "before": {
+        "chars": 107,
+        "sentences": 5,
+        "avg_sentence_chars": 21.4,
+        "boilerplate_hits": 1,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 3
+      },
+      "after": {
+        "chars": 86,
+        "sentences": 5,
+        "avg_sentence_chars": 17.2,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 1
+      }
+    },
+    {
+      "target_id": "E03",
+      "before": {
+        "chars": 62,
+        "sentences": 5,
+        "avg_sentence_chars": 12.4,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 0
+      },
+      "after": {
+        "chars": 54,
+        "sentences": 4,
+        "avg_sentence_chars": 13.5,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 0
+      }
+    },
+    {
+      "target_id": "E04",
+      "before": {
+        "chars": 46,
+        "sentences": 1,
+        "avg_sentence_chars": 46.0,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 1
+      },
+      "after": {
+        "chars": 43,
+        "sentences": 1,
+        "avg_sentence_chars": 43.0,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 1
+      }
+    },
+    {
+      "target_id": "E05",
+      "before": {
+        "chars": 78,
+        "sentences": 3,
+        "avg_sentence_chars": 26.0,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 1
+      },
+      "after": {
+        "chars": 73,
+        "sentences": 1,
+        "avg_sentence_chars": 73.0,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 1
+      }
+    },
+    {
+      "target_id": "E06",
+      "before": {
+        "chars": 59,
+        "sentences": 1,
+        "avg_sentence_chars": 59.0,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 0
+      },
+      "after": {
+        "chars": 55,
+        "sentences": 1,
+        "avg_sentence_chars": 55.0,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 0
+      }
+    },
+    {
+      "target_id": "E07",
+      "before": {
+        "chars": 60,
+        "sentences": 2,
+        "avg_sentence_chars": 30.0,
+        "boilerplate_hits": 3,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 2
+      },
+      "after": {
+        "chars": 37,
+        "sentences": 2,
+        "avg_sentence_chars": 18.5,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 1
+      }
+    },
+    {
+      "target_id": "E08",
+      "before": {
+        "chars": 199,
+        "sentences": 1,
+        "avg_sentence_chars": 199.0,
+        "boilerplate_hits": 1,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 1
+      },
+      "after": {
+        "chars": 184,
+        "sentences": 1,
+        "avg_sentence_chars": 184.0,
+        "boilerplate_hits": 0,
+        "connector_starts": 0,
+        "repeated_5grams": 0,
+        "nominalization": 0,
+        "long_words": 1
+      }
+    }
+  ],
+  "uncertainties": [
+    "示例案例为合成文本，非正式案例。",
+    "E04: no measurable AI-style improvement (boilerplate/repetition/nominalization/length unchanged)",
+    "E05: no measurable AI-style improvement (boilerplate/repetition/nominalization/length unchanged)",
+    "E06: no measurable AI-style improvement (boilerplate/repetition/nominalization/length unchanged)"
+  ]
+}
