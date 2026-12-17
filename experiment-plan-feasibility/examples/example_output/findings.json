@@ -1,0 +1,180 @@
+{
+  "case_id": "SELF-FEAS-01",
+  "generated_at": "2026-12-17T11:40:59Z",
+  "status": "ok",
+  "summary": {
+    "recommended_plan": "P2",
+    "plan_verdicts": {
+      "P1": "infeasible",
+      "P2": "conditionally_feasible",
+      "P3": "infeasible"
+    },
+    "findings_total": 8,
+    "severity": {
+      "critical": 2,
+      "major": 4,
+      "minor": 2
+    },
+    "recomputed_verdicts": {
+      "P1": "infeasible",
+      "P2": "conditionally_feasible",
+      "P3": "infeasible"
+    },
+    "seven_constraints_status": {
+      "assumptions_variables": "covered",
+      "controls": "covered",
+      "equipment_materials": "gap",
+      "time_cost": "gap",
+      "parameter_ranges": "gap",
+      "risk_exceptions": "gap",
+      "ethics_safety": "gap"
+    },
+    "confirmations": 3,
+    "missing_info": 2
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "plan_id": "P1",
+      "category": "parameters",
+      "type": "error",
+      "severity": "critical",
+      "title": "v1 parameters violate protocol domains (rpm 18000, 37 C, 45 min)",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[0].parameters",
+        "quote": "Centrifuge speed must not exceed 15,000 rpm for saliva tubes; incubation temperature must stay between 20 and 30 degrees C, and incubation time must be one of 15, 30 or 60 minutes."
+      },
+      "calculation": {
+        "formula": "parameter must lie in finite domain: rpm <= 15000; temp 20..30; time in {15,30,60}",
+        "inputs": {
+          "centrifuge_rpm": 18000,
+          "incubation_temp_C": 37,
+          "incubation_time_min": 45
+        },
+        "result": 18000,
+        "limit": 15000,
+        "unit": "rpm",
+        "verdict": "fail"
+      },
+      "why": "The protocol excerpt caps centrifuge speed at 15,000 rpm, temperature at 20-30 C and lists incubation time {15,30,60}; v1 uses 18,000 rpm, 37 C and 45 min, so the assay cannot be run as written.",
+      "suggestion": "Adopt the v2 parameters (12,000 rpm, 25 C, 30 min) or justify and document a protocol amendment before running the assay."
+    },
+    {
+      "id": "F2",
+      "plan_id": "P1",
+      "category": "risk",
+      "type": "error",
+      "severity": "major",
+      "title": "v1 high-severity sample-volume risk has no fallback or trigger",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[0].risks[0]"
+      },
+      "why": "R1 is rated high severity (insufficient sample volume) but lists only a mitigation and no trigger or fallback, so the team has no executable response if volume is low.",
+      "suggestion": "Copy the v2 R2 handling into v1: add trigger 'volume below 0.5 mL' and fallback 'exclude sample and recruit a reserve participant', with a named escalation owner."
+    },
+    {
+      "id": "F3",
+      "plan_id": "P1",
+      "category": "ethics",
+      "type": "insufficient_evidence",
+      "severity": "major",
+      "title": "v1 does not state ethics approval status for human samples",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[0].ethics",
+        "quote": "IRB approval is required before any participant is enrolled, and written informed consent must be obtained from every participant."
+      },
+      "why": "Protocol requires IRB approval and written informed consent before enrolment; v1's ethics block omits approval status, and 'not written' cannot be treated as approved.",
+      "suggestion": "State the IRB submission/approval date and consent form version in v1, and do not enrol participants until approval is granted."
+    },
+    {
+      "id": "F4",
+      "plan_id": "P2",
+      "category": "timeline",
+      "type": "insufficient_evidence",
+      "severity": "major",
+      "title": "v2 fits the 42-day deadline only if pending IRB approval takes <= 20 days from the start date",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[1].ethics",
+        "quote": "IRB approval is required before any participant is enrolled, and written informed consent must be obtained from every participant."
+      },
+      "calculation": {
+        "formula": "steps_critical_path_days + max(material_lead_days, approval_lead_days) + booking_wait_days",
+        "inputs": {
+          "steps_days": 18,
+          "material_lead_days": 7,
+          "approval_lead_days": 20,
+          "booking_wait_days": 4
+        },
+        "result": 42,
+        "limit": 42,
+        "unit": "days",
+        "verdict": "pass"
+      },
+      "why": "v2 steps total 18 days (10+5+3); the pending IRB approval adds a 20-day lead on the critical path, the ELISA kit lead is 7 days, and the external plate reader adds 4 booking days: 18 + 20 + 4 = 42 days, exactly the 42-day window 2027-01-04..2027-02-15. Any approval delay breaks the deadline.",
+      "suggestion": "Confirm the IRB submission date and expected approval date; if approval will exceed 20 days, move the start date or request expedited review, and record the new end date in the deadline contract."
+    },
+    {
+      "id": "F5",
+      "plan_id": "P2",
+      "category": "equipment",
+      "type": "insufficient_evidence",
+      "severity": "major",
+      "title": "External plate reader is required for 4 booking days and is not yet reserved",
+      "evidence": {
+        "source_ref": "case.json#resource_contracts.resources[1]"
+      },
+      "why": "The contract lists EQ-READER as external with a 4-day booking wait; the plan's schedule budget includes this wait but no reservation is documented, so the 42-day completion depends on unconfirmed capacity.",
+      "suggestion": "Pre-book the external plate reader for the 5-day ELISA window immediately after saliva collection and attach written confirmation; if unavailable, use the internal reader (v2 R1 fallback)."
+    },
+    {
+      "id": "F6",
+      "plan_id": "P2",
+      "category": "materials",
+      "type": "insufficient_evidence",
+      "severity": "minor",
+      "title": "ELISA kit lead time (7 days) must be ordered before the assay starts",
+      "evidence": {
+        "source_ref": "case.json#price_contracts[0]"
+      },
+      "why": "The price contract gives a 7-day lead time for the cortisol ELISA kit; the timeline includes it, but the procurement trigger date is not written into the plan.",
+      "suggestion": "Place the ELISA kit order on 2026-12-28 or earlier (7 days before the planned assay start) and record the order number and expected delivery date in the plan."
+    },
+    {
+      "id": "F7",
+      "plan_id": "P3",
+      "category": "samples",
+      "type": "error",
+      "severity": "critical",
+      "title": "v3 has 40 available participants but needs 48",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[2].samples"
+      },
+      "calculation": {
+        "formula": "usable_samples = available x yield_factor",
+        "inputs": {
+          "available": 40,
+          "yield_factor": 1
+        },
+        "result": 40,
+        "limit": 48,
+        "unit": "participants",
+        "verdict": "fail"
+      },
+      "why": "v3 assumes 48 participants but only 40 are available in the materials; the shortfall is 8 participants and no recruitment plan is specified.",
+      "suggestion": "Recruit 8 additional participants or reduce the target to 40 with a new sample-size justification; do not start v3 until the recruitment source is confirmed."
+    },
+    {
+      "id": "F8",
+      "plan_id": "GLOBAL",
+      "category": "missing_info",
+      "type": "unverifiable",
+      "severity": "minor",
+      "title": "IRB submission date and plate-reader booking calendar are not in the materials",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[1].ethics"
+      },
+      "why": "The materials state that approval is pending (~20 days) but give no submission date and no plate-reader calendar, so the conditional timeline cannot be verified to the day.",
+      "suggestion": "Obtain the IRB submission receipt/expected date and the external plate-reader booking calendar from the study coordinator, then re-run calc_checks.py."
+    }
+  ]
+}

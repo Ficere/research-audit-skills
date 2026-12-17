@@ -1,0 +1,348 @@
+{
+  "case_id": "SELF-FEAS-01",
+  "generated_at": "2026-12-17T11:40:59Z",
+  "status": "ok",
+  "sources": [
+    {
+      "file": "protocol.txt",
+      "kind": "txt",
+      "blocks": 5,
+      "status": "ok",
+      "warnings": [
+        "no section headings detected; sections are a single 'Front matter' block"
+      ],
+      "pages": 1,
+      "sha256": "b5cb85dd433dbde5d1433b929f74ed30bffa045c7188bcef49f05aa669355b75"
+    }
+  ],
+  "case_tables": [
+    {
+      "path": "sources",
+      "rows": 1,
+      "columns": [
+        "id",
+        "path",
+        "title"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "resource_contracts.resources",
+      "rows": 3,
+      "columns": [
+        "booking_wait_days",
+        "equipment_id",
+        "max_rpm",
+        "name",
+        "source_ref",
+        "status"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "price_contracts",
+      "rows": 2,
+      "columns": [
+        "currency",
+        "item",
+        "lead_time_days",
+        "source_ref",
+        "spec",
+        "unit_price"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "parameter_domains",
+      "rows": 4,
+      "columns": [
+        "allowed",
+        "max",
+        "min",
+        "parameter",
+        "source_ref"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "required_validation",
+      "rows": 4,
+      "columns": [
+        "id",
+        "limit",
+        "parameter",
+        "source_ref",
+        "type"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "candidate_plans",
+      "rows": 3,
+      "columns": [
+        "ethics",
+        "line_items",
+        "parameters",
+        "plan_id",
+        "risks",
+        "samples",
+        "source_ref",
+        "steps",
+        "version"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "candidate_plans[0].line_items",
+      "rows": 2,
+      "columns": [
+        "category",
+        "currency",
+        "item",
+        "lead_time_days",
+        "qty",
+        "unit_price"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "candidate_plans[0].steps",
+      "rows": 3,
+      "columns": [
+        "depends_on",
+        "duration_days",
+        "equipment_id",
+        "id",
+        "name"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "candidate_plans[0].risks",
+      "rows": 1,
+      "columns": [
+        "id",
+        "mitigation",
+        "risk",
+        "severity"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "candidate_plans[1].line_items",
+      "rows": 2,
+      "columns": [
+        "category",
+        "currency",
+        "item",
+        "lead_time_days",
+        "qty",
+        "unit_price"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "candidate_plans[1].steps",
+      "rows": 3,
+      "columns": [
+        "depends_on",
+        "duration_days",
+        "equipment_id",
+        "id",
+        "name"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "candidate_plans[1].risks",
+      "rows": 2,
+      "columns": [
+        "escalation",
+        "fallback",
+        "id",
+        "mitigation",
+        "risk",
+        "severity",
+        "trigger"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "candidate_plans[2].line_items",
+      "rows": 2,
+      "columns": [
+        "category",
+        "currency",
+        "item",
+        "lead_time_days",
+        "qty",
+        "unit_price"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "candidate_plans[2].steps",
+      "rows": 3,
+      "columns": [
+        "depends_on",
+        "duration_days",
+        "equipment_id",
+        "id",
+        "name"
+      ],
+      "file": "case.json"
+    },
+    {
+      "path": "candidate_plans[2].risks",
+      "rows": 1,
+      "columns": [
+        "escalation",
+        "fallback",
+        "id",
+        "mitigation",
+        "risk",
+        "severity",
+        "trigger"
+      ],
+      "file": "case.json"
+    }
+  ],
+  "evidence": [
+    {
+      "finding_id": "F1",
+      "plan_id": "P1",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[0].parameters",
+        "quote": "Centrifuge speed must not exceed 15,000 rpm for saliva tubes; incubation temperature must stay between 20 and 30 degrees C, and incubation time must be one of 15, 30 or 60 minutes."
+      },
+      "calculation": {
+        "formula": "parameter must lie in finite domain: rpm <= 15000; temp 20..30; time in {15,30,60}",
+        "inputs": {
+          "centrifuge_rpm": 18000,
+          "incubation_temp_C": 37,
+          "incubation_time_min": 45
+        },
+        "result": 18000,
+        "limit": 15000,
+        "unit": "rpm",
+        "verdict": "fail"
+      },
+      "why": "The protocol excerpt caps centrifuge speed at 15,000 rpm, temperature at 20-30 C and lists incubation time {15,30,60}; v1 uses 18,000 rpm, 37 C and 45 min, so the assay cannot be run as written."
+    },
+    {
+      "finding_id": "F2",
+      "plan_id": "P1",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[0].risks[0]"
+      },
+      "calculation": null,
+      "why": "R1 is rated high severity (insufficient sample volume) but lists only a mitigation and no trigger or fallback, so the team has no executable response if volume is low."
+    },
+    {
+      "finding_id": "F3",
+      "plan_id": "P1",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[0].ethics",
+        "quote": "IRB approval is required before any participant is enrolled, and written informed consent must be obtained from every participant."
+      },
+      "calculation": null,
+      "why": "Protocol requires IRB approval and written informed consent before enrolment; v1's ethics block omits approval status, and 'not written' cannot be treated as approved."
+    },
+    {
+      "finding_id": "F4",
+      "plan_id": "P2",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[1].ethics",
+        "quote": "IRB approval is required before any participant is enrolled, and written informed consent must be obtained from every participant."
+      },
+      "calculation": {
+        "formula": "steps_critical_path_days + max(material_lead_days, approval_lead_days) + booking_wait_days",
+        "inputs": {
+          "steps_days": 18,
+          "material_lead_days": 7,
+          "approval_lead_days": 20,
+          "booking_wait_days": 4
+        },
+        "result": 42,
+        "limit": 42,
+        "unit": "days",
+        "verdict": "pass"
+      },
+      "why": "v2 steps total 18 days (10+5+3); the pending IRB approval adds a 20-day lead on the critical path, the ELISA kit lead is 7 days, and the external plate reader adds 4 booking days: 18 + 20 + 4 = 42 days, exactly the 42-day window 2027-01-04..2027-02-15. Any approval delay breaks the deadline."
+    },
+    {
+      "finding_id": "F5",
+      "plan_id": "P2",
+      "evidence": {
+        "source_ref": "case.json#resource_contracts.resources[1]"
+      },
+      "calculation": null,
+      "why": "The contract lists EQ-READER as external with a 4-day booking wait; the plan's schedule budget includes this wait but no reservation is documented, so the 42-day completion depends on unconfirmed capacity."
+    },
+    {
+      "finding_id": "F6",
+      "plan_id": "P2",
+      "evidence": {
+        "source_ref": "case.json#price_contracts[0]"
+      },
+      "calculation": null,
+      "why": "The price contract gives a 7-day lead time for the cortisol ELISA kit; the timeline includes it, but the procurement trigger date is not written into the plan."
+    },
+    {
+      "finding_id": "F7",
+      "plan_id": "P3",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[2].samples"
+      },
+      "calculation": {
+        "formula": "usable_samples = available x yield_factor",
+        "inputs": {
+          "available": 40,
+          "yield_factor": 1
+        },
+        "result": 40,
+        "limit": 48,
+        "unit": "participants",
+        "verdict": "fail"
+      },
+      "why": "v3 assumes 48 participants but only 40 are available in the materials; the shortfall is 8 participants and no recruitment plan is specified."
+    },
+    {
+      "finding_id": "F8",
+      "plan_id": "GLOBAL",
+      "evidence": {
+        "source_ref": "case.json#candidate_plans[1].ethics"
+      },
+      "calculation": null,
+      "why": "The materials state that approval is pending (~20 days) but give no submission date and no plate-reader calendar, so the conditional timeline cannot be verified to the day."
+    }
+  ],
+  "confirmations": [
+    {
+      "id": "Q1",
+      "item": "IRB approval status, submission date and expected approval date",
+      "why": "Human saliva samples and personal data require IRB approval + written informed consent before enrolment; v2 approval is pending with ~20-day lead.",
+      "who": "PI / IRB office",
+      "source_ref": "case.json#candidate_plans[1].ethics"
+    },
+    {
+      "id": "Q2",
+      "item": "External plate reader availability for the 5-day ELISA window",
+      "why": "Equipment contract lists EQ-READER as external with a 4-day booking wait.",
+      "who": "Core facility manager",
+      "source_ref": "case.json#resource_contracts.resources[1]"
+    },
+    {
+      "id": "Q3",
+      "item": "ELISA kit delivery date for 1 kit (96 wells)",
+      "why": "Price contract gives 7-day lead time; the assay needs the kit before the 5-day run.",
+      "who": "Procurement office",
+      "source_ref": "case.json#price_contracts[0]"
+    }
+  ],
+  "limitations": [
+    "Equipment daily capacity beyond one booking window is not stated; assumed one run per booked window.",
+    "Sample-size justification for 48 participants is not in the provided materials."
+  ],
+  "unverified": []
+}

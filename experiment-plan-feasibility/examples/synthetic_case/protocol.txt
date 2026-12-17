@@ -1,0 +1,9 @@
+Study protocol excerpt: sleep restriction and salivary cortisol
+
+Participants are healthy adults aged 18-45. Saliva samples are collected with Salivette tubes at 07:00 and 22:00 on day 7 of each condition.
+
+Centrifuge speed must not exceed 15,000 rpm for saliva tubes; incubation temperature must stay between 20 and 30 degrees C, and incubation time must be one of 15, 30 or 60 minutes.
+
+IRB approval is required before any participant is enrolled, and written informed consent must be obtained from every participant.
+
+Samples must be stored at -80 C within 30 minutes of collection.

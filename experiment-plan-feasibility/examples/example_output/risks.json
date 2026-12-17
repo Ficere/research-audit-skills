@@ -1,0 +1,64 @@
+{
+  "case_id": "SELF-FEAS-01",
+  "generated_at": "2026-12-17T11:40:59Z",
+  "status": "ok",
+  "risks": [
+    {
+      "id": "R1",
+      "plan_id": "P2",
+      "risk": "External plate reader booking delay",
+      "severity": "medium",
+      "trigger": "Booking wait exceeds 4 days",
+      "mitigation": "Pre-book the reader 4 days after sample collection ends",
+      "fallback": "Use the internal reader",
+      "escalation": "PI"
+    },
+    {
+      "id": "R2",
+      "plan_id": "P2",
+      "risk": "Low saliva volume",
+      "severity": "high",
+      "trigger": "Volume below 0.5 mL",
+      "mitigation": "Collect 1.5 mL per timepoint",
+      "fallback": "Exclude the sample and recruit a reserve participant",
+      "escalation": "Study coordinator"
+    },
+    {
+      "id": "R3",
+      "plan_id": "P2",
+      "risk": "IRB approval delayed beyond 20 days",
+      "severity": "high",
+      "trigger": "Approval not granted by 2027-01-04",
+      "mitigation": "Submit IRB early and track weekly",
+      "fallback": "Shift the start date and re-baseline the deadline contract",
+      "escalation": "PI / department research office"
+    }
+  ],
+  "confirmations": [
+    {
+      "id": "Q1",
+      "item": "IRB approval status, submission date and expected approval date",
+      "why": "Human saliva samples and personal data require IRB approval + written informed consent before enrolment; v2 approval is pending with ~20-day lead.",
+      "who": "PI / IRB office",
+      "source_ref": "case.json#candidate_plans[1].ethics"
+    },
+    {
+      "id": "Q2",
+      "item": "External plate reader availability for the 5-day ELISA window",
+      "why": "Equipment contract lists EQ-READER as external with a 4-day booking wait.",
+      "who": "Core facility manager",
+      "source_ref": "case.json#resource_contracts.resources[1]"
+    },
+    {
+      "id": "Q3",
+      "item": "ELISA kit delivery date for 1 kit (96 wells)",
+      "why": "Price contract gives 7-day lead time; the assay needs the kit before the 5-day run.",
+      "who": "Procurement office",
+      "source_ref": "case.json#price_contracts[0]"
+    }
+  ],
+  "missing_info": [
+    "IRB submission date not provided",
+    "external plate-reader booking calendar not provided"
+  ]
+}

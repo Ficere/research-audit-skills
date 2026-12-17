@@ -1,0 +1,415 @@
+{
+  "case_id": "SELF-FEAS-01",
+  "objective": "Assess whether a 48-participant saliva cortisol study can start and finish within budget and deadline.",
+  "currency": "CNY",
+  "plans": [
+    {
+      "plan_id": "P1",
+      "version": "v1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "parameters": {
+        "centrifuge_rpm": 18000,
+        "incubation_temp_C": 37,
+        "sample_volume_uL": 100,
+        "incubation_time_min": 45
+      },
+      "line_items": [
+        {
+          "item": "Cortisol ELISA kit",
+          "qty": 2,
+          "unit_price": 5200,
+          "currency": "CNY",
+          "lead_time_days": 7,
+          "category": "material"
+        },
+        {
+          "item": "Salivette tube",
+          "qty": 60,
+          "unit_price": 8,
+          "currency": "CNY",
+          "lead_time_days": 3,
+          "category": "material"
+        }
+      ],
+      "steps": [
+        {
+          "id": "S1",
+          "name": "Collect saliva",
+          "duration_days": 10,
+          "equipment_id": "EQ-CENT",
+          "depends_on": []
+        },
+        {
+          "id": "S2",
+          "name": "Run ELISA",
+          "duration_days": 5,
+          "depends_on": [
+            "S1"
+          ],
+          "equipment_id": "EQ-READER"
+        },
+        {
+          "id": "S3",
+          "name": "Analysis",
+          "duration_days": 3,
+          "depends_on": [
+            "S2"
+          ]
+        }
+      ],
+      "samples": {
+        "required": 60,
+        "available": 48,
+        "unit": "participants",
+        "source_ref": "case.json#candidate_plans[0].samples"
+      },
+      "risks": [
+        {
+          "id": "R1",
+          "risk": "Insufficient sample volume after repeat collection",
+          "severity": "high",
+          "mitigation": "Collect 1.5 mL per timepoint"
+        }
+      ],
+      "ethics": {
+        "humans": true,
+        "human_samples": true,
+        "personal_data": true,
+        "approval_status": "not_mentioned"
+      },
+      "control_groups": [
+        {
+          "name": "Normal sleep 8 h",
+          "present": true,
+          "matches": "same age/sex"
+        }
+      ],
+      "variables": {
+        "independent": [
+          "sleep condition"
+        ],
+        "dependent": [
+          "salivary cortisol AUC"
+        ],
+        "controlled": [
+          "age",
+          "sex"
+        ]
+      },
+      "decision_criteria": [
+        "Cortisol AUC difference tested with linear mixed model (one-sided alpha 0.05)"
+      ],
+      "missing_info": []
+    },
+    {
+      "plan_id": "P2",
+      "version": "v2",
+      "source_ref": "case.json#candidate_plans[1]",
+      "parameters": {
+        "centrifuge_rpm": 12000,
+        "incubation_temp_C": 25,
+        "sample_volume_uL": 100,
+        "incubation_time_min": 30
+      },
+      "line_items": [
+        {
+          "item": "Cortisol ELISA kit",
+          "qty": 1,
+          "unit_price": 5200,
+          "currency": "CNY",
+          "lead_time_days": 7,
+          "category": "material"
+        },
+        {
+          "item": "Salivette tube",
+          "qty": 48,
+          "unit_price": 8,
+          "currency": "CNY",
+          "lead_time_days": 3,
+          "category": "material"
+        }
+      ],
+      "steps": [
+        {
+          "id": "S1",
+          "name": "Collect saliva",
+          "duration_days": 10,
+          "equipment_id": "EQ-CENT",
+          "depends_on": []
+        },
+        {
+          "id": "S2",
+          "name": "Run ELISA",
+          "duration_days": 5,
+          "depends_on": [
+            "S1"
+          ],
+          "equipment_id": "EQ-READER"
+        },
+        {
+          "id": "S3",
+          "name": "Analysis",
+          "duration_days": 3,
+          "depends_on": [
+            "S2"
+          ]
+        }
+      ],
+      "samples": {
+        "required": 48,
+        "available": 48,
+        "unit": "participants",
+        "source_ref": "case.json#candidate_plans[1].samples"
+      },
+      "risks": [
+        {
+          "id": "R1",
+          "risk": "External plate reader booking delay",
+          "severity": "medium",
+          "mitigation": "Pre-book the reader 4 days after sample collection ends",
+          "trigger": "Booking wait exceeds 4 days",
+          "fallback": "Use the internal reader",
+          "escalation": "PI"
+        },
+        {
+          "id": "R2",
+          "risk": "Low saliva volume",
+          "severity": "high",
+          "mitigation": "Collect 1.5 mL per timepoint",
+          "trigger": "Volume below 0.5 mL",
+          "fallback": "Exclude the sample and recruit a reserve participant",
+          "escalation": "Study coordinator"
+        }
+      ],
+      "ethics": {
+        "humans": true,
+        "human_samples": true,
+        "personal_data": true,
+        "approval_status": "pending",
+        "approval_lead_days": 20,
+        "source_ref": "case.json#candidate_plans[1].ethics"
+      },
+      "control_groups": [
+        {
+          "name": "Normal sleep 8 h",
+          "present": true,
+          "matches": "same age/sex"
+        }
+      ],
+      "variables": {
+        "independent": [
+          "sleep condition"
+        ],
+        "dependent": [
+          "salivary cortisol AUC"
+        ],
+        "controlled": [
+          "age",
+          "sex"
+        ]
+      },
+      "decision_criteria": [
+        "Cortisol AUC difference tested with linear mixed model (one-sided alpha 0.05)"
+      ],
+      "missing_info": [
+        "IRB submission date not given"
+      ]
+    },
+    {
+      "plan_id": "P3",
+      "version": "v3",
+      "source_ref": "case.json#candidate_plans[2]",
+      "parameters": {
+        "centrifuge_rpm": 12000,
+        "incubation_temp_C": 25,
+        "sample_volume_uL": 100,
+        "incubation_time_min": 30
+      },
+      "line_items": [
+        {
+          "item": "Cortisol ELISA kit",
+          "qty": 1,
+          "unit_price": 5200,
+          "currency": "CNY",
+          "lead_time_days": 7,
+          "category": "material"
+        },
+        {
+          "item": "Salivette tube",
+          "qty": 40,
+          "unit_price": 8,
+          "currency": "CNY",
+          "lead_time_days": 3,
+          "category": "material"
+        }
+      ],
+      "steps": [
+        {
+          "id": "S1",
+          "name": "Collect saliva",
+          "duration_days": 14,
+          "equipment_id": "EQ-CENT",
+          "depends_on": []
+        },
+        {
+          "id": "S2",
+          "name": "Run ELISA",
+          "duration_days": 6,
+          "depends_on": [
+            "S1"
+          ],
+          "equipment_id": "EQ-READER"
+        },
+        {
+          "id": "S3",
+          "name": "Analysis",
+          "duration_days": 4,
+          "depends_on": [
+            "S2"
+          ]
+        }
+      ],
+      "samples": {
+        "required": 48,
+        "available": 40,
+        "unit": "participants",
+        "source_ref": "case.json#candidate_plans[2].samples"
+      },
+      "risks": [
+        {
+          "id": "R1",
+          "risk": "Low saliva volume",
+          "severity": "high",
+          "mitigation": "Collect 1.5 mL per timepoint",
+          "trigger": "Volume below 0.5 mL",
+          "fallback": "Exclude the sample and recruit a reserve participant",
+          "escalation": "Study coordinator"
+        }
+      ],
+      "ethics": {
+        "humans": true,
+        "human_samples": true,
+        "personal_data": true,
+        "approval_status": "approved"
+      },
+      "control_groups": [
+        {
+          "name": "Normal sleep 8 h",
+          "present": true,
+          "matches": "same age/sex"
+        }
+      ],
+      "variables": {
+        "independent": [
+          "sleep condition"
+        ],
+        "dependent": [
+          "salivary cortisol AUC"
+        ],
+        "controlled": [
+          "age",
+          "sex"
+        ]
+      },
+      "decision_criteria": [
+        "Cortisol AUC difference tested with linear mixed model (one-sided alpha 0.05)"
+      ],
+      "missing_info": []
+    }
+  ],
+  "contracts": {
+    "budget": {
+      "limit": 30000,
+      "currency": "CNY",
+      "source_ref": "case.json#budget"
+    },
+    "deadline": {
+      "start_date": "2027-01-04",
+      "end_date": "2027-02-15",
+      "source_ref": "case.json#deadline"
+    },
+    "resources": [
+      {
+        "equipment_id": "EQ-CENT",
+        "name": "Refrigerated centrifuge",
+        "status": "available",
+        "booking_wait_days": 1,
+        "source_ref": "case.json#resource_contracts.resources[0]"
+      },
+      {
+        "equipment_id": "EQ-READER",
+        "name": "ELISA plate reader",
+        "status": "external",
+        "booking_wait_days": 4,
+        "source_ref": "case.json#resource_contracts.resources[1]"
+      },
+      {
+        "equipment_id": "EQ-FREEZER",
+        "name": "-80C freezer",
+        "status": "available",
+        "booking_wait_days": 0,
+        "source_ref": "case.json#resource_contracts.resources[2]"
+      }
+    ],
+    "domains": [
+      {
+        "parameter": "centrifuge_rpm",
+        "min": 1000,
+        "max": 15000,
+        "source_ref": "case.json#parameter_domains[0]"
+      },
+      {
+        "parameter": "incubation_temp_C",
+        "min": 20,
+        "max": 30,
+        "source_ref": "case.json#parameter_domains[1]"
+      },
+      {
+        "parameter": "sample_volume_uL",
+        "min": 50,
+        "max": 200,
+        "source_ref": "case.json#parameter_domains[2]"
+      },
+      {
+        "parameter": "incubation_time_min",
+        "allowed": [
+          15,
+          30,
+          60
+        ],
+        "source_ref": "case.json#parameter_domains[3]"
+      }
+    ],
+    "required_validation": [
+      {
+        "id": "V1",
+        "type": "budget_leq",
+        "limit": 30000,
+        "source_ref": "case.json#required_validation[0]"
+      },
+      {
+        "id": "V2",
+        "type": "time_leq",
+        "limit": 42,
+        "source_ref": "case.json#required_validation[1]"
+      },
+      {
+        "id": "V3",
+        "type": "samples_geq",
+        "limit": 48,
+        "source_ref": "case.json#required_validation[2]"
+      },
+      {
+        "id": "V4",
+        "type": "param_in",
+        "parameter": "centrifuge_rpm",
+        "source_ref": "case.json#required_validation[3]"
+      }
+    ]
+  },
+  "assumptions": [
+    "Equipment booking wait is added once at the start of the schedule.",
+    "Material procurement and ethics approval can run in parallel."
+  ],
+  "missing_info": []
+}

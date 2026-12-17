@@ -1,0 +1,11 @@
+{
+  "risks": [
+    {"id": "R1", "plan_id": "P2", "risk": "<what can go wrong>", "severity": "high", "likelihood": "medium",
+     "trigger": "<observable trigger>", "mitigation": "<preventive action>", "fallback": "<degradation/alternative>",
+     "escalation": "<who to escalate to>"}
+  ],
+  "confirmations": [
+    {"id": "Q1", "item": "<ethics / safety / equipment-availability / expert item>", "why": "<why it is needed>",
+     "who": "<responsible party>", "source_ref": "<case.json#... or file#bNNNN>"}
+  ]
+}

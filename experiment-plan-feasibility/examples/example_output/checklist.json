@@ -1,0 +1,74 @@
+{
+  "case_id": "SELF-FEAS-01",
+  "generated_at": "2026-12-17T11:40:59Z",
+  "categories": [
+    {
+      "category": "assumptions_variables",
+      "label": "假设与变量",
+      "status": "not_recorded",
+      "findings": [],
+      "method": "",
+      "note": ""
+    },
+    {
+      "category": "controls",
+      "label": "对照组",
+      "status": "not_recorded",
+      "findings": [],
+      "method": "",
+      "note": ""
+    },
+    {
+      "category": "equipment_materials",
+      "label": "设备与材料",
+      "status": "issues_found",
+      "findings": [
+        "F5",
+        "F6"
+      ],
+      "method": "",
+      "note": ""
+    },
+    {
+      "category": "time_cost",
+      "label": "时间与成本",
+      "status": "issues_found",
+      "findings": [
+        "F4"
+      ],
+      "method": "",
+      "note": ""
+    },
+    {
+      "category": "parameter_ranges",
+      "label": "参数范围",
+      "status": "issues_found",
+      "findings": [
+        "F1"
+      ],
+      "method": "",
+      "note": ""
+    },
+    {
+      "category": "risk_exceptions",
+      "label": "风险与异常处置",
+      "status": "issues_found",
+      "findings": [
+        "F2"
+      ],
+      "method": "",
+      "note": ""
+    },
+    {
+      "category": "ethics_safety",
+      "label": "伦理与安全",
+      "status": "issues_found",
+      "findings": [
+        "F3"
+      ],
+      "method": "",
+      "note": ""
+    }
+  ],
+  "note": "not_recorded = no explicit check record; do not treat it as satisfied."
+}

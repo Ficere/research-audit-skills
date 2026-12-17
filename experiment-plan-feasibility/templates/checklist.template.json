@@ -1,0 +1,11 @@
+{
+  "checks": [
+    {"category": "assumptions_variables", "status": "covered", "method": "hypothesis/variables/decision criteria read from plan", "note": ""},
+    {"category": "controls", "status": "covered", "method": "control group presence and matching checked", "note": ""},
+    {"category": "equipment_materials", "status": "gap", "method": "each equipment/material mapped to resource and price contracts", "note": "F5, F6"},
+    {"category": "time_cost", "status": "gap", "method": "budget sum and critical-path timeline recomputed", "note": "F4"},
+    {"category": "parameter_ranges", "status": "gap", "method": "each parameter checked against finite domains", "note": "F1"},
+    {"category": "risk_exceptions", "status": "gap", "method": "trigger/mitigation/fallback/escalation checked", "note": "F2"},
+    {"category": "ethics_safety", "status": "gap", "method": "human/animal/hazard/personal-data approvals vs status and lead", "note": "F3"}
+  ]
+}

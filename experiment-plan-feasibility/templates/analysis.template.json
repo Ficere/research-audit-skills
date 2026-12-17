@@ -1,0 +1,29 @@
+{
+  "case_id": "<from case.json>",
+  "objective": "<research objective>",
+  "currency": "<CNY|USD|...>",
+  "plans": [
+    {
+      "plan_id": "P1", "version": "v1", "label": "", "source_ref": "case.json#candidate_plans[0]",
+      "parameters": {},
+      "line_items": [{"item": "", "qty": 1, "unit_price": 0, "currency": "", "lead_time_days": 0, "category": "material", "equipment_id": "", "source_ref": ""}],
+      "steps": [{"id": "S1", "name": "", "duration_days": 0, "runs": 1, "waiting_days": 0, "depends_on": [], "equipment_id": "", "source_ref": ""}],
+      "samples": {"required": 0, "available": 0, "unit": "", "yield_factor": 1.0, "source_ref": ""},
+      "control_groups": [{"id": "C1", "name": "", "present": true, "matches": "", "source_ref": ""}],
+      "variables": {"independent": [], "dependent": [], "controlled": []},
+      "decision_criteria": [],
+      "risks": [{"id": "R1", "risk": "", "severity": "high", "likelihood": "", "mitigation": "", "trigger": "", "fallback": "", "escalation": "", "source_ref": ""}],
+      "ethics": {"humans": false, "human_samples": false, "animals": false, "hazardous_reagents": [], "personal_data": false, "approval_status": "not_mentioned", "approval_lead_days": 0, "source_ref": ""},
+      "missing_info": []
+    }
+  ],
+  "contracts": {
+    "budget": {"limit": 0, "currency": "", "source_ref": ""},
+    "deadline": {"start_date": "", "end_date": "", "max_days": 0, "source_ref": ""},
+    "resources": [{"equipment_id": "", "name": "", "status": "not_specified", "booking_wait_days": 0, "purchase_lead_days": 0, "source_ref": ""}],
+    "domains": [{"parameter": "", "min": 0, "max": 0, "allowed": [], "source_ref": ""}],
+    "required_validation": [{"id": "V1", "type": "budget_leq", "limit": 0, "source_ref": ""}]
+  },
+  "assumptions": [],
+  "missing_info": []
+}

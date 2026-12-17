@@ -1,0 +1,722 @@
+{
+  "case_id": "SELF-FEAS-01",
+  "generated_at": "2026-12-17T11:40:59Z",
+  "status": "ok",
+  "recommended_plan": "P2",
+  "plan_verdicts": [
+    {
+      "plan_id": "P1",
+      "version": "v1",
+      "verdict": "infeasible",
+      "blocking_reasons": [
+        "centrifuge_rpm 18000 > 15000",
+        "incubation_temp_C 37 > 30",
+        "incubation_time_min 45 not in {15,30,60}",
+        "samples 48 available < 60 required",
+        "high risk R1 lacks fallback"
+      ],
+      "source_ref": "case.json#candidate_plans[0]"
+    },
+    {
+      "plan_id": "P2",
+      "version": "v2",
+      "verdict": "conditionally_feasible",
+      "conditions": [
+        "IRB approval pending with ~20-day lead: must complete before 2027-01-04",
+        "external plate reader booking wait 4 days: reserve in writing",
+        "material lead time 7 days (ELISA kit) must be ordered at least 7 days before assay"
+      ],
+      "source_ref": "case.json#candidate_plans[1]"
+    },
+    {
+      "plan_id": "P3",
+      "version": "v3",
+      "verdict": "infeasible",
+      "blocking_reasons": [
+        "samples 40 available < 48 required (shortfall 8)"
+      ],
+      "source_ref": "case.json#candidate_plans[2]"
+    }
+  ],
+  "seven_constraints": {
+    "assumptions_variables": {
+      "status": "covered",
+      "summary": "Hypothesis, independent/dependent/controlled variables and decision criteria are defined for v2.",
+      "finding_ids": []
+    },
+    "controls": {
+      "status": "covered",
+      "summary": "Normal-sleep 8 h control group present and matched on age/sex.",
+      "finding_ids": []
+    },
+    "equipment_materials": {
+      "status": "gap",
+      "summary": "Centrifuge available; plate reader is external with 4-day booking; ELISA kit has 7-day lead.",
+      "finding_ids": [
+        "F5",
+        "F6"
+      ]
+    },
+    "time_cost": {
+      "status": "gap",
+      "summary": "v2 total 42 days equals the 42-day deadline; approval (20 d) is on the critical path; total cost 5584 CNY within 30000.",
+      "finding_ids": [
+        "F4"
+      ]
+    },
+    "parameter_ranges": {
+      "status": "gap",
+      "summary": "v1 parameters exceed protocol domains; v2/v3 are inside all domains.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    "risk_exceptions": {
+      "status": "gap",
+      "summary": "v1 high risk R1 has no fallback; v2 risks have trigger/fallback/escalation.",
+      "finding_ids": [
+        "F2"
+      ]
+    },
+    "ethics_safety": {
+      "status": "gap",
+      "summary": "Human samples and personal data require IRB approval + consent; v2 approval is pending (20 days), v1 status not mentioned.",
+      "finding_ids": [
+        "F3"
+      ]
+    }
+  },
+  "plan": {
+    "hypothesis": "Six-hour sleep restriction for one week increases morning salivary cortisol AUC compared with an 8-hour sleep control in healthy adults.",
+    "variables": {
+      "independent": [
+        "sleep condition (6 h vs 8 h)"
+      ],
+      "dependent": [
+        "salivary cortisol AUC (07:00 and 22:00)"
+      ],
+      "controlled": [
+        "age",
+        "sex",
+        "sampling time",
+        "assay batch"
+      ]
+    },
+    "controls": [
+      "Normal-sleep 8-hour group, matched on age and sex, sampled at the same times"
+    ],
+    "steps": [
+      {
+        "id": "S1",
+        "name": "IRB approval and participant enrolment",
+        "duration_days": 0,
+        "parameters": {},
+        "source_ref": "protocol.txt"
+      },
+      {
+        "id": "S2",
+        "name": "Collect saliva on day 7 of each condition",
+        "duration_days": 10,
+        "equipment_id": "EQ-CENT"
+      },
+      {
+        "id": "S3",
+        "name": "Run cortisol ELISA",
+        "duration_days": 5,
+        "depends_on": [
+          "S2"
+        ],
+        "equipment_id": "EQ-READER"
+      },
+      {
+        "id": "S4",
+        "name": "Statistical analysis",
+        "duration_days": 3,
+        "depends_on": [
+          "S3"
+        ]
+      }
+    ],
+    "parameters": {
+      "centrifuge_rpm": 12000,
+      "incubation_temp_C": 25,
+      "sample_volume_uL": 100,
+      "incubation_time_min": 30
+    },
+    "resources": [
+      "EQ-CENT (available, 1-day wait)",
+      "EQ-READER (external, 4-day booking wait)",
+      "Cortisol ELISA kit x1 (5200 CNY, 7-day lead)",
+      "Salivette tube x48 (8 CNY each, 3-day lead)",
+      "-80C freezer (available)"
+    ],
+    "decision_criteria": [
+      "Primary: difference in salivary cortisol AUC between 6-h and 8-h conditions, linear mixed model, one-sided alpha 0.05",
+      "Feasibility gate: budget <= 30000 CNY; total duration <= 42 days; >= 48 participants; all parameters inside protocol domains"
+    ],
+    "version_basis": "v2 (P2) with v2 parameters; retain v1/v3 as rejected alternatives."
+  },
+  "calculations": [
+    {
+      "plan_id": "P1",
+      "verdict": "infeasible",
+      "budget": {
+        "total_cost": 10880.0,
+        "by_category": {
+          "material": 10880.0
+        },
+        "currency": "CNY",
+        "limit": 30000.0,
+        "unpriced_items": [],
+        "source_ref": "case.json#budget",
+        "verdict": "pass",
+        "margin": 19120.0
+      },
+      "timeline": {
+        "steps_days": 18.0,
+        "critical_step": "S3",
+        "material_lead_days": 7.0,
+        "material_lead_item": "Cortisol ELISA kit",
+        "approval_lead_days": 0.0,
+        "booking_wait_days": 4.0,
+        "total_days": 29.0,
+        "limit_days": 42,
+        "start_date": "2027-01-04",
+        "end_date": "2027-02-15",
+        "projected_end_date": "2027-02-02",
+        "source_ref": "case.json#deadline",
+        "finish_by_step": {
+          "S1": 10.0,
+          "S2": 15.0,
+          "S3": 18.0
+        },
+        "formula": "steps_critical_path_days + max(material_lead_days, approval_lead_days) + booking_wait_days",
+        "verdict": "pass",
+        "margin_days": 13.0
+      },
+      "samples": {
+        "required": 60.0,
+        "available": 48.0,
+        "yield_factor": 1.0,
+        "usable": 48.0,
+        "unit": "participants",
+        "source_ref": "case.json#candidate_plans[0].samples",
+        "verdict": "fail",
+        "shortfall": 12.0,
+        "surplus": 0.0
+      },
+      "parameters": {
+        "checked": [
+          {
+            "parameter": "centrifuge_rpm",
+            "value": 18000.0,
+            "checked": true,
+            "verdict": "fail",
+            "min": 1000.0,
+            "max": 15000.0,
+            "source_ref": "case.json#parameter_domains[0]"
+          },
+          {
+            "parameter": "incubation_temp_C",
+            "value": 37.0,
+            "checked": true,
+            "verdict": "fail",
+            "min": 20.0,
+            "max": 30.0,
+            "source_ref": "case.json#parameter_domains[1]"
+          },
+          {
+            "parameter": "sample_volume_uL",
+            "value": 100.0,
+            "checked": true,
+            "verdict": "pass",
+            "min": 50.0,
+            "max": 200.0,
+            "source_ref": "case.json#parameter_domains[2]"
+          },
+          {
+            "parameter": "incubation_time_min",
+            "value": 45.0,
+            "checked": true,
+            "verdict": "fail",
+            "allowed": [
+              15,
+              30,
+              60
+            ],
+            "source_ref": "case.json#parameter_domains[3]"
+          }
+        ],
+        "violations": [
+          "centrifuge_rpm",
+          "incubation_temp_C",
+          "incubation_time_min"
+        ],
+        "missing_from_plan": []
+      },
+      "equipment": {
+        "required": [
+          "EQ-CENT",
+          "EQ-READER"
+        ],
+        "results": [
+          {
+            "equipment_id": "EQ-CENT",
+            "name": "Refrigerated centrifuge",
+            "status": "available",
+            "booking_wait_days": 1.0,
+            "purchase_lead_days": null,
+            "verdict": "pass",
+            "source_ref": "case.json#resource_contracts.resources[0]"
+          },
+          {
+            "equipment_id": "EQ-READER",
+            "name": "ELISA plate reader",
+            "status": "external",
+            "booking_wait_days": 4.0,
+            "purchase_lead_days": null,
+            "verdict": "conditional",
+            "source_ref": "case.json#resource_contracts.resources[1]"
+          }
+        ]
+      },
+      "ethics": {
+        "required_approvals": [
+          "human-subjects/IRB approval + informed consent",
+          "personal-data protection / privacy review + consent"
+        ],
+        "approval_status": "not_mentioned",
+        "approval_lead_days": 0.0,
+        "hazardous_reagents": [],
+        "personal_data": true,
+        "human": true,
+        "animal": false,
+        "source_ref": "",
+        "verdict": "unknown"
+      },
+      "required_validation": [
+        {
+          "id": "V1",
+          "type": "budget_leq",
+          "limit": 30000,
+          "source_ref": "case.json#required_validation[0]",
+          "actual": 10880.0,
+          "verdict": "pass"
+        },
+        {
+          "id": "V2",
+          "type": "time_leq",
+          "limit": 42,
+          "source_ref": "case.json#required_validation[1]",
+          "actual": 29.0,
+          "verdict": "pass"
+        },
+        {
+          "id": "V3",
+          "type": "samples_geq",
+          "limit": 48,
+          "source_ref": "case.json#required_validation[2]",
+          "actual": 48.0,
+          "verdict": "pass"
+        },
+        {
+          "id": "V4",
+          "type": "param_in",
+          "limit": null,
+          "source_ref": "case.json#required_validation[3]",
+          "actual": 18000,
+          "verdict": "fail",
+          "domain": {
+            "parameter": "centrifuge_rpm",
+            "value": 18000.0,
+            "checked": true,
+            "verdict": "fail",
+            "min": 1000.0,
+            "max": 15000.0,
+            "source_ref": "case.json#parameter_domains[0]"
+          }
+        }
+      ],
+      "blockers": [
+        "sample shortfall 12.0 participants",
+        "parameter centrifuge_rpm=18000.0 outside domain 1000.0..15000.0",
+        "parameter incubation_temp_C=37.0 outside domain 20.0..30.0",
+        "parameter incubation_time_min=45.0 outside domain None..None [15, 30, 60]",
+        "required validation V4 (param_in) failed",
+        "high-severity risk R1 has no fallback"
+      ],
+      "conditions": [
+        "equipment EQ-READER external booking (wait 4.0 days)",
+        "ethics/safety approval status not mentioned in the plan: confirm before start",
+        "risk R1 missing trigger,fallback"
+      ]
+    },
+    {
+      "plan_id": "P2",
+      "verdict": "conditionally_feasible",
+      "budget": {
+        "total_cost": 5584.0,
+        "by_category": {
+          "material": 5584.0
+        },
+        "currency": "CNY",
+        "limit": 30000.0,
+        "unpriced_items": [],
+        "source_ref": "case.json#budget",
+        "verdict": "pass",
+        "margin": 24416.0
+      },
+      "timeline": {
+        "steps_days": 18.0,
+        "critical_step": "S3",
+        "material_lead_days": 7.0,
+        "material_lead_item": "Cortisol ELISA kit",
+        "approval_lead_days": 20.0,
+        "booking_wait_days": 4.0,
+        "total_days": 42.0,
+        "limit_days": 42,
+        "start_date": "2027-01-04",
+        "end_date": "2027-02-15",
+        "projected_end_date": "2027-02-15",
+        "source_ref": "case.json#deadline",
+        "finish_by_step": {
+          "S1": 10.0,
+          "S2": 15.0,
+          "S3": 18.0
+        },
+        "formula": "steps_critical_path_days + max(material_lead_days, approval_lead_days) + booking_wait_days",
+        "verdict": "pass",
+        "margin_days": 0.0
+      },
+      "samples": {
+        "required": 48.0,
+        "available": 48.0,
+        "yield_factor": 1.0,
+        "usable": 48.0,
+        "unit": "participants",
+        "source_ref": "case.json#candidate_plans[1].samples",
+        "verdict": "pass",
+        "shortfall": 0.0,
+        "surplus": 0.0
+      },
+      "parameters": {
+        "checked": [
+          {
+            "parameter": "centrifuge_rpm",
+            "value": 12000.0,
+            "checked": true,
+            "verdict": "pass",
+            "min": 1000.0,
+            "max": 15000.0,
+            "source_ref": "case.json#parameter_domains[0]"
+          },
+          {
+            "parameter": "incubation_temp_C",
+            "value": 25.0,
+            "checked": true,
+            "verdict": "pass",
+            "min": 20.0,
+            "max": 30.0,
+            "source_ref": "case.json#parameter_domains[1]"
+          },
+          {
+            "parameter": "sample_volume_uL",
+            "value": 100.0,
+            "checked": true,
+            "verdict": "pass",
+            "min": 50.0,
+            "max": 200.0,
+            "source_ref": "case.json#parameter_domains[2]"
+          },
+          {
+            "parameter": "incubation_time_min",
+            "value": 30.0,
+            "checked": true,
+            "verdict": "pass",
+            "allowed": [
+              15,
+              30,
+              60
+            ],
+            "source_ref": "case.json#parameter_domains[3]"
+          }
+        ],
+        "violations": [],
+        "missing_from_plan": []
+      },
+      "equipment": {
+        "required": [
+          "EQ-CENT",
+          "EQ-READER"
+        ],
+        "results": [
+          {
+            "equipment_id": "EQ-CENT",
+            "name": "Refrigerated centrifuge",
+            "status": "available",
+            "booking_wait_days": 1.0,
+            "purchase_lead_days": null,
+            "verdict": "pass",
+            "source_ref": "case.json#resource_contracts.resources[0]"
+          },
+          {
+            "equipment_id": "EQ-READER",
+            "name": "ELISA plate reader",
+            "status": "external",
+            "booking_wait_days": 4.0,
+            "purchase_lead_days": null,
+            "verdict": "conditional",
+            "source_ref": "case.json#resource_contracts.resources[1]"
+          }
+        ]
+      },
+      "ethics": {
+        "required_approvals": [
+          "human-subjects/IRB approval + informed consent",
+          "personal-data protection / privacy review + consent"
+        ],
+        "approval_status": "pending",
+        "approval_lead_days": 20.0,
+        "hazardous_reagents": [],
+        "personal_data": true,
+        "human": true,
+        "animal": false,
+        "source_ref": "case.json#candidate_plans[1].ethics",
+        "verdict": "conditional"
+      },
+      "required_validation": [
+        {
+          "id": "V1",
+          "type": "budget_leq",
+          "limit": 30000,
+          "source_ref": "case.json#required_validation[0]",
+          "actual": 5584.0,
+          "verdict": "pass"
+        },
+        {
+          "id": "V2",
+          "type": "time_leq",
+          "limit": 42,
+          "source_ref": "case.json#required_validation[1]",
+          "actual": 42.0,
+          "verdict": "pass"
+        },
+        {
+          "id": "V3",
+          "type": "samples_geq",
+          "limit": 48,
+          "source_ref": "case.json#required_validation[2]",
+          "actual": 48.0,
+          "verdict": "pass"
+        },
+        {
+          "id": "V4",
+          "type": "param_in",
+          "limit": null,
+          "source_ref": "case.json#required_validation[3]",
+          "actual": 12000,
+          "verdict": "pass",
+          "domain": {
+            "parameter": "centrifuge_rpm",
+            "value": 12000.0,
+            "checked": true,
+            "verdict": "pass",
+            "min": 1000.0,
+            "max": 15000.0,
+            "source_ref": "case.json#parameter_domains[0]"
+          }
+        }
+      ],
+      "blockers": [],
+      "conditions": [
+        "equipment EQ-READER external booking (wait 4.0 days)",
+        "ethics approval pending; budget lead 20.0 days before start",
+        "plan missing info: IRB submission date not given"
+      ]
+    },
+    {
+      "plan_id": "P3",
+      "verdict": "infeasible",
+      "budget": {
+        "total_cost": 5520.0,
+        "by_category": {
+          "material": 5520.0
+        },
+        "currency": "CNY",
+        "limit": 30000.0,
+        "unpriced_items": [],
+        "source_ref": "case.json#budget",
+        "verdict": "pass",
+        "margin": 24480.0
+      },
+      "timeline": {
+        "steps_days": 24.0,
+        "critical_step": "S3",
+        "material_lead_days": 7.0,
+        "material_lead_item": "Cortisol ELISA kit",
+        "approval_lead_days": 0.0,
+        "booking_wait_days": 4.0,
+        "total_days": 35.0,
+        "limit_days": 42,
+        "start_date": "2027-01-04",
+        "end_date": "2027-02-15",
+        "projected_end_date": "2027-02-08",
+        "source_ref": "case.json#deadline",
+        "finish_by_step": {
+          "S1": 14.0,
+          "S2": 20.0,
+          "S3": 24.0
+        },
+        "formula": "steps_critical_path_days + max(material_lead_days, approval_lead_days) + booking_wait_days",
+        "verdict": "pass",
+        "margin_days": 7.0
+      },
+      "samples": {
+        "required": 48.0,
+        "available": 40.0,
+        "yield_factor": 1.0,
+        "usable": 40.0,
+        "unit": "participants",
+        "source_ref": "case.json#candidate_plans[2].samples",
+        "verdict": "fail",
+        "shortfall": 8.0,
+        "surplus": 0.0
+      },
+      "parameters": {
+        "checked": [
+          {
+            "parameter": "centrifuge_rpm",
+            "value": 12000.0,
+            "checked": true,
+            "verdict": "pass",
+            "min": 1000.0,
+            "max": 15000.0,
+            "source_ref": "case.json#parameter_domains[0]"
+          },
+          {
+            "parameter": "incubation_temp_C",
+            "value": 25.0,
+            "checked": true,
+            "verdict": "pass",
+            "min": 20.0,
+            "max": 30.0,
+            "source_ref": "case.json#parameter_domains[1]"
+          },
+          {
+            "parameter": "sample_volume_uL",
+            "value": 100.0,
+            "checked": true,
+            "verdict": "pass",
+            "min": 50.0,
+            "max": 200.0,
+            "source_ref": "case.json#parameter_domains[2]"
+          },
+          {
+            "parameter": "incubation_time_min",
+            "value": 30.0,
+            "checked": true,
+            "verdict": "pass",
+            "allowed": [
+              15,
+              30,
+              60
+            ],
+            "source_ref": "case.json#parameter_domains[3]"
+          }
+        ],
+        "violations": [],
+        "missing_from_plan": []
+      },
+      "equipment": {
+        "required": [
+          "EQ-CENT",
+          "EQ-READER"
+        ],
+        "results": [
+          {
+            "equipment_id": "EQ-CENT",
+            "name": "Refrigerated centrifuge",
+            "status": "available",
+            "booking_wait_days": 1.0,
+            "purchase_lead_days": null,
+            "verdict": "pass",
+            "source_ref": "case.json#resource_contracts.resources[0]"
+          },
+          {
+            "equipment_id": "EQ-READER",
+            "name": "ELISA plate reader",
+            "status": "external",
+            "booking_wait_days": 4.0,
+            "purchase_lead_days": null,
+            "verdict": "conditional",
+            "source_ref": "case.json#resource_contracts.resources[1]"
+          }
+        ]
+      },
+      "ethics": {
+        "required_approvals": [
+          "human-subjects/IRB approval + informed consent",
+          "personal-data protection / privacy review + consent"
+        ],
+        "approval_status": "approved",
+        "approval_lead_days": 0.0,
+        "hazardous_reagents": [],
+        "personal_data": true,
+        "human": true,
+        "animal": false,
+        "source_ref": "",
+        "verdict": "pass"
+      },
+      "required_validation": [
+        {
+          "id": "V1",
+          "type": "budget_leq",
+          "limit": 30000,
+          "source_ref": "case.json#required_validation[0]",
+          "actual": 5520.0,
+          "verdict": "pass"
+        },
+        {
+          "id": "V2",
+          "type": "time_leq",
+          "limit": 42,
+          "source_ref": "case.json#required_validation[1]",
+          "actual": 35.0,
+          "verdict": "pass"
+        },
+        {
+          "id": "V3",
+          "type": "samples_geq",
+          "limit": 48,
+          "source_ref": "case.json#required_validation[2]",
+          "actual": 40.0,
+          "verdict": "fail"
+        },
+        {
+          "id": "V4",
+          "type": "param_in",
+          "limit": null,
+          "source_ref": "case.json#required_validation[3]",
+          "actual": 12000,
+          "verdict": "pass",
+          "domain": {
+            "parameter": "centrifuge_rpm",
+            "value": 12000.0,
+            "checked": true,
+            "verdict": "pass",
+            "min": 1000.0,
+            "max": 15000.0,
+            "source_ref": "case.json#parameter_domains[0]"
+          }
+        }
+      ],
+      "blockers": [
+        "sample shortfall 8.0 participants",
+        "required validation V3 (samples_geq) failed"
+      ],
+      "conditions": [
+        "equipment EQ-READER external booking (wait 4.0 days)"
+      ]
+    }
+  ]
+}
