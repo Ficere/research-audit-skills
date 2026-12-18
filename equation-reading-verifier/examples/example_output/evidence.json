@@ -1,0 +1,107 @@
+{
+  "case_id": "SELF-EQ-01",
+  "generated_at": "2026-12-18T23:07:16Z",
+  "status": "ok",
+  "sources": [
+    {
+      "file": "artifacts/notes.txt",
+      "kind": "text",
+      "status": "ok",
+      "method": "text-read",
+      "chars": 215
+    },
+    {
+      "file": "artifacts/publisher-source.xml",
+      "kind": "xml",
+      "status": "ok",
+      "method": "xml-flatten",
+      "chars": 647
+    }
+  ],
+  "formula_sources": [
+    {
+      "rel": "artifacts/publisher-source.xml",
+      "math": 2,
+      "status": "ok"
+    }
+  ],
+  "no_mathml_files": [],
+  "evidence": [
+    {
+      "claim": "formula eq-mm LaTeX/explanation",
+      "source_ref": "artifacts/publisher-source.xml#eq-mm",
+      "quote": "v=Vmax⋅SKm+S",
+      "basis": "MathML formula node"
+    },
+    {
+      "claim": "formula eq-arr LaTeX/explanation",
+      "source_ref": "artifacts/publisher-source.xml#eq-arr",
+      "quote": "k=A⁢exp(−EaRT)",
+      "basis": "MathML formula node"
+    },
+    {
+      "claim": "definition of v (original_definition)",
+      "source_ref": "artifacts/publisher-source.xml#b0003",
+      "quote": "The reaction rate v follows the Michaelis-Menten form",
+      "basis": "original_definition"
+    },
+    {
+      "claim": "definition of V_max (original_definition)",
+      "source_ref": "artifacts/publisher-source.xml#b0003",
+      "quote": "Vmax is the maximum rate in µmol/L/min",
+      "basis": "original_definition"
+    },
+    {
+      "claim": "definition of K_m (original_definition)",
+      "source_ref": "artifacts/publisher-source.xml#b0003",
+      "quote": "Km is the Michaelis constant in mM",
+      "basis": "original_definition"
+    },
+    {
+      "claim": "definition of S (original_definition)",
+      "source_ref": "artifacts/publisher-source.xml#b0003",
+      "quote": "S is the substrate concentration in mM",
+      "basis": "original_definition"
+    },
+    {
+      "claim": "definition of k (original_definition)",
+      "source_ref": "artifacts/publisher-source.xml#b0006",
+      "quote": "The rate constant k follows the Arrhenius expression",
+      "basis": "original_definition"
+    },
+    {
+      "claim": "definition of A (original_definition)",
+      "source_ref": "artifacts/publisher-source.xml#b0006",
+      "quote": "A is the pre-exponential factor in s−1",
+      "basis": "original_definition"
+    },
+    {
+      "claim": "definition of E_a (original_definition)",
+      "source_ref": "artifacts/publisher-source.xml#b0006",
+      "quote": "Ea is the activation energy in J/mol",
+      "basis": "original_definition"
+    },
+    {
+      "claim": "definition of R (original_definition)",
+      "source_ref": "artifacts/publisher-source.xml#b0006",
+      "quote": "R is the gas constant (8.314 J mol−1 K−1)",
+      "basis": "original_definition"
+    },
+    {
+      "claim": "definition of T (original_definition)",
+      "source_ref": "artifacts/publisher-source.xml#b0006",
+      "quote": "T is the absolute temperature in K",
+      "basis": "original_definition"
+    },
+    {
+      "claim": "claim C1: Fitted maximum rate was 10 µmol/L/min with Km = 2 mM at 298.15 K.",
+      "source_ref": "artifacts/publisher-source.xml#b0008",
+      "quote": "the fitted maximum rate was 10 µmol/L/min with Km = 2 mM at 298.15 K",
+      "basis": "reported"
+    }
+  ],
+  "missing_evidence": [],
+  "limitations": [
+    "Synthetic self-check case: the article contains only two formula nodes and one reported metric."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "SELF-EQ-01",
+  "task_instruction": "Parse the formulas from the publisher XML, explain symbols with sources, derive Eq. 1 and verify numeric substitution.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "equations": "公式 LaTeX 与说明",
+    "symbol_table": "变量表（定义来源 + 单位）",
+    "derivations": "分步推导、假设与边界条件",
+    "verification": "数值代入核验结果",
+    "evidence_map": "结论到来源的映射"
+  },
+  "artifacts": [
+    "artifacts/publisher-source.xml",
+    "artifacts/source-formulas.xml"
+  ],
+  "notes": "Synthetic self-check case; not a hidden formal case."
+}

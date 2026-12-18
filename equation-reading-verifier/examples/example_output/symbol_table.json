@@ -1,0 +1,107 @@
+{
+  "case_id": "SELF-EQ-01",
+  "generated_at": "2026-12-18T23:07:16Z",
+  "status": "ok",
+  "count": 9,
+  "symbols": [
+    {
+      "symbol": "v",
+      "name": "reaction rate",
+      "unit": "µmol/L/min",
+      "range": "",
+      "definition_kind": "original_definition",
+      "definition_source_ref": "artifacts/publisher-source.xml#b0003",
+      "definition_quote": "The reaction rate v follows the Michaelis-Menten form",
+      "definition_basis": "",
+      "notes": ""
+    },
+    {
+      "symbol": "V_max",
+      "name": "maximum rate",
+      "unit": "µmol/L/min",
+      "range": "",
+      "definition_kind": "original_definition",
+      "definition_source_ref": "artifacts/publisher-source.xml#b0003",
+      "definition_quote": "Vmax is the maximum rate in µmol/L/min",
+      "definition_basis": "",
+      "notes": ""
+    },
+    {
+      "symbol": "K_m",
+      "name": "Michaelis constant",
+      "unit": "mM",
+      "range": "",
+      "definition_kind": "original_definition",
+      "definition_source_ref": "artifacts/publisher-source.xml#b0003",
+      "definition_quote": "Km is the Michaelis constant in mM",
+      "definition_basis": "",
+      "notes": ""
+    },
+    {
+      "symbol": "S",
+      "name": "substrate concentration",
+      "unit": "mM",
+      "range": "",
+      "definition_kind": "original_definition",
+      "definition_source_ref": "artifacts/publisher-source.xml#b0003",
+      "definition_quote": "S is the substrate concentration in mM",
+      "definition_basis": "",
+      "notes": ""
+    },
+    {
+      "symbol": "k",
+      "name": "rate constant",
+      "unit": "s−1",
+      "range": "",
+      "definition_kind": "original_definition",
+      "definition_source_ref": "artifacts/publisher-source.xml#b0006",
+      "definition_quote": "The rate constant k follows the Arrhenius expression",
+      "definition_basis": "",
+      "notes": ""
+    },
+    {
+      "symbol": "A",
+      "name": "pre-exponential factor",
+      "unit": "s−1",
+      "range": "",
+      "definition_kind": "original_definition",
+      "definition_source_ref": "artifacts/publisher-source.xml#b0006",
+      "definition_quote": "A is the pre-exponential factor in s−1",
+      "definition_basis": "",
+      "notes": ""
+    },
+    {
+      "symbol": "E_a",
+      "name": "activation energy",
+      "unit": "J/mol",
+      "range": "",
+      "definition_kind": "original_definition",
+      "definition_source_ref": "artifacts/publisher-source.xml#b0006",
+      "definition_quote": "Ea is the activation energy in J/mol",
+      "definition_basis": "",
+      "notes": ""
+    },
+    {
+      "symbol": "R",
+      "name": "gas constant",
+      "unit": "J mol−1 K−1",
+      "range": "",
+      "definition_kind": "original_definition",
+      "definition_source_ref": "artifacts/publisher-source.xml#b0006",
+      "definition_quote": "R is the gas constant (8.314 J mol−1 K−1)",
+      "definition_basis": "",
+      "notes": ""
+    },
+    {
+      "symbol": "T",
+      "name": "absolute temperature",
+      "unit": "K",
+      "range": "",
+      "definition_kind": "original_definition",
+      "definition_source_ref": "artifacts/publisher-source.xml#b0006",
+      "definition_quote": "T is the absolute temperature in K",
+      "definition_basis": "",
+      "notes": ""
+    }
+  ]
+}

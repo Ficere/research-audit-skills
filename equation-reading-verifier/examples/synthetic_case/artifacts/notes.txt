@@ -1,0 +1,5 @@
+Notation notes (synthetic).
+
+No additional values beyond the article are provided. The formula source is
+artifacts/publisher-source.xml; the third-party predictions and raw data are not
+part of this synthetic case.

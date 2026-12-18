@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article xmlns="http://jats.nlm.nih.gov/ns/archiving/1.0" xmlns:m="http://www.w3.org/1998/Math/MathML" id="art-self-01">
+  <front><article-meta><title-group><article-title>Synthetic enzyme kinetics (self-check case)</article-title></title-group></article-meta></front>
+  <body>
+    <sec id="sec-kinetics"><title>Kinetics</title>
+      <p id="p1">The reaction rate v follows the Michaelis-Menten form (Eq. 1), where Vmax is the maximum rate in µmol/L/min, Km is the Michaelis constant in mM, and S is the substrate concentration in mM.</p>
+      <disp-formula id="eq-mm"><label>1</label>
+        <m:math display="block"><m:mrow><m:mi>v</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:msub><m:mi>V</m:mi><m:mi>max</m:mi></m:msub><m:mo>⋅</m:mo><m:mi>S</m:mi></m:mrow><m:mrow><m:msub><m:mi>K</m:mi><m:mi>m</m:mi></m:msub><m:mo>+</m:mo><m:mi>S</m:mi></m:mrow></m:mfrac></m:mrow></m:math>
+      </disp-formula>
+    </sec>
+    <sec id="sec-arrhenius"><title>Temperature dependence</title>
+      <p id="p2">The rate constant k follows the Arrhenius expression (Eq. 2), where A is the pre-exponential factor in s−1, Ea is the activation energy in J/mol, R is the gas constant (8.314 J mol−1 K−1), and T is the absolute temperature in K.</p>
+      <disp-formula id="eq-arr"><label>2</label>
+        <m:math display="block"><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mi>A</m:mi><m:mo>&#x2062;</m:mo><m:mi>exp</m:mi><m:mo>(</m:mo><m:mo>−</m:mo><m:mfrac><m:msub><m:mi>E</m:mi><m:mi>a</m:mi></m:msub><m:mrow><m:mi>R</m:mi><m:mi>T</m:mi></m:mrow></m:mfrac><m:mo>)</m:mo></m:mrow></m:math>
+      </disp-formula>
+      <p id="p3">Under the assay conditions, the fitted maximum rate was 10 µmol/L/min with Km = 2 mM at 298.15 K.</p>
+    </sec>
+  </body>
+</article>

@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "id": "N1",
+      "formula_id": "eq-1",
+      "expression": "V_max*S/(K_m+S)",
+      "latex": "REPLACE_WITH_LATEX_OF_FORMULA",
+      "variables": {
+        "V_max": {"value": 10.0, "unit": "µmol/L/min"},
+        "S": {"value": 3.0, "unit": "mM"},
+        "K_m": {"value": 2.0, "unit": "mM"}
+      },
+      "derived_unit": "µmol/L/min",
+      "claimed_result": 6.0,
+      "claimed_unit": "µmol/L/min",
+      "rel_tol": 0.005,
+      "expected_verdict": "pass",
+      "verified": true,
+      "note": "注明数值来源；示意代入值必须写明"
+    }
+  ]
+}

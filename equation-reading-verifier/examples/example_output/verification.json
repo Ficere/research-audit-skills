@@ -1,0 +1,132 @@
+{
+  "case_id": "SELF-EQ-01",
+  "generated_at": "2026-12-18T23:07:16Z",
+  "status": "ok",
+  "numeric_checks": [
+    {
+      "id": "N1",
+      "formula_id": "eq-mm",
+      "variables": {
+        "V_max": {
+          "value": 10.0,
+          "unit": "µmol/L/min"
+        },
+        "S": {
+          "value": 3.0,
+          "unit": "mM"
+        },
+        "K_m": {
+          "value": 2.0,
+          "unit": "mM"
+        }
+      },
+      "claimed_result": 6.0,
+      "claimed_unit": "µmol/L/min",
+      "derived_unit": "µmol/L/min",
+      "expression_used": "V_max*S/(K_m+S)",
+      "evaluated": 6.0,
+      "rel_error": 0.0,
+      "unit_check": {
+        "status": "ok",
+        "derived_dims": {
+          "mol": 1.0,
+          "m": -3.0,
+          "s": -1.0
+        },
+        "claimed_dims": {
+          "mol": 1.0,
+          "m": -3.0,
+          "s": -1.0
+        },
+        "derived_factor": 1.6666666666666667e-05,
+        "claimed_factor": 1.6666666666666667e-05,
+        "claimed_to_derived_factor": 1.0,
+        "derived_atoms": [
+          "µmol^1",
+          "L^-1",
+          "min^-1"
+        ],
+        "claimed_atoms": [
+          "µmol^1",
+          "L^-1",
+          "min^-1"
+        ],
+        "claim_in_derived_units": 6.0,
+        "rel_error_after_conversion": 0.0
+      },
+      "verdict": "pass",
+      "messages": [],
+      "expression_source": "expression",
+      "rel_tol": 0.005
+    },
+    {
+      "id": "N2",
+      "formula_id": "eq-arr",
+      "variables": {
+        "A": {
+          "value": 10000000000000.0,
+          "unit": "s^-1"
+        },
+        "E_a": {
+          "value": 50000.0,
+          "unit": "J/mol"
+        },
+        "R": {
+          "value": 8.314,
+          "unit": "J/(mol*K)"
+        },
+        "T": {
+          "value": 298.15,
+          "unit": "K"
+        }
+      },
+      "claimed_result": 17373.7,
+      "claimed_unit": "s^-1",
+      "derived_unit": "s^-1",
+      "expression_used": "A*exp(-E_a/(R*T))",
+      "evaluated": 17373.670060849625,
+      "rel_error": 1.7232455018716237e-06,
+      "unit_check": {
+        "status": "ok",
+        "derived_dims": {
+          "s": -1.0
+        },
+        "claimed_dims": {
+          "s": -1.0
+        },
+        "derived_factor": 1.0,
+        "claimed_factor": 1.0,
+        "claimed_to_derived_factor": 1.0,
+        "derived_atoms": [
+          "s^-1"
+        ],
+        "claimed_atoms": [
+          "s^-1"
+        ],
+        "claim_in_derived_units": 17373.7,
+        "rel_error_after_conversion": 1.7232455018716237e-06
+      },
+      "verdict": "pass",
+      "messages": [],
+      "expression_source": "expression",
+      "rel_tol": 0.005
+    }
+  ],
+  "numeric_counts": {
+    "pass": 2
+  },
+  "discrepancies": [],
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "Fitted maximum rate was 10 µmol/L/min with Km = 2 mM at 298.15 K.",
+      "value": 10,
+      "unit": "µmol/L/min",
+      "condition": "assay conditions; 298.15 K",
+      "status": "reported",
+      "source_ref": "artifacts/publisher-source.xml#b0008",
+      "quote": "the fitted maximum rate was 10 µmol/L/min with Km = 2 mM at 298.15 K"
+    }
+  ],
+  "note": "numeric values were recomputed deterministically from expression/latex + variables; mismatches are reported as discrepancies, never forced to pass"
+}

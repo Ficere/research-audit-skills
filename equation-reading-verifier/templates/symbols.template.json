@@ -1,0 +1,17 @@
+{
+  "symbols": [
+    {
+      "symbol": "K_m",
+      "name": "Michaelis constant",
+      "unit": "mM",
+      "range": "> 0",
+      "definition": {
+        "kind": "original_definition",
+        "source_ref": "artifacts/publisher-source.xml#b0003",
+        "quote": "Km is the Michaelis constant in mM",
+        "basis": ""
+      },
+      "notes": ""
+    }
+  ]
+}

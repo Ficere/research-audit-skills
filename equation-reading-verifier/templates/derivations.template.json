@@ -1,0 +1,21 @@
+{
+  "derivations": [
+    {
+      "id": "D1",
+      "title": "推导标题",
+      "result_formula_id": "eq-1",
+      "source_formula_ids": ["eq-1"],
+      "steps": [
+        {"n": 1, "statement": "步骤陈述", "justification": "规则/假设/边界", "uses": ["A1"]},
+        {"n": 2, "statement": "步骤陈述", "justification": "规则/假设/边界", "uses": ["eq-1"]}
+      ],
+      "assumptions": [
+        {"id": "A1", "text": "假设内容", "evidence": {"source_ref": "artifacts/publisher-source.xml#b0002", "quote": ""}}
+      ],
+      "boundary_conditions": "适用边界；无则写 none: algebraic identity",
+      "status": "plausible_unverified",
+      "notes": "哪些是原文结论、哪些是常识推导"
+    }
+  ],
+  "derivations_note": ""
+}

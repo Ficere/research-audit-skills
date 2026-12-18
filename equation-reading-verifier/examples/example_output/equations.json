@@ -1,0 +1,61 @@
+{
+  "case_id": "SELF-EQ-01",
+  "generated_at": "2026-12-18T23:07:16Z",
+  "status": "ok",
+  "status_reason": "all source formulas covered; LaTeX structure, symbol provenance, derivations and numeric checks validated",
+  "source_formula_count": 2,
+  "covered_count": 2,
+  "not_covered": [],
+  "equations": [
+    {
+      "formula_id": "eq-mm",
+      "source_ref": "artifacts/publisher-source.xml#eq-mm",
+      "source_file": "artifacts/publisher-source.xml",
+      "label": "1",
+      "section": "Kinetics",
+      "latex": "v=\\frac{V_{\\mathrm{max}}\\cdot S}{K_{m}+S}",
+      "explanation": "Michaelis-Menten rate law: reaction rate v is the maximum rate Vmax times substrate concentration S divided by the sum of the Michaelis constant Km and S.",
+      "role": "rate law",
+      "notes": "valid under initial-velocity steady-state conditions",
+      "symbols": [
+        "v",
+        "V_max",
+        "S",
+        "K_m"
+      ],
+      "plain": "v=Vmax⋅SKm+S",
+      "context": "section: Kinetics | label: 1 | container: 1 v=Vmax⋅SKm+S",
+      "mathml": "<ns0:math xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><ns0:mrow><ns0:mi>v</ns0:mi><ns0:mo>=</ns0:mo><ns0:mfrac><ns0:mrow><ns0:msub><ns0:mi>V</ns0:mi><ns0:mi>max</ns0:mi></ns0:msub><ns0:mo>⋅</ns0:mo><ns0:mi>S</ns0:mi></ns0:mrow><ns0:mrow><ns0:msub><ns0:mi>K</ns0:mi><ns0:mi>m</ns0:mi></ns0:msub><ns0:mo>+</ns0:mo><ns0:mi>S</ns0:mi></ns0:mrow></ns0:mfrac></ns0:mrow></ns0:math>\n      ",
+      "structure": {},
+      "latex_stats": {}
+    },
+    {
+      "formula_id": "eq-arr",
+      "source_ref": "artifacts/publisher-source.xml#eq-arr",
+      "source_file": "artifacts/publisher-source.xml",
+      "label": "2",
+      "section": "Temperature dependence",
+      "latex": "k=A\\exp (-\\frac{E_{a}}{RT})",
+      "explanation": "Arrhenius relation: the rate constant k equals the pre-exponential factor A times the exponential of minus the activation energy Ea divided by R times the absolute temperature T.",
+      "role": "temperature dependence",
+      "notes": "Ea is in J/mol and R in J mol-1 K-1 so the exponent is dimensionless",
+      "symbols": [
+        "k",
+        "A",
+        "E_a",
+        "R",
+        "T"
+      ],
+      "plain": "k=A⁢exp(−EaRT)",
+      "context": "section: Temperature dependence | label: 2 | container: 2 k=A⁢exp(−EaRT)",
+      "mathml": "<ns0:math xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><ns0:mrow><ns0:mi>k</ns0:mi><ns0:mo>=</ns0:mo><ns0:mi>A</ns0:mi><ns0:mo>⁢</ns0:mo><ns0:mi>exp</ns0:mi><ns0:mo>(</ns0:mo><ns0:mo>−</ns0:mo><ns0:mfrac><ns0:msub><ns0:mi>E</ns0:mi><ns0:mi>a</ns0:mi></ns0:msub><ns0:mrow><ns0:mi>R</ns0:mi><ns0:mi>T</ns0:mi></ns0:mrow></ns0:mfrac><ns0:mo>)</ns0:mo></ns0:mrow></ns0:math>\n      ",
+      "structure": {},
+      "latex_stats": {}
+    }
+  ],
+  "missing_evidence": [],
+  "limitations": [
+    "Synthetic self-check case: the article contains only two formula nodes and one reported metric."
+  ],
+  "symbols_note": "symbol rows live in symbol_table.json (provenance-typed definitions)"
+}

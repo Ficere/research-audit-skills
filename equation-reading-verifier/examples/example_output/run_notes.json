@@ -1,0 +1,37 @@
+{
+  "case_id": "SELF-EQ-01",
+  "generated_at": "2026-12-18T23:07:16Z",
+  "status": "ok",
+  "status_reason": "all source formulas covered; LaTeX structure, symbol provenance, derivations and numeric checks validated",
+  "validation_ok": true,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "counts": {
+    "source_formulas": 2,
+    "covered_formulas": 2,
+    "not_covered": 0,
+    "symbol_rows": 9,
+    "derivations": 1,
+    "numeric_checks": 2,
+    "numeric_counts": {
+      "pass": 2
+    },
+    "discrepancies": 0,
+    "claims": 1
+  },
+  "files": [
+    "equations.json",
+    "equations.md",
+    "symbol_table.json",
+    "symbol_table.csv",
+    "derivations.md",
+    "verification.json",
+    "evidence.json",
+    "run_notes.json",
+    "result.json"
+  ],
+  "run": {
+    "budget": "64 model requests / 900 s / 16384 tokens per response",
+    "transport": "official DeepSeek Harness; skill installed at /skills/weekly-skill"
+  }
+}

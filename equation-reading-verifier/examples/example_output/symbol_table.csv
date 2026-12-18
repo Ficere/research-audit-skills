@@ -1,0 +1,10 @@
+symbol,name,unit,range,definition_kind,definition_source_ref,definition_quote,definition_basis,notes
+v,reaction rate,µmol/L/min,,original_definition,artifacts/publisher-source.xml#b0003,The reaction rate v follows the Michaelis-Menten form,,
+V_max,maximum rate,µmol/L/min,,original_definition,artifacts/publisher-source.xml#b0003,Vmax is the maximum rate in µmol/L/min,,
+K_m,Michaelis constant,mM,,original_definition,artifacts/publisher-source.xml#b0003,Km is the Michaelis constant in mM,,
+S,substrate concentration,mM,,original_definition,artifacts/publisher-source.xml#b0003,S is the substrate concentration in mM,,
+k,rate constant,s−1,,original_definition,artifacts/publisher-source.xml#b0006,The rate constant k follows the Arrhenius expression,,
+A,pre-exponential factor,s−1,,original_definition,artifacts/publisher-source.xml#b0006,A is the pre-exponential factor in s−1,,
+E_a,activation energy,J/mol,,original_definition,artifacts/publisher-source.xml#b0006,Ea is the activation energy in J/mol,,
+R,gas constant,J mol−1 K−1,,original_definition,artifacts/publisher-source.xml#b0006,R is the gas constant (8.314 J mol−1 K−1),,
+T,absolute temperature,K,,original_definition,artifacts/publisher-source.xml#b0006,T is the absolute temperature in K,,

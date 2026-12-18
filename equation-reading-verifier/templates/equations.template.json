@@ -1,0 +1,19 @@
+{
+  "case_id": "REPLACE_WITH_CASE_ID",
+  "status": "ok",
+  "summary": "一句话总结本次公式解析与核验结果",
+  "equations": [
+    {
+      "formula_id": "eq-1",
+      "latex": "REPLACE_WITH_LATEX_FROM_equations_auto.json",
+      "explanation": "说明公式表达什么、各量之间的关系（至少 20 字）",
+      "role": "rate law",
+      "notes": "适用条件或近似（可省略）"
+    }
+  ],
+  "not_covered": [],
+  "missing_evidence": [],
+  "limitations": [],
+  "derivations_note": "",
+  "numeric_note": ""
+}

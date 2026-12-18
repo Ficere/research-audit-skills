@@ -1,0 +1,84 @@
+{
+  "case_id": "SELF-EQ-01",
+  "status": "ok",
+  "status_reason": "all source formulas covered; LaTeX structure, symbol provenance, derivations and numeric checks validated",
+  "generated_at": "2026-12-18T23:07:16Z",
+  "summary": "Two formula nodes were extracted from the publisher XML, explained symbol by symbol with source-backed definitions, and checked by numeric substitution.",
+  "output_contract": {
+    "case_id": "result.json",
+    "equations": "equations.json",
+    "symbol_table": "symbol_table.json",
+    "derivations": "derivations.md",
+    "verification": "verification.json",
+    "evidence_map": "evidence.json"
+  },
+  "outputs": {
+    "case_id": "result.json",
+    "equations": "equations.json",
+    "symbol_table": "symbol_table.json",
+    "derivations": "derivations.md",
+    "verification": "verification.json",
+    "evidence_map": "evidence.json"
+  },
+  "files": [
+    "derivations.md",
+    "equations.json",
+    "equations.md",
+    "evidence.json",
+    "result.json",
+    "run_notes.json",
+    "symbol_table.csv",
+    "symbol_table.json",
+    "verification.json"
+  ],
+  "source_formula_count": 2,
+  "covered_formula_ids": [
+    "eq-mm",
+    "eq-arr"
+  ],
+  "not_covered": [],
+  "formula_ids": [
+    "eq-mm",
+    "eq-arr"
+  ],
+  "symbols_count": 9,
+  "derivations_count": 1,
+  "numeric": {
+    "count": 2,
+    "counts": {
+      "pass": 2
+    },
+    "discrepancies": []
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "Fitted maximum rate was 10 µmol/L/min with Km = 2 mM at 298.15 K.",
+      "value": 10,
+      "unit": "µmol/L/min",
+      "condition": "assay conditions; 298.15 K",
+      "status": "reported",
+      "source_ref": "artifacts/publisher-source.xml#b0008",
+      "quote": "the fitted maximum rate was 10 µmol/L/min with Km = 2 mM at 298.15 K"
+    }
+  ],
+  "missing_evidence": [],
+  "limitations": [
+    "Synthetic self-check case: the article contains only two formula nodes and one reported metric."
+  ],
+  "sources": [
+    "artifacts/notes.txt",
+    "artifacts/publisher-source.xml"
+  ],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "run_notes": "run_notes.json",
+  "equations": "equations.json",
+  "symbol_table": "symbol_table.json",
+  "derivations": "derivations.md",
+  "verification": "verification.json",
+  "evidence_map": "evidence.json"
+}
