@@ -12,3 +12,4 @@ skill (SKILL.md + scripts + reference + examples) that runs with Python 3 stdlib
 
 Each directory contains its own `SKILL.md`, `scripts/`, `reference/`, `templates/`, `examples/`,
 `SUBMISSION.md`, and `interface docs`. Start with the directory's `SKILL.md`.
+| `research-proposal-plan/` | 开题报告与研究计划书 | Turns call guidelines, preliminary data and references into an editable research proposal / study plan (Markdown + Word + preview PNG/PDF): seven elements (background/gap, falsifiable questions, objectives with metric-threshold-sample-control-timepoint, work packages, milestones, risks with triggers/fallbacks, outcomes), question↔objective↔route↔milestone↔outcome alignment, duration/budget feasibility gates, evidence map (citation / source quote / explicit assumption) and change log. |

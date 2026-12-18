@@ -1,0 +1,179 @@
+{
+  "case_id": "SYN-PROPOSAL-01",
+  "claims": [
+    {
+      "claim_id": "K1",
+      "text": "X 在肿瘤组织中相对癌旁高表达（log2FC=1.8, p=0.004）",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "type": "source_data",
+          "ref": "prelim_data.md#L3",
+          "quote": "log2FC=1.8（p=0.004）",
+          "why": "",
+          "resolved": null
+        },
+        {
+          "type": "citation",
+          "ref": "C1",
+          "quote": "",
+          "why": "",
+          "citation": {
+            "id": "C1",
+            "ref": "Zhang et al., 2023, Nature Cancer. doi:10.1038/s43018-023-00512-x",
+            "source": "references.md#L3",
+            "verified": false,
+            "note": "合成示例引用"
+          },
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "claim_id": "K2",
+      "text": "公开队列中 X 高表达组 3 年生存率低于低表达组（52% vs 71%）",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "type": "source_data",
+          "ref": "prelim_data.md#L4",
+          "quote": "3 年生存率 52% vs 71%",
+          "why": "",
+          "resolved": null
+        }
+      ]
+    },
+    {
+      "claim_id": "K3",
+      "text": "每组 64 例可在 α=0.05、power=0.8 下检出 0.8 的效应量",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "type": "source_data",
+          "ref": "prelim_data.md#L5",
+          "quote": "每组 64 例",
+          "why": "",
+          "resolved": null
+        }
+      ]
+    },
+    {
+      "claim_id": "K4",
+      "text": "X 可能通过改变肿瘤-免疫互作促进免疫逃逸",
+      "confidence": "low",
+      "evidence": [
+        {
+          "type": "assumption",
+          "ref": "",
+          "quote": "",
+          "why": "前期仅观察到表达与预后相关，尚无功能实验证据，待 WP2 验证",
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "claim_id": "K5",
+      "text": "10x Genomics 单细胞测序每样本约 6000 个细胞，可满足分析需求",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "type": "source_data",
+          "ref": "prelim_data.md#L6",
+          "quote": "约 6000",
+          "why": "",
+          "resolved": null
+        }
+      ]
+    },
+    {
+      "claim_id": "K6",
+      "text": "按 28 例样本与 12 个月检测期估算，预算可覆盖主要检测与验证成本",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "type": "judgment",
+          "ref": "",
+          "quote": "",
+          "why": "预算表按 6000 元/样本与每月约 2500 元机时估算，合计不超过 60 万元上限",
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "claim_id": "K7",
+      "text": "体外敲低/共培养体系与组合模型验证在方法上可行",
+      "confidence": "low",
+      "evidence": [
+        {
+          "type": "citation",
+          "ref": "C2",
+          "quote": "",
+          "why": "",
+          "citation": {
+            "id": "C2",
+            "ref": "Smith et al. 2022, Cell Reports. doi:10.1016/j.celrep.2022.110123",
+            "source": "references.md#L4",
+            "verified": false,
+            "note": "合成示例引用（用于技术可行性示例）"
+          },
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "claim_id": "K8",
+      "text": "该瘤种发病率与死亡负担支持开展预后标志物研究",
+      "confidence": "low",
+      "evidence": [
+        {
+          "type": "citation",
+          "ref": "C3",
+          "quote": "",
+          "why": "",
+          "citation": {
+            "id": "C3",
+            "ref": "国家癌症中心 2024 年度报告. https://example.org/registry-2024",
+            "source": "references.md#L5",
+            "verified": false,
+            "note": "合成示例引用（用于流行病学背景示例）"
+          },
+          "resolved": true
+        }
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "id": "C1",
+      "ref": "Zhang et al., 2023, Nature Cancer. doi:10.1038/s43018-023-00512-x",
+      "source": "references.md#L3",
+      "verified": false,
+      "note": "合成示例引用"
+    },
+    {
+      "id": "C2",
+      "ref": "Smith et al. 2022, Cell Reports. doi:10.1016/j.celrep.2022.110123",
+      "source": "references.md#L4",
+      "verified": false,
+      "note": "合成示例引用（用于技术可行性示例）"
+    },
+    {
+      "id": "C3",
+      "ref": "国家癌症中心 2024 年度报告. https://example.org/registry-2024",
+      "source": "references.md#L5",
+      "verified": false,
+      "note": "合成示例引用（用于流行病学背景示例）"
+    }
+  ],
+  "citation_usage": {
+    "C1": [
+      "K1"
+    ],
+    "C2": [
+      "K7"
+    ],
+    "C3": [
+      "K8"
+    ]
+  }
+}

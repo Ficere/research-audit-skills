@@ -1,0 +1,206 @@
+{
+  "case_id": "SYN-PROPOSAL-01",
+  "title": "X 基因调控肿瘤免疫微环境的机制与标志物研究（合成示例）",
+  "subtitle": "开题报告与研究计划书 · 合成自检示例，非正式案例",
+  "version": "v1",
+  "language": "zh",
+  "constraints": {
+    "duration_months": 24,
+    "budget_total": 600000,
+    "currency": "CNY",
+    "personnel": ["2 名博士生", "1 名博士后"],
+    "data": ["公开单细胞转录组队列（GEO）", "12 例临床配对样本"],
+    "ethics_required": true,
+    "deadline": "2027-03-31",
+    "sources": ["guidelines.md#L4", "guidelines.md#L5", "guidelines.md#L9", "guidelines.md#L13"]
+  },
+  "background": {
+    "gap": "X 基因在合成示例队列中与预后相关，但其是否直接促进免疫逃逸、能否作为可检测的标志物组合尚不清楚；现有证据主要来自回顾性表达相关，缺少功能验证与前瞻性样本量评估。",
+    "known": [
+      "12 例配对样本中 X 在肿瘤组织平均 log2FC=1.8（p=0.004）[K1]",
+      "公开队列 n=480 中 X 高表达组 3 年生存率 52% vs 71% [K2]",
+      "单细胞平台每样本约 6000 个细胞可满足分析 [K5]",
+      "按 28 例×6000 元与 12 个月机时估算，预算可覆盖检测与验证 [K6]"
+    ],
+    "unknown": [
+      "X 是否直接改变免疫细胞浸润与杀伤功能（因果方向未定）",
+      "X 与其他标志物组合能否达到临床可用的判别/预后效能"
+    ],
+    "claims": ["K1", "K2", "K5", "K6", "K8"]
+  },
+  "research_questions": [
+    {
+      "id": "RQ1",
+      "question": "在公开队列与临床配对样本中，X 高表达是否独立于已知临床变量与预后不良相关，且效应量可在既定样本量下检出？",
+      "falsifiable": "若在校正临床变量后 X 与总生存的 HR<1.2 或 p≥0.05，或在每组 64 例的功效计算下无法复现 0.8 效应量，则 RQ1 被否定。",
+      "claims": ["K1", "K3"]
+    },
+    {
+      "id": "RQ2",
+      "question": "X 是否通过改变肿瘤细胞与免疫细胞的互作促进免疫逃逸，并可与 CD8 T 细胞浸润指标组成优于单指标的标志物组合？",
+      "falsifiable": "若敲低 X 后免疫杀伤表型无显著变化（p≥0.05）或标志物组合 AUC 不优于最佳单指标，则 RQ2 被否定。",
+      "claims": ["K4", "K7"]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "O1",
+      "maps_to": "RQ1",
+      "objective": "建立 X 表达与生存的独立关联，并给出可复现的效应量与置信区间",
+      "metric": "校正临床变量后的 HR（Cox 模型）与 C-index",
+      "threshold": "HR≥1.5 且 p<0.05；C-index≥0.65",
+      "sample": "公开队列 n=480 + 临床配对样本 12 例（每组 64 例功效估算）",
+      "control": "配对癌旁组织；临床变量校正模型",
+      "timepoint": "第 12 月",
+      "timepoint_month": 12,
+      "claims": ["K3"]
+    },
+    {
+      "id": "O2",
+      "maps_to": "RQ1",
+      "objective": "确认单细胞层面的细胞组成与 X 表达分布，估计功能实验所需样本量",
+      "metric": "单细胞捕获数、免疫细胞比例与 X 阳性细胞比例",
+      "threshold": "每样本≥4000 个细胞；组间免疫细胞比例差异 p<0.05",
+      "sample": "12 例临床配对样本的单细胞测序 + 公开队列复核",
+      "control": "癌旁配对样本；批次校正",
+      "timepoint": "第 12 月",
+      "timepoint_month": 12,
+      "claims": ["K5"]
+    },
+    {
+      "id": "O3",
+      "maps_to": "RQ2",
+      "objective": "在体外验证 X 对免疫杀伤的影响并构建标志物组合",
+      "metric": "敲低/过表达后免疫杀伤率变化；组合模型 AUC",
+      "threshold": "杀伤率差异 p<0.05（3 次独立重复）；组合 AUC≥0.75",
+      "sample": "2 株细胞系 × 3 次独立重复；独立验证队列",
+      "control": "阴性对照 siRNA / 空载；单指标模型",
+      "timepoint": "第 24 月",
+      "timepoint_month": 24,
+      "claims": ["K4", "K7"]
+    }
+  ],
+  "technical_route": {
+    "work_packages": [
+      {
+        "id": "WP1",
+        "name": "公开队列与临床样本的关联分析",
+        "covers": ["RQ1"],
+        "inputs": ["公开单细胞转录组队列（GEO）", "12 例临床配对样本的临床与表达数据"],
+        "methods": ["单细胞 RNA-seq 质控与整合", "差异表达分析", "Cox 生存模型与 C-index 评估", "功效/样本量计算"],
+        "outputs": ["X 差异表达与独立预后关联报告", "候选基因排序清单", "样本量与效应量估算表"],
+        "depends_on": []
+      },
+      {
+        "id": "WP2",
+        "name": "X 的体外功能验证",
+        "covers": ["RQ1", "RQ2"],
+        "inputs": ["WP1 的候选清单与统计模型", "2 株肿瘤细胞系、免疫细胞共培养体系"],
+        "methods": ["siRNA 敲低与过表达", "类器官/共培养免疫杀伤实验", "流式细胞术检测杀伤与活化标志"],
+        "outputs": ["敲低/过表达效率与表型数据", "功能验证报告"],
+        "depends_on": ["WP1"]
+      },
+      {
+        "id": "WP3",
+        "name": "机制整合与标志物组合构建",
+        "covers": ["RQ2"],
+        "inputs": ["WP1 的表达与预后数据", "WP2 的功能与免疫表型数据"],
+        "methods": ["多色流式与空间转录组分析", "中介分析", "组合模型训练与独立队列验证"],
+        "outputs": ["X 介导免疫逃逸的机制模型", "X + CD8 T 细胞浸润标志物组合及检测方案"],
+        "depends_on": ["WP2"]
+      }
+    ],
+    "notes": "关键路径：WP1 → WP2 → WP3；WP3 的统计建模可与 WP2 的实验并行启动（数据依赖 WP1），以避免 M3 后工期挤压。"
+  },
+  "milestones": [
+    {"id": "M1", "month": 6, "wp": "WP1", "deliverable": "X 差异表达与预后关联分析报告", "acceptance": "候选基因排序清单 + 生存模型 C-index≥0.65"},
+    {"id": "M2", "month": 12, "wp": "WP1", "deliverable": "公开队列与临床样本验证报告（含单细胞组成）", "acceptance": "校正后 HR≥1.5 且 p<0.05；每样本≥4000 个细胞"},
+    {"id": "M3", "month": 18, "wp": "WP2", "deliverable": "体外功能验证数据与报告", "acceptance": "敲低/过表达效率≥70%；杀伤率差异 p<0.05（3 次重复）"},
+    {"id": "M4", "month": 24, "wp": "WP3", "deliverable": "机制模型、标志物组合与检测方案、论文与结题报告", "acceptance": "组合模型 AUC≥0.75 且在独立队列复现；结题报告通过验收"}
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "category": "data",
+      "risk": "临床配对样本入组速度不足，导致单细胞样本量低于计划",
+      "trigger": "连续 2 个月入组速度低于 2 例/月，或第 8 月累计入组 <8 例",
+      "impact": "WP1 的单细胞分析样本量不足，M2 延迟并波及 WP2/WP3",
+      "fallback": "启用公开队列扩展分析；联系合作中心补充样本；按功效计算优先保证 12 例配对",
+      "decision_point": "第 9 月项目例会",
+      "decision_month": 9
+    },
+    {
+      "id": "R2",
+      "category": "method",
+      "risk": "siRNA 敲低效率不足或共培养体系免疫杀伤信号弱",
+      "trigger": "敲低效率 <70% 或阳性对照杀伤率 <20%",
+      "impact": "WP2 表型验证不成立，无法回答 RQ2",
+      "fallback": "更换 siRNA 序列/构建稳定敲低株；优化共培养比例与检测时间点；使用流式杀伤标志",
+      "decision_point": "第 15 月方法评审",
+      "decision_month": 15
+    },
+    {
+      "id": "R3",
+      "category": "schedule",
+      "risk": "WP1 分析或样本入组延迟导致关键路径顺延",
+      "trigger": "M2 预计延迟超过 2 个月",
+      "impact": "WP2 启动推迟，M3/M4 无法按 24 个月完成",
+      "fallback": "并行启动 WP3 的统计建模与公开数据复核；压缩非关键学习任务；向资助方申请 3 个月延期",
+      "decision_point": "第 14 月里程碑复核",
+      "decision_month": 14
+    },
+    {
+      "id": "R4",
+      "category": "ethics",
+      "risk": "伦理审查或知情同意未在样本采集前完成",
+      "trigger": "第 4 月前未取得伦理批件或知情同意签署率 <100%",
+      "impact": "临床样本相关工作全部暂停，涉及人类样本的 WP1/WP2 无法开展",
+      "fallback": "先开展公开匿名数据的分析（无需伦理批件）；样本工作顺延并同步补交材料",
+      "decision_point": "第 4 月伦理审查节点",
+      "decision_month": 4
+    }
+  ],
+  "expected_outcomes": [
+    {"id": "D1", "outcome": "X 独立预后关联与效应量的可复现统计报告+代码", "maps_to": ["O1"], "verification": "报告与代码在公开队列复现；独立评审复核 C-index 与 HR", "timeline": "第 12 月", "month": 12},
+    {"id": "D2", "outcome": "单细胞细胞组成与 X 表达分布图谱", "maps_to": ["O2"], "verification": "每样本细胞数与比例阈值达标；质控流程与数据存档", "timeline": "第 12 月", "month": 12},
+    {"id": "D3", "outcome": "X 免疫逃逸机制模型与标志物组合检测方案（含论文与结题报告）", "maps_to": ["O3"], "verification": "体外杀伤表型 p<0.05（3 次重复）；组合 AUC≥0.75 独立复现；结题验收", "timeline": "第 24 月", "month": 24}
+  ],
+  "budget": [
+    {"item": "单细胞测序与组学检测", "category": "检测", "amount": 240000, "months": 12, "basis": "28 例（12 配对 ×2 + 4 复核）× 约 6000 元/样本 ≈ 16.8 万；公开数据复核与重复检测约 7.2 万"},
+    {"item": "试剂与耗材", "category": "实验", "amount": 120000, "months": 18, "basis": "抗体、siRNA、类器官培养与流式试剂，按 18 个月实验期估算"},
+    {"item": "人员劳务（研究生助研）", "category": "人员", "amount": 80000, "months": 24, "basis": "2 名博士生助研补贴，按 24 个月"},
+    {"item": "设备机时与维护（流式/共聚焦）", "category": "设备", "amount": 60000, "months": 24, "basis": "共享平台机时，按每月约 2500 元；不含设备购置（设备费上限 10 万元内）"},
+    {"item": "论文版面与学术会议", "category": "交流", "amount": 40000, "months": 24, "basis": "2 篇论文版面费 + 1 次会议注册与差旅"},
+    {"item": "样本转运与协作差旅", "category": "差旅", "amount": 20000, "months": 24, "basis": "合作中心样本转运与 2 次协作会议"}
+  ],
+  "citations": [
+    {"id": "C1", "ref": "Zhang et al., 2023, Nature Cancer. doi:10.1038/s43018-023-00512-x", "source": "references.md#L3", "verified": false, "note": "合成示例引用"},
+    {"id": "C2", "ref": "Smith et al. 2022, Cell Reports. doi:10.1016/j.celrep.2022.110123", "source": "references.md#L4", "verified": false, "note": "合成示例引用（用于技术可行性示例）"},
+    {"id": "C3", "ref": "国家癌症中心 2024 年度报告. https://example.org/registry-2024", "source": "references.md#L5", "verified": false, "note": "合成示例引用（用于流行病学背景示例）"}
+  ],
+  "claims": [
+    {"id": "K1", "text": "X 在肿瘤组织中相对癌旁高表达（log2FC=1.8, p=0.004）", "evidence": [{"type": "source_data", "ref": "prelim_data.md#L3", "quote": "log2FC=1.8（p=0.004）"}, {"type": "citation", "ref": "C1"}], "confidence": "moderate"},
+    {"id": "K2", "text": "公开队列中 X 高表达组 3 年生存率低于低表达组（52% vs 71%）", "evidence": [{"type": "source_data", "ref": "prelim_data.md#L4", "quote": "3 年生存率 52% vs 71%"}], "confidence": "moderate"},
+    {"id": "K3", "text": "每组 64 例可在 α=0.05、power=0.8 下检出 0.8 的效应量", "evidence": [{"type": "source_data", "ref": "prelim_data.md#L5", "quote": "每组 64 例"}], "confidence": "moderate"},
+    {"id": "K4", "text": "X 可能通过改变肿瘤-免疫互作促进免疫逃逸", "evidence": [{"type": "assumption", "why": "前期仅观察到表达与预后相关，尚无功能实验证据，待 WP2 验证"}], "confidence": "low"},
+    {"id": "K5", "text": "10x Genomics 单细胞测序每样本约 6000 个细胞，可满足分析需求", "evidence": [{"type": "source_data", "ref": "prelim_data.md#L6", "quote": "约 6000"}], "confidence": "moderate"},
+    {"id": "K6", "text": "按 28 例样本与 12 个月检测期估算，预算可覆盖主要检测与验证成本", "evidence": [{"type": "judgment", "why": "预算表按 6000 元/样本与每月约 2500 元机时估算，合计不超过 60 万元上限"}], "confidence": "moderate"},
+    {"id": "K7", "text": "体外敲低/共培养体系与组合模型验证在方法上可行", "evidence": [{"type": "citation", "ref": "C2"}], "confidence": "low"},
+    {"id": "K8", "text": "该瘤种发病率与死亡负担支持开展预后标志物研究", "evidence": [{"type": "citation", "ref": "C3"}], "confidence": "low"}
+  ],
+  "change_log": [
+    {"action": "draft", "reason": "依据指南、前期数据与文献生成初稿"},
+    {"action": "align_objectives", "reason": "为 O2 增补样本量与时间点、为 O3 增补对照组，保证目标-问题-成果一一对应", "manual_confirmation": "导师确认样本量估算（每组 64 例）"},
+    {"action": "risk_register", "reason": "按数据/方法/进度/伦理四类补充触发信号、备选方案与决策点"}
+  ],
+  "uncertainties": [
+    "合成示例引用 C1–C3 未实际核验（verified=false），正式使用前需逐条核对原文与 DOI。",
+    "临床样本入组速度未在材料中给出，按 2 例/月假设（见风险 R1 与 prelim_data.md#L7）。",
+    "X 促进免疫逃逸为待验证假设（K4），不作为已证实结论。"
+  ],
+  "provenance": [
+    {"what": "constraints", "how": "extract_proposal.py 从 guidelines.md 解析周期/预算/伦理，并与 case.json 核对"},
+    {"what": "facts/citations", "how": "prelim_data.md/references.md 逐行摘录；未核验引用列入 uncertainties"},
+    {"what": "alignment", "how": "人工/Agent 对齐 RQ→O→WP→M→D，validate_proposal.py 校验"}
+  ]
+}

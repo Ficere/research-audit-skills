@@ -1,0 +1,488 @@
+{
+  "case_id": "SYN-PROPOSAL-01",
+  "status": "completed",
+  "output_root": "work/selfcheck/main/output",
+  "absolute_paths": {
+    "deliverable": "work/selfcheck/main/output/proposal.md",
+    "editable_document": "work/selfcheck/main/output/proposal.docx",
+    "preview": "work/selfcheck/main/output/preview.png",
+    "pdf": "work/selfcheck/main/output/proposal.pdf"
+  },
+  "checks": {
+    "md": {
+      "exists": true,
+      "bytes": 11902,
+      "sections": {
+        "background": true,
+        "questions": true,
+        "objectives": true,
+        "technical_route": true,
+        "stage_plan": true,
+        "budget": true,
+        "risks": true,
+        "outcomes": true,
+        "evidence": true,
+        "uncertainties": true,
+        "change_log": true
+      },
+      "ok": true,
+      "chars": 6381,
+      "has_title": true,
+      "table_rows": 44
+    },
+    "docx": {
+      "exists": true,
+      "bytes": 43212,
+      "is_zip": true,
+      "has_document_xml": true,
+      "paragraphs": 260,
+      "tables": 7,
+      "text_chars": 5348,
+      "xml_parses": true,
+      "root": "document",
+      "ok": true
+    },
+    "preview": {
+      "exists": true,
+      "is_png": true,
+      "not_blank": true,
+      "bytes": 527817,
+      "size": [
+        1654,
+        2339
+      ],
+      "distinct_colors_64x64": 300,
+      "luma_std": 13.24
+    },
+    "pdf": {
+      "exists": true,
+      "is_pdf": true,
+      "bytes": 924226,
+      "pages": 3
+    }
+  },
+  "validation_ok": true,
+  "sources": [
+    "references.md#L3",
+    "references.md#L4",
+    "references.md#L5",
+    "prelim_data.md#L3",
+    "prelim_data.md#L4",
+    "prelim_data.md#L5",
+    "prelim_data.md#L6",
+    "guidelines.md#L4",
+    "guidelines.md#L5",
+    "guidelines.md#L9",
+    "guidelines.md#L13"
+  ],
+  "uncertainties": [
+    "合成示例引用 C1–C3 未实际核验（verified=false），正式使用前需逐条核对原文与 DOI。",
+    "临床样本入组速度未在材料中给出，按 2 例/月假设（见风险 R1 与 prelim_data.md#L7）。",
+    "X 促进免疫逃逸为待验证假设（K4），不作为已证实结论。"
+  ],
+  "exceptions": [
+    "合成示例引用 C1–C3 未实际核验（verified=false），正式使用前需逐条核对原文与 DOI。",
+    "临床样本入组速度未在材料中给出，按 2 例/月假设（见风险 R1 与 prelim_data.md#L7）。",
+    "X 促进免疫逃逸为待验证假设（K4），不作为已证实结论。"
+  ],
+  "documents": {
+    "markdown": "proposal.md",
+    "docx": "proposal.docx",
+    "preview": "preview.png",
+    "pdf": "proposal.pdf",
+    "pages": 3,
+    "pdf_backend": "pillow-pages(3)",
+    "sections": {
+      "background": true,
+      "questions": true,
+      "objectives": true,
+      "technical_route": true,
+      "stage_plan": true,
+      "budget": true,
+      "risks": true,
+      "outcomes": true,
+      "evidence": true,
+      "uncertainties": true,
+      "change_log": true
+    }
+  },
+  "proposal": {
+    "title": "X 基因调控肿瘤免疫微环境的机制与标志物研究（合成示例）",
+    "version": "v1",
+    "constraints": {
+      "duration_months": 24,
+      "budget_total": 600000,
+      "currency": "CNY",
+      "personnel": [
+        "2 名博士生",
+        "1 名博士后"
+      ],
+      "data": [
+        "公开单细胞转录组队列（GEO）",
+        "12 例临床配对样本"
+      ],
+      "ethics_required": true,
+      "deadline": "2027-03-31",
+      "sources": [
+        "guidelines.md#L4",
+        "guidelines.md#L5",
+        "guidelines.md#L9",
+        "guidelines.md#L13"
+      ]
+    },
+    "budget_total_planned": 560000.0,
+    "counts": {
+      "research_questions": 2,
+      "objectives": 3,
+      "work_packages": 3,
+      "milestones": 4,
+      "risks": 4,
+      "expected_outcomes": 3,
+      "claims": 8,
+      "citations": 3
+    },
+    "risk_categories": [
+      "data",
+      "ethics",
+      "method",
+      "schedule"
+    ]
+  },
+  "files": {
+    "change_log.json": {
+      "bytes": 1126,
+      "sha256": "2ed1f414599d26dfdc15b38c7dc6a830c6e548d41c71eb1c21b03ed945f71c98"
+    },
+    "changes.md": {
+      "bytes": 4515,
+      "sha256": "cea4ac7211fcc9ca333842f7f22767b65f804eae5be2b3135c8685326f61b99a"
+    },
+    "evidence_map.json": {
+      "bytes": 4844,
+      "sha256": "843b6260e4a64bd3d6e6a78ae4096f63024cde8e64395665126ff6cf2141f8b6"
+    },
+    "preview.png": {
+      "bytes": 527817,
+      "sha256": "9e579f2fb9b42a780fff059dfa5b649a0fd16ffe0b46a35edc59b2b54ea6f1ae"
+    },
+    "preview_p2.png": {
+      "bytes": 585953,
+      "sha256": "f4f190f2180bc546cb6d5f36e0d3c70073b408044baa367ba2ff9b61d6e9efa7"
+    },
+    "preview_p3.png": {
+      "bytes": 49182,
+      "sha256": "fd26f1c392e7e6bd53cd36ced1e745b129a79d34c9a5bda8ec5c9a503729da56"
+    },
+    "proposal.docx": {
+      "bytes": 43212,
+      "sha256": "989dbc1abc68707a274ca61ee931fcac73859b54476098b28a4ec045f77e12e6"
+    },
+    "proposal.md": {
+      "bytes": 11902,
+      "sha256": "12d624f1170f7bf9d5efebba61a7a677b5e527f7d63bfa5ffd34e71e27e65f44"
+    },
+    "proposal.pdf": {
+      "bytes": 924226,
+      "sha256": "27528178b5c0aebefc025b563f75be2110d7941b1f2afbfd9d552e5305364f4e"
+    },
+    "result.json": {
+      "bytes": 13709,
+      "sha256": "9f5843a13b147acef9c408eef28383f4d96ce3933e93f089d84466e29305a740"
+    }
+  },
+  "limitations": "",
+  "deliverable": "proposal.md",
+  "editable_document": "proposal.docx",
+  "preview": "preview.png",
+  "pdf": "proposal.pdf",
+  "preserved_facts": [
+    {
+      "claim_id": "K1",
+      "text": "X 在肿瘤组织中相对癌旁高表达（log2FC=1.8, p=0.004）",
+      "evidence": [
+        {
+          "type": "source_data",
+          "ref": "prelim_data.md#L3",
+          "quote": "log2FC=1.8（p=0.004）"
+        },
+        {
+          "type": "citation",
+          "ref": "C1",
+          "quote": ""
+        }
+      ],
+      "confidence": "moderate"
+    },
+    {
+      "claim_id": "K2",
+      "text": "公开队列中 X 高表达组 3 年生存率低于低表达组（52% vs 71%）",
+      "evidence": [
+        {
+          "type": "source_data",
+          "ref": "prelim_data.md#L4",
+          "quote": "3 年生存率 52% vs 71%"
+        }
+      ],
+      "confidence": "moderate"
+    },
+    {
+      "claim_id": "K3",
+      "text": "每组 64 例可在 α=0.05、power=0.8 下检出 0.8 的效应量",
+      "evidence": [
+        {
+          "type": "source_data",
+          "ref": "prelim_data.md#L5",
+          "quote": "每组 64 例"
+        }
+      ],
+      "confidence": "moderate"
+    },
+    {
+      "claim_id": "K5",
+      "text": "10x Genomics 单细胞测序每样本约 6000 个细胞，可满足分析需求",
+      "evidence": [
+        {
+          "type": "source_data",
+          "ref": "prelim_data.md#L6",
+          "quote": "约 6000"
+        }
+      ],
+      "confidence": "moderate"
+    },
+    {
+      "claim_id": "K7",
+      "text": "体外敲低/共培养体系与组合模型验证在方法上可行",
+      "evidence": [
+        {
+          "type": "citation",
+          "ref": "C2",
+          "quote": ""
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "claim_id": "K8",
+      "text": "该瘤种发病率与死亡负担支持开展预后标志物研究",
+      "evidence": [
+        {
+          "type": "citation",
+          "ref": "C3",
+          "quote": ""
+        }
+      ],
+      "confidence": "low"
+    }
+  ],
+  "evidence_map": {
+    "case_id": "SYN-PROPOSAL-01",
+    "claims": [
+      {
+        "claim_id": "K1",
+        "text": "X 在肿瘤组织中相对癌旁高表达（log2FC=1.8, p=0.004）",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "type": "source_data",
+            "ref": "prelim_data.md#L3",
+            "quote": "log2FC=1.8（p=0.004）",
+            "why": "",
+            "resolved": null
+          },
+          {
+            "type": "citation",
+            "ref": "C1",
+            "quote": "",
+            "why": "",
+            "citation": {
+              "id": "C1",
+              "ref": "Zhang et al., 2023, Nature Cancer. doi:10.1038/s43018-023-00512-x",
+              "source": "references.md#L3",
+              "verified": false,
+              "note": "合成示例引用"
+            },
+            "resolved": true
+          }
+        ]
+      },
+      {
+        "claim_id": "K2",
+        "text": "公开队列中 X 高表达组 3 年生存率低于低表达组（52% vs 71%）",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "type": "source_data",
+            "ref": "prelim_data.md#L4",
+            "quote": "3 年生存率 52% vs 71%",
+            "why": "",
+            "resolved": null
+          }
+        ]
+      },
+      {
+        "claim_id": "K3",
+        "text": "每组 64 例可在 α=0.05、power=0.8 下检出 0.8 的效应量",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "type": "source_data",
+            "ref": "prelim_data.md#L5",
+            "quote": "每组 64 例",
+            "why": "",
+            "resolved": null
+          }
+        ]
+      },
+      {
+        "claim_id": "K4",
+        "text": "X 可能通过改变肿瘤-免疫互作促进免疫逃逸",
+        "confidence": "low",
+        "evidence": [
+          {
+            "type": "assumption",
+            "ref": "",
+            "quote": "",
+            "why": "前期仅观察到表达与预后相关，尚无功能实验证据，待 WP2 验证",
+            "resolved": true
+          }
+        ]
+      },
+      {
+        "claim_id": "K5",
+        "text": "10x Genomics 单细胞测序每样本约 6000 个细胞，可满足分析需求",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "type": "source_data",
+            "ref": "prelim_data.md#L6",
+            "quote": "约 6000",
+            "why": "",
+            "resolved": null
+          }
+        ]
+      },
+      {
+        "claim_id": "K6",
+        "text": "按 28 例样本与 12 个月检测期估算，预算可覆盖主要检测与验证成本",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "type": "judgment",
+            "ref": "",
+            "quote": "",
+            "why": "预算表按 6000 元/样本与每月约 2500 元机时估算，合计不超过 60 万元上限",
+            "resolved": true
+          }
+        ]
+      },
+      {
+        "claim_id": "K7",
+        "text": "体外敲低/共培养体系与组合模型验证在方法上可行",
+        "confidence": "low",
+        "evidence": [
+          {
+            "type": "citation",
+            "ref": "C2",
+            "quote": "",
+            "why": "",
+            "citation": {
+              "id": "C2",
+              "ref": "Smith et al. 2022, Cell Reports. doi:10.1016/j.celrep.2022.110123",
+              "source": "references.md#L4",
+              "verified": false,
+              "note": "合成示例引用（用于技术可行性示例）"
+            },
+            "resolved": true
+          }
+        ]
+      },
+      {
+        "claim_id": "K8",
+        "text": "该瘤种发病率与死亡负担支持开展预后标志物研究",
+        "confidence": "low",
+        "evidence": [
+          {
+            "type": "citation",
+            "ref": "C3",
+            "quote": "",
+            "why": "",
+            "citation": {
+              "id": "C3",
+              "ref": "国家癌症中心 2024 年度报告. https://example.org/registry-2024",
+              "source": "references.md#L5",
+              "verified": false,
+              "note": "合成示例引用（用于流行病学背景示例）"
+            },
+            "resolved": true
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "C1",
+        "ref": "Zhang et al., 2023, Nature Cancer. doi:10.1038/s43018-023-00512-x",
+        "source": "references.md#L3",
+        "verified": false,
+        "note": "合成示例引用"
+      },
+      {
+        "id": "C2",
+        "ref": "Smith et al. 2022, Cell Reports. doi:10.1016/j.celrep.2022.110123",
+        "source": "references.md#L4",
+        "verified": false,
+        "note": "合成示例引用（用于技术可行性示例）"
+      },
+      {
+        "id": "C3",
+        "ref": "国家癌症中心 2024 年度报告. https://example.org/registry-2024",
+        "source": "references.md#L5",
+        "verified": false,
+        "note": "合成示例引用（用于流行病学背景示例）"
+      }
+    ],
+    "citation_usage": {
+      "C1": [
+        "K1"
+      ],
+      "C2": [
+        "K7"
+      ],
+      "C3": [
+        "K8"
+      ]
+    }
+  },
+  "change_log": [
+    {
+      "action": "draft",
+      "reason": "依据指南、前期数据与文献生成初稿"
+    },
+    {
+      "action": "align_objectives",
+      "reason": "为 O2 增补样本量与时间点、为 O3 增补对照组，保证目标-问题-成果一一对应",
+      "manual_confirmation": "导师确认样本量估算（每组 64 例）"
+    },
+    {
+      "action": "risk_register",
+      "reason": "按数据/方法/进度/伦理四类补充触发信号、备选方案与决策点"
+    },
+    {
+      "action": "extract_constraints",
+      "reason": "duration/budget/ethics parsed from case.json + materials with source refs"
+    },
+    {
+      "action": "draft_and_validate_structure",
+      "reason": "seven elements, objective-question-outcome alignment, budget/stage feasibility and evidence gates checked by validate_proposal.py"
+    },
+    {
+      "action": "render",
+      "reason": "proposal.md + proposal.docx + preview.png + proposal.pdf generated by render_proposal.py"
+    },
+    {
+      "action": "finalize",
+      "reason": "delivery gate checks; see result.json.checks"
+    }
+  ],
+  "unmapped_result_fields": []
+}

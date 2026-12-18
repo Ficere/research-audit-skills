@@ -1,0 +1,87 @@
+{
+  "canonical": "work/selfcheck/main/work/proposal.json",
+  "errors": [],
+  "warnings": [
+    "citation C1 is marked verified=false; record it in uncertainties and do not rely on it for a key claim",
+    "citation C2 is marked verified=false; record it in uncertainties and do not rely on it for a key claim",
+    "citation C3 is marked verified=false; record it in uncertainties and do not rely on it for a key claim",
+    "claim K1 relies on unverified citation C1",
+    "claim K7 relies on unverified citation C2",
+    "claim K8 relies on unverified citation C3"
+  ],
+  "budget": {
+    "total": 560000.0,
+    "budget_total": 600000,
+    "currency": "CNY"
+  },
+  "elements": {
+    "background": {
+      "label": "研究背景与问题缺口",
+      "present": true
+    },
+    "research_questions": {
+      "label": "研究问题",
+      "present": true
+    },
+    "objectives": {
+      "label": "研究目标与考核指标",
+      "present": true
+    },
+    "technical_route": {
+      "label": "技术路线",
+      "present": true
+    },
+    "milestones": {
+      "label": "阶段计划与里程碑",
+      "present": true
+    },
+    "risks": {
+      "label": "风险与备选方案",
+      "present": true
+    },
+    "expected_outcomes": {
+      "label": "预期成果",
+      "present": true
+    }
+  },
+  "question_count": 2,
+  "objective_count": 3,
+  "work_package_count": 3,
+  "milestone_count": 4,
+  "risk_count": 4,
+  "risk_categories": [
+    "data",
+    "ethics",
+    "method",
+    "schedule"
+  ],
+  "outcome_count": 3,
+  "budget_item_count": 6,
+  "citation_count": 3,
+  "claim_count": 8,
+  "source_quotes_checked": 4,
+  "duration_months": 24,
+  "budget_total": 600000,
+  "constraints": {
+    "duration_months": 24,
+    "budget_total": 600000,
+    "currency": "CNY",
+    "personnel": [
+      "2 名博士生",
+      "1 名博士后"
+    ],
+    "data": [
+      "公开单细胞转录组队列（GEO）",
+      "12 例临床配对样本"
+    ],
+    "ethics_required": true,
+    "deadline": "2027-03-31",
+    "sources": [
+      "guidelines.md#L4",
+      "guidelines.md#L5",
+      "guidelines.md#L9",
+      "guidelines.md#L13"
+    ]
+  },
+  "ok": true
+}
