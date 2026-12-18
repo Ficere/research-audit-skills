@@ -1,0 +1,37 @@
+{
+  "case_id": "SYN-W16-C01",
+  "files": {
+    "change_log.json": {
+      "bytes": 9485,
+      "sha256": "6d26ea6d79626cd220d8f6d84fc7182f187a31af315d18efb6f3bbe068b38462"
+    },
+    "evidence_map.json": {
+      "bytes": 3939,
+      "sha256": "9d2ebb15978df87b9849f799da9703a23a79dfff6ea8b3ef055d14ce167246cf"
+    },
+    "export_preview.html": {
+      "bytes": 7582,
+      "sha256": "f15092aaf0863dba0589b77d19cbe93b5774b01e7805660e5e5f8451493bc0d1"
+    },
+    "original_manuscript.md": {
+      "bytes": 2400,
+      "sha256": "3385aedd2b71f17980baecf27b6fcffc5ef115e99d679aaa91f445c552423200"
+    },
+    "preserved_facts.json": {
+      "bytes": 4342,
+      "sha256": "7b083403951e94d34784334d3625650b1dfac0a90f746bbbfe4f58f542f093c3"
+    },
+    "revised_manuscript.md": {
+      "bytes": 3801,
+      "sha256": "dd73332c59474f5959260d9c866a95680b53b41dedcdab901bf9c9121bf3dbf9"
+    },
+    "uncertainties.json": {
+      "bytes": 72,
+      "sha256": "ea4f01a585a05076f2abb9790936ea067a48ddd2e89ad9f04b437d1196bc7424"
+    },
+    "version_diff.json": {
+      "bytes": 2715,
+      "sha256": "a9a9ed0676e37e7efd3c60e4742317d51b309f08ab1be8bd55c7efa398fd7b84"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "case_id": "SYN-W16-C01",
+  "workorder_id": "SYN-W16-WO-001",
+  "policy": "Every original block is retained with its original text; annotations are appended as clearly marked editorial blocks and never rewrite source text.",
+  "original_blocks": 15,
+  "current_blocks": 15,
+  "blocks_mutated": 0,
+  "original_manuscript_sha256": "3385aedd2b71f17980baecf27b6fcffc5ef115e99d679aaa91f445c552423200",
+  "revised_manuscript_sha256": "dd73332c59474f5959260d9c866a95680b53b41dedcdab901bf9c9121bf3dbf9",
+  "targets": [
+    {
+      "target_id": "C01-P002",
+      "block_id": "C01-P002",
+      "resolved": true,
+      "original_text": "In this synthetic teaching study, fill compositing was applied to 12 rectangular specimens printed at a nozzle temperature of 210 °C and a layer height of 0.2 mm. The mean tensile strength of the composited group was 41.2 MPa, compared with 33.8 MPa for the control group (Figure 2). These values are reported for the tested batch only.",
+      "text_sha256": "a92246a56625d3ec0114e5a30d09f7253c333a1545dfdad68c71af8735d25d86",
+      "accepted_annotations": [
+        "CHG-001"
+      ],
+      "numbers": [
+        "12",
+        "210 °C",
+        "0.2 mm",
+        "41.2 MPa",
+        "33.8 MPa",
+        "2"
+      ],
+      "citations": [],
+      "cross_refs": [
+        "Figure 2"
+      ]
+    },
+    {
+      "target_id": "C01-P057",
+      "block_id": "C01-P057",
+      "resolved": true,
+      "original_text": "The sample size (n = 6 per group) was chosen for a teaching demonstration rather than for statistical power; the study did not evaluate long-term creep or moisture uptake, and the filler material was handled in ambient air. No uncertainty budget was reported for the manual dispensing step, and the single-batch design prevents extrapolation beyond the tested geometry.",
+      "text_sha256": "cc30dbfd8bab3576151f27c7b49f77e40fb0dcad94796d7ead5820c570887894",
+      "accepted_annotations": [
+        "CHG-003"
+      ],
+      "numbers": [
+        "6"
+      ],
+      "citations": [],
+      "cross_refs": []
+    }
+  ],
+  "block_hashes": [
+    {
+      "block_id": "B0001",
+      "sha256": "6e62ee82e3df2a7dfcaba91e18eab2a77c9c7f7b4a5dceb49528346078b636d2",
+      "kind": "heading"
+    },
+    {
+      "block_id": "C01-P001",
+      "sha256": "d9fdb8b6eb8dd84f3cc99153c795a718e107523d6717f2dcbf32056948bc3917",
+      "kind": "paragraph"
+    },
+    {
+      "block_id": "C01-P002",
+      "sha256": "a92246a56625d3ec0114e5a30d09f7253c333a1545dfdad68c71af8735d25d86",
+      "kind": "paragraph"
+    },
+    {
+      "block_id": "B0004",
+      "sha256": "790a5b60e3e9c505562f0a5641f21cbfe6525a89f27d2b60c3d35db910c6d56b",
+      "kind": "heading"
+    },
+    {
+      "block_id": "C01-P003",
+      "sha256": "b37f0c3179891ccf9ee1cd509c896b6d0fd1b0d2870d6ee113451f944ff983bb",
+      "kind": "paragraph"
+    },
+    {
+      "block_id": "B0006",
+      "sha256": "5c5a0cd20bce9dda6128cf7f116d703a2f3a24bf8f32aba52f8dec072435f234",
+      "kind": "heading"
+    },
+    {
+      "block_id": "C01-P010",
+      "sha256": "c26678e32eb2dd1aaa374b6a0bc725d5d2b9c0d4f79d32741443e5cc79470498",
+      "kind": "paragraph"
+    },
+    {
+      "block_id": "B0008",
+      "sha256": "9a62435dd662c95bbe849a326978cce850f0b74a814bd18fb40fbd492a4a2302",
+      "kind": "table"
+    },
+    {
+      "block_id": "C01-P011",
+      "sha256": "2ccc39186edd95b6b5645746cb5927a3e33e4f0fa013ad850d6d66bc14c5a049",
+      "kind": "paragraph"
+    },
+    {
+      "block_id": "B0010",
+      "sha256": "a955ff2211532219fb10e785c1c4c5cd365b2b5926fc16edee1f2271b0faef35",
+      "kind": "heading"
+    },
+    {
+      "block_id": "C01-P040",
+      "sha256": "ddee30e278367627907b1d36253c2afdfb077f985917d71f3f1e4b21ec177606",
+      "kind": "paragraph"
+    },
+    {
+      "block_id": "C01-P057",
+      "sha256": "cc30dbfd8bab3576151f27c7b49f77e40fb0dcad94796d7ead5820c570887894",
+      "kind": "paragraph"
+    },
+    {
+      "block_id": "B0013",
+      "sha256": "69824d3b0e70ca6aaa0da1613b65fd914c442bf1f7ad1bb22bcdfbdfe1a05e39",
+      "kind": "heading"
+    },
+    {
+      "block_id": "B0014",
+      "sha256": "068046eda93842ab639e9f77f7cff73c410f95e9ce6b8dcb69bc7881f94c2d45",
+      "kind": "paragraph"
+    },
+    {
+      "block_id": "B0015",
+      "sha256": "a8204d798cc2e58b81d1d054fdf4225c3e7c1972604f15447b9eb393b6c1b60c",
+      "kind": "paragraph"
+    }
+  ]
+}

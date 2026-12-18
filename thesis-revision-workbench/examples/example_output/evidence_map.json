@@ -1,0 +1,84 @@
+{
+  "case_id": "SYN-W16-C01",
+  "version": "v010",
+  "policy": "Each accepted editorial annotation is a new, labelled claim; its factual basis is one or more exact quotations from supplied blocks. No external or fabricated facts are added.",
+  "entries": [
+    {
+      "claim_id": "CHG-001",
+      "target_id": "C01-P002",
+      "target_block_id": "C01-P002",
+      "claim_kind": "editorial_annotation",
+      "not_original_source": true,
+      "annotation": "This sentence reports tensile strength for a single teaching batch at a fixed nozzle temperature (210 °C) and layer height (0.2 mm); it does not establish a general process-property relationship. The 41.2 MPa value should be read together with the 33.8 MPa control value in the same paragraph, and the difference remains batch-specific because the paragraph itself limits the report to the tested batch.",
+      "rationale": "Clarify batch scope and paired control value for the reported strength gain.",
+      "evidence": [
+        {
+          "block_id": "C01-P002",
+          "quote": "The mean tensile strength of the composited group was 41.2 MPa, compared with 33.8 MPa for the control group",
+          "quote_sha256": "64684a17dd85ff9f094ae00978e0648db5394c3756b268029c41d31ad248a873",
+          "verified": true,
+          "locator": {
+            "block_id": "C01-P002",
+            "block_order": 3,
+            "section": "1. Introduction"
+          }
+        },
+        {
+          "block_id": "C01-P002",
+          "quote": "at a nozzle temperature of 210 °C and a layer height of 0.2 mm",
+          "quote_sha256": "8becdd1ed0062e2584e448462fcdd5f4e906f13bc350c2bf16624c7f561e6720",
+          "verified": true,
+          "locator": {
+            "block_id": "C01-P002",
+            "block_order": 3,
+            "section": "1. Introduction"
+          }
+        }
+      ],
+      "source": "supplied manuscript only"
+    },
+    {
+      "claim_id": "CHG-003",
+      "target_id": "C01-P057",
+      "target_block_id": "C01-P057",
+      "claim_kind": "editorial_annotation",
+      "not_original_source": true,
+      "annotation": "The limitation statement also notes that the filler was handled in ambient air and that no uncertainty budget was reported for manual dispensing. These conditions bound the interpretation of the 7.4 MPa difference in the Results section and should be confirmed with the original laboratory records.",
+      "rationale": "Record the manual-dispensing uncertainty limit at the limitations target.",
+      "evidence": [
+        {
+          "block_id": "C01-P057",
+          "quote": "No uncertainty budget was reported for the manual dispensing step",
+          "quote_sha256": "c53ca7bd86eab8611bbe5fd560d8dd90f18752189fb7721f21d8b5d2f4765c9a",
+          "verified": true,
+          "locator": {
+            "block_id": "C01-P057",
+            "block_order": 12,
+            "section": "3. Results and discussion"
+          }
+        },
+        {
+          "block_id": "C01-P011",
+          "quote": "The fill material was dispensed by hand",
+          "quote_sha256": "7a0975a7e4600a998bfa7fd991472d79ae8514948d5625f3e525d60ce2e95a1f",
+          "verified": true,
+          "locator": {
+            "block_id": "C01-P011",
+            "block_order": 9,
+            "section": "2. Methods"
+          }
+        }
+      ],
+      "source": "supplied manuscript only"
+    }
+  ],
+  "all_quotes_verified": true,
+  "rejected_or_proposed_withheld": [
+    {
+      "change_id": "CHG-002",
+      "status": "rejected",
+      "target": "C01-P057",
+      "annotation": "The stated sample size (n = 6 per group) was chosen for a teaching demonstration rather than for statistical power, and the study explicitly did not evaluate long-term creep or moisture uptake. Any durability claim therefore exceeds the reported evidence; a follow-up should report a power analysis, filler batch identity and humidity conditioning before extrapolating."
+    }
+  ]
+}

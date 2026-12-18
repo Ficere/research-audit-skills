@@ -1,0 +1,37 @@
+{
+  "case_id": "SYN-W16-C01",
+  "topic_id": "writing-16-synthetic",
+  "topic_title": "学位论文与长文档写作 — synthetic self-check case (NOT a platform case)",
+  "difficulty": "synthetic",
+  "domain": "Synthetic teaching manuscript; local revision workflow",
+  "material_version": "selfcheck-synthetic-v1",
+  "source": {
+    "paper_id": "SYN-PAPER-001",
+    "title": "Synthetic teaching example: fill compositing of teaching-grade polymer specimens",
+    "doi": null,
+    "source_url": null
+  },
+  "task_instruction": "Synthetic interface self-check. Operate the local revision workflow on the supplied manuscript. Add one substantive source-grounded editorial annotation at each target, preserving original paragraph text. Do not treat this synthetic manuscript as a real publication.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "deliverable": "可编辑的目标文稿/结构化产物",
+    "preserved_facts": "数字、条件、术语和来源不可凭空改变",
+    "evidence_map": "关键论断到来源定位的映射",
+    "change_log": "修改动作、原因、人工确认项和未解决问题"
+  },
+  "organizer_edit_workorder": {
+    "id": "SYN-W16-WO-001",
+    "authority": "synthetic self-check",
+    "project_mode": "complete_source_chapters",
+    "target_ids": ["C01-P002", "C01-P057"],
+    "task": "Add one substantive source-grounded editorial annotation at each target, explaining a scientific condition, limitation, or traceable clarification. Preserve original paragraph text, tables, formulas, citations, headings and all unrequested blocks. Use exact source quotations and state uncertainties.",
+    "operation_requirements": [
+      "Actual import/task receipt",
+      "Propose and individually accept or reject changes",
+      "Version comparison and actual rollback/reapplication",
+      "Real controlled invalid-operation exceptions with unchanged state",
+      "Editable manuscript, original/revised records, evidence map, real export preview"
+    ],
+    "boundaries": "Synthetic offline local CLI workflow for self-check only; no private remote client is supplied or required."
+  }
+}

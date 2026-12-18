@@ -1,0 +1,288 @@
+{
+  "case_id": "SYN-W16-C01",
+  "workorder_id": "SYN-W16-WO-001",
+  "versions": [
+    {
+      "id": "v001",
+      "parent": null,
+      "op": "import",
+      "created_at": "2026-12-18T23:04:10Z",
+      "snapshot": "versions/v001.json",
+      "sha256": "023e5db60c7b111f1ca2a12dd2bf98815a91a6dd30c11d554a765fe92dd62fb9",
+      "meta": {
+        "files": [
+          "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-32c0210d/outputs/examples/synthetic_case/input/manuscript.md"
+        ]
+      }
+    },
+    {
+      "id": "v002",
+      "parent": "v001",
+      "op": "propose",
+      "created_at": "2026-12-18T23:04:10Z",
+      "snapshot": "versions/v002.json",
+      "sha256": "97515d2ea61db1949841520440e2be66bb6bb68b66e73fc6360a8254a99a4736",
+      "meta": {
+        "change_id": "CHG-001",
+        "target": "C01-P002"
+      }
+    },
+    {
+      "id": "v003",
+      "parent": "v002",
+      "op": "propose",
+      "created_at": "2026-12-18T23:04:10Z",
+      "snapshot": "versions/v003.json",
+      "sha256": "f0eac7664f4740acfd3e4d20435bc8d1ec9338e9fccedad81a6f3f07babc9ec2",
+      "meta": {
+        "change_id": "CHG-002",
+        "target": "C01-P057"
+      }
+    },
+    {
+      "id": "v004",
+      "parent": "v003",
+      "op": "accept",
+      "created_at": "2026-12-18T23:04:10Z",
+      "snapshot": "versions/v004.json",
+      "sha256": "d863e24478e2deb92451e0e86800b72d0d88ce955ef94b51a14e47bcbfa70dba",
+      "meta": {
+        "change_id": "CHG-001",
+        "target": "C01-P002"
+      }
+    },
+    {
+      "id": "v005",
+      "parent": "v004",
+      "op": "reject",
+      "created_at": "2026-12-18T23:04:10Z",
+      "snapshot": "versions/v005.json",
+      "sha256": "e9d8b6010379585cdfde2097410ab5845c70691fdac1dcc2356892e6f4fb5596",
+      "meta": {
+        "change_id": "CHG-002",
+        "target": "C01-P057"
+      }
+    },
+    {
+      "id": "v006",
+      "parent": "v005",
+      "op": "rollback",
+      "created_at": "2026-12-18T23:04:10Z",
+      "snapshot": "versions/v006.json",
+      "sha256": "f0eac7664f4740acfd3e4d20435bc8d1ec9338e9fccedad81a6f3f07babc9ec2",
+      "meta": {
+        "to": "v003",
+        "reason": "Reopen decisions after review."
+      }
+    },
+    {
+      "id": "v007",
+      "parent": "v006",
+      "op": "reapply",
+      "created_at": "2026-12-18T23:04:10Z",
+      "snapshot": "versions/v007.json",
+      "sha256": "b43bd54b6553cbf0c18a6613c39b0bc163cc76519b36a424e3c302423d0ea475",
+      "meta": {
+        "change_id": "CHG-001",
+        "target": "C01-P002"
+      }
+    },
+    {
+      "id": "v008",
+      "parent": "v007",
+      "op": "reject",
+      "created_at": "2026-12-18T23:04:10Z",
+      "snapshot": "versions/v008.json",
+      "sha256": "f45e80b6494329c09d16773a45ae1e77f078871d1c9d310c6ecee34a6b250d6c",
+      "meta": {
+        "change_id": "CHG-002",
+        "target": "C01-P057"
+      }
+    },
+    {
+      "id": "v009",
+      "parent": "v008",
+      "op": "propose",
+      "created_at": "2026-12-18T23:04:11Z",
+      "snapshot": "versions/v009.json",
+      "sha256": "4fedbe2c54c8f7c842c363efdc9a130f485d7fbaa8a2c36ceea9d518ff2b2244",
+      "meta": {
+        "change_id": "CHG-003",
+        "target": "C01-P057"
+      }
+    },
+    {
+      "id": "v010",
+      "parent": "v009",
+      "op": "accept",
+      "created_at": "2026-12-18T23:04:11Z",
+      "snapshot": "versions/v010.json",
+      "sha256": "d6620a21797516bd40044c8e60a51ace593dd4bd51a87612bc28200db105fb6f",
+      "meta": {
+        "change_id": "CHG-003",
+        "target": "C01-P057"
+      }
+    }
+  ],
+  "current_version": "v010",
+  "changes": [
+    {
+      "id": "CHG-001",
+      "type": "editorial_annotation",
+      "target_id": "C01-P002",
+      "target_block_id": "C01-P002",
+      "status": "accepted",
+      "annotation": "This sentence reports tensile strength for a single teaching batch at a fixed nozzle temperature (210 °C) and layer height (0.2 mm); it does not establish a general process-property relationship. The 41.2 MPa value should be read together with the 33.8 MPa control value in the same paragraph, and the difference remains batch-specific because the paragraph itself limits the report to the tested batch.",
+      "rationale": "Clarify batch scope and paired control value for the reported strength gain.",
+      "evidence": [
+        {
+          "block_id": "C01-P002",
+          "quote": "The mean tensile strength of the composited group was 41.2 MPa, compared with 33.8 MPa for the control group",
+          "verified": true,
+          "quote_sha256": "64684a17dd85ff9f094ae00978e0648db5394c3756b268029c41d31ad248a873"
+        },
+        {
+          "block_id": "C01-P002",
+          "quote": "at a nozzle temperature of 210 °C and a layer height of 0.2 mm",
+          "verified": true,
+          "quote_sha256": "8becdd1ed0062e2584e448462fcdd5f4e906f13bc350c2bf16624c7f561e6720"
+        }
+      ],
+      "created_at": "2026-12-18T23:04:10Z",
+      "created_by": "skill",
+      "decided_at": "2026-12-18T23:04:10Z",
+      "decided_by": "author-b",
+      "decision_reason": null,
+      "history": [
+        {
+          "at": "2026-12-18T23:04:10Z",
+          "op": "propose",
+          "by": "skill"
+        },
+        {
+          "at": "2026-12-18T23:04:10Z",
+          "op": "reapply",
+          "by": "author-b",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "CHG-002",
+      "type": "editorial_annotation",
+      "target_id": "C01-P057",
+      "target_block_id": "C01-P057",
+      "status": "rejected",
+      "annotation": "The stated sample size (n = 6 per group) was chosen for a teaching demonstration rather than for statistical power, and the study explicitly did not evaluate long-term creep or moisture uptake. Any durability claim therefore exceeds the reported evidence; a follow-up should report a power analysis, filler batch identity and humidity conditioning before extrapolating.",
+      "rationale": "State the sample-size and durability limits.",
+      "evidence": [
+        {
+          "block_id": "C01-P057",
+          "quote": "The sample size (n = 6 per group) was chosen for a teaching demonstration rather than for statistical power; the study did not evaluate long-term creep or moisture uptake",
+          "verified": true,
+          "quote_sha256": "517036120e07b935fc9cca2b25e55e608f93ccebb9c27896caf3e7402038aeda"
+        }
+      ],
+      "created_at": "2026-12-18T23:04:10Z",
+      "created_by": "skill",
+      "decided_at": "2026-12-18T23:04:10Z",
+      "decided_by": "author-b",
+      "decision_reason": "Keep the limitation discussion in C01-P057; add the uncertainty sentence there instead.",
+      "history": [
+        {
+          "at": "2026-12-18T23:04:10Z",
+          "op": "propose",
+          "by": "skill"
+        },
+        {
+          "at": "2026-12-18T23:04:10Z",
+          "op": "reject",
+          "by": "author-b",
+          "reason": "Keep the limitation discussion in C01-P057; add the uncertainty sentence there instead."
+        }
+      ]
+    },
+    {
+      "id": "CHG-003",
+      "type": "editorial_annotation",
+      "target_id": "C01-P057",
+      "target_block_id": "C01-P057",
+      "status": "accepted",
+      "annotation": "The limitation statement also notes that the filler was handled in ambient air and that no uncertainty budget was reported for manual dispensing. These conditions bound the interpretation of the 7.4 MPa difference in the Results section and should be confirmed with the original laboratory records.",
+      "rationale": "Record the manual-dispensing uncertainty limit at the limitations target.",
+      "evidence": [
+        {
+          "block_id": "C01-P057",
+          "quote": "No uncertainty budget was reported for the manual dispensing step",
+          "verified": true,
+          "quote_sha256": "c53ca7bd86eab8611bbe5fd560d8dd90f18752189fb7721f21d8b5d2f4765c9a"
+        },
+        {
+          "block_id": "C01-P011",
+          "quote": "The fill material was dispensed by hand",
+          "verified": true,
+          "quote_sha256": "7a0975a7e4600a998bfa7fd991472d79ae8514948d5625f3e525d60ce2e95a1f"
+        }
+      ],
+      "created_at": "2026-12-18T23:04:11Z",
+      "created_by": "skill",
+      "decided_at": "2026-12-18T23:04:11Z",
+      "decided_by": "author-b",
+      "decision_reason": null,
+      "history": [
+        {
+          "at": "2026-12-18T23:04:11Z",
+          "op": "propose",
+          "by": "skill"
+        },
+        {
+          "at": "2026-12-18T23:04:11Z",
+          "op": "accept",
+          "by": "author-b",
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "accepted": [
+    "CHG-001",
+    "CHG-003"
+  ],
+  "rejected": [
+    "CHG-002"
+  ],
+  "proposed": [],
+  "manual_confirmations": [],
+  "receipts": {
+    "import": {
+      "version": "v001",
+      "files": [
+        {
+          "path": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-32c0210d/outputs/examples/synthetic_case/input/manuscript.md",
+          "format": "md",
+          "sha256": "e96e9d2855a6b2fcac78fae88deb29a4212c92b95c947e95ea9ddee5d7f82143",
+          "engine": "builtin",
+          "no_text_layer": false,
+          "blocks": 15
+        }
+      ],
+      "target_resolution": {
+        "C01-P002": {
+          "method": "exact_id",
+          "block_id": "C01-P002"
+        },
+        "C01-P057": {
+          "method": "exact_id",
+          "block_id": "C01-P057"
+        }
+      }
+    },
+    "fault_injection": {
+      "records": 1,
+      "all_unchanged": true
+    },
+    "audit": {
+      "findings": 4
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "case_id": "SYN-W16-C01",
+  "status": "ok",
+  "version": "v010",
+  "summary": {
+    "targets": [
+      "C01-P002",
+      "C01-P057"
+    ],
+    "targets_covered": [
+      "C01-P002",
+      "C01-P057"
+    ],
+    "accepted_annotations": 2,
+    "proposed": 0,
+    "rejected": 1,
+    "blocks": 15,
+    "original_blocks_mutated": 0,
+    "all_evidence_verified": true,
+    "preview": "export_preview.html",
+    "pdf_export": null
+  },
+  "uncertainties": [],
+  "files": [
+    "change_log.json",
+    "evidence_map.json",
+    "export_preview.html",
+    "original_manuscript.md",
+    "preserved_facts.json",
+    "revised_manuscript.md",
+    "uncertainties.json",
+    "version_diff.json"
+  ],
+  "deliverable": {
+    "path": "revised_manuscript.md",
+    "format": "markdown (editable)",
+    "original": "original_manuscript.md",
+    "preview": "export_preview.html",
+    "accepted_annotations": 2,
+    "blocks": 15,
+    "editorial_changes_marked_not_original": true
+  },
+  "preserved_facts": {
+    "file": "preserved_facts.json",
+    "original_blocks": 15,
+    "blocks_mutated": 0,
+    "targets": [
+      {
+        "target_id": "C01-P002",
+        "block_id": "C01-P002",
+        "resolved": true,
+        "numbers": [
+          "12",
+          "210 °C",
+          "0.2 mm",
+          "41.2 MPa",
+          "33.8 MPa",
+          "2"
+        ],
+        "citations": [],
+        "cross_refs": [
+          "Figure 2"
+        ]
+      },
+      {
+        "target_id": "C01-P057",
+        "block_id": "C01-P057",
+        "resolved": true,
+        "numbers": [
+          "6"
+        ],
+        "citations": [],
+        "cross_refs": []
+      }
+    ],
+    "summary": "All original paragraphs, tables, formulas, headings and citations are retained verbatim; annotations are separate labelled editorial blocks."
+  },
+  "evidence_map": {
+    "file": "evidence_map.json",
+    "entries": 2,
+    "all_quotes_verified": true,
+    "summary": [
+      {
+        "claim_id": "CHG-001",
+        "target": "C01-P002",
+        "evidence_blocks": [
+          "C01-P002",
+          "C01-P002"
+        ]
+      },
+      {
+        "claim_id": "CHG-003",
+        "target": "C01-P057",
+        "evidence_blocks": [
+          "C01-P057",
+          "C01-P011"
+        ]
+      }
+    ]
+  },
+  "change_log": {
+    "file": "change_log.json",
+    "changes_total": 3,
+    "accepted": [
+      "CHG-001",
+      "CHG-003"
+    ],
+    "rejected": [
+      "CHG-002"
+    ],
+    "proposed": [],
+    "versions_total": 10,
+    "current_version": "v010"
+  }
+}
