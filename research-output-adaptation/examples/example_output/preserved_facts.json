@@ -1,0 +1,324 @@
+{
+  "case_id": "SYNTH-WRITING-001",
+  "numbers": [
+    {
+      "value": "12",
+      "unit": "",
+      "source_locators": [
+        "src:source.md:B03.S4",
+        "src:source.md:B07.S11",
+        "src:source.md:B09.S18",
+        "src:source.md:B13.S23",
+        "src:source.md:B15.S26"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:1",
+      "draft_context": "Walking for 12 weeks may modestly lower blood pressure in older a"
+    },
+    {
+      "value": "50",
+      "unit": "",
+      "source_locators": [
+        "src:source.md:B03.S4",
+        "src:source.md:B07.S10",
+        "src:source.md:B13.S24"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:3",
+      "draft_context": "-centre prospective study of 240 adults aged 50-75 years suggests that a supervised walking"
+    },
+    {
+      "value": "75",
+      "unit": "years",
+      "source_locators": [
+        "src:source.md:B03.S4",
+        "src:source.md:B07.S10",
+        "src:source.md:B13.S24"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:3",
+      "draft_context": "ntre prospective study of 240 adults aged 50-75 years suggests that a supervised walking program m"
+    },
+    {
+      "value": "240",
+      "unit": "adults",
+      "source_locators": [
+        "src:source.md:B07.S10"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:3",
+      "draft_context": "Summary A single-centre prospective study of 240 adults aged 50-75 years suggests that a supervised"
+    },
+    {
+      "value": "2021",
+      "unit": "",
+      "source_locators": [
+        "src:source.md:B07.S10"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:5",
+      "draft_context": "ingle-centre outpatient clinic between March 2021 and June 2022. Participants were randomized"
+    },
+    {
+      "value": "2022",
+      "unit": "",
+      "source_locators": [
+        "src:source.md:B07.S10"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:5",
+      "draft_context": "utpatient clinic between March 2021 and June 2022. Participants were randomized to a 12-week s"
+    },
+    {
+      "value": "120",
+      "unit": "",
+      "source_locators": [
+        "src:source.md:B07.S11",
+        "src:source.md:B07.S11"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:5",
+      "draft_context": "to a 12-week supervised walking program (n = 120) or usual care (n = 120). The study was pros"
+    },
+    {
+      "value": "12",
+      "unit": "weeks",
+      "source_locators": [
+        "src:source.md:B09.S15"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:1",
+      "draft_context": "Walking for 12 weeks may modestly lower blood pressure in older a"
+    },
+    {
+      "value": "7.5",
+      "unit": "mmHg",
+      "source_locators": [
+        "src:source.md:B09.S15"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": "walking group had a mean reduction in SBP of 7.5 mmHg compared with usual care. The 95% confidence"
+    },
+    {
+      "value": "95",
+      "unit": "%",
+      "source_locators": [
+        "src:source.md:B09.S15"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": "BP of 7.5 mmHg compared with usual care. The 95% confidence interval (CI) was 4.2-10.8 and p ="
+    },
+    {
+      "value": "4.2",
+      "unit": "",
+      "source_locators": [
+        "src:source.md:B09.S15"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": "l care. The 95% confidence interval (CI) was 4.2-10.8 and p = 0.002. BMI changed by -0.4 kg/m"
+    },
+    {
+      "value": "10.8",
+      "unit": "",
+      "source_locators": [
+        "src:source.md:B09.S15"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": "re. The 95% confidence interval (CI) was 4.2-10.8 and p = 0.002. BMI changed by -0.4 kg/m2 in"
+    },
+    {
+      "value": "0.002",
+      "unit": "",
+      "source_locators": [
+        "src:source.md:B09.S15"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": "onfidence interval (CI) was 4.2-10.8 and p = 0.002. BMI changed by -0.4 kg/m2 in the walking gr"
+    },
+    {
+      "value": "2",
+      "unit": "",
+      "source_locators": [
+        "src:source.md:B09.S15",
+        "src:source.md:B13.S23"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": "stment for baseline SBP (Table 1) and Figure 2 shows the comparison. 18 participants (7.5%)"
+    },
+    {
+      "value": "-0.4",
+      "unit": "kg",
+      "source_locators": [
+        "src:source.md:B09.S16"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": ") was 4.2-10.8 and p = 0.002. BMI changed by -0.4 kg/m2 in the walking group and by 0.1 kg/m2 in"
+    },
+    {
+      "value": "0.1",
+      "unit": "kg",
+      "source_locators": [
+        "src:source.md:B09.S16"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": "ed by -0.4 kg/m2 in the walking group and by 0.1 kg/m2 in the usual care group. The difference b"
+    },
+    {
+      "value": "1",
+      "unit": "",
+      "source_locators": [
+        "src:source.md:B09.S17"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": "lar after adjustment for baseline SBP (Table 1) and Figure 2 shows the comparison. 18 parti"
+    },
+    {
+      "value": "18",
+      "unit": "participants",
+      "source_locators": [
+        "src:source.md:B09.S18",
+        "src:source.md:B13.S23"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": "(Table 1) and Figure 2 shows the comparison. 18 participants (7.5%) did not complete the 12-week assessme"
+    },
+    {
+      "value": "7.5",
+      "unit": "%",
+      "source_locators": [
+        "src:source.md:B09.S18",
+        "src:source.md:B13.S23"
+      ],
+      "status": "preserved",
+      "draft_contexts": [],
+      "draft_locator": "line:7",
+      "draft_context": "ure 2 shows the comparison. 18 participants (7.5%) did not complete the 12-week assessment. Wha"
+    }
+  ],
+  "citations": [
+    {
+      "surface": "March 2021",
+      "source_locators": [
+        "src:source.md:B07.S10"
+      ],
+      "status": "preserved",
+      "draft_locator": "line:7"
+    },
+    {
+      "surface": "June 2022",
+      "source_locators": [
+        "src:source.md:B07.S10"
+      ],
+      "status": "preserved",
+      "draft_locator": "line:7"
+    },
+    {
+      "surface": "[2]",
+      "source_locators": [
+        "src:source.md:B13.S23"
+      ],
+      "status": "preserved",
+      "draft_locator": "line:16"
+    }
+  ],
+  "figure_refs": [
+    {
+      "ref": "Figure 2",
+      "source_locators": [
+        "src:source.md:B09.S15"
+      ],
+      "status": "preserved"
+    },
+    {
+      "ref": "Table 1",
+      "source_locators": [
+        "src:source.md:B09.S17"
+      ],
+      "status": "preserved"
+    }
+  ],
+  "conditions": [
+    {
+      "condition": "single-centre",
+      "source_locators": [
+        "src:source.md:B07.S10",
+        "src:source.md:B13.S23"
+      ],
+      "status": "preserved"
+    },
+    {
+      "condition": "prospective",
+      "source_locators": [
+        "src:source.md:B07.S11"
+      ],
+      "status": "preserved"
+    },
+    {
+      "condition": "observational",
+      "source_locators": [
+        "src:source.md:B11.S21"
+      ],
+      "status": "preserved"
+    }
+  ],
+  "hedges": [
+    {
+      "category": "correlational",
+      "surfaces": [
+        "associated with",
+        "association"
+      ],
+      "status": "preserved"
+    },
+    {
+      "category": "certainty",
+      "surfaces": [
+        "showed"
+      ],
+      "status": "preserved"
+    },
+    {
+      "category": "hedging",
+      "surfaces": [
+        "may",
+        "suggest"
+      ],
+      "status": "preserved"
+    }
+  ],
+  "summary": {
+    "total": 27,
+    "preserved": 27,
+    "missing": 0,
+    "new_data_numbers": 0,
+    "note": "Every must-keep atom is checked against the draft; numbers in the draft that are absent from the source are flagged."
+  }
+}

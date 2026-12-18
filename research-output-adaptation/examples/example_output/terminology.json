@@ -1,0 +1,20 @@
+{
+  "abbreviations": [
+    {
+      "abbr": "SBP",
+      "expansion": "Systolic blood pressure"
+    },
+    {
+      "abbr": "BMI",
+      "expansion": "Body mass index"
+    },
+    {
+      "abbr": "CI",
+      "expansion": "confidence interval"
+    }
+  ],
+  "canonical": {},
+  "allowed_jargon": [],
+  "allowed_abbreviations": [],
+  "note": "Auto-built from source definitions; lock deliberate substitutions in terminology.json."
+}

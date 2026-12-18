@@ -1,0 +1,95 @@
+{
+  "case_id": "SYNTH-WRITING-001",
+  "status": "ok",
+  "deliverable": "deliverable.md",
+  "preserved_facts": "preserved_facts.json",
+  "evidence_map": "evidence_map.json",
+  "change_log": "change_log.md",
+  "artifacts": {
+    "deliverable": "deliverable.md",
+    "preserved_facts": "preserved_facts.json",
+    "preserved_facts_md": "preserved_facts.md",
+    "evidence_map": "evidence_map.json",
+    "change_log": "change_log.md",
+    "change_log_json": "change_log.json",
+    "audience_brief": "audience_brief.md",
+    "limitations": "limitations.md",
+    "terminology": "terminology.json",
+    "fidelity_report": "fidelity_report.json"
+  },
+  "output_contract_fields": {
+    "case_id": "原样保留",
+    "deliverable": "面向公众的可编辑科普稿",
+    "preserved_facts": "必须保留的数字、限定与引用",
+    "evidence_map": "关键论断到来源的定位",
+    "change_log": "修改动作、原因与待确认项"
+  },
+  "contract_field_artifacts": {
+    "case_id": "contract_fields/case_id.json",
+    "deliverable": "contract_fields/deliverable.json",
+    "preserved_facts": "contract_fields/preserved_facts.json",
+    "evidence_map": "contract_fields/evidence_map.json",
+    "change_log": "contract_fields/change_log.json"
+  },
+  "mapping_log": {
+    "case_id": {
+      "primary": "case_id",
+      "rule": "verbatim case_id"
+    },
+    "deliverable": {
+      "primary": "deliverable.md",
+      "rule": "primary editable manuscript"
+    },
+    "preserved_facts": {
+      "primary": "preserved_facts.json",
+      "rule": "must-keep facts & preservation status"
+    },
+    "evidence_map": {
+      "primary": "evidence_map.json",
+      "rule": "claim -> source locators/quotes"
+    },
+    "change_log": {
+      "primary": "change_log.md",
+      "rule": "per-sentence decisions, reasons, confirmations"
+    }
+  },
+  "summary": {
+    "words": 313,
+    "chars": 1587,
+    "must_keep_claims": 12,
+    "preserved_atoms": {
+      "total": 27,
+      "preserved": 27,
+      "missing": 0,
+      "new_data_numbers": 0,
+      "note": "Every must-keep atom is checked against the draft; numbers in the draft that are absent from the source are flagged."
+    },
+    "fidelity_errors": 0,
+    "fidelity_warnings": 0,
+    "human_confirmations": 2
+  },
+  "preserved_summary": {
+    "total": 27,
+    "preserved": 27,
+    "missing": 0,
+    "new_data_numbers": 0,
+    "note": "Every must-keep atom is checked against the draft; numbers in the draft that are absent from the source are flagged."
+  },
+  "limitations": [
+    "max_chars not stated; do not invent a limit, report actual length",
+    "min_chars not stated; do not invent a limit, report actual length",
+    "Adaptation and checks are generated from the supplied source files only; no external facts were added.",
+    "Lexical checks cannot judge meaning; every warning should be reviewed by a human before publication."
+  ],
+  "unresolved": [],
+  "sources": [
+    {
+      "file": "source.md",
+      "sha256": "27ce2bd5ec0ff136a5f5ccce712412c825c7bb5323a31cd1d731e9eacaa76830"
+    }
+  ],
+  "checks": {
+    "fidelity_report": "fidelity_report.json",
+    "fidelity_status": "pass"
+  }
+}

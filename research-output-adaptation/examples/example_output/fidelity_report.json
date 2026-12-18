@@ -1,0 +1,125 @@
+{
+  "case_id": "SYNTH-WRITING-001",
+  "draft": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-a7eb6816/work/_selfcheck/work/draft.md",
+  "status": "pass",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "checks_passed": 16,
+    "checks_total": 16
+  },
+  "metrics": {
+    "words": 313,
+    "chars": 1587,
+    "paragraphs": 6,
+    "sentences": 18,
+    "avg_sentence_words": 17.4,
+    "long_sentence_ratio": 0.0,
+    "must_keep_sentences": 12,
+    "must_keep_numbers": 19,
+    "uncovered_claims": 0,
+    "weak_claims": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "checks": [
+    {
+      "code": "deliverable",
+      "name": "deliverable non-empty",
+      "status": "pass",
+      "detail": "313 words / 1587 chars"
+    },
+    {
+      "code": "length",
+      "name": "length within stated limits",
+      "status": "pass",
+      "detail": "words=313 chars=1587 limits={'min_words': 200, 'max_words': 430}"
+    },
+    {
+      "code": "sections",
+      "name": "required sections present",
+      "status": "pass",
+      "detail": "required=['Summary']"
+    },
+    {
+      "code": "numbers",
+      "name": "must-keep numbers/units preserved",
+      "status": "pass",
+      "detail": "checked=19 missing=0 unit_changed=0"
+    },
+    {
+      "code": "numbers_new",
+      "name": "no new data numbers",
+      "status": "pass",
+      "detail": "new=0"
+    },
+    {
+      "code": "citations",
+      "name": "citations preserved",
+      "status": "pass",
+      "detail": "checked=3 missing=0"
+    },
+    {
+      "code": "figure_refs",
+      "name": "figure/table references preserved",
+      "status": "pass",
+      "detail": "checked=2 missing=0"
+    },
+    {
+      "code": "conditions",
+      "name": "conditions/scope preserved",
+      "status": "pass",
+      "detail": "checked=3 missing=0"
+    },
+    {
+      "code": "hedging",
+      "name": "hedged / correlational language kept",
+      "status": "pass",
+      "detail": "source_categories={'correlational': 4, 'certainty': 1, 'hedging': 5}"
+    },
+    {
+      "code": "overclaim",
+      "name": "no unsupported causal/absolute claims",
+      "status": "pass",
+      "detail": "found=0"
+    },
+    {
+      "code": "abbreviations",
+      "name": "abbreviations expanded at first use",
+      "status": "pass",
+      "detail": "checked=3 unexpanded=0"
+    },
+    {
+      "code": "terminology",
+      "name": "terminology consistency",
+      "status": "pass",
+      "detail": "variants=0 missing_terms=0"
+    },
+    {
+      "code": "jargon",
+      "name": "technical terms explained for the audience",
+      "status": "pass",
+      "detail": "audience_is_lay=True unexplained=0"
+    },
+    {
+      "code": "coverage",
+      "name": "must-keep claims covered",
+      "status": "pass",
+      "detail": "must_keep=12 uncovered=0 weak=0"
+    },
+    {
+      "code": "readability",
+      "name": "sentence length suits the audience",
+      "status": "pass",
+      "detail": "avg_sentence_words=17.4 long_sentence_ratio=0.0 target<=24"
+    },
+    {
+      "code": "method_context",
+      "name": "study design / methods context retained",
+      "status": "pass",
+      "detail": "method_blocks=1 absent=0"
+    }
+  ],
+  "issues": [],
+  "note": "ERROR issues must be fixed before assembly; WARNING issues need an explicit human-confirmation note or a fix. The checker is lexical and deterministic; it cannot judge meaning."
+}

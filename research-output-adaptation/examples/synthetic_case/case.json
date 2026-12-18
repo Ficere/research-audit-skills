@@ -1,0 +1,24 @@
+{
+  "case_id": "SYNTH-WRITING-001",
+  "task_instruction": "Adapt the source study into a short public-facing news summary for a general audience. At most 430 words. Include a Summary section. Preserve all key numbers, conditions, citations and limitations.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "deliverable": "面向公众的可编辑科普稿",
+    "preserved_facts": "必须保留的数字、限定与引用",
+    "evidence_map": "关键论断到来源的定位",
+    "change_log": "修改动作、原因与待确认项"
+  },
+  "source": {
+    "title": "Synthetic walking study",
+    "doi": null
+  },
+  "audience": "general public (lay readers)",
+  "genre": "public-facing news summary",
+  "constraints": {
+    "max_words": 430,
+    "min_words": 200,
+    "required_sections": [
+      "Summary"
+    ]
+  }
+}

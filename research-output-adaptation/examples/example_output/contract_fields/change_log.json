@@ -1,0 +1,32 @@
+{
+  "field": "change_log",
+  "description": "修改动作、原因与待确认项",
+  "value": "change_log.md",
+  "rule": "per-sentence decisions, reasons, confirmations",
+  "status": "ok",
+  "summary": {
+    "case_id": "SYNTH-WRITING-001",
+    "words": 313,
+    "preserved": {
+      "total": 27,
+      "preserved": 27,
+      "missing": 0,
+      "new_data_numbers": 0,
+      "note": "Every must-keep atom is checked against the draft; numbers in the draft that are absent from the source are flagged."
+    },
+    "fidelity_errors": 0,
+    "fidelity_warnings": 0
+  },
+  "artifacts": {
+    "deliverable": "deliverable.md",
+    "preserved_facts": "preserved_facts.json",
+    "preserved_facts_md": "preserved_facts.md",
+    "evidence_map": "evidence_map.json",
+    "change_log": "change_log.md",
+    "change_log_json": "change_log.json",
+    "audience_brief": "audience_brief.md",
+    "limitations": "limitations.md",
+    "terminology": "terminology.json",
+    "fidelity_report": "fidelity_report.json"
+  }
+}
