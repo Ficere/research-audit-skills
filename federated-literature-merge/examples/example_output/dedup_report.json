@@ -1,0 +1,75 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "input_records": 14,
+  "unique_works": 9,
+  "duplicate_records_removed": 5,
+  "duplicate_rate": 0.357,
+  "clusters_by_size": {
+    "1": 6,
+    "2": 2,
+    "4": 1
+  },
+  "multi_source_clusters": 3,
+  "merges_by_identifier": 3,
+  "merges_by_fuzzy": 0,
+  "conflict_count": 3,
+  "conflict_counts_by_field": {
+    "date": 1,
+    "journal": 2
+  },
+  "review_pairs": 1,
+  "per_db": {
+    "crossref": {
+      "files": 1,
+      "records": 6
+    },
+    "europepmc": {
+      "files": 1,
+      "records": 2
+    },
+    "existing_state": {
+      "files": 1,
+      "records": 2
+    },
+    "openalex": {
+      "files": 1,
+      "records": 2
+    },
+    "pubmed": {
+      "files": 1,
+      "records": 2
+    },
+    "semantic_scholar": {
+      "files": 1,
+      "records": 0
+    }
+  },
+  "state": {
+    "new": 7,
+    "updated": 1,
+    "existing_only": 1
+  },
+  "thresholds": {
+    "auto_title": 0.92,
+    "auto_title_strong": 0.96,
+    "review_title": 0.82,
+    "auto_requires": "title_sim>=0.92 and (author overlap>=1 or authors missing) and |year diff|<=1",
+    "borderline": "title_sim 0.82-0.92 with supporting author/year -> arbitration queue (not merged)"
+  },
+  "rules": {
+    "identifiers": [
+      "doi",
+      "pmid",
+      "pmcid",
+      "arxiv",
+      "openalex_id",
+      "s2_id"
+    ],
+    "field_priority": "publisher/crossref > pubmed/europepmc > openalex > semantic_scholar > arxiv > other > existing_state",
+    "title": "highest-priority source with a title; variants kept in title_variants",
+    "authors": "highest-priority structured author list; disagreements logged as conflicts",
+    "abstract": "longest clean abstract (ties -> source priority)",
+    "year": "highest-priority publication year; values from all sources kept in year_by_source",
+    "citation_counts": "kept per source in cited_by (never summed across databases)"
+  }
+}

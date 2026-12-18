@@ -1,0 +1,47 @@
+{
+  "cluster_id": "M001",
+  "title": "Merged title from the highest-priority source",
+  "doi": "10.xxxx/yyyy",
+  "doi_all": ["10.xxxx/yyyy"],
+  "pmid": "12345678",
+  "pmcid": "PMC1234567",
+  "arxiv": "",
+  "openalex_id": "W123456789",
+  "s2_id": "",
+  "authors": [{"family": "Smith", "given": "Alice", "name": "Alice Smith"}],
+  "author_names": ["Alice Smith"],
+  "journal": "Journal name",
+  "year": 2023,
+  "year_by_source": {"crossref:00001": 2023, "europepmc:00002": 2023},
+  "date": "2023-01-01",
+  "volume": "12",
+  "issue": "3",
+  "pages": "100-110",
+  "type": "article",
+  "abstract": "Longest clean abstract from the provided sources.",
+  "url": "https://doi.org/10.xxxx/yyyy",
+  "publisher": "",
+  "license": "",
+  "cited_by": {"crossref:00001": 42, "openalex:00002": 30},
+  "sources": ["crossref", "europepmc", "pubmed"],
+  "n_records": 3,
+  "n_dbs": 3,
+  "merge_type": "identifier",
+  "state_status": "new",
+  "already_in_state": false,
+  "member_uids": ["crossref:00001", "europepmc:00002", "pubmed:00003"],
+  "merge_reasons": [
+    {"between": ["crossref:00001", "europepmc:00002"], "kind": "identifier", "field": "doi", "value": "10.xxxx/yyyy", "detail": "doi match"}
+  ],
+  "field_sources": {
+    "title": {"db": "crossref", "record_uid": "crossref:00001", "file": "crossref_response.json", "pointer": "$.message.items[0]"},
+    "abstract": {"db": "europepmc", "record_uid": "europepmc:00002", "file": "europepmc_response.json", "pointer": "$.resultList.result[0]", "rule": "longest clean abstract; tie -> source priority"}
+  },
+  "conflicts": [
+    {"field": "journal", "values": [{"db": "crossref", "record_uid": "crossref:00001", "value": "Journal of Aging Research"}, {"db": "pubmed", "record_uid": "pubmed:00003", "value": "J Aging Res"}], "resolution": "kept value from crossref (priority 10)", "severity": "warning"}
+  ],
+  "provenance": [
+    {"db": "crossref", "origin": "new", "record_uid": "crossref:00001", "source_id": "10.xxxx/yyyy", "file": "crossref_response.json", "pointer": "$.message.items[0]", "query": "…", "retrieved_at": null}
+  ],
+  "missing": ["pmcid", "arxiv", "publisher", "license"]
+}

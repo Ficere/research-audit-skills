@@ -1,0 +1,25 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "task_instruction": "Merge the stored Crossref, Europe PMC, PubMed, OpenAlex and Semantic Scholar responses for the research question, deduplicate, merge fields, keep provenance, and report coverage and gaps. At most 50 merged records.",
+  "research_question": "Does supervised exercise reduce blood pressure in older adults?",
+  "output_contract": {
+    "case_id": "原样保留",
+    "merged_records": "去重合并后的文献结果集",
+    "provenance": "每条合并记录到来源库/请求/原始响应的回溯",
+    "coverage": "库与字段覆盖、单库文献与遗漏",
+    "dedup_report": "重复判定与合并规则",
+    "conflicts": "字段冲突与消解",
+    "query_log": "查询与请求记录",
+    "status": "运行状态与缺口"
+  },
+  "databases": [
+    "crossref",
+    "europepmc",
+    "pubmed",
+    "openalex",
+    "semantic_scholar"
+  ],
+  "constraints": {
+    "max_records": 50
+  }
+}

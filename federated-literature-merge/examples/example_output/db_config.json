@@ -1,0 +1,49 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "databases_in_scope": [
+    "crossref",
+    "europepmc",
+    "pubmed",
+    "openalex",
+    "semantic_scholar"
+  ],
+  "per_db_status": {
+    "crossref": {
+      "files": 1,
+      "records_parsed": 6,
+      "available": true,
+      "query_budget": 2,
+      "max_results": 50
+    },
+    "europepmc": {
+      "files": 1,
+      "records_parsed": 2,
+      "available": true,
+      "query_budget": 2,
+      "max_results": 50
+    },
+    "pubmed": {
+      "files": 1,
+      "records_parsed": 2,
+      "available": true,
+      "query_budget": 2,
+      "max_results": 50
+    },
+    "openalex": {
+      "files": 1,
+      "records_parsed": 2,
+      "available": true,
+      "query_budget": 2,
+      "max_results": 50
+    },
+    "semantic_scholar": {
+      "files": 1,
+      "records_parsed": 0,
+      "available": false,
+      "query_budget": 2,
+      "max_results": 50
+    }
+  },
+  "credentials": "NOT stored in this package; use runtime-provided authorized access only",
+  "execution_mode": "stored_responses"
+}

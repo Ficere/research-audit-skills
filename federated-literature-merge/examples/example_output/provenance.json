@@ -1,0 +1,850 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "note": "Every merged record is traceable: cluster_id -> member db/record/file/pointer/query -> field_sources.",
+  "records": [
+    {
+      "cluster_id": "M001",
+      "title": "Community walking groups and hypertension control in primary care",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "merge_type": "identifier",
+      "merge_reasons": [
+        {
+          "between": [
+            "europepmc:00008",
+            "pubmed:00014"
+          ],
+          "kind": "identifier",
+          "field": "pmid",
+          "value": "33333333",
+          "detail": "pmid match"
+        }
+      ],
+      "provenance": [
+        {
+          "db": "europepmc",
+          "origin": "new",
+          "record_uid": "europepmc:00008",
+          "source_id": "10.1000/c3",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[1]",
+          "query": "exercise AND blood pressure AND older adults",
+          "retrieved_at": null,
+          "embedded_queries": []
+        },
+        {
+          "db": "pubmed",
+          "origin": "new",
+          "record_uid": "pubmed:00014",
+          "source_id": "PMID:33333333",
+          "file": "pubmed_response.json",
+          "pointer": "$.result['33333333']",
+          "query": "exercise[Title/Abstract] AND blood pressure[Title/Abstract] AND aged",
+          "retrieved_at": null,
+          "embedded_queries": []
+        }
+      ],
+      "field_sources": {
+        "doi": {
+          "db": "europepmc",
+          "record_uid": "europepmc:00008",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[1]"
+        },
+        "pmid": {
+          "db": "europepmc",
+          "record_uid": "europepmc:00008",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[1]"
+        },
+        "title": {
+          "db": "europepmc",
+          "record_uid": "europepmc:00008",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[1]"
+        },
+        "authors": {
+          "db": "europepmc",
+          "record_uid": "europepmc:00008",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[1]"
+        },
+        "journal": {
+          "db": "europepmc",
+          "record_uid": "europepmc:00008",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[1]"
+        },
+        "volume": {
+          "db": "pubmed",
+          "record_uid": "pubmed:00014",
+          "file": "pubmed_response.json",
+          "pointer": "$.result['33333333']"
+        },
+        "issue": {
+          "db": "pubmed",
+          "record_uid": "pubmed:00014",
+          "file": "pubmed_response.json",
+          "pointer": "$.result['33333333']"
+        },
+        "pages": {
+          "db": "pubmed",
+          "record_uid": "pubmed:00014",
+          "file": "pubmed_response.json",
+          "pointer": "$.result['33333333']"
+        },
+        "url": {
+          "db": "europepmc",
+          "record_uid": "europepmc:00008",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[1]"
+        },
+        "year": {
+          "db": "europepmc",
+          "record_uid": "europepmc:00008",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[1]"
+        },
+        "date": {
+          "db": "pubmed",
+          "record_uid": "pubmed:00014",
+          "file": "pubmed_response.json",
+          "pointer": "$.result['33333333']"
+        },
+        "type": {
+          "db": "europepmc",
+          "record_uid": "europepmc:00008",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[1]"
+        },
+        "abstract": {
+          "db": "europepmc",
+          "record_uid": "europepmc:00008",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[1]",
+          "rule": "longest clean abstract; tie -> source priority"
+        }
+      }
+    },
+    {
+      "cluster_id": "M002",
+      "title": "Deep learning for protein folding",
+      "sources": [
+        "crossref"
+      ],
+      "merge_type": "single",
+      "merge_reasons": [],
+      "provenance": [
+        {
+          "db": "crossref",
+          "origin": "new",
+          "record_uid": "crossref:00004",
+          "source_id": "10.1000/f6",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[3]",
+          "query": "supervised exercise blood pressure older adults",
+          "retrieved_at": null,
+          "embedded_queries": []
+        }
+      ],
+      "field_sources": {
+        "doi": {
+          "db": "crossref",
+          "record_uid": "crossref:00004",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[3]"
+        },
+        "title": {
+          "db": "crossref",
+          "record_uid": "crossref:00004",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[3]"
+        },
+        "authors": {
+          "db": "crossref",
+          "record_uid": "crossref:00004",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[3]"
+        },
+        "url": {
+          "db": "crossref",
+          "record_uid": "crossref:00004",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[3]"
+        },
+        "year": {
+          "db": "crossref",
+          "record_uid": "crossref:00004",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[3]"
+        },
+        "date": {
+          "db": "crossref",
+          "record_uid": "crossref:00004",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[3]"
+        },
+        "type": {
+          "db": "crossref",
+          "record_uid": "crossref:00004",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[3]"
+        },
+        "abstract": {
+          "db": "crossref",
+          "record_uid": "crossref:00004",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[3]",
+          "rule": "longest clean abstract; tie -> source priority"
+        }
+      }
+    },
+    {
+      "cluster_id": "M003",
+      "title": "Effects of aerobic training on systolic blood pressure: a meta-analysis",
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "merge_type": "identifier",
+      "merge_reasons": [
+        {
+          "between": [
+            "crossref:00002",
+            "openalex:00011"
+          ],
+          "kind": "identifier",
+          "field": "doi",
+          "value": "10.1000/b2",
+          "detail": "doi match"
+        }
+      ],
+      "provenance": [
+        {
+          "db": "crossref",
+          "origin": "new",
+          "record_uid": "crossref:00002",
+          "source_id": "10.1000/b2",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[1]",
+          "query": "supervised exercise blood pressure older adults",
+          "retrieved_at": null,
+          "embedded_queries": []
+        },
+        {
+          "db": "openalex",
+          "origin": "new",
+          "record_uid": "openalex:00011",
+          "source_id": "10.1000/b2",
+          "file": "openalex_response.json",
+          "pointer": "$.results[0]",
+          "query": "supervised exercise blood pressure older adults",
+          "retrieved_at": null,
+          "embedded_queries": []
+        }
+      ],
+      "field_sources": {
+        "doi": {
+          "db": "crossref",
+          "record_uid": "crossref:00002",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[1]"
+        },
+        "openalex_id": {
+          "db": "openalex",
+          "record_uid": "openalex:00011",
+          "file": "openalex_response.json",
+          "pointer": "$.results[0]"
+        },
+        "title": {
+          "db": "crossref",
+          "record_uid": "crossref:00002",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[1]"
+        },
+        "authors": {
+          "db": "crossref",
+          "record_uid": "crossref:00002",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[1]"
+        },
+        "journal": {
+          "db": "crossref",
+          "record_uid": "crossref:00002",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[1]"
+        },
+        "volume": {
+          "db": "openalex",
+          "record_uid": "openalex:00011",
+          "file": "openalex_response.json",
+          "pointer": "$.results[0]"
+        },
+        "issue": {
+          "db": "openalex",
+          "record_uid": "openalex:00011",
+          "file": "openalex_response.json",
+          "pointer": "$.results[0]"
+        },
+        "pages": {
+          "db": "openalex",
+          "record_uid": "openalex:00011",
+          "file": "openalex_response.json",
+          "pointer": "$.results[0]"
+        },
+        "url": {
+          "db": "crossref",
+          "record_uid": "crossref:00002",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[1]"
+        },
+        "year": {
+          "db": "crossref",
+          "record_uid": "crossref:00002",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[1]"
+        },
+        "date": {
+          "db": "crossref",
+          "record_uid": "crossref:00002",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[1]"
+        },
+        "type": {
+          "db": "crossref",
+          "record_uid": "crossref:00002",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[1]"
+        }
+      }
+    },
+    {
+      "cluster_id": "M004",
+      "title": "Exercise adherence in older adults: a cohort study",
+      "sources": [
+        "existing_state"
+      ],
+      "merge_type": "single",
+      "merge_reasons": [],
+      "provenance": [
+        {
+          "db": "existing_state",
+          "origin": "existing_state",
+          "record_uid": "existing_state:00010",
+          "source_id": "10.1000/z9",
+          "file": "existing_import_state.json",
+          "pointer": "$.existing_records[1]",
+          "query": "",
+          "retrieved_at": null,
+          "embedded_queries": []
+        }
+      ],
+      "field_sources": {
+        "doi": {
+          "db": "existing_state",
+          "record_uid": "existing_state:00010",
+          "file": "existing_import_state.json",
+          "pointer": "$.existing_records[1]"
+        },
+        "title": {
+          "db": "existing_state",
+          "record_uid": "existing_state:00010",
+          "file": "existing_import_state.json",
+          "pointer": "$.existing_records[1]"
+        },
+        "authors": {
+          "db": "existing_state",
+          "record_uid": "existing_state:00010",
+          "file": "existing_import_state.json",
+          "pointer": "$.existing_records[1]"
+        },
+        "journal": {
+          "db": "existing_state",
+          "record_uid": "existing_state:00010",
+          "file": "existing_import_state.json",
+          "pointer": "$.existing_records[1]"
+        },
+        "url": {
+          "db": "existing_state",
+          "record_uid": "existing_state:00010",
+          "file": "existing_import_state.json",
+          "pointer": "$.existing_records[1]"
+        },
+        "year": {
+          "db": "existing_state",
+          "record_uid": "existing_state:00010",
+          "file": "existing_import_state.json",
+          "pointer": "$.existing_records[1]"
+        },
+        "type": {
+          "db": "existing_state",
+          "record_uid": "existing_state:00010",
+          "file": "existing_import_state.json",
+          "pointer": "$.existing_records[1]"
+        }
+      }
+    },
+    {
+      "cluster_id": "M005",
+      "title": "Exercise intensity and blood pressure response: a dose-response study",
+      "sources": [
+        "openalex"
+      ],
+      "merge_type": "single",
+      "merge_reasons": [],
+      "provenance": [
+        {
+          "db": "openalex",
+          "origin": "new",
+          "record_uid": "openalex:00012",
+          "source_id": "10.1000/e5",
+          "file": "openalex_response.json",
+          "pointer": "$.results[1]",
+          "query": "supervised exercise blood pressure older adults",
+          "retrieved_at": null,
+          "embedded_queries": []
+        }
+      ],
+      "field_sources": {
+        "doi": {
+          "db": "openalex",
+          "record_uid": "openalex:00012",
+          "file": "openalex_response.json",
+          "pointer": "$.results[1]"
+        },
+        "openalex_id": {
+          "db": "openalex",
+          "record_uid": "openalex:00012",
+          "file": "openalex_response.json",
+          "pointer": "$.results[1]"
+        },
+        "title": {
+          "db": "openalex",
+          "record_uid": "openalex:00012",
+          "file": "openalex_response.json",
+          "pointer": "$.results[1]"
+        },
+        "authors": {
+          "db": "openalex",
+          "record_uid": "openalex:00012",
+          "file": "openalex_response.json",
+          "pointer": "$.results[1]"
+        },
+        "journal": {
+          "db": "openalex",
+          "record_uid": "openalex:00012",
+          "file": "openalex_response.json",
+          "pointer": "$.results[1]"
+        },
+        "url": {
+          "db": "openalex",
+          "record_uid": "openalex:00012",
+          "file": "openalex_response.json",
+          "pointer": "$.results[1]"
+        },
+        "year": {
+          "db": "openalex",
+          "record_uid": "openalex:00012",
+          "file": "openalex_response.json",
+          "pointer": "$.results[1]"
+        },
+        "type": {
+          "db": "openalex",
+          "record_uid": "openalex:00012",
+          "file": "openalex_response.json",
+          "pointer": "$.results[1]"
+        },
+        "abstract": {
+          "db": "openalex",
+          "record_uid": "openalex:00012",
+          "file": "openalex_response.json",
+          "pointer": "$.results[1]",
+          "rule": "longest clean abstract; tie -> source priority"
+        }
+      }
+    },
+    {
+      "cluster_id": "M006",
+      "title": "Machine learning for early cancer detection",
+      "sources": [
+        "crossref"
+      ],
+      "merge_type": "single",
+      "merge_reasons": [],
+      "provenance": [
+        {
+          "db": "crossref",
+          "origin": "new",
+          "record_uid": "crossref:00005",
+          "source_id": "10.1000/g7",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[4]",
+          "query": "supervised exercise blood pressure older adults",
+          "retrieved_at": null,
+          "embedded_queries": []
+        }
+      ],
+      "field_sources": {
+        "doi": {
+          "db": "crossref",
+          "record_uid": "crossref:00005",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[4]"
+        },
+        "title": {
+          "db": "crossref",
+          "record_uid": "crossref:00005",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[4]"
+        },
+        "authors": {
+          "db": "crossref",
+          "record_uid": "crossref:00005",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[4]"
+        },
+        "url": {
+          "db": "crossref",
+          "record_uid": "crossref:00005",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[4]"
+        },
+        "year": {
+          "db": "crossref",
+          "record_uid": "crossref:00005",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[4]"
+        },
+        "date": {
+          "db": "crossref",
+          "record_uid": "crossref:00005",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[4]"
+        },
+        "type": {
+          "db": "crossref",
+          "record_uid": "crossref:00005",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[4]"
+        }
+      }
+    },
+    {
+      "cluster_id": "M007",
+      "title": "Machine learning for early cancer detection: a review",
+      "sources": [
+        "crossref"
+      ],
+      "merge_type": "single",
+      "merge_reasons": [],
+      "provenance": [
+        {
+          "db": "crossref",
+          "origin": "new",
+          "record_uid": "crossref:00006",
+          "source_id": "10.1000/h8",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[5]",
+          "query": "supervised exercise blood pressure older adults",
+          "retrieved_at": null,
+          "embedded_queries": []
+        }
+      ],
+      "field_sources": {
+        "doi": {
+          "db": "crossref",
+          "record_uid": "crossref:00006",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[5]"
+        },
+        "title": {
+          "db": "crossref",
+          "record_uid": "crossref:00006",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[5]"
+        },
+        "authors": {
+          "db": "crossref",
+          "record_uid": "crossref:00006",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[5]"
+        },
+        "url": {
+          "db": "crossref",
+          "record_uid": "crossref:00006",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[5]"
+        },
+        "year": {
+          "db": "crossref",
+          "record_uid": "crossref:00006",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[5]"
+        },
+        "date": {
+          "db": "crossref",
+          "record_uid": "crossref:00006",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[5]"
+        },
+        "type": {
+          "db": "crossref",
+          "record_uid": "crossref:00006",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[5]"
+        }
+      }
+    },
+    {
+      "cluster_id": "M008",
+      "title": "Supervised exercise and blood pressure in older adults: a randomised trial",
+      "sources": [
+        "crossref",
+        "europepmc",
+        "existing_state",
+        "pubmed"
+      ],
+      "merge_type": "identifier",
+      "merge_reasons": [
+        {
+          "between": [
+            "crossref:00001",
+            "europepmc:00007"
+          ],
+          "kind": "identifier",
+          "field": "doi",
+          "value": "10.1000/a1",
+          "detail": "doi match"
+        },
+        {
+          "between": [
+            "crossref:00001",
+            "existing_state:00009"
+          ],
+          "kind": "identifier",
+          "field": "doi",
+          "value": "10.1000/a1",
+          "detail": "doi match"
+        },
+        {
+          "between": [
+            "crossref:00001",
+            "pubmed:00013"
+          ],
+          "kind": "identifier",
+          "field": "doi",
+          "value": "10.1000/a1",
+          "detail": "doi match"
+        }
+      ],
+      "provenance": [
+        {
+          "db": "crossref",
+          "origin": "new",
+          "record_uid": "crossref:00001",
+          "source_id": "10.1000/a1",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]",
+          "query": "supervised exercise blood pressure older adults",
+          "retrieved_at": null,
+          "embedded_queries": []
+        },
+        {
+          "db": "europepmc",
+          "origin": "new",
+          "record_uid": "europepmc:00007",
+          "source_id": "10.1000/a1",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[0]",
+          "query": "exercise AND blood pressure AND older adults",
+          "retrieved_at": null,
+          "embedded_queries": []
+        },
+        {
+          "db": "pubmed",
+          "origin": "new",
+          "record_uid": "pubmed:00013",
+          "source_id": "10.1000/a1",
+          "file": "pubmed_response.json",
+          "pointer": "$.result['11111111']",
+          "query": "exercise[Title/Abstract] AND blood pressure[Title/Abstract] AND aged",
+          "retrieved_at": null,
+          "embedded_queries": []
+        },
+        {
+          "db": "existing_state",
+          "origin": "existing_state",
+          "record_uid": "existing_state:00009",
+          "source_id": "10.1000/a1",
+          "file": "existing_import_state.json",
+          "pointer": "$.existing_records[0]",
+          "query": "",
+          "retrieved_at": null,
+          "embedded_queries": []
+        }
+      ],
+      "field_sources": {
+        "doi": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "pmid": {
+          "db": "europepmc",
+          "record_uid": "europepmc:00007",
+          "file": "europepmc_response.json",
+          "pointer": "$.resultList.result[0]"
+        },
+        "title": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "authors": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "journal": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "volume": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "issue": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "pages": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "url": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "year": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "date": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "type": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]"
+        },
+        "abstract": {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[0]",
+          "rule": "longest clean abstract; tie -> source priority"
+        }
+      }
+    },
+    {
+      "cluster_id": "M009",
+      "title": "Walking programmes for older adults: a pilot study",
+      "sources": [
+        "crossref"
+      ],
+      "merge_type": "single",
+      "merge_reasons": [],
+      "provenance": [
+        {
+          "db": "crossref",
+          "origin": "new",
+          "record_uid": "crossref:00003",
+          "source_id": "10.1000/d4",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[2]",
+          "query": "supervised exercise blood pressure older adults",
+          "retrieved_at": null,
+          "embedded_queries": []
+        }
+      ],
+      "field_sources": {
+        "doi": {
+          "db": "crossref",
+          "record_uid": "crossref:00003",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[2]"
+        },
+        "title": {
+          "db": "crossref",
+          "record_uid": "crossref:00003",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[2]"
+        },
+        "authors": {
+          "db": "crossref",
+          "record_uid": "crossref:00003",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[2]"
+        },
+        "journal": {
+          "db": "crossref",
+          "record_uid": "crossref:00003",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[2]"
+        },
+        "url": {
+          "db": "crossref",
+          "record_uid": "crossref:00003",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[2]"
+        },
+        "year": {
+          "db": "crossref",
+          "record_uid": "crossref:00003",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[2]"
+        },
+        "date": {
+          "db": "crossref",
+          "record_uid": "crossref:00003",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[2]"
+        },
+        "type": {
+          "db": "crossref",
+          "record_uid": "crossref:00003",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[2]"
+        },
+        "abstract": {
+          "db": "crossref",
+          "record_uid": "crossref:00003",
+          "file": "crossref_response.json",
+          "pointer": "$.message.items[2]",
+          "rule": "longest clean abstract; tie -> source priority"
+        }
+      }
+    }
+  ]
+}

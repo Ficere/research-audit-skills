@@ -1,0 +1,11 @@
+{
+  "note": "Shape produced by normalize.py + dedupe_merge.py. For live retrieval, append the exact requests you actually made.",
+  "case_id": "CASE_ID",
+  "execution_mode": "stored_responses | live_retrieval_required",
+  "query_log_entries": [
+    {"db": "crossref", "query": "supervised exercise blood pressure older adults", "source_log": "queries.json", "executed_at": null, "n_results": null}
+  ],
+  "queries_by_db": {"crossref": ["..."]},
+  "per_db_record_counts": {"crossref": 0},
+  "note_on_queries": "Queries come from stored query logs / embedded request fields; records without an attached query keep query='' rather than inventing one."
+}

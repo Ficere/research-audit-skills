@@ -1,0 +1,160 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "canonical_fields": [
+    "record_uid",
+    "db",
+    "title",
+    "doi",
+    "pmid",
+    "pmcid",
+    "arxiv",
+    "openalex_id",
+    "s2_id",
+    "authors[{family,given,name}]",
+    "journal",
+    "year",
+    "date",
+    "volume",
+    "issue",
+    "pages",
+    "type (article|review|preprint|book_chapter|proceedings|dataset|other|unknown)",
+    "abstract",
+    "url",
+    "publisher",
+    "license",
+    "cited_by",
+    "source_id",
+    "provenance{file,pointer,query,retrieved_at}",
+    "missing[]"
+  ],
+  "mapping": [
+    {
+      "canonical": "doi",
+      "sources": {
+        "crossref": "DOI",
+        "europepmc": "doi",
+        "pubmed": "articleids[idtype=doi].value",
+        "openalex": "doi / ids.doi",
+        "semantic_scholar": "externalIds.DOI",
+        "arxiv": "arxiv:doi"
+      }
+    },
+    {
+      "canonical": "pmid",
+      "sources": {
+        "europepmc": "pmid",
+        "pubmed": "uid / articleids[idtype=pubmed]",
+        "openalex": "ids.pmid",
+        "semantic_scholar": "externalIds.PubMed"
+      }
+    },
+    {
+      "canonical": "pmcid",
+      "sources": {
+        "europepmc": "pmcid",
+        "openalex": "ids.pmcid",
+        "semantic_scholar": "externalIds.PMC"
+      }
+    },
+    {
+      "canonical": "title",
+      "sources": {
+        "crossref": "title[]",
+        "europepmc": "title",
+        "pubmed": "title",
+        "openalex": "title / display_name",
+        "semantic_scholar": "title",
+        "arxiv": "title"
+      }
+    },
+    {
+      "canonical": "authors",
+      "sources": {
+        "crossref": "author[].given/family",
+        "europepmc": "authorString / authorList",
+        "pubmed": "authors[].name",
+        "openalex": "authorships[].author.display_name",
+        "semantic_scholar": "authors[].name",
+        "arxiv": "author/name"
+      }
+    },
+    {
+      "canonical": "journal",
+      "sources": {
+        "crossref": "container-title[]",
+        "europepmc": "journalTitle",
+        "pubmed": "source",
+        "openalex": "primary_location.source.display_name",
+        "semantic_scholar": "journal.name / venue",
+        "arxiv": "arxiv:journal_ref"
+      }
+    },
+    {
+      "canonical": "year",
+      "sources": {
+        "crossref": "issued / published(.date-parts)",
+        "europepmc": "pubYear / firstPublicationDate",
+        "pubmed": "pubdate / sortpubdate",
+        "openalex": "publication_year",
+        "semantic_scholar": "year",
+        "arxiv": "published"
+      }
+    },
+    {
+      "canonical": "volume_issue_pages",
+      "sources": {
+        "crossref": "volume / issue / page",
+        "europepmc": "journalVolume / journalIssue / pageInfo",
+        "pubmed": "volume / issue / pages",
+        "openalex": "biblio.volume / issue / first_page+last_page",
+        "semantic_scholar": "journal.volume / journal.pages"
+      }
+    },
+    {
+      "canonical": "type",
+      "sources": {
+        "crossref": "type",
+        "europepmc": "pubType",
+        "pubmed": "pubtype",
+        "openalex": "type",
+        "semantic_scholar": "publicationTypes",
+        "arxiv": "constant:preprint"
+      }
+    },
+    {
+      "canonical": "abstract",
+      "sources": {
+        "crossref": "abstract (JATS)",
+        "europepmc": "abstractText",
+        "pubmed": "abstractText / efetch",
+        "openalex": "abstract_inverted_index",
+        "semantic_scholar": "abstract",
+        "arxiv": "summary"
+      }
+    },
+    {
+      "canonical": "cited_by",
+      "sources": {
+        "crossref": "is-referenced-by-count",
+        "europepmc": "citedByCount",
+        "openalex": "cited_by_count",
+        "semantic_scholar": "citationCount"
+      }
+    },
+    {
+      "canonical": "url",
+      "sources": {
+        "crossref": "URL",
+        "europepmc": "fullTextUrlList",
+        "openalex": "primary_location.landing_page_url",
+        "semantic_scholar": "url"
+      }
+    }
+  ],
+  "rules": {
+    "missing_vs_unknown": "empty string/null = not provided by that source (kept in missing[]); 'unknown' is used only for unmappable type",
+    "author_normalization": "family/given/name; author strings split into family+given; deduplicated by normalized name",
+    "type_normalization": "source type strings mapped to a small canonical vocabulary",
+    "identifier_normalization": "DOI lowercase without resolver prefix; PMID digits; PMCID PMC+digits; arXiv without version; OpenAlex W-id; S2 paperId"
+  }
+}

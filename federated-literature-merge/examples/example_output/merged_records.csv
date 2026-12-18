@@ -1,0 +1,10 @@
+cluster_id,title,doi,pmid,pmcid,arxiv,openalex_id,s2_id,author_names,journal,year,date,volume,issue,pages,type,url,publisher,license,n_sources,sources,n_records,merge_type,state_status,cluster_confidence
+M001,Community walking groups and hypertension control in primary care,10.1000/c3,33333333,,,,,Patel R; Kim S,Family Practice,2022,2022 Mar,39,1,50-57,article,https://doi.org/10.1000/c3,,,,europepmc; pubmed,2,identifier,new,identifier
+M002,Deep learning for protein folding,10.1000/f6,,,,,,Wei Chen,,2022,2022 1 1,,,,article,https://doi.org/10.1000/f6,,,,crossref,1,single,new,single
+M003,Effects of aerobic training on systolic blood pressure: a meta-analysis,10.1000/b2,,,,W2222222222,,Cara Ng,Sports Medicine,2021,2021 5 1,51,2,200-215,article,https://doi.org/10.1000/b2,,,,crossref; openalex,2,identifier,new,identifier
+M004,Exercise adherence in older adults: a cohort study,10.1000/z9,,,,,,Nina Berg,organizer_import,2018,,,,,article,https://doi.org/10.1000/z9,,,,existing_state,1,single,existing_only,single
+M005,Exercise intensity and blood pressure response: a dose-response study,10.1000/e5,,,,W3333333333,,Maria Garcia,Hypertension,2019,,,,,article,https://doi.org/10.1000/e5,,,,openalex,1,single,new,single
+M006,Machine learning for early cancer detection,10.1000/g7,,,,,,Xin Wang,,2022,2022 3 1,,,,article,https://doi.org/10.1000/g7,,,,crossref,1,single,new,single
+M007,Machine learning for early cancer detection: a review,10.1000/h8,,,,,,Xin Wang,,2022,2022 3 1,,,,review,https://doi.org/10.1000/h8,,,,crossref,1,single,new,single
+M008,Supervised exercise and blood pressure in older adults: a randomised trial,10.1000/a1,11111111,,,,,Alice Smith; Bob Lee,Journal of Aging Research,2023,2023 1 1,12,3,100-110,article,https://doi.org/10.1000/a1,,,,crossref; europepmc; existing_state; pubmed,4,identifier,updated,identifier
+M009,Walking programmes for older adults: a pilot study,10.1000/d4,,,,,,Hana Ito,BMC Geriatrics,2020,2020 1 1,,,,article,https://doi.org/10.1000/d4,,,,crossref,1,single,new,single

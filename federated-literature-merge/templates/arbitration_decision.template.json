@@ -1,0 +1,8 @@
+{
+  "note": "Copy to /app/work/arbitration_decisions.json and fill after human review. Record decisions in search_report.md / change log.",
+  "merge": [["crossref:00007", "openalex:00008"]],
+  "keep_separate": [["crossref:00009", "openalex:00010"]],
+  "reviewer": "name-or-role",
+  "reviewed_at": "YYYY-MM-DD",
+  "evidence": "DOI added / same authors + year + near-identical title etc."
+}

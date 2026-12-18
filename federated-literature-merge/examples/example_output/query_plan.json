@@ -1,0 +1,230 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "research_question": "Does supervised exercise reduce blood pressure in older adults?",
+  "concepts": [
+    {
+      "label": "supervised",
+      "terms": [
+        "supervised",
+        "superviseds"
+      ]
+    },
+    {
+      "label": "exercise",
+      "terms": [
+        "exercise",
+        "exercises"
+      ]
+    },
+    {
+      "label": "reduce",
+      "terms": [
+        "reduce",
+        "reduces"
+      ]
+    },
+    {
+      "label": "blood",
+      "terms": [
+        "blood",
+        "bloods"
+      ]
+    },
+    {
+      "label": "pressure",
+      "terms": [
+        "pressure",
+        "pressures"
+      ]
+    },
+    {
+      "label": "older",
+      "terms": [
+        "older",
+        "olders"
+      ]
+    },
+    {
+      "label": "adults",
+      "terms": [
+        "adults",
+        "adult"
+      ]
+    }
+  ],
+  "all_terms": [
+    "supervised",
+    "superviseds",
+    "exercise",
+    "exercises",
+    "reduce",
+    "reduces",
+    "blood",
+    "bloods",
+    "pressure",
+    "pressures",
+    "older",
+    "olders",
+    "adults",
+    "adult"
+  ],
+  "execution_mode": "stored_responses",
+  "execution_note": "Stored responses/import state are provided: use them as the evidence of what was retrieved; the plan below records the intended per-database syntax and should be reconciled with query_log.json. Do not claim live execution you did not perform.",
+  "constraints": {
+    "year_from": null,
+    "year_to": null,
+    "max_records": 50,
+    "max_queries": null,
+    "per_db_max_results": 50,
+    "per_db_query_budget": 2
+  },
+  "databases": [
+    {
+      "db": "crossref",
+      "endpoint": "https://api.crossref.org/works",
+      "url": "https://api.crossref.org/works?query.bibliographic=%22supervised%22+%22superviseds%22+%22exercise%22+%22exercises%22+%22reduce%22+%22reduces%22+%22blood%22+%22bloods%22+%22pressure%22+%22pressures%22+%22older%22+%22olders%22+%22adults%22+%22adult%22&rows=50&select=DOI,title,author,issued,container-title,volume,issue,page,type,abstract,publisher,URL&mailto=research@example.org",
+      "syntax": "query.bibliographic=<terms>; filter=from-pub-date,until-pub-date,type; rows=<n>; select=DOI,title,author,issued,container-title,volume,issue,page,type,abstract,publisher,URL",
+      "notes": "Bibliographic search is fuzzy; use one query per concept block and combine rows; follow cursor=* for paging.",
+      "query_budget": 2,
+      "max_results": 50,
+      "query_variants": [
+        {
+          "round": 1,
+          "purpose": "core terms (AND between concepts, OR within synonyms)",
+          "query": "(supervised OR superviseds) AND (exercise OR exercises) AND (reduce OR reduces) AND (blood OR bloods) AND (pressure OR pressures) AND (older OR olders) AND (adults OR adult)"
+        },
+        {
+          "round": 2,
+          "purpose": "recall: drop the most restrictive concept / add major synonyms",
+          "query": "\"supervised\" OR \"superviseds\" OR \"exercise\" OR \"exercises\" OR \"reduce\" OR \"reduces\" OR \"blood\" OR \"bloods\" OR \"pressure\" OR \"pressures\""
+        },
+        {
+          "round": 3,
+          "purpose": "precision: exact title phrase + year filter",
+          "query": "\"supervised\" \"superviseds\" \"exercise\" \"exercises\" \"reduce\""
+        }
+      ]
+    },
+    {
+      "db": "europepmc",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22supervised%22+OR+%22superviseds%22%29+AND+%28%22exercise%22+OR+%22exercises%22%29+AND+%28%22reduce%22+OR+%22reduces%22%29+AND+%28%22blood%22+OR+%22bloods%22%29+AND+%28%22pressure%22+OR+%22pressures%22%29+AND+%28%22older%22+OR+%22olders%22%29+AND+%28%22adults%22+OR+%22adult%22%29&format=json&pageSize=50&resultType=core",
+      "syntax": "query=(term OR synonym) AND (...) AND (FIRST_PDATE:[Y-01-01 TO Y-12-31]); format=json; pageSize=<n>; resultType=core",
+      "notes": "Field tags: TITLE_ABS, AUTH, JOURNAL; use resultType=core to get abstracts; cursorMark for paging.",
+      "query_budget": 2,
+      "max_results": 50,
+      "query_variants": [
+        {
+          "round": 1,
+          "purpose": "core terms (AND between concepts, OR within synonyms)",
+          "query": "(supervised OR superviseds) AND (exercise OR exercises) AND (reduce OR reduces) AND (blood OR bloods) AND (pressure OR pressures) AND (older OR olders) AND (adults OR adult)"
+        },
+        {
+          "round": 2,
+          "purpose": "recall: drop the most restrictive concept / add major synonyms",
+          "query": "\"supervised\" OR \"superviseds\" OR \"exercise\" OR \"exercises\" OR \"reduce\" OR \"reduces\" OR \"blood\" OR \"bloods\" OR \"pressure\" OR \"pressures\""
+        },
+        {
+          "round": 3,
+          "purpose": "precision: exact title phrase + year filter",
+          "query": "\"supervised\" \"superviseds\" \"exercise\" \"exercises\" \"reduce\""
+        }
+      ]
+    },
+    {
+      "db": "pubmed",
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22supervised%22%5BTitle%2FAbstract%5D+OR+%22superviseds%22%5BTitle%2FAbstract%5D%29+AND+%28%22exercise%22%5BTitle%2FAbstract%5D+OR+%22exercises%22%5BTitle%2FAbstract%5D%29+AND+%28%22reduce%22%5BTitle%2FAbstract%5D+OR+%22reduces%22%5BTitle%2FAbstract%5D%29+AND+%28%22blood%22%5BTitle%2FAbstract%5D+OR+%22bloods%22%5BTitle%2FAbstract%5D%29+AND+%28%22pressure%22%5BTitle%2FAbstract%5D+OR+%22pressures%22%5BTitle%2FAbstract%5D%29+AND+%28%22older%22%5BTitle%2FAbstract%5D+OR+%22olders%22%5BTitle%2FAbstract%5D%29+AND+%28%22adults%22%5BTitle%2FAbstract%5D+OR+%22adult%22%5BTitle%2FAbstract%5D%29&retmax=50&retmode=json&sort=relevance",
+      "syntax": "term=(\"term\"[Title/Abstract] OR synonym[Title/Abstract]) AND (...) AND (\"Y/01/01\"[Date - Publication] : \"Y/12/31\"[Date - Publication]); retmax=<n>; retmode=json; then esummary/efetch",
+      "notes": "Run esearch then esummary (or efetch for abstracts); respect the 3 req/s limit and record run(s).",
+      "query_budget": 2,
+      "max_results": 50,
+      "query_variants": [
+        {
+          "round": 1,
+          "purpose": "core terms (AND between concepts, OR within synonyms)",
+          "query": "(supervised OR superviseds) AND (exercise OR exercises) AND (reduce OR reduces) AND (blood OR bloods) AND (pressure OR pressures) AND (older OR olders) AND (adults OR adult)"
+        },
+        {
+          "round": 2,
+          "purpose": "recall: drop the most restrictive concept / add major synonyms",
+          "query": "\"supervised\" OR \"superviseds\" OR \"exercise\" OR \"exercises\" OR \"reduce\" OR \"reduces\" OR \"blood\" OR \"bloods\" OR \"pressure\" OR \"pressures\""
+        },
+        {
+          "round": 3,
+          "purpose": "precision: exact title phrase + year filter",
+          "query": "\"supervised\" \"superviseds\" \"exercise\" \"exercises\" \"reduce\""
+        }
+      ]
+    },
+    {
+      "db": "openalex",
+      "endpoint": "https://api.openalex.org/works",
+      "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22supervised%22+OR+%22superviseds%22%29+AND+%28%22exercise%22+OR+%22exercises%22%29+AND+%28%22reduce%22+OR+%22reduces%22%29+AND+%28%22blood%22+OR+%22bloods%22%29+AND+%28%22pressure%22+OR+%22pressures%22%29+AND+%28%22older%22+OR+%22olders%22%29+AND+%28%22adults%22+OR+%22adult%22%29&per-page=50&select=id,doi,title,display_name,authorships,publication_year,primary_location,biblio,type,abstract_inverted_index,cited_by_count,ids",
+      "syntax": "filter=title_and_abstract.search:<terms>,from_publication_date:Y-01-01,to_publication_date:Y-12-31,type:article; per-page=<n>; select=...",
+      "notes": "Use title_and_abstract.search for precision; add a second query with fulltext.search only if recall is too low.",
+      "query_budget": 2,
+      "max_results": 50,
+      "query_variants": [
+        {
+          "round": 1,
+          "purpose": "core terms (AND between concepts, OR within synonyms)",
+          "query": "(supervised OR superviseds) AND (exercise OR exercises) AND (reduce OR reduces) AND (blood OR bloods) AND (pressure OR pressures) AND (older OR olders) AND (adults OR adult)"
+        },
+        {
+          "round": 2,
+          "purpose": "recall: drop the most restrictive concept / add major synonyms",
+          "query": "\"supervised\" OR \"superviseds\" OR \"exercise\" OR \"exercises\" OR \"reduce\" OR \"reduces\" OR \"blood\" OR \"bloods\" OR \"pressure\" OR \"pressures\""
+        },
+        {
+          "round": 3,
+          "purpose": "precision: exact title phrase + year filter",
+          "query": "\"supervised\" \"superviseds\" \"exercise\" \"exercises\" \"reduce\""
+        }
+      ]
+    },
+    {
+      "db": "semantic_scholar",
+      "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=%28%22supervised%22+OR+%22superviseds%22%29+AND+%28%22exercise%22+OR+%22exercises%22%29+AND+%28%22reduce%22+OR+%22reduces%22%29+AND+%28%22blood%22+OR+%22bloods%22%29+AND+%28%22pressure%22+OR+%22pressures%22%29+AND+%28%22older%22+OR+%22olders%22%29+AND+%28%22adults%22+OR+%22adult%22%29&limit=50&fields=title,authors,year,venue,journal,externalIds,abstract,citationCount,publicationTypes,url",
+      "syntax": "query=<terms>; year=Y-Y; limit=<n>; fields=title,authors,year,venue,externalIds,abstract,citationCount,publicationTypes",
+      "notes": "Unofficial rate limit is tight; back off on 429 and record the failed query rather than dropping it.",
+      "query_budget": 2,
+      "max_results": 50,
+      "query_variants": [
+        {
+          "round": 1,
+          "purpose": "core terms (AND between concepts, OR within synonyms)",
+          "query": "(supervised OR superviseds) AND (exercise OR exercises) AND (reduce OR reduces) AND (blood OR bloods) AND (pressure OR pressures) AND (older OR olders) AND (adults OR adult)"
+        },
+        {
+          "round": 2,
+          "purpose": "recall: drop the most restrictive concept / add major synonyms",
+          "query": "\"supervised\" OR \"superviseds\" OR \"exercise\" OR \"exercises\" OR \"reduce\" OR \"reduces\" OR \"blood\" OR \"bloods\" OR \"pressure\" OR \"pressures\""
+        },
+        {
+          "round": 3,
+          "purpose": "precision: exact title phrase + year filter",
+          "query": "\"supervised\" \"superviseds\" \"exercise\" \"exercises\" \"reduce\""
+        }
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "goal": "core concepts per database",
+      "stop_rule": "stop when a round adds <5% new unique records"
+    },
+    {
+      "round": 2,
+      "goal": "synonym/abbreviation expansion + broader terms",
+      "stop_rule": "stop when new unique records <5 or budget reached"
+    },
+    {
+      "round": 3,
+      "goal": "targeted gap-filling from single-db-only works and missed seed references",
+      "stop_rule": "stop when top concepts are covered"
+    }
+  ]
+}

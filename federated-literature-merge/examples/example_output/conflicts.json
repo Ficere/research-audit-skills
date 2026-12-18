@@ -1,0 +1,73 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "n_conflicts": 3,
+  "conflicts": [
+    {
+      "field": "journal",
+      "values": [
+        {
+          "db": "europepmc",
+          "record_uid": "europepmc:00008",
+          "value": "Family Practice"
+        },
+        {
+          "db": "pubmed",
+          "record_uid": "pubmed:00014",
+          "value": "Fam Pract"
+        }
+      ],
+      "resolution": "kept value from europepmc (priority 9)",
+      "severity": "warning",
+      "cluster_id": "M001",
+      "title": "Community walking groups and hypertension control in primary care"
+    },
+    {
+      "field": "journal",
+      "values": [
+        {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "value": "Journal of Aging Research"
+        },
+        {
+          "db": "pubmed",
+          "record_uid": "pubmed:00013",
+          "value": "J Aging Res"
+        },
+        {
+          "db": "existing_state",
+          "record_uid": "existing_state:00009",
+          "value": "organizer_import"
+        }
+      ],
+      "resolution": "kept value from crossref (priority 10)",
+      "severity": "warning",
+      "cluster_id": "M008",
+      "title": "Supervised exercise and blood pressure in older adults: a randomised trial"
+    },
+    {
+      "field": "date",
+      "values": [
+        {
+          "db": "crossref",
+          "record_uid": "crossref:00001",
+          "value": "2023 1 1"
+        },
+        {
+          "db": "europepmc",
+          "record_uid": "europepmc:00007",
+          "value": "2023-01-01"
+        },
+        {
+          "db": "pubmed",
+          "record_uid": "pubmed:00013",
+          "value": "2023 Jan"
+        }
+      ],
+      "resolution": "kept value from crossref (priority 10)",
+      "severity": "warning",
+      "cluster_id": "M008",
+      "title": "Supervised exercise and blood pressure in older adults: a randomised trial"
+    }
+  ]
+}

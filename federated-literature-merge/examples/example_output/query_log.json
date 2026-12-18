@@ -1,0 +1,57 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "execution_mode": "stored_responses",
+  "query_log_entries": [
+    {
+      "db": "crossref",
+      "query": "supervised exercise blood pressure older adults",
+      "source_log": "queries.json"
+    },
+    {
+      "db": "europepmc",
+      "query": "exercise AND blood pressure AND older adults",
+      "source_log": "queries.json"
+    },
+    {
+      "db": "pubmed",
+      "query": "exercise[Title/Abstract] AND blood pressure[Title/Abstract] AND aged",
+      "source_log": "queries.json"
+    },
+    {
+      "db": "openalex",
+      "query": "supervised exercise blood pressure older adults",
+      "source_log": "queries.json"
+    },
+    {
+      "db": "semantic_scholar",
+      "query": "supervised exercise blood pressure older adults",
+      "source_log": "queries.json"
+    }
+  ],
+  "queries_by_db": {
+    "europepmc": [
+      "exercise AND blood pressure AND older adults"
+    ],
+    "pubmed": [
+      "exercise[Title/Abstract] AND blood pressure[Title/Abstract] AND aged"
+    ],
+    "crossref": [
+      "supervised exercise blood pressure older adults"
+    ],
+    "openalex": [
+      "supervised exercise blood pressure older adults"
+    ],
+    "semantic_scholar": [
+      "supervised exercise blood pressure older adults"
+    ]
+  },
+  "per_db_record_counts": {
+    "crossref": 6,
+    "europepmc": 2,
+    "existing_state": 2,
+    "openalex": 2,
+    "pubmed": 2,
+    "semantic_scholar": 0
+  },
+  "note": "Queries are attached from stored query logs / embedded request fields; records with no attached query keep query='' rather than inventing one."
+}

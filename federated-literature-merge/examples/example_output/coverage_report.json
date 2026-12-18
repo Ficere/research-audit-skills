@@ -1,0 +1,414 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "database_scope": [
+    "crossref",
+    "europepmc",
+    "openalex",
+    "pubmed",
+    "semantic_scholar"
+  ],
+  "available_dbs": [
+    "crossref",
+    "europepmc",
+    "existing_state",
+    "openalex",
+    "pubmed"
+  ],
+  "missing_dbs": [
+    "semantic_scholar"
+  ],
+  "failed_sources": [
+    {
+      "file": "semantic_scholar_response.json",
+      "db": "semantic_scholar",
+      "status": "error",
+      "records": 0,
+      "error": "Too Many Requests"
+    }
+  ],
+  "totals": {
+    "input_records": 14,
+    "unique_records": 9,
+    "new_unique": 7,
+    "updated_existing": 1,
+    "existing_only": 1,
+    "single_db_clusters": 6
+  },
+  "per_db": {
+    "crossref": {
+      "records": 6,
+      "clusters": 6,
+      "single_db_only_clusters": 4,
+      "fields": {
+        "title": 6,
+        "authors": 6,
+        "journal": 3,
+        "year": 6,
+        "volume": 2,
+        "issue": 2,
+        "pages": 2,
+        "type": 6,
+        "abstract": 3,
+        "url": 6,
+        "doi": 6,
+        "pmid": 1,
+        "pmcid": 0,
+        "license": 0
+      }
+    },
+    "europepmc": {
+      "records": 2,
+      "clusters": 2,
+      "single_db_only_clusters": 0,
+      "fields": {
+        "title": 2,
+        "authors": 2,
+        "journal": 2,
+        "year": 2,
+        "volume": 2,
+        "issue": 2,
+        "pages": 2,
+        "type": 2,
+        "abstract": 2,
+        "url": 2,
+        "doi": 2,
+        "pmid": 2,
+        "pmcid": 0,
+        "license": 0
+      }
+    },
+    "existing_state": {
+      "records": 2,
+      "clusters": 2,
+      "single_db_only_clusters": 1,
+      "fields": {
+        "title": 2,
+        "authors": 2,
+        "journal": 2,
+        "year": 2,
+        "volume": 1,
+        "issue": 1,
+        "pages": 1,
+        "type": 2,
+        "abstract": 1,
+        "url": 2,
+        "doi": 2,
+        "pmid": 1,
+        "pmcid": 0,
+        "license": 0
+      }
+    },
+    "openalex": {
+      "records": 2,
+      "clusters": 2,
+      "single_db_only_clusters": 1,
+      "fields": {
+        "title": 2,
+        "authors": 2,
+        "journal": 2,
+        "year": 2,
+        "volume": 1,
+        "issue": 1,
+        "pages": 1,
+        "type": 2,
+        "abstract": 1,
+        "url": 2,
+        "doi": 2,
+        "pmid": 0,
+        "pmcid": 0,
+        "license": 0
+      }
+    },
+    "pubmed": {
+      "records": 2,
+      "clusters": 2,
+      "single_db_only_clusters": 0,
+      "fields": {
+        "title": 2,
+        "authors": 2,
+        "journal": 2,
+        "year": 2,
+        "volume": 2,
+        "issue": 2,
+        "pages": 2,
+        "type": 2,
+        "abstract": 2,
+        "url": 2,
+        "doi": 2,
+        "pmid": 2,
+        "pmcid": 0,
+        "license": 0
+      }
+    }
+  },
+  "overlap_matrix": {
+    "crossref": {
+      "crossref": 6,
+      "europepmc": 1,
+      "existing_state": 1,
+      "openalex": 1,
+      "pubmed": 1
+    },
+    "europepmc": {
+      "crossref": 1,
+      "europepmc": 2,
+      "existing_state": 1,
+      "openalex": 0,
+      "pubmed": 2
+    },
+    "existing_state": {
+      "crossref": 1,
+      "europepmc": 1,
+      "existing_state": 2,
+      "openalex": 0,
+      "pubmed": 1
+    },
+    "openalex": {
+      "crossref": 1,
+      "europepmc": 0,
+      "existing_state": 0,
+      "openalex": 2,
+      "pubmed": 0
+    },
+    "pubmed": {
+      "crossref": 1,
+      "europepmc": 2,
+      "existing_state": 1,
+      "openalex": 0,
+      "pubmed": 2
+    }
+  },
+  "field_coverage": {
+    "title": {
+      "clusters_with_field": 9,
+      "pct": 100.0,
+      "field_source_dbs": {
+        "europepmc": 1,
+        "crossref": 6,
+        "existing_state": 1,
+        "openalex": 1
+      }
+    },
+    "authors": {
+      "clusters_with_field": 9,
+      "pct": 100.0,
+      "field_source_dbs": {
+        "europepmc": 1,
+        "crossref": 6,
+        "existing_state": 1,
+        "openalex": 1
+      }
+    },
+    "journal": {
+      "clusters_with_field": 6,
+      "pct": 66.7,
+      "field_source_dbs": {
+        "europepmc": 1,
+        "crossref": 3,
+        "existing_state": 1,
+        "openalex": 1
+      }
+    },
+    "year": {
+      "clusters_with_field": 9,
+      "pct": 100.0,
+      "field_source_dbs": {
+        "europepmc": 1,
+        "crossref": 6,
+        "existing_state": 1,
+        "openalex": 1
+      }
+    },
+    "volume": {
+      "clusters_with_field": 3,
+      "pct": 33.3,
+      "field_source_dbs": {
+        "pubmed": 1,
+        "openalex": 1,
+        "crossref": 1
+      }
+    },
+    "issue": {
+      "clusters_with_field": 3,
+      "pct": 33.3,
+      "field_source_dbs": {
+        "pubmed": 1,
+        "openalex": 1,
+        "crossref": 1
+      }
+    },
+    "pages": {
+      "clusters_with_field": 3,
+      "pct": 33.3,
+      "field_source_dbs": {
+        "pubmed": 1,
+        "openalex": 1,
+        "crossref": 1
+      }
+    },
+    "type": {
+      "clusters_with_field": 9,
+      "pct": 100.0,
+      "field_source_dbs": {
+        "europepmc": 1,
+        "crossref": 6,
+        "existing_state": 1,
+        "openalex": 1
+      }
+    },
+    "abstract": {
+      "clusters_with_field": 5,
+      "pct": 55.6,
+      "field_source_dbs": {
+        "europepmc": 1,
+        "crossref": 3,
+        "openalex": 1
+      }
+    },
+    "url": {
+      "clusters_with_field": 9,
+      "pct": 100.0,
+      "field_source_dbs": {
+        "europepmc": 1,
+        "crossref": 6,
+        "existing_state": 1,
+        "openalex": 1
+      }
+    },
+    "doi": {
+      "clusters_with_field": 9,
+      "pct": 100.0,
+      "field_source_dbs": {
+        "europepmc": 1,
+        "crossref": 6,
+        "existing_state": 1,
+        "openalex": 1
+      }
+    },
+    "pmid": {
+      "clusters_with_field": 2,
+      "pct": 22.2,
+      "field_source_dbs": {
+        "europepmc": 2
+      }
+    },
+    "pmcid": {
+      "clusters_with_field": 0,
+      "pct": 0.0,
+      "field_source_dbs": {}
+    },
+    "arxiv": {
+      "clusters_with_field": 0,
+      "pct": 0.0,
+      "field_source_dbs": {}
+    },
+    "openalex_id": {
+      "clusters_with_field": 2,
+      "pct": 22.2,
+      "field_source_dbs": {
+        "openalex": 2
+      }
+    },
+    "s2_id": {
+      "clusters_with_field": 0,
+      "pct": 0.0,
+      "field_source_dbs": {}
+    },
+    "license": {
+      "clusters_with_field": 0,
+      "pct": 0.0,
+      "field_source_dbs": {}
+    },
+    "publisher": {
+      "clusters_with_field": 0,
+      "pct": 0.0,
+      "field_source_dbs": {}
+    }
+  },
+  "missing_fields": {
+    "title": 0,
+    "authors": 0,
+    "journal": 3,
+    "year": 0,
+    "volume": 6,
+    "issue": 6,
+    "pages": 6,
+    "type": 0,
+    "abstract": 4,
+    "url": 0,
+    "doi": 0,
+    "pmid": 7,
+    "pmcid": 9,
+    "arxiv": 9,
+    "openalex_id": 7,
+    "s2_id": 9,
+    "license": 9,
+    "publisher": 9
+  },
+  "single_db_clusters": [
+    {
+      "cluster_id": "M002",
+      "db": "crossref",
+      "title": "Deep learning for protein folding",
+      "year": 2022,
+      "doi": "10.1000/f6"
+    },
+    {
+      "cluster_id": "M004",
+      "db": "existing_state",
+      "title": "Exercise adherence in older adults: a cohort study",
+      "year": 2018,
+      "doi": "10.1000/z9"
+    },
+    {
+      "cluster_id": "M005",
+      "db": "openalex",
+      "title": "Exercise intensity and blood pressure response: a dose-response study",
+      "year": 2019,
+      "doi": "10.1000/e5"
+    },
+    {
+      "cluster_id": "M006",
+      "db": "crossref",
+      "title": "Machine learning for early cancer detection",
+      "year": 2022,
+      "doi": "10.1000/g7"
+    },
+    {
+      "cluster_id": "M007",
+      "db": "crossref",
+      "title": "Machine learning for early cancer detection: a review",
+      "year": 2022,
+      "doi": "10.1000/h8"
+    },
+    {
+      "cluster_id": "M009",
+      "db": "crossref",
+      "title": "Walking programmes for older adults: a pilot study",
+      "year": 2020,
+      "doi": "10.1000/d4"
+    }
+  ],
+  "limitations": [
+    "Coverage is computed only over the supplied responses/import files; there is no live remote search and no claim of complete global coverage.",
+    "A missing field means none of the supplied sources provided it; it does not mean the work lacks it.",
+    "Citation counts are per-source snapshots and not comparable across databases (kept in cited_by per record).",
+    "Database failure/limit responses are reported under failed_sources/missing_dbs instead of being silently dropped."
+  ],
+  "reference_coverage": {
+    "n_references": 3,
+    "matched": 2,
+    "coverage_pct": 66.7,
+    "method": "DOI exact match or title similarity >= 0.85 against merged records",
+    "missed": [
+      {
+        "title": "Exercise for hypertension: a missed key trial",
+        "doi": "10.1000/m13",
+        "year": 2017,
+        "best_candidate": "M008",
+        "best_title": "Supervised exercise and blood pressure in older adults: a randomised trial",
+        "best_similarity": 0.399
+      }
+    ]
+  }
+}

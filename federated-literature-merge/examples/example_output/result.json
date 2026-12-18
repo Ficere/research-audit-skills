@@ -1,0 +1,174 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "status": "partial",
+  "merged_records": "merged_records.json",
+  "provenance": "provenance.json",
+  "coverage": "coverage_report.json",
+  "dedup_report": "dedup_report.json",
+  "conflicts": "conflicts.json",
+  "query_log": "query_log.json",
+  "artifacts": {
+    "merged_records": "merged_records.json",
+    "merged_records_csv": "merged_records.csv",
+    "provenance": "provenance.json",
+    "dedup_report": "dedup_report.json",
+    "coverage_report": "coverage_report.json",
+    "arbitration_queue": "arbitration_queue.json",
+    "conflicts": "conflicts.json",
+    "query_log": "query_log.json",
+    "db_config": "db_config.json",
+    "field_mapping": "field_mapping.json",
+    "search_report": "search_report.md",
+    "limitations": "limitations.md",
+    "query_plan": "query_plan.json",
+    "search_plan": "search_plan.md"
+  },
+  "output_contract_fields": {
+    "merged_records": "去重合并后的文献结果集",
+    "provenance": "每条合并记录到来源库/请求/原始响应的回溯",
+    "coverage": "库与字段覆盖、单库文献与遗漏",
+    "dedup_report": "重复判定与合并规则",
+    "conflicts": "字段冲突与消解",
+    "query_log": "查询与请求记录",
+    "status": "运行状态与缺口"
+  },
+  "contract_field_artifacts": {
+    "merged_records": "contract_fields/merged_records.json",
+    "provenance": "contract_fields/provenance.json",
+    "coverage": "contract_fields/coverage.json",
+    "dedup_report": "contract_fields/dedup_report.json",
+    "conflicts": "contract_fields/conflicts.json",
+    "query_log": "contract_fields/query_log.json",
+    "status": "contract_fields/status.json"
+  },
+  "mapping_log": {
+    "case_id": {
+      "primary": "case_id",
+      "rule": "verbatim case_id"
+    },
+    "merged_records": {
+      "primary": "merged_records.json",
+      "rule": "merged unique records"
+    },
+    "provenance": {
+      "primary": "provenance.json",
+      "rule": "cluster -> member -> field-source trace"
+    },
+    "coverage": {
+      "primary": "coverage_report.json",
+      "rule": "per-db/field coverage and gaps"
+    },
+    "dedup_report": {
+      "primary": "dedup_report.json",
+      "rule": "duplicate cluster report and rules"
+    },
+    "conflicts": {
+      "primary": "conflicts.json",
+      "rule": "field conflicts and resolutions"
+    },
+    "query_log": {
+      "primary": "query_log.json",
+      "rule": "query log / per-db queries"
+    },
+    "status": {
+      "primary": "partial",
+      "rule": "run status"
+    }
+  },
+  "degraded": true,
+  "needs_review": true,
+  "summary": {
+    "unique_works": 9,
+    "input_records": 14,
+    "duplicates_removed": 5,
+    "multi_source_clusters": 3,
+    "available_dbs": [
+      "crossref",
+      "europepmc",
+      "existing_state",
+      "openalex",
+      "pubmed"
+    ],
+    "missing_dbs": [
+      "semantic_scholar"
+    ],
+    "failed_sources": [
+      "semantic_scholar_response.json"
+    ],
+    "conflicts": 3,
+    "review_pairs": 1,
+    "reference_coverage": 66.7
+  },
+  "limitations": [
+    "Coverage is computed only over the supplied responses/import files; there is no live remote search and no claim of complete global coverage.",
+    "A missing field means none of the supplied sources provided it; it does not mean the work lacks it.",
+    "Citation counts are per-source snapshots and not comparable across databases (kept in cited_by per record).",
+    "Database failure/limit responses are reported under failed_sources/missing_dbs instead of being silently dropped."
+  ],
+  "unresolved": [
+    {
+      "issue": "source_failure",
+      "message": "semantic_scholar_response.json [semantic_scholar] error: Too Many Requests"
+    },
+    {
+      "issue": "missing_database",
+      "message": "semantic_scholar"
+    },
+    {
+      "issue": "borderline_duplicates",
+      "message": "1 pairs await human arbitration (arbitration_queue.json)"
+    }
+  ],
+  "sources": [
+    {
+      "file": "case.json",
+      "kind": "brief",
+      "sha256": "01232108a1fdd7497d86822192271496a74c9917d5bc7f91157fbbfc88b8a297"
+    },
+    {
+      "file": "crossref_response.json",
+      "kind": "response",
+      "sha256": "bd60f078eb2ae7a79eb9146c58cf9a7c3c6a9bac07fa8ecfa69ff74c189059cd"
+    },
+    {
+      "file": "europepmc_response.json",
+      "kind": "response",
+      "sha256": "e8a982c665a8bbd4c9b25f6b7b1fa8ec66fa4010d5a068d9749dbea361f1c0a9"
+    },
+    {
+      "file": "existing_import_state.json",
+      "kind": "existing",
+      "sha256": "532b934732f80418fa104c1224ff5980624b8d2216d28f6be4436077e7410daf"
+    },
+    {
+      "file": "openalex_response.json",
+      "kind": "response",
+      "sha256": "14f33f1bff1055d4d5d7959c2a14c3d8c15a22d396e676f4f2e054096932f4d9"
+    },
+    {
+      "file": "pubmed_response.json",
+      "kind": "response",
+      "sha256": "70821daa265dbbc02053dabff0c11b13b39c1d328022604db19208a6ef927a54"
+    },
+    {
+      "file": "queries.json",
+      "kind": "query_log",
+      "sha256": "b070feb9fb39171a452a097dc3c9ea0c8896f8bf61e3b5bb1c1acd9a078633d0"
+    },
+    {
+      "file": "reference_graph.json",
+      "kind": "references",
+      "sha256": "fe86752d57618b14f9d44cf6aa9e02dc71f5a250a6b87763db3d2f921e17938f"
+    },
+    {
+      "file": "semantic_scholar_response.json",
+      "kind": "response",
+      "sha256": "98b663cff0528547a8a3fb1a07aadef369749f9f691c8e37d047229f2c855ea3"
+    },
+    {
+      "file": "task.md",
+      "kind": "brief",
+      "sha256": "11c4709f3d1be6a69fa52b24eb66d0dbb41174902f6bba4fa653711baa063251"
+    }
+  ]
+}

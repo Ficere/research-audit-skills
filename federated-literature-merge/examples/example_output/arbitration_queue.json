@@ -1,0 +1,27 @@
+{
+  "case_id": "SYNTH-FEDERATED-001",
+  "note": "Borderline duplicate pairs that were NOT auto-merged. Resolve with a human: merge -> set merge=true in arbitration_decisions.json and re-run with --apply-decisions; or keep separate.",
+  "pairs": [
+    {
+      "record_a": "crossref:00005",
+      "record_b": "crossref:00006",
+      "db_a": "crossref",
+      "db_b": "crossref",
+      "title_a": "Machine learning for early cancer detection",
+      "title_b": "Machine learning for early cancer detection: a review",
+      "title_sim": 0.8854,
+      "authors_a": [
+        "wang"
+      ],
+      "authors_b": [
+        "wang"
+      ],
+      "author_overlap": 1,
+      "year_a": 2022,
+      "year_b": 2022,
+      "identifier_conflict": true,
+      "reason": "title similarity below auto-merge threshold or missing author/year support",
+      "suggested_action": "human review: merge if same work (online-first/print, subtitle variant) else keep separate"
+    }
+  ]
+}

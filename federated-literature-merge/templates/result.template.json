@@ -1,0 +1,41 @@
+{
+  "case_id": "CASE_ID_VERBATIM",
+  "status": "ok | partial",
+  "merged_records": "merged_records.json",
+  "provenance": "provenance.json",
+  "coverage": "coverage_report.json",
+  "dedup_report": "dedup_report.json",
+  "conflicts": "conflicts.json",
+  "query_log": "query_log.json",
+  "artifacts": {
+    "merged_records": "merged_records.json",
+    "merged_records_csv": "merged_records.csv",
+    "provenance": "provenance.json",
+    "dedup_report": "dedup_report.json",
+    "coverage_report": "coverage_report.json",
+    "arbitration_queue": "arbitration_queue.json",
+    "conflicts": "conflicts.json",
+    "query_log": "query_log.json",
+    "db_config": "db_config.json",
+    "field_mapping": "field_mapping.json",
+    "search_report": "search_report.md",
+    "limitations": "limitations.md"
+  },
+  "summary": {
+    "unique_works": 0,
+    "input_records": 0,
+    "duplicates_removed": 0,
+    "multi_source_clusters": 0,
+    "available_dbs": [],
+    "missing_dbs": [],
+    "failed_sources": [],
+    "conflicts": 0,
+    "review_pairs": 0,
+    "reference_coverage": null
+  },
+  "degraded": false,
+  "needs_review": false,
+  "limitations": [],
+  "unresolved": [],
+  "note": "Replace every output_contract field from the real case.json with its artifact path; this template shows the shape only."
+}
