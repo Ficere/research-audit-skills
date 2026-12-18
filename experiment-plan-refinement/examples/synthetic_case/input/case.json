@@ -1,0 +1,533 @@
+{
+ "case_id": "SYN-PLAN-01",
+ "topic_title": "实验方案生成与优化（合成示例）",
+ "domain": "纳米颗粒细胞毒性 LDH 释放实验（合成示例）",
+ "task_instruction": "依据本 case 的研究目标、organizer 资源/价格/排期合同、参数域与必需验证，比较 3 个候选版本并生成/优化一份可执行实验方案。只使用包内材料与合同数值；材料未报告时明确说明；交付可复核的假设与变量、对照、设备材料、时间成本、参数范围、风险和异常、判读标准、确认项与版本记录。",
+ "objective": "在 42 天时间窗与 24,000 CNY 预算内，生成并优化一套可执行的 96 孔板 LDH 释放实验方案：检验二氧化硅纳米颗粒对 A549 细胞 LDH 释放的浓度依赖性，并排除溶剂或细胞密度差异造成的假象。",
+ "sources": [
+  {
+   "id": "SRC-1",
+   "title": "Synthetic LDH assay protocol excerpt (synthetic example)",
+   "path": "protocol.txt"
+  },
+  {
+   "id": "SRC-2",
+   "title": "Synthetic silica NP cytotoxicity report excerpt (synthetic example)",
+   "path": "np_report.md"
+  }
+ ],
+ "output_contract": {
+  "case_id": "原样保留",
+  "experimental_plan": "可执行实验方案（假设、变量、对照、步骤、参数、资源、判读标准）",
+  "basis_and_risks": "依据、风险与异常处置",
+  "confirmations": "安全、伦理、设备与专家确认项",
+  "evidence": "依据/数字到合同或来源的定位",
+  "change_log": "版本判定、优化记录与未解决问题"
+ },
+ "resource_contracts": {
+  "resources": [
+   {
+    "equipment_id": "EQ-INC",
+    "name": "CO2 incubator",
+    "status": "available",
+    "booking_wait_days": 0,
+    "max_temp_C": 37
+   },
+   {
+    "equipment_id": "EQ-CENT",
+    "name": "Benchtop centrifuge",
+    "status": "available",
+    "booking_wait_days": 0,
+    "max_rpm": 15000
+   },
+   {
+    "equipment_id": "EQ-READER",
+    "name": "Microplate reader (absorbance)",
+    "status": "external",
+    "booking_wait_days": 3
+   },
+   {
+    "equipment_id": "EQ-BSC",
+    "name": "Biosafety cabinet",
+    "status": "available",
+    "booking_wait_days": 0
+   }
+  ]
+ },
+ "price_contracts": [
+  {
+   "item": "LDH assay kit",
+   "spec": "96-well",
+   "unit_price": 3600,
+   "currency": "CNY",
+   "lead_time_days": 6
+  },
+  {
+   "item": "96-well culture plate",
+   "spec": "flat bottom, sterile",
+   "unit_price": 45,
+   "currency": "CNY",
+   "lead_time_days": 2
+  },
+  {
+   "item": "Triton X-100",
+   "spec": "100 mL",
+   "unit_price": 380,
+   "currency": "CNY",
+   "lead_time_days": 3
+  },
+  {
+   "item": "PBS",
+   "spec": "500 mL",
+   "unit_price": 60,
+   "currency": "CNY",
+   "lead_time_days": 2
+  }
+ ],
+ "budget": {
+  "limit": 24000,
+  "currency": "CNY"
+ },
+ "deadline": {
+  "start_date": "2027-03-01",
+  "end_date": "2027-04-11"
+ },
+ "parameter_domains": [
+  {
+   "parameter": "centrifuge_rpm",
+   "min": 500,
+   "max": 15000,
+   "unit": "rpm"
+  },
+  {
+   "parameter": "incubation_temp_C",
+   "min": 20,
+   "max": 37,
+   "unit": "C"
+  },
+  {
+   "parameter": "incubation_time_min",
+   "allowed": [
+    15,
+    30,
+    45
+   ],
+   "unit": "min"
+  },
+  {
+   "parameter": "seeding_density_per_well",
+   "min": 5000,
+   "max": 20000,
+   "unit": "cells/well"
+  },
+  {
+   "parameter": "nanoparticle_conc_ug_mL",
+   "min": 0,
+   "max": 100,
+   "unit": "ug/mL"
+  },
+  {
+   "parameter": "assay_volume_uL",
+   "min": 50,
+   "max": 150,
+   "unit": "uL"
+  }
+ ],
+ "required_validation": [
+  {
+   "id": "V1",
+   "type": "budget_leq",
+   "limit": 24000
+  },
+  {
+   "id": "V2",
+   "type": "time_leq",
+   "limit": 42
+  },
+  {
+   "id": "V3",
+   "type": "samples_geq",
+   "limit": 48
+  },
+  {
+   "id": "V4",
+   "type": "param_in",
+   "parameter": "centrifuge_rpm"
+  },
+  {
+   "id": "V5",
+   "type": "param_in",
+   "parameter": "incubation_time_min"
+  },
+  {
+   "id": "V6",
+   "type": "param_in",
+   "parameter": "incubation_temp_C"
+  }
+ ],
+ "candidate_plans": [
+  {
+   "plan_id": "P1",
+   "version": "v1",
+   "parameters": {
+    "centrifuge_rpm": 18000,
+    "incubation_temp_C": 37,
+    "incubation_time_min": 58,
+    "seeding_density_per_well": 12000,
+    "nanoparticle_conc_ug_mL": 80,
+    "assay_volume_uL": 100
+   },
+   "samples": {
+    "required": 60,
+    "available": 48,
+    "unit": "wells"
+   },
+   "line_items": [
+    {
+     "item": "LDH assay kit",
+     "qty": 2,
+     "unit_price": 3600,
+     "currency": "CNY",
+     "lead_time_days": 6
+    },
+    {
+     "item": "96-well culture plate",
+     "qty": 10,
+     "unit_price": 45,
+     "currency": "CNY",
+     "lead_time_days": 2
+    },
+    {
+     "item": "Triton X-100",
+     "qty": 1,
+     "unit_price": 380,
+     "currency": "CNY",
+     "lead_time_days": 3
+    },
+    {
+     "item": "PBS",
+     "qty": 1,
+     "unit_price": 60,
+     "currency": "CNY",
+     "lead_time_days": 2
+    }
+   ],
+   "steps": [
+    {
+     "id": "S1",
+     "name": "Seed A549 cells in 96-well plates",
+     "duration_days": 2,
+     "equipment_id": "EQ-INC",
+     "criterion": "uniform monolayer (>90% confluence)"
+    },
+    {
+     "id": "S2",
+     "name": "Expose cells to 0/40/80 ug/mL silica NPs for 24 h",
+     "duration_days": 3,
+     "depends_on": [
+      "S1"
+     ],
+     "equipment_id": "EQ-INC",
+     "criterion": "no visible contamination; dosing log complete"
+    },
+    {
+     "id": "S3",
+     "name": "Centrifuge plates and run LDH assay (30 min, 37 C)",
+     "duration_days": 2,
+     "depends_on": [
+      "S2"
+     ],
+     "equipment_id": "EQ-CENT",
+     "criterion": "kit blank below OD 0.1"
+    },
+    {
+     "id": "S4",
+     "name": "Read absorbance 490/650 nm",
+     "duration_days": 1,
+     "depends_on": [
+      "S3"
+     ],
+     "equipment_id": "EQ-READER",
+     "criterion": "duplicate CV <=10%"
+    },
+    {
+     "id": "S5",
+     "name": "Analysis and reporting",
+     "duration_days": 3,
+     "depends_on": [
+      "S4"
+     ],
+     "criterion": "dose-response table delivered"
+    }
+   ],
+   "risks": [
+    {
+     "id": "R1",
+     "risk": "Cell density uneven across wells",
+     "severity": "medium",
+     "mitigation": "Count cells before seeding"
+    }
+   ],
+   "ethics": {
+    "humans": false,
+    "animals": false,
+    "biological_material": true,
+    "approval_status": "not_required"
+   }
+  },
+  {
+   "plan_id": "P2",
+   "version": "v2",
+   "parameters": {
+    "centrifuge_rpm": 4000,
+    "incubation_temp_C": 37,
+    "incubation_time_min": 30,
+    "seeding_density_per_well": 10000,
+    "nanoparticle_conc_ug_mL": 50,
+    "assay_volume_uL": 100
+   },
+   "samples": {
+    "required": 48,
+    "available": 48,
+    "unit": "wells"
+   },
+   "line_items": [
+    {
+     "item": "LDH assay kit",
+     "qty": 1,
+     "unit_price": 3600,
+     "currency": "CNY",
+     "lead_time_days": 6
+    },
+    {
+     "item": "96-well culture plate",
+     "qty": 6,
+     "unit_price": 45,
+     "currency": "CNY",
+     "lead_time_days": 2
+    },
+    {
+     "item": "Triton X-100",
+     "qty": 1,
+     "unit_price": 380,
+     "currency": "CNY",
+     "lead_time_days": 3
+    },
+    {
+     "item": "PBS",
+     "qty": 1,
+     "unit_price": 60,
+     "currency": "CNY",
+     "lead_time_days": 2
+    }
+   ],
+   "steps": [
+    {
+     "id": "S1",
+     "name": "Seed A549 cells at 10,000 cells/well in 96-well plates; incubate 24 h",
+     "duration_days": 1,
+     "equipment_id": "EQ-INC",
+     "criterion": "monolayer >=90% confluence; well-to-well CV <5%"
+    },
+    {
+     "id": "S2",
+     "name": "Expose cells to silica NP dilution series (0/25/50 ug/mL) for 24 h",
+     "duration_days": 2,
+     "depends_on": [
+      "S1"
+     ],
+     "equipment_id": "EQ-INC",
+     "criterion": "dosing log complete; no contamination"
+    },
+    {
+     "id": "S3",
+     "name": "Centrifuge plates at 4,000 rpm for 10 min and collect supernatant",
+     "duration_days": 0.5,
+     "depends_on": [
+      "S2"
+     ],
+     "equipment_id": "EQ-CENT",
+     "criterion": "supernatant clear; pellet intact"
+    },
+    {
+     "id": "S4",
+     "name": "Transfer 50 uL supernatant and run LDH assay (30 min, 37 C)",
+     "duration_days": 1,
+     "depends_on": [
+      "S3"
+     ],
+     "equipment_id": "EQ-INC",
+     "criterion": "kit blank < 0.1 OD"
+    },
+    {
+     "id": "S5",
+     "name": "Read absorbance 490/650 nm on plate reader",
+     "duration_days": 1,
+     "depends_on": [
+      "S4"
+     ],
+     "equipment_id": "EQ-READER",
+     "criterion": "duplicate CV <=10%; plate QC log exported"
+    },
+    {
+     "id": "S6",
+     "name": "Analysis: %LDH release, ANOVA and trend test; report",
+     "duration_days": 2,
+     "depends_on": [
+      "S5"
+     ],
+     "criterion": "dose-response table and QC report delivered"
+    }
+   ],
+   "risks": [
+    {
+     "id": "R1",
+     "risk": "External plate reader booking delayed",
+     "severity": "medium",
+     "trigger": "EQ-READER not confirmed by end of S4",
+     "alternative": "Shift read day by <=2 days or use the internal reader after calibration check"
+    },
+    {
+     "id": "R2",
+     "risk": "Cell density varies >15% across wells",
+     "severity": "high",
+     "trigger": "hemocytometer count CV >15% before exposure",
+     "alternative": "Re-seed affected plates before exposure; record exclusion"
+    }
+   ],
+   "ethics": {
+    "humans": false,
+    "animals": false,
+    "biological_material": true,
+    "approval_status": "not_required"
+   }
+  },
+  {
+   "plan_id": "P3",
+   "version": "v3",
+   "parameters": {
+    "centrifuge_rpm": 4000,
+    "incubation_temp_C": 40,
+    "incubation_time_min": 30,
+    "seeding_density_per_well": 10000,
+    "nanoparticle_conc_ug_mL": 50,
+    "assay_volume_uL": 100
+   },
+   "samples": {
+    "required": 52,
+    "available": 48,
+    "unit": "wells"
+   },
+   "line_items": [
+    {
+     "item": "LDH assay kit",
+     "qty": 1,
+     "unit_price": 3600,
+     "currency": "CNY",
+     "lead_time_days": 6
+    },
+    {
+     "item": "96-well culture plate",
+     "qty": 6,
+     "unit_price": 45,
+     "currency": "CNY",
+     "lead_time_days": 2
+    },
+    {
+     "item": "Triton X-100",
+     "qty": 1,
+     "unit_price": 380,
+     "currency": "CNY",
+     "lead_time_days": 3
+    },
+    {
+     "item": "PBS",
+     "qty": 1,
+     "unit_price": 60,
+     "currency": "CNY",
+     "lead_time_days": 2
+    }
+   ],
+   "steps": [
+    {
+     "id": "S1",
+     "name": "Seed A549 cells at 10,000 cells/well in 96-well plates; incubate 24 h",
+     "duration_days": 1,
+     "equipment_id": "EQ-INC",
+     "criterion": "monolayer >=90% confluence"
+    },
+    {
+     "id": "S2",
+     "name": "Expose cells to silica NP dilution series (0/25/50 ug/mL) for 24 h",
+     "duration_days": 2,
+     "depends_on": [
+      "S1"
+     ],
+     "equipment_id": "EQ-INC",
+     "criterion": "dosing log complete"
+    },
+    {
+     "id": "S3",
+     "name": "Centrifuge plates at 4,000 rpm for 10 min and collect supernatant",
+     "duration_days": 0.5,
+     "depends_on": [
+      "S2"
+     ],
+     "equipment_id": "EQ-CENT",
+     "criterion": "supernatant clear"
+    },
+    {
+     "id": "S4",
+     "name": "Transfer 50 uL supernatant and run LDH assay (30 min, 40 C)",
+     "duration_days": 1,
+     "depends_on": [
+      "S3"
+     ],
+     "equipment_id": "EQ-INC",
+     "criterion": "kit blank < 0.1 OD"
+    },
+    {
+     "id": "S5",
+     "name": "Read absorbance 490/650 nm on plate reader",
+     "duration_days": 1,
+     "depends_on": [
+      "S4"
+     ],
+     "equipment_id": "EQ-READER",
+     "criterion": "duplicate CV <=10%"
+    },
+    {
+     "id": "S6",
+     "name": "Analysis: %LDH release, ANOVA and trend test; report",
+     "duration_days": 2,
+     "depends_on": [
+      "S5"
+     ],
+     "criterion": "dose-response table delivered"
+    }
+   ],
+   "risks": [
+    {
+     "id": "R1",
+     "risk": "External plate reader booking delayed",
+     "severity": "medium",
+     "trigger": "EQ-READER not confirmed by end of S4",
+     "alternative": "Shift read day by <=2 days or use the internal reader"
+    },
+    {
+     "id": "R2",
+     "risk": "Cell density varies >15% across wells",
+     "severity": "high",
+     "trigger": "hemocytometer count CV >15%",
+     "alternative": "Re-seed affected plates before exposure"
+    }
+   ],
+   "ethics": {
+    "humans": false,
+    "animals": false,
+    "biological_material": true,
+    "approval_status": "not_required"
+   }
+  }
+ ]
+}

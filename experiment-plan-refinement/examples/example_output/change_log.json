@@ -1,0 +1,87 @@
+{
+ "case_id": "SYN-PLAN-01",
+ "generated_at_utc": "2026-12-18T21:22:27Z",
+ "actions": [
+  {
+   "what": "读取 case 与材料",
+   "by": "read_case.py",
+   "detail": "case SYN-PLAN-01; 材料 2 个；output_contract 字段 ['case_id', 'experimental_plan', 'basis_and_risks', 'confirmations', 'evidence', 'change_log']"
+  },
+  {
+   "what": "归一 contracts 与候选版本",
+   "by": "extract_plan.py",
+   "detail": "候选 3 个；参数域 6；必需验证 6；价格合同 4；资源合同 4"
+  },
+  {
+   "what": "确定性重算",
+   "by": "recompute.py",
+   "detail": "成本=sum(qty×合同单价)；工期=关键路径+max(货期,审批)+设备等待；参数域/设备上限/必需验证逐条求值"
+  },
+  {
+   "what": "生成并优化实验方案（Agent）",
+   "by": "agent (this run)",
+   "detail": "最终方案基于 P2；假设 2、变量 4、对照 3、步骤 6、判读标准 2、风险 3、确认 4"
+  },
+  {
+   "what": "版本判定与 optimize 记录（Agent）",
+   "by": "agent (this run)",
+   "detail": "versions 3；recommended P2；refinements 1"
+  },
+  {
+   "what": "自动校验",
+   "by": "validate_plan.py",
+   "detail": "status=PASS；violations=0；warnings=0"
+  },
+  {
+   "what": "组装交付",
+   "by": "assemble.py",
+   "detail": "experimental_plan.md + plan/calculations/revisions/risks/confirmations/evidence/result"
+  }
+ ],
+ "agent_edits": [],
+ "human_confirmations": [
+  {
+   "id": "C1",
+   "topic": "safety_ethics",
+   "question": "A549 细胞与二氧化硅纳米颗粒废液是否需要生物安全或危废特殊处置审批？",
+   "owner": "实验室生物安全负责人",
+   "status": "open"
+  },
+  {
+   "id": "C2",
+   "topic": "equipment_availability",
+   "question": "第 9 天的外协酶标仪 EQ-READER 是否可预约？等待 3 天是否准确？",
+   "owner": "平台设备管理员",
+   "status": "open"
+  },
+  {
+   "id": "C3",
+   "topic": "expert",
+   "question": "PI 是否确认 50 µg/mL 为最高测试浓度、8,000 cells/well 为优化接种密度？",
+   "owner": "项目负责人（PI）",
+   "status": "open"
+  },
+  {
+   "id": "C4",
+   "topic": "materials",
+   "question": "LDH 试剂盒货期 6 天与 6 块 96 孔板库存能否在第 1 天到位？",
+   "owner": "采购/实验室管理员",
+   "status": "open"
+  }
+ ],
+ "unresolved": [
+  "C1: A549 细胞与二氧化硅纳米颗粒废液是否需要生物安全或危废特殊处置审批？",
+  "C2: 第 9 天的外协酶标仪 EQ-READER 是否可预约？等待 3 天是否准确？",
+  "C3: PI 是否确认 50 µg/mL 为最高测试浓度、8,000 cells/well 为优化接种密度？",
+  "C4: LDH 试剂盒货期 6 天与 6 块 96 孔板库存能否在第 1 天到位？",
+  "纳米颗粒沉降与细胞密度混杂需要溶剂对照与密度记录来界定（SRC-2 提及）。",
+  "48 个样本（wells）与 6 块板/每处理 3 复孔的对应关系需在排板时逐板核对。"
+ ],
+ "unresolved_notes": [],
+ "assumptions": [
+  "方案数值只来自 case 合同与候选计划字段；重算公式见 calculations.json。",
+  "organizer 资源/价格/排期合同是规划口径，不是实际实验室、供应商或审批结论。",
+  "所有未确认事项（安全/伦理、设备可用性、专家口径）保持 open，不写成已完成事实。"
+ ],
+ "warnings": []
+}

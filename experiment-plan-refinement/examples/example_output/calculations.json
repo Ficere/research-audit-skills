@@ -1,0 +1,1965 @@
+{
+ "case_id": "SYN-PLAN-01",
+ "generated_by": "recompute.py",
+ "contracts_digest": {
+  "budget": 24000.0,
+  "currency": "CNY",
+  "deadline": {
+   "start_date": "2027-03-01",
+   "end_date": "2027-04-11",
+   "window_days": 42.0,
+   "raw": {
+    "start_date": "2027-03-01",
+    "end_date": "2027-04-11"
+   },
+   "source_ref": "case.json#deadline",
+   "window_inclusive": true
+  },
+  "resources": [
+   {
+    "equipment_id": "EQ-INC",
+    "status": "available",
+    "booking_wait_days": 0.0,
+    "limits": {
+     "max_temp_C": 37.0
+    }
+   },
+   {
+    "equipment_id": "EQ-CENT",
+    "status": "available",
+    "booking_wait_days": 0.0,
+    "limits": {
+     "max_rpm": 15000.0
+    }
+   },
+   {
+    "equipment_id": "EQ-READER",
+    "status": "external",
+    "booking_wait_days": 3.0,
+    "limits": {}
+   },
+   {
+    "equipment_id": "EQ-BSC",
+    "status": "available",
+    "booking_wait_days": 0.0,
+    "limits": {}
+   }
+  ],
+  "price_contracts": [
+   {
+    "item": "LDH assay kit",
+    "unit_price": 3600.0,
+    "lead_time_days": 6.0,
+    "spec": "96-well"
+   },
+   {
+    "item": "96-well culture plate",
+    "unit_price": 45.0,
+    "lead_time_days": 2.0,
+    "spec": "flat bottom, sterile"
+   },
+   {
+    "item": "Triton X-100",
+    "unit_price": 380.0,
+    "lead_time_days": 3.0,
+    "spec": "100 mL"
+   },
+   {
+    "item": "PBS",
+    "unit_price": 60.0,
+    "lead_time_days": 2.0,
+    "spec": "500 mL"
+   }
+  ],
+  "parameter_domains": [
+   {
+    "parameter": "centrifuge_rpm",
+    "min": 500.0,
+    "max": 15000.0,
+    "allowed": null,
+    "unit": "rpm",
+    "source_ref": "case.json#parameter_domains[0]"
+   },
+   {
+    "parameter": "incubation_temp_C",
+    "min": 20.0,
+    "max": 37.0,
+    "allowed": null,
+    "unit": "C",
+    "source_ref": "case.json#parameter_domains[1]"
+   },
+   {
+    "parameter": "incubation_time_min",
+    "min": null,
+    "max": null,
+    "allowed": [
+     15,
+     30,
+     45
+    ],
+    "unit": "min",
+    "source_ref": "case.json#parameter_domains[2]"
+   },
+   {
+    "parameter": "seeding_density_per_well",
+    "min": 5000.0,
+    "max": 20000.0,
+    "allowed": null,
+    "unit": "cells/well",
+    "source_ref": "case.json#parameter_domains[3]"
+   },
+   {
+    "parameter": "nanoparticle_conc_ug_mL",
+    "min": 0.0,
+    "max": 100.0,
+    "allowed": null,
+    "unit": "ug/mL",
+    "source_ref": "case.json#parameter_domains[4]"
+   },
+   {
+    "parameter": "assay_volume_uL",
+    "min": 50.0,
+    "max": 150.0,
+    "allowed": null,
+    "unit": "uL",
+    "source_ref": "case.json#parameter_domains[5]"
+   }
+  ],
+  "required_validation": [
+   {
+    "id": "V1",
+    "type": "budget_leq",
+    "limit": 24000.0,
+    "parameter": "",
+    "operator": "",
+    "description": "",
+    "raw": {
+     "id": "V1",
+     "type": "budget_leq",
+     "limit": 24000
+    },
+    "source_ref": "case.json#required_validation[0]"
+   },
+   {
+    "id": "V2",
+    "type": "time_leq",
+    "limit": 42.0,
+    "parameter": "",
+    "operator": "",
+    "description": "",
+    "raw": {
+     "id": "V2",
+     "type": "time_leq",
+     "limit": 42
+    },
+    "source_ref": "case.json#required_validation[1]"
+   },
+   {
+    "id": "V3",
+    "type": "samples_geq",
+    "limit": 48.0,
+    "parameter": "",
+    "operator": "",
+    "description": "",
+    "raw": {
+     "id": "V3",
+     "type": "samples_geq",
+     "limit": 48
+    },
+    "source_ref": "case.json#required_validation[2]"
+   },
+   {
+    "id": "V4",
+    "type": "param_in",
+    "limit": null,
+    "parameter": "centrifuge_rpm",
+    "operator": "",
+    "description": "",
+    "raw": {
+     "id": "V4",
+     "type": "param_in",
+     "parameter": "centrifuge_rpm"
+    },
+    "source_ref": "case.json#required_validation[3]"
+   },
+   {
+    "id": "V5",
+    "type": "param_in",
+    "limit": null,
+    "parameter": "incubation_time_min",
+    "operator": "",
+    "description": "",
+    "raw": {
+     "id": "V5",
+     "type": "param_in",
+     "parameter": "incubation_time_min"
+    },
+    "source_ref": "case.json#required_validation[4]"
+   },
+   {
+    "id": "V6",
+    "type": "param_in",
+    "limit": null,
+    "parameter": "incubation_temp_C",
+    "operator": "",
+    "description": "",
+    "raw": {
+     "id": "V6",
+     "type": "param_in",
+     "parameter": "incubation_temp_C"
+    },
+    "source_ref": "case.json#required_validation[5]"
+   }
+  ],
+  "notes": []
+ },
+ "candidates": {
+  "P1": {
+   "plan_id": "P1",
+   "version": "v1",
+   "cost_total": 8090.0,
+   "currency": "CNY",
+   "budget_limit": 24000.0,
+   "budget_delta": 15910.0,
+   "budget_within": true,
+   "items": [
+    {
+     "item": "LDH assay kit",
+     "qty": 2.0,
+     "spec": "",
+     "unit_price_listed": 3600.0,
+     "unit_price_used": 3600.0,
+     "currency": "CNY",
+     "subtotal": 7200.0,
+     "lead_time_days": 6.0,
+     "lead_time_listed": 6.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[0]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    },
+    {
+     "item": "96-well culture plate",
+     "qty": 10.0,
+     "spec": "",
+     "unit_price_listed": 45.0,
+     "unit_price_used": 45.0,
+     "currency": "CNY",
+     "subtotal": 450.0,
+     "lead_time_days": 2.0,
+     "lead_time_listed": 2.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[1]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    },
+    {
+     "item": "Triton X-100",
+     "qty": 1.0,
+     "spec": "",
+     "unit_price_listed": 380.0,
+     "unit_price_used": 380.0,
+     "currency": "CNY",
+     "subtotal": 380.0,
+     "lead_time_days": 3.0,
+     "lead_time_listed": 3.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[2]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    },
+    {
+     "item": "PBS",
+     "qty": 1.0,
+     "spec": "",
+     "unit_price_listed": 60.0,
+     "unit_price_used": 60.0,
+     "currency": "CNY",
+     "subtotal": 60.0,
+     "lead_time_days": 2.0,
+     "lead_time_listed": 2.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[3]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    }
+   ],
+   "lead_time_max_days": 6.0,
+   "critical_path_days": 11.0,
+   "critical_path_method": "longest_path_dag",
+   "critical_path_notes": [],
+   "per_step_end": {
+    "S1": 2.0,
+    "S2": 5.0,
+    "S3": 7.0,
+    "S4": 8.0,
+    "S5": 11.0
+   },
+   "approval_lead_days": 0.0,
+   "approval_status": "not_required",
+   "booking_wait_days": 3.0,
+   "booking_wait_by_equipment": {
+    "EQ-INC": 0.0,
+    "EQ-CENT": 0.0,
+    "EQ-READER": 3.0
+   },
+   "duration_days": 20.0,
+   "duration_formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+   "window_days": 42.0,
+   "time_within": true,
+   "samples": {
+    "required": 60.0,
+    "available": 48.0,
+    "shortage": 12.0,
+    "unit": "wells"
+   },
+   "domain_checks": [
+    {
+     "parameter": "centrifuge_rpm",
+     "value": 18000,
+     "min": 500.0,
+     "max": 15000.0,
+     "allowed": null,
+     "unit": "rpm",
+     "status": "out_of_domain",
+     "domain_ref": "case.json#parameter_domains[0]"
+    },
+    {
+     "parameter": "incubation_temp_C",
+     "value": 37,
+     "min": 20.0,
+     "max": 37.0,
+     "allowed": null,
+     "unit": "C",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[1]"
+    },
+    {
+     "parameter": "incubation_time_min",
+     "value": 58,
+     "min": null,
+     "max": null,
+     "allowed": [
+      15,
+      30,
+      45
+     ],
+     "unit": "min",
+     "status": "out_of_domain",
+     "domain_ref": "case.json#parameter_domains[2]"
+    },
+    {
+     "parameter": "seeding_density_per_well",
+     "value": 12000,
+     "min": 5000.0,
+     "max": 20000.0,
+     "allowed": null,
+     "unit": "cells/well",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[3]"
+    },
+    {
+     "parameter": "nanoparticle_conc_ug_mL",
+     "value": 80,
+     "min": 0.0,
+     "max": 100.0,
+     "allowed": null,
+     "unit": "ug/mL",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[4]"
+    },
+    {
+     "parameter": "assay_volume_uL",
+     "value": 100,
+     "min": 50.0,
+     "max": 150.0,
+     "allowed": null,
+     "unit": "uL",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[5]"
+    }
+   ],
+   "capability_checks": [
+    {
+     "equipment_id": "EQ-INC",
+     "limit": "max_temp_c",
+     "limit_value": 37.0,
+     "parameter": "incubation_temp_C",
+     "value": 37.0,
+     "passed": true,
+     "source_ref": "case.json#resource_contracts[0]"
+    },
+    {
+     "equipment_id": "EQ-CENT",
+     "limit": "max_rpm",
+     "limit_value": 15000.0,
+     "parameter": "centrifuge_rpm",
+     "value": 18000.0,
+     "passed": false,
+     "source_ref": "case.json#resource_contracts[1]"
+    }
+   ],
+   "equipment_used": [
+    {
+     "equipment_id": "EQ-INC",
+     "name": "CO2 incubator",
+     "step": "S1",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[0]",
+     "match": null,
+     "limit_spec": {
+      "max_temp_C": 37.0
+     }
+    },
+    {
+     "equipment_id": "EQ-INC",
+     "name": "CO2 incubator",
+     "step": "S2",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[0]",
+     "match": null,
+     "limit_spec": {
+      "max_temp_C": 37.0
+     }
+    },
+    {
+     "equipment_id": "EQ-CENT",
+     "name": "Benchtop centrifuge",
+     "step": "S3",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[1]",
+     "match": null,
+     "limit_spec": {
+      "max_rpm": 15000.0
+     }
+    },
+    {
+     "equipment_id": "EQ-READER",
+     "name": "Microplate reader (absorbance)",
+     "step": "S4",
+     "status": "external",
+     "booking_wait_days": 3.0,
+     "source_ref": "case.json#resource_contracts[2]",
+     "match": null,
+     "limit_spec": {}
+    }
+   ],
+   "unavailable_equipment": [],
+   "ethics": {
+    "flags": {
+     "humans": false,
+     "animals": false,
+     "biological_material": true
+    },
+    "approval_status": "not_required",
+    "approval_lead_days": 0.0,
+    "ok": true
+   },
+   "negatives": [
+    {
+     "code": "samples_shortage",
+     "detail": "required 60.0 > available 48.0",
+     "value": 12.0
+    },
+    {
+     "code": "param_out_of_domain",
+     "parameter": "centrifuge_rpm",
+     "value": 18000,
+     "detail": "centrifuge_rpm=18000 not in domain 500.0..15000.0 allowed=None"
+    },
+    {
+     "code": "param_out_of_domain",
+     "parameter": "incubation_time_min",
+     "value": 58,
+     "detail": "incubation_time_min=58 not in domain None..None allowed=[15, 30, 45]"
+    },
+    {
+     "code": "equipment_limit_exceeded",
+     "parameter": "centrifuge_rpm",
+     "value": 18000.0,
+     "limit": 15000.0,
+     "detail": "EQ-CENT max_rpm=15000.0 but centrifuge_rpm=18000.0"
+    }
+   ],
+   "conditions": [
+    {
+     "code": "equipment_condition",
+     "equipment_id": "EQ-READER",
+     "detail": "status external; booking wait 3 d"
+    }
+   ],
+   "notes": [],
+   "parameters": {
+    "centrifuge_rpm": 18000,
+    "incubation_temp_C": 37,
+    "incubation_time_min": 58,
+    "seeding_density_per_well": 12000,
+    "nanoparticle_conc_ug_mL": 80,
+    "assay_volume_uL": 100
+   },
+   "step_count": 5,
+   "line_item_count": 4,
+   "validation_results": [
+    {
+     "id": "V1",
+     "type": "budget_leq",
+     "parameter": "",
+     "limit": 24000.0,
+     "operator": "",
+     "passed": true,
+     "computed": 8090.0,
+     "detail": "cost 8090 <= 24000.0",
+     "formula": "sum(qty*contract_unit_price)",
+     "source_ref": "case.json#required_validation[0]"
+    },
+    {
+     "id": "V2",
+     "type": "time_leq",
+     "parameter": "",
+     "limit": 42.0,
+     "operator": "",
+     "passed": true,
+     "computed": 20.0,
+     "detail": "duration 20 d <= 42.0 d",
+     "formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+     "source_ref": "case.json#required_validation[1]"
+    },
+    {
+     "id": "V3",
+     "type": "samples_geq",
+     "parameter": "",
+     "limit": 48.0,
+     "operator": "",
+     "passed": false,
+     "computed": 48.0,
+     "detail": "available samples 48.0 >= 48.0; shortage 12 (required 60.0)",
+     "formula": "",
+     "source_ref": "case.json#required_validation[2]"
+    },
+    {
+     "id": "V4",
+     "type": "param_in",
+     "parameter": "centrifuge_rpm",
+     "limit": null,
+     "operator": "",
+     "passed": false,
+     "computed": 18000,
+     "detail": "centrifuge_rpm=18000 in 500.0..15000.0 allowed=None -> out_of_domain",
+     "formula": "",
+     "source_ref": "case.json#required_validation[3]"
+    },
+    {
+     "id": "V5",
+     "type": "param_in",
+     "parameter": "incubation_time_min",
+     "limit": null,
+     "operator": "",
+     "passed": false,
+     "computed": 58,
+     "detail": "incubation_time_min=58 in None..None allowed=[15, 30, 45] -> out_of_domain",
+     "formula": "",
+     "source_ref": "case.json#required_validation[4]"
+    },
+    {
+     "id": "V6",
+     "type": "param_in",
+     "parameter": "incubation_temp_C",
+     "limit": null,
+     "operator": "",
+     "passed": true,
+     "computed": 37,
+     "detail": "incubation_temp_C=37 in 20.0..37.0 allowed=None -> ok",
+     "formula": "",
+     "source_ref": "case.json#required_validation[5]"
+    }
+   ],
+   "failed_validations": [
+    "V3",
+    "V4",
+    "V5"
+   ],
+   "unverified_validations": [],
+   "viable": false
+  },
+  "P2": {
+   "plan_id": "P2",
+   "version": "v2",
+   "cost_total": 4310.0,
+   "currency": "CNY",
+   "budget_limit": 24000.0,
+   "budget_delta": 19690.0,
+   "budget_within": true,
+   "items": [
+    {
+     "item": "LDH assay kit",
+     "qty": 1.0,
+     "spec": "",
+     "unit_price_listed": 3600.0,
+     "unit_price_used": 3600.0,
+     "currency": "CNY",
+     "subtotal": 3600.0,
+     "lead_time_days": 6.0,
+     "lead_time_listed": 6.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[0]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    },
+    {
+     "item": "96-well culture plate",
+     "qty": 6.0,
+     "spec": "",
+     "unit_price_listed": 45.0,
+     "unit_price_used": 45.0,
+     "currency": "CNY",
+     "subtotal": 270.0,
+     "lead_time_days": 2.0,
+     "lead_time_listed": 2.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[1]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    },
+    {
+     "item": "Triton X-100",
+     "qty": 1.0,
+     "spec": "",
+     "unit_price_listed": 380.0,
+     "unit_price_used": 380.0,
+     "currency": "CNY",
+     "subtotal": 380.0,
+     "lead_time_days": 3.0,
+     "lead_time_listed": 3.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[2]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    },
+    {
+     "item": "PBS",
+     "qty": 1.0,
+     "spec": "",
+     "unit_price_listed": 60.0,
+     "unit_price_used": 60.0,
+     "currency": "CNY",
+     "subtotal": 60.0,
+     "lead_time_days": 2.0,
+     "lead_time_listed": 2.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[3]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    }
+   ],
+   "lead_time_max_days": 6.0,
+   "critical_path_days": 7.5,
+   "critical_path_method": "longest_path_dag",
+   "critical_path_notes": [],
+   "per_step_end": {
+    "S1": 1.0,
+    "S2": 3.0,
+    "S3": 3.5,
+    "S4": 4.5,
+    "S5": 5.5,
+    "S6": 7.5
+   },
+   "approval_lead_days": 0.0,
+   "approval_status": "not_required",
+   "booking_wait_days": 3.0,
+   "booking_wait_by_equipment": {
+    "EQ-INC": 0.0,
+    "EQ-CENT": 0.0,
+    "EQ-READER": 3.0
+   },
+   "duration_days": 16.5,
+   "duration_formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+   "window_days": 42.0,
+   "time_within": true,
+   "samples": {
+    "required": 48.0,
+    "available": 48.0,
+    "shortage": 0.0,
+    "unit": "wells"
+   },
+   "domain_checks": [
+    {
+     "parameter": "centrifuge_rpm",
+     "value": 4000,
+     "min": 500.0,
+     "max": 15000.0,
+     "allowed": null,
+     "unit": "rpm",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[0]"
+    },
+    {
+     "parameter": "incubation_temp_C",
+     "value": 37,
+     "min": 20.0,
+     "max": 37.0,
+     "allowed": null,
+     "unit": "C",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[1]"
+    },
+    {
+     "parameter": "incubation_time_min",
+     "value": 30,
+     "min": null,
+     "max": null,
+     "allowed": [
+      15,
+      30,
+      45
+     ],
+     "unit": "min",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[2]"
+    },
+    {
+     "parameter": "seeding_density_per_well",
+     "value": 10000,
+     "min": 5000.0,
+     "max": 20000.0,
+     "allowed": null,
+     "unit": "cells/well",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[3]"
+    },
+    {
+     "parameter": "nanoparticle_conc_ug_mL",
+     "value": 50,
+     "min": 0.0,
+     "max": 100.0,
+     "allowed": null,
+     "unit": "ug/mL",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[4]"
+    },
+    {
+     "parameter": "assay_volume_uL",
+     "value": 100,
+     "min": 50.0,
+     "max": 150.0,
+     "allowed": null,
+     "unit": "uL",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[5]"
+    }
+   ],
+   "capability_checks": [
+    {
+     "equipment_id": "EQ-INC",
+     "limit": "max_temp_c",
+     "limit_value": 37.0,
+     "parameter": "incubation_temp_C",
+     "value": 37.0,
+     "passed": true,
+     "source_ref": "case.json#resource_contracts[0]"
+    },
+    {
+     "equipment_id": "EQ-CENT",
+     "limit": "max_rpm",
+     "limit_value": 15000.0,
+     "parameter": "centrifuge_rpm",
+     "value": 4000.0,
+     "passed": true,
+     "source_ref": "case.json#resource_contracts[1]"
+    }
+   ],
+   "equipment_used": [
+    {
+     "equipment_id": "EQ-INC",
+     "name": "CO2 incubator",
+     "step": "S1",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[0]",
+     "match": null,
+     "limit_spec": {
+      "max_temp_C": 37.0
+     }
+    },
+    {
+     "equipment_id": "EQ-INC",
+     "name": "CO2 incubator",
+     "step": "S2",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[0]",
+     "match": null,
+     "limit_spec": {
+      "max_temp_C": 37.0
+     }
+    },
+    {
+     "equipment_id": "EQ-CENT",
+     "name": "Benchtop centrifuge",
+     "step": "S3",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[1]",
+     "match": null,
+     "limit_spec": {
+      "max_rpm": 15000.0
+     }
+    },
+    {
+     "equipment_id": "EQ-INC",
+     "name": "CO2 incubator",
+     "step": "S4",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[0]",
+     "match": null,
+     "limit_spec": {
+      "max_temp_C": 37.0
+     }
+    },
+    {
+     "equipment_id": "EQ-READER",
+     "name": "Microplate reader (absorbance)",
+     "step": "S5",
+     "status": "external",
+     "booking_wait_days": 3.0,
+     "source_ref": "case.json#resource_contracts[2]",
+     "match": null,
+     "limit_spec": {}
+    }
+   ],
+   "unavailable_equipment": [],
+   "ethics": {
+    "flags": {
+     "humans": false,
+     "animals": false,
+     "biological_material": true
+    },
+    "approval_status": "not_required",
+    "approval_lead_days": 0.0,
+    "ok": true
+   },
+   "negatives": [],
+   "conditions": [
+    {
+     "code": "equipment_condition",
+     "equipment_id": "EQ-READER",
+     "detail": "status external; booking wait 3 d"
+    }
+   ],
+   "notes": [],
+   "parameters": {
+    "centrifuge_rpm": 4000,
+    "incubation_temp_C": 37,
+    "incubation_time_min": 30,
+    "seeding_density_per_well": 10000,
+    "nanoparticle_conc_ug_mL": 50,
+    "assay_volume_uL": 100
+   },
+   "step_count": 6,
+   "line_item_count": 4,
+   "validation_results": [
+    {
+     "id": "V1",
+     "type": "budget_leq",
+     "parameter": "",
+     "limit": 24000.0,
+     "operator": "",
+     "passed": true,
+     "computed": 4310.0,
+     "detail": "cost 4310 <= 24000.0",
+     "formula": "sum(qty*contract_unit_price)",
+     "source_ref": "case.json#required_validation[0]"
+    },
+    {
+     "id": "V2",
+     "type": "time_leq",
+     "parameter": "",
+     "limit": 42.0,
+     "operator": "",
+     "passed": true,
+     "computed": 16.5,
+     "detail": "duration 16.5 d <= 42.0 d",
+     "formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+     "source_ref": "case.json#required_validation[1]"
+    },
+    {
+     "id": "V3",
+     "type": "samples_geq",
+     "parameter": "",
+     "limit": 48.0,
+     "operator": "",
+     "passed": true,
+     "computed": 48.0,
+     "detail": "available samples 48.0 >= 48.0",
+     "formula": "",
+     "source_ref": "case.json#required_validation[2]"
+    },
+    {
+     "id": "V4",
+     "type": "param_in",
+     "parameter": "centrifuge_rpm",
+     "limit": null,
+     "operator": "",
+     "passed": true,
+     "computed": 4000,
+     "detail": "centrifuge_rpm=4000 in 500.0..15000.0 allowed=None -> ok",
+     "formula": "",
+     "source_ref": "case.json#required_validation[3]"
+    },
+    {
+     "id": "V5",
+     "type": "param_in",
+     "parameter": "incubation_time_min",
+     "limit": null,
+     "operator": "",
+     "passed": true,
+     "computed": 30,
+     "detail": "incubation_time_min=30 in None..None allowed=[15, 30, 45] -> ok",
+     "formula": "",
+     "source_ref": "case.json#required_validation[4]"
+    },
+    {
+     "id": "V6",
+     "type": "param_in",
+     "parameter": "incubation_temp_C",
+     "limit": null,
+     "operator": "",
+     "passed": true,
+     "computed": 37,
+     "detail": "incubation_temp_C=37 in 20.0..37.0 allowed=None -> ok",
+     "formula": "",
+     "source_ref": "case.json#required_validation[5]"
+    }
+   ],
+   "failed_validations": [],
+   "unverified_validations": [],
+   "viable": true
+  },
+  "P3": {
+   "plan_id": "P3",
+   "version": "v3",
+   "cost_total": 4310.0,
+   "currency": "CNY",
+   "budget_limit": 24000.0,
+   "budget_delta": 19690.0,
+   "budget_within": true,
+   "items": [
+    {
+     "item": "LDH assay kit",
+     "qty": 1.0,
+     "spec": "",
+     "unit_price_listed": 3600.0,
+     "unit_price_used": 3600.0,
+     "currency": "CNY",
+     "subtotal": 3600.0,
+     "lead_time_days": 6.0,
+     "lead_time_listed": 6.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[0]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    },
+    {
+     "item": "96-well culture plate",
+     "qty": 6.0,
+     "spec": "",
+     "unit_price_listed": 45.0,
+     "unit_price_used": 45.0,
+     "currency": "CNY",
+     "subtotal": 270.0,
+     "lead_time_days": 2.0,
+     "lead_time_listed": 2.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[1]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    },
+    {
+     "item": "Triton X-100",
+     "qty": 1.0,
+     "spec": "",
+     "unit_price_listed": 380.0,
+     "unit_price_used": 380.0,
+     "currency": "CNY",
+     "subtotal": 380.0,
+     "lead_time_days": 3.0,
+     "lead_time_listed": 3.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[2]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    },
+    {
+     "item": "PBS",
+     "qty": 1.0,
+     "spec": "",
+     "unit_price_listed": 60.0,
+     "unit_price_used": 60.0,
+     "currency": "CNY",
+     "subtotal": 60.0,
+     "lead_time_days": 2.0,
+     "lead_time_listed": 2.0,
+     "match": "contract",
+     "contract_ref": "case.json#price_contracts[3]",
+     "price_mismatch": null,
+     "contract_lead_mismatch": null
+    }
+   ],
+   "lead_time_max_days": 6.0,
+   "critical_path_days": 7.5,
+   "critical_path_method": "longest_path_dag",
+   "critical_path_notes": [],
+   "per_step_end": {
+    "S1": 1.0,
+    "S2": 3.0,
+    "S3": 3.5,
+    "S4": 4.5,
+    "S5": 5.5,
+    "S6": 7.5
+   },
+   "approval_lead_days": 0.0,
+   "approval_status": "not_required",
+   "booking_wait_days": 3.0,
+   "booking_wait_by_equipment": {
+    "EQ-INC": 0.0,
+    "EQ-CENT": 0.0,
+    "EQ-READER": 3.0
+   },
+   "duration_days": 16.5,
+   "duration_formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+   "window_days": 42.0,
+   "time_within": true,
+   "samples": {
+    "required": 52.0,
+    "available": 48.0,
+    "shortage": 4.0,
+    "unit": "wells"
+   },
+   "domain_checks": [
+    {
+     "parameter": "centrifuge_rpm",
+     "value": 4000,
+     "min": 500.0,
+     "max": 15000.0,
+     "allowed": null,
+     "unit": "rpm",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[0]"
+    },
+    {
+     "parameter": "incubation_temp_C",
+     "value": 40,
+     "min": 20.0,
+     "max": 37.0,
+     "allowed": null,
+     "unit": "C",
+     "status": "out_of_domain",
+     "domain_ref": "case.json#parameter_domains[1]"
+    },
+    {
+     "parameter": "incubation_time_min",
+     "value": 30,
+     "min": null,
+     "max": null,
+     "allowed": [
+      15,
+      30,
+      45
+     ],
+     "unit": "min",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[2]"
+    },
+    {
+     "parameter": "seeding_density_per_well",
+     "value": 10000,
+     "min": 5000.0,
+     "max": 20000.0,
+     "allowed": null,
+     "unit": "cells/well",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[3]"
+    },
+    {
+     "parameter": "nanoparticle_conc_ug_mL",
+     "value": 50,
+     "min": 0.0,
+     "max": 100.0,
+     "allowed": null,
+     "unit": "ug/mL",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[4]"
+    },
+    {
+     "parameter": "assay_volume_uL",
+     "value": 100,
+     "min": 50.0,
+     "max": 150.0,
+     "allowed": null,
+     "unit": "uL",
+     "status": "ok",
+     "domain_ref": "case.json#parameter_domains[5]"
+    }
+   ],
+   "capability_checks": [
+    {
+     "equipment_id": "EQ-INC",
+     "limit": "max_temp_c",
+     "limit_value": 37.0,
+     "parameter": "incubation_temp_C",
+     "value": 40.0,
+     "passed": false,
+     "source_ref": "case.json#resource_contracts[0]"
+    },
+    {
+     "equipment_id": "EQ-CENT",
+     "limit": "max_rpm",
+     "limit_value": 15000.0,
+     "parameter": "centrifuge_rpm",
+     "value": 4000.0,
+     "passed": true,
+     "source_ref": "case.json#resource_contracts[1]"
+    }
+   ],
+   "equipment_used": [
+    {
+     "equipment_id": "EQ-INC",
+     "name": "CO2 incubator",
+     "step": "S1",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[0]",
+     "match": null,
+     "limit_spec": {
+      "max_temp_C": 37.0
+     }
+    },
+    {
+     "equipment_id": "EQ-INC",
+     "name": "CO2 incubator",
+     "step": "S2",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[0]",
+     "match": null,
+     "limit_spec": {
+      "max_temp_C": 37.0
+     }
+    },
+    {
+     "equipment_id": "EQ-CENT",
+     "name": "Benchtop centrifuge",
+     "step": "S3",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[1]",
+     "match": null,
+     "limit_spec": {
+      "max_rpm": 15000.0
+     }
+    },
+    {
+     "equipment_id": "EQ-INC",
+     "name": "CO2 incubator",
+     "step": "S4",
+     "status": "available",
+     "booking_wait_days": 0.0,
+     "source_ref": "case.json#resource_contracts[0]",
+     "match": null,
+     "limit_spec": {
+      "max_temp_C": 37.0
+     }
+    },
+    {
+     "equipment_id": "EQ-READER",
+     "name": "Microplate reader (absorbance)",
+     "step": "S5",
+     "status": "external",
+     "booking_wait_days": 3.0,
+     "source_ref": "case.json#resource_contracts[2]",
+     "match": null,
+     "limit_spec": {}
+    }
+   ],
+   "unavailable_equipment": [],
+   "ethics": {
+    "flags": {
+     "humans": false,
+     "animals": false,
+     "biological_material": true
+    },
+    "approval_status": "not_required",
+    "approval_lead_days": 0.0,
+    "ok": true
+   },
+   "negatives": [
+    {
+     "code": "samples_shortage",
+     "detail": "required 52.0 > available 48.0",
+     "value": 4.0
+    },
+    {
+     "code": "param_out_of_domain",
+     "parameter": "incubation_temp_C",
+     "value": 40,
+     "detail": "incubation_temp_C=40 not in domain 20.0..37.0 allowed=None"
+    },
+    {
+     "code": "equipment_limit_exceeded",
+     "parameter": "incubation_temp_C",
+     "value": 40.0,
+     "limit": 37.0,
+     "detail": "EQ-INC max_temp_c=37.0 but incubation_temp_C=40.0"
+    }
+   ],
+   "conditions": [
+    {
+     "code": "equipment_condition",
+     "equipment_id": "EQ-READER",
+     "detail": "status external; booking wait 3 d"
+    }
+   ],
+   "notes": [],
+   "parameters": {
+    "centrifuge_rpm": 4000,
+    "incubation_temp_C": 40,
+    "incubation_time_min": 30,
+    "seeding_density_per_well": 10000,
+    "nanoparticle_conc_ug_mL": 50,
+    "assay_volume_uL": 100
+   },
+   "step_count": 6,
+   "line_item_count": 4,
+   "validation_results": [
+    {
+     "id": "V1",
+     "type": "budget_leq",
+     "parameter": "",
+     "limit": 24000.0,
+     "operator": "",
+     "passed": true,
+     "computed": 4310.0,
+     "detail": "cost 4310 <= 24000.0",
+     "formula": "sum(qty*contract_unit_price)",
+     "source_ref": "case.json#required_validation[0]"
+    },
+    {
+     "id": "V2",
+     "type": "time_leq",
+     "parameter": "",
+     "limit": 42.0,
+     "operator": "",
+     "passed": true,
+     "computed": 16.5,
+     "detail": "duration 16.5 d <= 42.0 d",
+     "formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+     "source_ref": "case.json#required_validation[1]"
+    },
+    {
+     "id": "V3",
+     "type": "samples_geq",
+     "parameter": "",
+     "limit": 48.0,
+     "operator": "",
+     "passed": false,
+     "computed": 48.0,
+     "detail": "available samples 48.0 >= 48.0; shortage 4 (required 52.0)",
+     "formula": "",
+     "source_ref": "case.json#required_validation[2]"
+    },
+    {
+     "id": "V4",
+     "type": "param_in",
+     "parameter": "centrifuge_rpm",
+     "limit": null,
+     "operator": "",
+     "passed": true,
+     "computed": 4000,
+     "detail": "centrifuge_rpm=4000 in 500.0..15000.0 allowed=None -> ok",
+     "formula": "",
+     "source_ref": "case.json#required_validation[3]"
+    },
+    {
+     "id": "V5",
+     "type": "param_in",
+     "parameter": "incubation_time_min",
+     "limit": null,
+     "operator": "",
+     "passed": true,
+     "computed": 30,
+     "detail": "incubation_time_min=30 in None..None allowed=[15, 30, 45] -> ok",
+     "formula": "",
+     "source_ref": "case.json#required_validation[4]"
+    },
+    {
+     "id": "V6",
+     "type": "param_in",
+     "parameter": "incubation_temp_C",
+     "limit": null,
+     "operator": "",
+     "passed": false,
+     "computed": 40,
+     "detail": "incubation_temp_C=40 in 20.0..37.0 allowed=None -> out_of_domain",
+     "formula": "",
+     "source_ref": "case.json#required_validation[5]"
+    }
+   ],
+   "failed_validations": [
+    "V3",
+    "V6"
+   ],
+   "unverified_validations": [],
+   "viable": false
+  }
+ },
+ "validations": {
+  "P1": [
+   {
+    "id": "V1",
+    "type": "budget_leq",
+    "parameter": "",
+    "limit": 24000.0,
+    "operator": "",
+    "passed": true,
+    "computed": 8090.0,
+    "detail": "cost 8090 <= 24000.0",
+    "formula": "sum(qty*contract_unit_price)",
+    "source_ref": "case.json#required_validation[0]"
+   },
+   {
+    "id": "V2",
+    "type": "time_leq",
+    "parameter": "",
+    "limit": 42.0,
+    "operator": "",
+    "passed": true,
+    "computed": 20.0,
+    "detail": "duration 20 d <= 42.0 d",
+    "formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+    "source_ref": "case.json#required_validation[1]"
+   },
+   {
+    "id": "V3",
+    "type": "samples_geq",
+    "parameter": "",
+    "limit": 48.0,
+    "operator": "",
+    "passed": false,
+    "computed": 48.0,
+    "detail": "available samples 48.0 >= 48.0; shortage 12 (required 60.0)",
+    "formula": "",
+    "source_ref": "case.json#required_validation[2]"
+   },
+   {
+    "id": "V4",
+    "type": "param_in",
+    "parameter": "centrifuge_rpm",
+    "limit": null,
+    "operator": "",
+    "passed": false,
+    "computed": 18000,
+    "detail": "centrifuge_rpm=18000 in 500.0..15000.0 allowed=None -> out_of_domain",
+    "formula": "",
+    "source_ref": "case.json#required_validation[3]"
+   },
+   {
+    "id": "V5",
+    "type": "param_in",
+    "parameter": "incubation_time_min",
+    "limit": null,
+    "operator": "",
+    "passed": false,
+    "computed": 58,
+    "detail": "incubation_time_min=58 in None..None allowed=[15, 30, 45] -> out_of_domain",
+    "formula": "",
+    "source_ref": "case.json#required_validation[4]"
+   },
+   {
+    "id": "V6",
+    "type": "param_in",
+    "parameter": "incubation_temp_C",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 37,
+    "detail": "incubation_temp_C=37 in 20.0..37.0 allowed=None -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[5]"
+   }
+  ],
+  "P2": [
+   {
+    "id": "V1",
+    "type": "budget_leq",
+    "parameter": "",
+    "limit": 24000.0,
+    "operator": "",
+    "passed": true,
+    "computed": 4310.0,
+    "detail": "cost 4310 <= 24000.0",
+    "formula": "sum(qty*contract_unit_price)",
+    "source_ref": "case.json#required_validation[0]"
+   },
+   {
+    "id": "V2",
+    "type": "time_leq",
+    "parameter": "",
+    "limit": 42.0,
+    "operator": "",
+    "passed": true,
+    "computed": 16.5,
+    "detail": "duration 16.5 d <= 42.0 d",
+    "formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+    "source_ref": "case.json#required_validation[1]"
+   },
+   {
+    "id": "V3",
+    "type": "samples_geq",
+    "parameter": "",
+    "limit": 48.0,
+    "operator": "",
+    "passed": true,
+    "computed": 48.0,
+    "detail": "available samples 48.0 >= 48.0",
+    "formula": "",
+    "source_ref": "case.json#required_validation[2]"
+   },
+   {
+    "id": "V4",
+    "type": "param_in",
+    "parameter": "centrifuge_rpm",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 4000,
+    "detail": "centrifuge_rpm=4000 in 500.0..15000.0 allowed=None -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[3]"
+   },
+   {
+    "id": "V5",
+    "type": "param_in",
+    "parameter": "incubation_time_min",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 30,
+    "detail": "incubation_time_min=30 in None..None allowed=[15, 30, 45] -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[4]"
+   },
+   {
+    "id": "V6",
+    "type": "param_in",
+    "parameter": "incubation_temp_C",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 37,
+    "detail": "incubation_temp_C=37 in 20.0..37.0 allowed=None -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[5]"
+   }
+  ],
+  "P3": [
+   {
+    "id": "V1",
+    "type": "budget_leq",
+    "parameter": "",
+    "limit": 24000.0,
+    "operator": "",
+    "passed": true,
+    "computed": 4310.0,
+    "detail": "cost 4310 <= 24000.0",
+    "formula": "sum(qty*contract_unit_price)",
+    "source_ref": "case.json#required_validation[0]"
+   },
+   {
+    "id": "V2",
+    "type": "time_leq",
+    "parameter": "",
+    "limit": 42.0,
+    "operator": "",
+    "passed": true,
+    "computed": 16.5,
+    "detail": "duration 16.5 d <= 42.0 d",
+    "formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+    "source_ref": "case.json#required_validation[1]"
+   },
+   {
+    "id": "V3",
+    "type": "samples_geq",
+    "parameter": "",
+    "limit": 48.0,
+    "operator": "",
+    "passed": false,
+    "computed": 48.0,
+    "detail": "available samples 48.0 >= 48.0; shortage 4 (required 52.0)",
+    "formula": "",
+    "source_ref": "case.json#required_validation[2]"
+   },
+   {
+    "id": "V4",
+    "type": "param_in",
+    "parameter": "centrifuge_rpm",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 4000,
+    "detail": "centrifuge_rpm=4000 in 500.0..15000.0 allowed=None -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[3]"
+   },
+   {
+    "id": "V5",
+    "type": "param_in",
+    "parameter": "incubation_time_min",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 30,
+    "detail": "incubation_time_min=30 in None..None allowed=[15, 30, 45] -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[4]"
+   },
+   {
+    "id": "V6",
+    "type": "param_in",
+    "parameter": "incubation_temp_C",
+    "limit": null,
+    "operator": "",
+    "passed": false,
+    "computed": 40,
+    "detail": "incubation_temp_C=40 in 20.0..37.0 allowed=None -> out_of_domain",
+    "formula": "",
+    "source_ref": "case.json#required_validation[5]"
+   }
+  ],
+  "final_plan": [
+   {
+    "id": "V1",
+    "type": "budget_leq",
+    "parameter": "",
+    "limit": 24000.0,
+    "operator": "",
+    "passed": true,
+    "computed": 4310.0,
+    "detail": "cost 4310 <= 24000.0",
+    "formula": "sum(qty*contract_unit_price)",
+    "source_ref": "case.json#required_validation[0]"
+   },
+   {
+    "id": "V2",
+    "type": "time_leq",
+    "parameter": "",
+    "limit": 42.0,
+    "operator": "",
+    "passed": true,
+    "computed": 16.5,
+    "detail": "duration 16.5 d <= 42.0 d",
+    "formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+    "source_ref": "case.json#required_validation[1]"
+   },
+   {
+    "id": "V3",
+    "type": "samples_geq",
+    "parameter": "",
+    "limit": 48.0,
+    "operator": "",
+    "passed": true,
+    "computed": 48,
+    "detail": "available samples 48 >= 48.0",
+    "formula": "",
+    "source_ref": "case.json#required_validation[2]"
+   },
+   {
+    "id": "V4",
+    "type": "param_in",
+    "parameter": "centrifuge_rpm",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 4000,
+    "detail": "centrifuge_rpm=4000 in 500.0..15000.0 allowed=None -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[3]"
+   },
+   {
+    "id": "V5",
+    "type": "param_in",
+    "parameter": "incubation_time_min",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 30,
+    "detail": "incubation_time_min=30 in None..None allowed=[15, 30, 45] -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[4]"
+   },
+   {
+    "id": "V6",
+    "type": "param_in",
+    "parameter": "incubation_temp_C",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 37,
+    "detail": "incubation_temp_C=37 in 20.0..37.0 allowed=None -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[5]"
+   }
+  ]
+ },
+ "final_plan": {
+  "plan_id": "FP1",
+  "version": "",
+  "cost_total": 4310.0,
+  "currency": "CNY",
+  "budget_limit": 24000.0,
+  "budget_delta": 19690.0,
+  "budget_within": true,
+  "items": [
+   {
+    "item": "LDH assay kit",
+    "qty": 1.0,
+    "spec": "96-well",
+    "unit_price_listed": 3600,
+    "unit_price_used": 3600.0,
+    "currency": "CNY",
+    "subtotal": 3600.0,
+    "lead_time_days": 6.0,
+    "lead_time_listed": 6,
+    "match": "contract",
+    "contract_ref": "case.json#price_contracts[0]",
+    "price_mismatch": null,
+    "contract_lead_mismatch": null
+   },
+   {
+    "item": "96-well culture plate",
+    "qty": 6.0,
+    "spec": "flat bottom, sterile",
+    "unit_price_listed": 45,
+    "unit_price_used": 45.0,
+    "currency": "CNY",
+    "subtotal": 270.0,
+    "lead_time_days": 2.0,
+    "lead_time_listed": 2,
+    "match": "contract",
+    "contract_ref": "case.json#price_contracts[1]",
+    "price_mismatch": null,
+    "contract_lead_mismatch": null
+   },
+   {
+    "item": "Triton X-100",
+    "qty": 1.0,
+    "spec": "100 mL",
+    "unit_price_listed": 380,
+    "unit_price_used": 380.0,
+    "currency": "CNY",
+    "subtotal": 380.0,
+    "lead_time_days": 3.0,
+    "lead_time_listed": 3,
+    "match": "contract",
+    "contract_ref": "case.json#price_contracts[2]",
+    "price_mismatch": null,
+    "contract_lead_mismatch": null
+   },
+   {
+    "item": "PBS",
+    "qty": 1.0,
+    "spec": "500 mL",
+    "unit_price_listed": 60,
+    "unit_price_used": 60.0,
+    "currency": "CNY",
+    "subtotal": 60.0,
+    "lead_time_days": 2.0,
+    "lead_time_listed": 2,
+    "match": "contract",
+    "contract_ref": "case.json#price_contracts[3]",
+    "price_mismatch": null,
+    "contract_lead_mismatch": null
+   }
+  ],
+  "lead_time_max_days": 6.0,
+  "critical_path_days": 7.5,
+  "critical_path_method": "longest_path_dag",
+  "critical_path_notes": [],
+  "per_step_end": {
+   "S1": 1.0,
+   "S2": 3.0,
+   "S3": 3.5,
+   "S4": 4.5,
+   "S5": 5.5,
+   "S6": 7.5
+  },
+  "approval_lead_days": 0.0,
+  "approval_status": "not_specified",
+  "booking_wait_days": 3.0,
+  "booking_wait_by_equipment": {
+   "EQ-INC": 0.0,
+   "EQ-CENT": 0.0,
+   "EQ-READER": 3.0
+  },
+  "duration_days": 16.5,
+  "duration_formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+  "window_days": 42.0,
+  "time_within": true,
+  "samples": {
+   "required": 48,
+   "available": 48,
+   "shortage": 0.0,
+   "unit": "wells"
+  },
+  "domain_checks": [
+   {
+    "parameter": "centrifuge_rpm",
+    "value": 4000,
+    "min": 500.0,
+    "max": 15000.0,
+    "allowed": null,
+    "unit": "rpm",
+    "status": "ok",
+    "domain_ref": "case.json#parameter_domains[0]"
+   },
+   {
+    "parameter": "incubation_temp_C",
+    "value": 37,
+    "min": 20.0,
+    "max": 37.0,
+    "allowed": null,
+    "unit": "C",
+    "status": "ok",
+    "domain_ref": "case.json#parameter_domains[1]"
+   },
+   {
+    "parameter": "incubation_time_min",
+    "value": 30,
+    "min": null,
+    "max": null,
+    "allowed": [
+     15,
+     30,
+     45
+    ],
+    "unit": "min",
+    "status": "ok",
+    "domain_ref": "case.json#parameter_domains[2]"
+   },
+   {
+    "parameter": "seeding_density_per_well",
+    "value": 8000,
+    "min": 5000.0,
+    "max": 20000.0,
+    "allowed": null,
+    "unit": "cells/well",
+    "status": "ok",
+    "domain_ref": "case.json#parameter_domains[3]"
+   },
+   {
+    "parameter": "nanoparticle_conc_ug_mL",
+    "value": 50,
+    "min": 0.0,
+    "max": 100.0,
+    "allowed": null,
+    "unit": "ug/mL",
+    "status": "ok",
+    "domain_ref": "case.json#parameter_domains[4]"
+   },
+   {
+    "parameter": "assay_volume_uL",
+    "value": 100,
+    "min": 50.0,
+    "max": 150.0,
+    "allowed": null,
+    "unit": "uL",
+    "status": "ok",
+    "domain_ref": "case.json#parameter_domains[5]"
+   }
+  ],
+  "capability_checks": [
+   {
+    "equipment_id": "EQ-INC",
+    "limit": "max_temp_c",
+    "limit_value": 37.0,
+    "parameter": "incubation_temp_C",
+    "value": 37.0,
+    "passed": true,
+    "source_ref": "case.json#resource_contracts[0]"
+   },
+   {
+    "equipment_id": "EQ-CENT",
+    "limit": "max_rpm",
+    "limit_value": 15000.0,
+    "parameter": "centrifuge_rpm",
+    "value": 4000.0,
+    "passed": true,
+    "source_ref": "case.json#resource_contracts[1]"
+   }
+  ],
+  "equipment_used": [
+   {
+    "equipment_id": "EQ-INC",
+    "name": "CO2 incubator",
+    "step": "S1",
+    "status": "available",
+    "booking_wait_days": 0.0,
+    "source_ref": "case.json#resource_contracts[0]",
+    "match": null,
+    "limit_spec": {
+     "max_temp_C": 37.0
+    }
+   },
+   {
+    "equipment_id": "EQ-INC",
+    "name": "CO2 incubator",
+    "step": "S2",
+    "status": "available",
+    "booking_wait_days": 0.0,
+    "source_ref": "case.json#resource_contracts[0]",
+    "match": null,
+    "limit_spec": {
+     "max_temp_C": 37.0
+    }
+   },
+   {
+    "equipment_id": "EQ-CENT",
+    "name": "Benchtop centrifuge",
+    "step": "S3",
+    "status": "available",
+    "booking_wait_days": 0.0,
+    "source_ref": "case.json#resource_contracts[1]",
+    "match": null,
+    "limit_spec": {
+     "max_rpm": 15000.0
+    }
+   },
+   {
+    "equipment_id": "EQ-INC",
+    "name": "CO2 incubator",
+    "step": "S4",
+    "status": "available",
+    "booking_wait_days": 0.0,
+    "source_ref": "case.json#resource_contracts[0]",
+    "match": null,
+    "limit_spec": {
+     "max_temp_C": 37.0
+    }
+   },
+   {
+    "equipment_id": "EQ-READER",
+    "name": "Microplate reader (absorbance)",
+    "step": "S5",
+    "status": "external",
+    "booking_wait_days": 3.0,
+    "source_ref": "case.json#resource_contracts[2]",
+    "match": null,
+    "limit_spec": {}
+   }
+  ],
+  "unavailable_equipment": [],
+  "ethics": {
+   "flags": {},
+   "approval_status": "not_specified",
+   "approval_lead_days": 0.0,
+   "ok": true
+  },
+  "negatives": [],
+  "conditions": [
+   {
+    "code": "equipment_condition",
+    "equipment_id": "EQ-READER",
+    "detail": "status external; booking wait 3 d"
+   }
+  ],
+  "notes": [],
+  "parameters": {
+   "centrifuge_rpm": 4000,
+   "incubation_temp_C": 37,
+   "incubation_time_min": 30,
+   "seeding_density_per_well": 8000,
+   "nanoparticle_conc_ug_mL": 50,
+   "assay_volume_uL": 100
+  },
+  "step_count": 6,
+  "line_item_count": 4,
+  "validation_results": [
+   {
+    "id": "V1",
+    "type": "budget_leq",
+    "parameter": "",
+    "limit": 24000.0,
+    "operator": "",
+    "passed": true,
+    "computed": 4310.0,
+    "detail": "cost 4310 <= 24000.0",
+    "formula": "sum(qty*contract_unit_price)",
+    "source_ref": "case.json#required_validation[0]"
+   },
+   {
+    "id": "V2",
+    "type": "time_leq",
+    "parameter": "",
+    "limit": 42.0,
+    "operator": "",
+    "passed": true,
+    "computed": 16.5,
+    "detail": "duration 16.5 d <= 42.0 d",
+    "formula": "critical_path + max(material lead time, ethics approval lead) + max(equipment booking wait)",
+    "source_ref": "case.json#required_validation[1]"
+   },
+   {
+    "id": "V3",
+    "type": "samples_geq",
+    "parameter": "",
+    "limit": 48.0,
+    "operator": "",
+    "passed": true,
+    "computed": 48,
+    "detail": "available samples 48 >= 48.0",
+    "formula": "",
+    "source_ref": "case.json#required_validation[2]"
+   },
+   {
+    "id": "V4",
+    "type": "param_in",
+    "parameter": "centrifuge_rpm",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 4000,
+    "detail": "centrifuge_rpm=4000 in 500.0..15000.0 allowed=None -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[3]"
+   },
+   {
+    "id": "V5",
+    "type": "param_in",
+    "parameter": "incubation_time_min",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 30,
+    "detail": "incubation_time_min=30 in None..None allowed=[15, 30, 45] -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[4]"
+   },
+   {
+    "id": "V6",
+    "type": "param_in",
+    "parameter": "incubation_temp_C",
+    "limit": null,
+    "operator": "",
+    "passed": true,
+    "computed": 37,
+    "detail": "incubation_temp_C=37 in 20.0..37.0 allowed=None -> ok",
+    "formula": "",
+    "source_ref": "case.json#required_validation[5]"
+   }
+  ],
+  "failed_validations": [],
+  "unverified_validations": []
+ }
+}

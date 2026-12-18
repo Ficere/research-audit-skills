@@ -1,0 +1,21 @@
+{
+  "_comment": "版本判定与优化记录；verdict 必须与 recompute 的 negatives/failed_validations 一致；refinements 覆盖 final 相对 based_on 的每个改动。",
+  "case_id": "<case_id>",
+  "versions": [
+    {"plan_id": "P1", "version": "v1", "verdict": "rejected",
+     "reasons": ["<引用重算的失败：参数域/设备量程/样本/预算/工期/规则>"],
+     "constraint_failures": ["param_out_of_domain:<param>", "samples_shortage", "validation:V4"],
+     "evidence": "calc:candidates.P1.negatives"},
+    {"plan_id": "P2", "version": "v2", "verdict": "recommended",
+     "reasons": ["<全部参数在域内且在设备量程内>", "<成本/工期/样本/验证通过>"],
+     "constraint_failures": [], "evidence": "calc:candidates.P2.cost_total"},
+    {"plan_id": "P3", "version": "v3", "verdict": "rejected",
+     "reasons": ["<...>"], "constraint_failures": ["..."], "evidence": "calc:candidates.P3.failed_validations"}
+  ],
+  "recommended": "P2",
+  "refinements": [
+    {"field": "parameters.<param>", "from": 10000, "to": 8000,
+     "reason": "<为什么改、为什么不违反 domain/量程>", "evidence": "SRC-1"}
+  ],
+  "notes": "<一段话：为什么选推荐版本、最终方案改了什么>"
+}

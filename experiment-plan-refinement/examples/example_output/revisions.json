@@ -1,0 +1,235 @@
+{
+ "case_id": "SYN-PLAN-01",
+ "versions": [
+  {
+   "plan_id": "P1",
+   "version": "v1",
+   "verdict": "rejected",
+   "reasons": [
+    "离心 18,000 rpm 超出参数域上限 15,000 且超过 EQ-CENT 量程",
+    "孵育 58 min 不在允许域 [15,30,45]",
+    "需求 60 孔 > 可用 48 孔"
+   ],
+   "constraint_failures": [
+    "param_out_of_domain:centrifuge_rpm",
+    "param_out_of_domain:incubation_time_min",
+    "samples_shortage",
+    "equipment_limit_exceeded:centrifuge_rpm",
+    "validation:V4",
+    "validation:V5"
+   ],
+   "evidence": "calc:candidates.P1.negatives"
+  },
+  {
+   "plan_id": "P2",
+   "version": "v2",
+   "verdict": "recommended",
+   "reasons": [
+    "全部参数在域内且满足 EQ-INC/EQ-CENT 上限（37 °C、4,000 rpm）",
+    "成本 4,310 CNY ≤ 24,000；工期 16.5 天 ≤ 42 天；样本 48/48",
+    "必需验证 V1–V6 全通过"
+   ],
+   "constraint_failures": [],
+   "evidence": "calc:candidates.P2.cost_total"
+  },
+  {
+   "plan_id": "P3",
+   "version": "v3",
+   "verdict": "rejected",
+   "reasons": [
+    "孵育 40 °C 超出域上限 37 且超过 EQ-INC max_temp_C 37",
+    "需求 52 孔 > 可用 48 孔"
+   ],
+   "constraint_failures": [
+    "param_out_of_domain:incubation_temp_C",
+    "samples_shortage",
+    "equipment_limit_exceeded:incubation_temp_C",
+    "validation:V6"
+   ],
+   "evidence": "calc:candidates.P3.failed_validations"
+  }
+ ],
+ "recommended": "P2",
+ "refinements": [
+  {
+   "field": "parameters.seeding_density_per_well",
+   "from": 10000,
+   "to": 8000,
+   "reason": "降低孔间密度差异（R2 的触发阈值 CV 15%），仍落在参数域 5,000–20,000 与协议 SRC-1 范围内。",
+   "evidence": "SRC-1"
+  }
+ ],
+ "notes": "P2 可行且成本/工期余量充足；最终方案基于 P2，仅把接种密度从 10,000 优化到 8,000，其余参数、物料与步骤保持不变。",
+ "version_diffs": [
+  {
+   "from": "P1",
+   "to": "P2",
+   "from_version": "v1",
+   "to_version": "v2",
+   "diffs": [
+    {
+     "field": "parameters.centrifuge_rpm",
+     "from": 18000,
+     "to": 4000
+    },
+    {
+     "field": "parameters.incubation_time_min",
+     "from": 58,
+     "to": 30
+    },
+    {
+     "field": "parameters.nanoparticle_conc_ug_mL",
+     "from": 80,
+     "to": 50
+    },
+    {
+     "field": "parameters.seeding_density_per_well",
+     "from": 12000,
+     "to": 10000
+    },
+    {
+     "field": "samples.required",
+     "from": 60.0,
+     "to": 48.0
+    },
+    {
+     "field": "line_items[96-well culture plate].qty",
+     "from": 10.0,
+     "to": 6.0
+    },
+    {
+     "field": "line_items[LDH assay kit].qty",
+     "from": 2.0,
+     "to": 1.0
+    },
+    {
+     "field": "steps[S1].duration_days",
+     "from": 2.0,
+     "to": 1.0
+    },
+    {
+     "field": "steps[S2].duration_days",
+     "from": 3.0,
+     "to": 2.0
+    },
+    {
+     "field": "steps[S3].duration_days",
+     "from": 2.0,
+     "to": 0.5
+    },
+    {
+     "field": "steps[S4].equipment_id",
+     "from": "EQ-READER",
+     "to": "EQ-INC"
+    },
+    {
+     "field": "steps[S5].duration_days",
+     "from": 3.0,
+     "to": 1.0
+    },
+    {
+     "field": "steps[S5].equipment_id",
+     "from": "",
+     "to": "EQ-READER"
+    },
+    {
+     "field": "steps[S6].duration_days",
+     "from": null,
+     "to": 2.0
+    },
+    {
+     "field": "steps[S6].equipment_id",
+     "from": null,
+     "to": ""
+    },
+    {
+     "field": "steps[S6].depends_on",
+     "from": null,
+     "to": [
+      "S5"
+     ]
+    },
+    {
+     "field": "risks.count",
+     "from": 1,
+     "to": 2
+    }
+   ]
+  },
+  {
+   "from": "P2",
+   "to": "P3",
+   "from_version": "v2",
+   "to_version": "v3",
+   "diffs": [
+    {
+     "field": "parameters.incubation_temp_C",
+     "from": 37,
+     "to": 40
+    },
+    {
+     "field": "samples.required",
+     "from": 48.0,
+     "to": 52.0
+    }
+   ]
+  }
+ ],
+ "recomputed_candidates": {
+  "P1": {
+   "cost_total": 8090.0,
+   "duration_days": 20.0,
+   "samples": {
+    "required": 60.0,
+    "available": 48.0,
+    "shortage": 12.0,
+    "unit": "wells"
+   },
+   "negatives": [
+    "samples_shortage",
+    "param_out_of_domain",
+    "param_out_of_domain",
+    "equipment_limit_exceeded"
+   ],
+   "failed_validations": [
+    "V3",
+    "V4",
+    "V5"
+   ],
+   "viable": false
+  },
+  "P2": {
+   "cost_total": 4310.0,
+   "duration_days": 16.5,
+   "samples": {
+    "required": 48.0,
+    "available": 48.0,
+    "shortage": 0.0,
+    "unit": "wells"
+   },
+   "negatives": [],
+   "failed_validations": [],
+   "viable": true
+  },
+  "P3": {
+   "cost_total": 4310.0,
+   "duration_days": 16.5,
+   "samples": {
+    "required": 52.0,
+    "available": 48.0,
+    "shortage": 4.0,
+    "unit": "wells"
+   },
+   "negatives": [
+    "samples_shortage",
+    "param_out_of_domain",
+    "equipment_limit_exceeded"
+   ],
+   "failed_validations": [
+    "V3",
+    "V6"
+   ],
+   "viable": false
+  }
+ }
+}

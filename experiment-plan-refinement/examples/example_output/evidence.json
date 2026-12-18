@@ -1,0 +1,360 @@
+{
+ "case_id": "SYN-PLAN-01",
+ "generated_by": "validate_plan.py",
+ "anchors": [
+  {
+   "where": "final_plan.hypotheses[0].basis",
+   "anchor": "SRC-2",
+   "kind": "source",
+   "resolved": true,
+   "value_preview": "",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.hypotheses[1].basis",
+   "anchor": "calc:candidates.P2.viable",
+   "kind": "calc",
+   "resolved": true,
+   "value_preview": "true",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.variables[0].basis",
+   "anchor": "SRC-2",
+   "kind": "source",
+   "resolved": true,
+   "value_preview": "",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.variables[2].basis",
+   "anchor": "SRC-1",
+   "kind": "source",
+   "resolved": true,
+   "value_preview": "",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.steps[0].anchor",
+   "anchor": "case.json#resource_contracts.resources[0]",
+   "kind": "case.json",
+   "resolved": true,
+   "value_preview": "{\"equipment_id\": \"EQ-INC\", \"name\": \"CO2 incubator\", \"status\": \"available\", \"booking_wait_days\": 0, \"max_temp_C\": 37}",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.steps[1].anchor",
+   "anchor": "case.json#resource_contracts.resources[0]",
+   "kind": "case.json",
+   "resolved": true,
+   "value_preview": "{\"equipment_id\": \"EQ-INC\", \"name\": \"CO2 incubator\", \"status\": \"available\", \"booking_wait_days\": 0, \"max_temp_C\": 37}",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.steps[2].anchor",
+   "anchor": "case.json#resource_contracts.resources[1]",
+   "kind": "case.json",
+   "resolved": true,
+   "value_preview": "{\"equipment_id\": \"EQ-CENT\", \"name\": \"Benchtop centrifuge\", \"status\": \"available\", \"booking_wait_days\": 0, \"max_rpm\": 15000}",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.steps[3].anchor",
+   "anchor": "case.json#parameter_domains[1]",
+   "kind": "case.json",
+   "resolved": true,
+   "value_preview": "{\"parameter\": \"incubation_temp_C\", \"min\": 20, \"max\": 37, \"unit\": \"C\"}",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.steps[4].anchor",
+   "anchor": "case.json#resource_contracts.resources[2]",
+   "kind": "case.json",
+   "resolved": true,
+   "value_preview": "{\"equipment_id\": \"EQ-READER\", \"name\": \"Microplate reader (absorbance)\", \"status\": \"external\", \"booking_wait_days\": 3}",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.steps[5].anchor",
+   "anchor": "case.json#required_validation[0]",
+   "kind": "case.json",
+   "resolved": true,
+   "value_preview": "{\"id\": \"V1\", \"type\": \"budget_leq\", \"limit\": 24000}",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.line_items[0].anchor",
+   "anchor": "case.json#price_contracts[0]",
+   "kind": "case.json",
+   "resolved": true,
+   "value_preview": "{\"item\": \"LDH assay kit\", \"spec\": \"96-well\", \"unit_price\": 3600, \"currency\": \"CNY\", \"lead_time_days\": 6}",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.line_items[1].anchor",
+   "anchor": "case.json#price_contracts[1]",
+   "kind": "case.json",
+   "resolved": true,
+   "value_preview": "{\"item\": \"96-well culture plate\", \"spec\": \"flat bottom, sterile\", \"unit_price\": 45, \"currency\": \"CNY\", \"lead_time_days\": 2}",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.line_items[2].anchor",
+   "anchor": "case.json#price_contracts[2]",
+   "kind": "case.json",
+   "resolved": true,
+   "value_preview": "{\"item\": \"Triton X-100\", \"spec\": \"100 mL\", \"unit_price\": 380, \"currency\": \"CNY\", \"lead_time_days\": 3}",
+   "quote": ""
+  },
+  {
+   "where": "final_plan.line_items[3].anchor",
+   "anchor": "case.json#price_contracts[3]",
+   "kind": "case.json",
+   "resolved": true,
+   "value_preview": "{\"item\": \"PBS\", \"spec\": \"500 mL\", \"unit_price\": 60, \"currency\": \"CNY\", \"lead_time_days\": 2}",
+   "quote": ""
+  },
+  {
+   "where": "revisions.versions[0].evidence",
+   "anchor": "calc:candidates.P1.negatives",
+   "kind": "calc",
+   "resolved": true,
+   "value_preview": "[{\"code\": \"samples_shortage\", \"detail\": \"required 60.0 > available 48.0\", \"value\": 12.0}, {\"code\": \"param_out_of_domain\", \"parameter\": \"centrifuge_rpm\", \"value\"",
+   "quote": ""
+  },
+  {
+   "where": "revisions.versions[1].evidence",
+   "anchor": "calc:candidates.P2.cost_total",
+   "kind": "calc",
+   "resolved": true,
+   "value_preview": "4310.0",
+   "quote": ""
+  },
+  {
+   "where": "revisions.versions[2].evidence",
+   "anchor": "calc:candidates.P3.failed_validations",
+   "kind": "calc",
+   "resolved": true,
+   "value_preview": "[\"V3\", \"V6\"]",
+   "quote": ""
+  },
+  {
+   "where": "revisions.refinements[0].evidence",
+   "anchor": "SRC-1",
+   "kind": "source",
+   "resolved": true,
+   "value_preview": "",
+   "quote": ""
+  }
+ ],
+ "sources": {
+  "declared_sources": [
+   {
+    "id": "SRC-1",
+    "title": "Synthetic LDH assay protocol excerpt (synthetic example)",
+    "path": "protocol.txt"
+   },
+   {
+    "id": "SRC-2",
+    "title": "Synthetic silica NP cytotoxicity report excerpt (synthetic example)",
+    "path": "np_report.md"
+   }
+  ],
+  "materials": [
+   {
+    "source_path": "np_report.md",
+    "sha256": "2bf885347146f20fa8ea1ecb02bb37dcb74c37401fae26477832204e02b36174",
+    "chars": 577,
+    "backend": "text"
+   },
+   {
+    "source_path": "protocol.txt",
+    "sha256": "576772ed473cb64da590770909c62db0e057b392115b5b0a7fb844a1f7ad406e",
+    "chars": 956,
+    "backend": "text"
+   }
+  ]
+ },
+ "contract_refs": {
+  "price_contracts": [
+   {
+    "item": "LDH assay kit",
+    "unit_price": 3600.0,
+    "lead_time_days": 6.0,
+    "ref": "case.json#price_contracts[0]"
+   },
+   {
+    "item": "96-well culture plate",
+    "unit_price": 45.0,
+    "lead_time_days": 2.0,
+    "ref": "case.json#price_contracts[1]"
+   },
+   {
+    "item": "Triton X-100",
+    "unit_price": 380.0,
+    "lead_time_days": 3.0,
+    "ref": "case.json#price_contracts[2]"
+   },
+   {
+    "item": "PBS",
+    "unit_price": 60.0,
+    "lead_time_days": 2.0,
+    "ref": "case.json#price_contracts[3]"
+   }
+  ],
+  "resources": [
+   {
+    "equipment_id": "EQ-INC",
+    "status": "available",
+    "booking_wait_days": 0.0,
+    "limits": {
+     "max_temp_C": 37.0
+    },
+    "ref": "case.json#resource_contracts[0]"
+   },
+   {
+    "equipment_id": "EQ-CENT",
+    "status": "available",
+    "booking_wait_days": 0.0,
+    "limits": {
+     "max_rpm": 15000.0
+    },
+    "ref": "case.json#resource_contracts[1]"
+   },
+   {
+    "equipment_id": "EQ-READER",
+    "status": "external",
+    "booking_wait_days": 3.0,
+    "limits": {},
+    "ref": "case.json#resource_contracts[2]"
+   },
+   {
+    "equipment_id": "EQ-BSC",
+    "status": "available",
+    "booking_wait_days": 0.0,
+    "limits": {},
+    "ref": "case.json#resource_contracts[3]"
+   }
+  ],
+  "parameter_domains": [
+   {
+    "parameter": "centrifuge_rpm",
+    "min": 500.0,
+    "max": 15000.0,
+    "allowed": null,
+    "unit": "rpm",
+    "source_ref": "case.json#parameter_domains[0]"
+   },
+   {
+    "parameter": "incubation_temp_C",
+    "min": 20.0,
+    "max": 37.0,
+    "allowed": null,
+    "unit": "C",
+    "source_ref": "case.json#parameter_domains[1]"
+   },
+   {
+    "parameter": "incubation_time_min",
+    "min": null,
+    "max": null,
+    "allowed": [
+     15,
+     30,
+     45
+    ],
+    "unit": "min",
+    "source_ref": "case.json#parameter_domains[2]"
+   },
+   {
+    "parameter": "seeding_density_per_well",
+    "min": 5000.0,
+    "max": 20000.0,
+    "allowed": null,
+    "unit": "cells/well",
+    "source_ref": "case.json#parameter_domains[3]"
+   },
+   {
+    "parameter": "nanoparticle_conc_ug_mL",
+    "min": 0.0,
+    "max": 100.0,
+    "allowed": null,
+    "unit": "ug/mL",
+    "source_ref": "case.json#parameter_domains[4]"
+   },
+   {
+    "parameter": "assay_volume_uL",
+    "min": 50.0,
+    "max": 150.0,
+    "allowed": null,
+    "unit": "uL",
+    "source_ref": "case.json#parameter_domains[5]"
+   }
+  ],
+  "required_validation": [
+   {
+    "id": "V1",
+    "type": "budget_leq",
+    "limit": 24000.0,
+    "parameter": "",
+    "ref": "case.json#required_validation[0]"
+   },
+   {
+    "id": "V2",
+    "type": "time_leq",
+    "limit": 42.0,
+    "parameter": "",
+    "ref": "case.json#required_validation[1]"
+   },
+   {
+    "id": "V3",
+    "type": "samples_geq",
+    "limit": 48.0,
+    "parameter": "",
+    "ref": "case.json#required_validation[2]"
+   },
+   {
+    "id": "V4",
+    "type": "param_in",
+    "limit": null,
+    "parameter": "centrifuge_rpm",
+    "ref": "case.json#required_validation[3]"
+   },
+   {
+    "id": "V5",
+    "type": "param_in",
+    "limit": null,
+    "parameter": "incubation_time_min",
+    "ref": "case.json#required_validation[4]"
+   },
+   {
+    "id": "V6",
+    "type": "param_in",
+    "limit": null,
+    "parameter": "incubation_temp_C",
+    "ref": "case.json#required_validation[5]"
+   }
+  ],
+  "budget": {
+   "limit": 24000.0,
+   "currency": "CNY",
+   "raw": {
+    "limit": 24000,
+    "currency": "CNY"
+   },
+   "source_ref": "case.json#budget"
+  },
+  "deadline": {
+   "start_date": "2027-03-01",
+   "end_date": "2027-04-11",
+   "window_days": 42.0,
+   "raw": {
+    "start_date": "2027-03-01",
+    "end_date": "2027-04-11"
+   },
+   "source_ref": "case.json#deadline",
+   "window_inclusive": true
+  }
+ },
+ "recompute_ref": "calculations.json",
+ "final_plan_sha256": "67eea0a901b7d30eff30c61770b90b6f5a00970128188eeb6b14094ae3135dff"
+}

@@ -1,0 +1,52 @@
+{
+  "_comment": "骨架示例（字段含义见 ../reference/plan_schema.md）。数值必须来自 contracts.json / 候选 / 材料；写完后重跑 recompute.py + validate_plan.py。",
+  "plan_id": "FP1",
+  "title": "<方案标题>",
+  "based_on": "P2",
+  "origin": "refined_from_candidate",
+  "objective": "<研究目标：要回答什么问题、在什么约束下>",
+  "status": "ready_with_confirmations",
+  "boundary_statement": "<一句话边界：仅依据 case 合同与来源；未确认项保持 open；所有数字可重算>",
+  "hypotheses": [
+    {"id": "H1", "statement": "<可检验的变量关系/条件，≥12 字>", "falsifiable_by": "<什么结果会证否它>", "basis": "SRC-1"},
+    {"id": "H2", "statement": "<...>", "falsifiable_by": "<...>", "basis": "calc:candidates.P2.viable"}
+  ],
+  "variables": [
+    {"name": "dep_var", "role": "dependent", "operational_definition": "<怎么测量/计算>", "measurement": "<仪器/读出>", "unit": "<单位>", "range": "<范围/固定值>"},
+    {"name": "indep_var", "role": "independent", "operational_definition": "<怎么设置/配液>", "measurement": "<如何记录>", "unit": "<单位>", "range": "<域内取值>", "basis": "SRC-1"},
+    {"name": "confounder_var", "role": "confounder", "operational_definition": "<如何控制/记录>", "measurement": "<...>", "unit": "<单位>", "range": "<...>"}
+  ],
+  "controls": [
+    {"id": "CT1", "type": "vehicle", "description": "<怎么做>", "excludes": "<排除哪类混杂>"},
+    {"id": "CT2", "type": "positive", "description": "<怎么做>", "excludes": "<排除哪类混杂>"},
+    {"id": "CT3", "type": "blank", "description": "<怎么做>", "excludes": "<排除哪类混杂>"}
+  ],
+  "parameters": {"<domain 参数名>": 0},
+  "parameter_sources": {"<domain 参数名>": "equipment_manual / literature / pilot / contract + 说明"},
+  "steps": [
+    {"id": "S1", "name": "<步骤>", "duration_days": 1, "depends_on": [], "equipment_id": "EQ-1", "criterion": "<判读/验收标准>", "anchor": "case.json#resource_contracts.resources[0]"},
+    {"id": "S2", "name": "<步骤>", "duration_days": 2, "depends_on": ["S1"], "equipment_id": "EQ-1", "criterion": "<...>"}
+  ],
+  "samples": {"required": 48, "available": 48, "unit": "<wells/participants/...>"},
+  "line_items": [
+    {"item": "<合同条目名>", "spec": "<规格>", "qty": 1, "unit_price": 3600, "currency": "CNY", "lead_time_days": 6, "category": "material", "anchor": "case.json#price_contracts[0]"}
+  ],
+  "decision_criteria": [
+    {"id": "D1", "hypothesis_id": "H1", "endpoint": "<终点/指标>", "analysis": "<统计/比较方法>", "success_criterion": "<成功判据>", "failure_criterion": "<失败判据与后续动作>"},
+    {"id": "D2", "hypothesis_id": "H2", "endpoint": "<...>", "analysis": "<...>", "success_criterion": "<...>", "failure_criterion": "<...>"}
+  ],
+  "risks": [
+    {"id": "R1", "risk": "<风险>", "trigger": "<可观察的触发判据>", "alternative": "<备选/止损路径>", "severity": "high"},
+    {"id": "R2", "risk": "<...>", "trigger": "<...>", "alternative": "<...>", "severity": "medium"},
+    {"id": "R3", "risk": "<...>", "trigger": "<...>", "alternative": "<...>", "severity": "medium"}
+  ],
+  "confirmations": [
+    {"id": "C1", "topic": "safety_ethics", "question": "<安全/伦理/生物安全/废弃物要确认什么>", "why": "<不确认的影响>", "owner": "<责任角色>", "status": "open"},
+    {"id": "C2", "topic": "equipment_availability", "question": "<设备/预约/排期确认>", "why": "<...>", "owner": "<...>", "status": "open"},
+    {"id": "C3", "topic": "expert", "question": "<PI/专家确认>", "why": "<...>", "owner": "<...>", "status": "open"}
+  ],
+  "assumptions": ["<假设：合同是规划口径而非真实批准等>"],
+  "uncertainties": ["<不确定性>"],
+  "accepted_deviations": [],
+  "manual_validations": []
+}

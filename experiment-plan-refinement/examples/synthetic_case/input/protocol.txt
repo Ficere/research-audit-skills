@@ -1,0 +1,13 @@
+SYNTHETIC PROTOCOL EXCERPT - for Skill self-check only, not a real protocol.
+
+A549 human lung carcinoma cells are maintained in DMEM supplemented with 10% FBS at 37 °C and 5% CO2.
+
+For LDH release assays, seed 5,000-20,000 cells per well in 96-well flat-bottom plates in 100 uL medium and incubate for 24 h before exposure.
+
+Expose cells for 24 h to the test agent diluted in exposure medium; include a vehicle control (PBS) and a positive lysis control (0.1% Triton X-100).
+
+After exposure, centrifuge the plates at 4,000 rpm for 10 min to pellet cell debris, transfer 50 uL of supernatant to a fresh 96-well plate, and add LDH assay reagent.
+
+Incubate the reaction for 30 min at 37 °C, add stop solution, and read absorbance at 490 nm with a 650 nm reference on a microplate reader.
+
+Calculate % LDH release as (sample minus blank) / (positive control minus blank) x 100 using the mean of duplicate wells. Accept the run when duplicate well CV is <=10%.

@@ -1,0 +1,121 @@
+{
+ "case_id": "SYN-PLAN-01",
+ "status": "PASS",
+ "generated_by": "validate_plan.py",
+ "final_plan_based_on": "P2",
+ "recommended": "P2",
+ "checks": [
+  {
+   "id": "C01_plan_objective",
+   "ok": true,
+   "detail": "在 42 天时间窗与 24,000 CNY 预算内，生成并优化一套可执行的 96 孔板 LDH 释放实验方案：检验二氧化硅纳米颗粒对 A549 细胞 LDH 释放的浓度依赖性，并排除溶剂或细胞密度差异造成的假象。"
+  },
+  {
+   "id": "C02_hypotheses_variables",
+   "ok": true,
+   "detail": "hyps=2 roles={'independent': 1, 'dependent': 1, 'confounder': 2}"
+  },
+  {
+   "id": "C03_controls",
+   "ok": true,
+   "detail": "controls=3 types=['vehicle', 'positive', 'blank']"
+  },
+  {
+   "id": "C04_parameters",
+   "ok": true,
+   "detail": "6 parameters, 6 sources, domains=6"
+  },
+  {
+   "id": "C05_steps",
+   "ok": true,
+   "detail": "steps=6"
+  },
+  {
+   "id": "C06_cost_samples",
+   "ok": true,
+   "detail": "cost=4310.0 budget_ok=True samples={'required': 48, 'available': 48, 'shortage': 0.0, 'unit': 'wells'}"
+  },
+  {
+   "id": "C07_decision_criteria",
+   "ok": true,
+   "detail": "2 criteria"
+  },
+  {
+   "id": "C08_risks_confirmations",
+   "ok": true,
+   "detail": "risks=3 confirmations=4"
+  },
+  {
+   "id": "C09_six_elements",
+   "ok": true,
+   "detail": "{'hypotheses_variables': True, 'controls': True, 'equipment_materials': True, 'time_cost': True, 'parameter_ranges': True, 'risks_exceptions': True}"
+  },
+  {
+   "id": "C10_constraints",
+   "ok": true,
+   "detail": "negatives=[] failed=[] unverified=[]"
+  },
+  {
+   "id": "C11_revisions",
+   "ok": true,
+   "detail": "versions=3 recommended=P2"
+  },
+  {
+   "id": "C12_refinements",
+   "ok": true,
+   "detail": "changed=['parameters.seeding_density_per_well'] documented=['parameters.seeding_density_per_well']"
+  },
+  {
+   "id": "C13_anchors",
+   "ok": true,
+   "detail": "18/18 anchors resolved"
+  }
+ ],
+ "violations": [],
+ "warnings": [],
+ "six_elements": {
+  "hypotheses_variables": true,
+  "controls": true,
+  "equipment_materials": true,
+  "time_cost": true,
+  "parameter_ranges": true,
+  "risks_exceptions": true
+ },
+ "inputs_sha256": {
+  "final_plan": "67eea0a901b7d30eff30c61770b90b6f5a00970128188eeb6b14094ae3135dff",
+  "revisions": "dc984234e1899fb576cedf70448de8894b5ff1373a238360323f025f120cf444",
+  "calculations": "ba8762060ebfea691b34488777bc08355514c85ece34c3e3049f97973a388845"
+ },
+ "stats": {
+  "hypotheses": 2,
+  "variables": 4,
+  "controls": 3,
+  "parameters": 6,
+  "steps": 6,
+  "line_items": 4,
+  "decision_criteria": 2,
+  "risks": 3,
+  "confirmations": 4,
+  "cost_total": 4310.0,
+  "budget_limit": 24000.0,
+  "duration_days": 16.5,
+  "critical_path_days": 7.5,
+  "lead_time_max_days": 6.0,
+  "booking_wait_days": 3.0,
+  "approval_lead_days": 0.0,
+  "samples": {
+   "required": 48,
+   "available": 48,
+   "shortage": 0.0,
+   "unit": "wells"
+  },
+  "window_days": 42.0,
+  "final_negatives": [],
+  "final_failed_validations": [],
+  "final_unverified_validations": [],
+  "anchors_resolved": 18,
+  "anchors_total": 18,
+  "versions": 3,
+  "recommended": "P2"
+ }
+}

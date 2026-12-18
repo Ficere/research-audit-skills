@@ -1,0 +1,38 @@
+{
+ "case_id": "SYN-PLAN-01",
+ "confirmations": [
+  {
+   "id": "C1",
+   "topic": "safety_ethics",
+   "question": "A549 细胞与二氧化硅纳米颗粒废液是否需要生物安全或危废特殊处置审批？",
+   "why": "涉及生物材料与纳米颗粒废液；未确认前不能把处置流程写成已批准。",
+   "owner": "实验室生物安全负责人",
+   "status": "open"
+  },
+  {
+   "id": "C2",
+   "topic": "equipment_availability",
+   "question": "第 9 天的外协酶标仪 EQ-READER 是否可预约？等待 3 天是否准确？",
+   "why": "外协设备为唯一读板路径；排期变化会改变工期与风险 R1 的触发。",
+   "owner": "平台设备管理员",
+   "status": "open"
+  },
+  {
+   "id": "C3",
+   "topic": "expert",
+   "question": "PI 是否确认 50 µg/mL 为最高测试浓度、8,000 cells/well 为优化接种密度？",
+   "why": "参数来自文献与协议的允许区间；最终取值需专家确认后用于执行。",
+   "owner": "项目负责人（PI）",
+   "status": "open"
+  },
+  {
+   "id": "C4",
+   "topic": "materials",
+   "question": "LDH 试剂盒货期 6 天与 6 块 96 孔板库存能否在第 1 天到位？",
+   "why": "物料货期是工期项；短缺会触发采购替代与延期。",
+   "owner": "采购/实验室管理员",
+   "status": "open"
+  }
+ ],
+ "policy": "open 项在人工确认前不得写成已具备事实。"
+}

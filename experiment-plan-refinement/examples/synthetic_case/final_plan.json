@@ -1,0 +1,306 @@
+{
+ "plan_id": "FP1",
+ "title": "A549 细胞二氧化硅纳米颗粒 LDH 释放实验（优化方案）",
+ "based_on": "P2",
+ "origin": "refined_from_candidate",
+ "objective": "在 42 天时间窗与 24,000 CNY 预算内，生成并优化一套可执行的 96 孔板 LDH 释放实验方案：检验二氧化硅纳米颗粒对 A549 细胞 LDH 释放的浓度依赖性，并排除溶剂或细胞密度差异造成的假象。",
+ "status": "ready_with_confirmations",
+ "boundary_statement": "本方案仅依据 case 合同与合成来源撰写；organizer 资源/价格/排期合同是规划口径，不是实际实验室/供应商/审批结论；表内参数与成本均可由 calculations.json 复核；未确认的安全/设备/专家事项保持 open。",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "在 24 h 暴露下，二氧化硅纳米颗粒（0/25/50 µg/mL）使 A549 细胞 LDH 释放相对溶剂对照呈浓度依赖性升高。",
+   "falsifiable_by": "三个浓度间无单调升高趋势，或 50 µg/mL 相对溶剂的 LDH 释放差值 < 5 个百分点。",
+   "basis": "SRC-2"
+  },
+  {
+   "id": "H2",
+   "statement": "观察到的 LDH 释放差异不是由溶剂（PBS）或孔间细胞密度差异造成的。",
+   "falsifiable_by": "溶剂对照相对空白 > 10 个百分点，或接种密度孔间 CV > 15%。",
+   "basis": "calc:candidates.P2.viable"
+  }
+ ],
+ "variables": [
+  {
+   "name": "nanoparticle_conc_ug_mL",
+   "role": "independent",
+   "operational_definition": "暴露培养基中二氧化硅纳米颗粒的名义浓度（0、25、50 µg/mL），由 1 mg/mL 母液新鲜稀释。",
+   "measurement": "按稀释系列配液并在暴露记录表登记",
+   "unit": "µg/mL",
+   "range": "0, 25, 50（参数域 0–100）",
+   "basis": "SRC-2"
+  },
+  {
+   "name": "ldh_release_percent",
+   "role": "dependent",
+   "operational_definition": "上清 LDH 活性相对 Triton X-100 最大裂解对照的百分比，按 (样本−空白)/(阳性−空白)×100 计算。",
+   "measurement": "酶标仪 490 nm 吸光度（650 nm 参比），复孔均值",
+   "unit": "%",
+   "range": "0–100"
+  },
+  {
+   "name": "seeding_density_per_well",
+   "role": "confounder",
+   "operational_definition": "暴露前 24 h 每孔接种的 A549 细胞数（优化后 8,000 cells/well）。",
+   "measurement": "血细胞计数板计数×稀释倍数，暴露记录表登记",
+   "unit": "cells/well",
+   "range": "5,000–20,000（参数域）；优化值 8,000",
+   "basis": "SRC-1"
+  },
+  {
+   "name": "exposure_time_h",
+   "role": "confounder",
+   "operational_definition": "纳米颗粒暴露持续时间，固定 24 h。",
+   "measurement": "暴露开始/结束时间登记",
+   "unit": "h",
+   "range": "24（固定）"
+  }
+ ],
+ "controls": [
+  {
+   "id": "CT1",
+   "type": "vehicle",
+   "description": "0 µg/mL 组加入等体积 PBS 暴露 24 h。",
+   "excludes": "溶剂/载体效应（而非颗粒本身）导致的 LDH 升高"
+  },
+  {
+   "id": "CT2",
+   "type": "positive",
+   "description": "0.1% Triton X-100 裂解 30 min 作为最大释放对照。",
+   "excludes": "检测体系动态范围不足与 100% 释放标定偏差"
+  },
+  {
+   "id": "CT3",
+   "type": "blank",
+   "description": "仅培养基与 LDH 试剂、无细胞，作为吸光度空白。",
+   "excludes": "培养基与试剂本底吸光度"
+  }
+ ],
+ "parameters": {
+  "centrifuge_rpm": 4000,
+  "incubation_temp_C": 37,
+  "incubation_time_min": 30,
+  "seeding_density_per_well": 8000,
+  "nanoparticle_conc_ug_mL": 50,
+  "assay_volume_uL": 100
+ },
+ "parameter_sources": {
+  "centrifuge_rpm": "equipment_manual（EQ-CENT max_rpm 15000）与方案 4,000 rpm 10 min（SRC-1）",
+  "incubation_temp_C": "equipment_manual（EQ-INC max_temp_C 37）与 SRC-1 协议 37 °C",
+  "incubation_time_min": "SRC-1 协议：30 min；参数域允许 [15,30,45]",
+  "seeding_density_per_well": "SRC-1 协议 5,000–20,000 cells/well；优化到 8,000 以降低孔间差异",
+  "nanoparticle_conc_ug_mL": "SRC-2：0/25/50 µg/mL 24 h（参数域 0–100）",
+  "assay_volume_uL": "SRC-1：转移 50 µL 上清；参数域 50–150"
+ },
+ "steps": [
+  {
+   "id": "S1",
+   "name": "Seed A549 cells at 8,000 cells/well in 96-well plates; incubate 24 h",
+   "duration_days": 1,
+   "depends_on": [],
+   "equipment_id": "EQ-INC",
+   "inputs": "A549 悬液、96 孔板、DMEM+10% FBS",
+   "outputs": "接种完成的 96 孔板",
+   "criterion": "单层汇合度 ≥90%、孔间计数 CV <5%（D2 判据）",
+   "anchor": "case.json#resource_contracts.resources[0]"
+  },
+  {
+   "id": "S2",
+   "name": "Expose cells to silica NP dilution series (0/25/50 ug/mL) for 24 h",
+   "duration_days": 2,
+   "depends_on": [
+    "S1"
+   ],
+   "equipment_id": "EQ-INC",
+   "inputs": "NP 母液、暴露培养基、PBS",
+   "outputs": "暴露记录表、处理后 96 孔板",
+   "criterion": "剂量记录完整、无污染；溶剂对照与阳性对照按 CT1/CT2 设置",
+   "anchor": "case.json#resource_contracts.resources[0]"
+  },
+  {
+   "id": "S3",
+   "name": "Centrifuge plates at 4,000 rpm for 10 min and collect supernatant",
+   "duration_days": 0.5,
+   "depends_on": [
+    "S2"
+   ],
+   "equipment_id": "EQ-CENT",
+   "inputs": "处理后 96 孔板",
+   "outputs": "上清液",
+   "criterion": "上清澄清、细胞沉淀完整；4,000 rpm ≤ EQ-CENT max_rpm 15,000",
+   "anchor": "case.json#resource_contracts.resources[1]"
+  },
+  {
+   "id": "S4",
+   "name": "Transfer 50 uL supernatant and run LDH assay (30 min, 37 C)",
+   "duration_days": 1,
+   "depends_on": [
+    "S3"
+   ],
+   "equipment_id": "EQ-INC",
+   "inputs": "上清 50 µL/孔、LDH 试剂",
+   "outputs": "显色反应板",
+   "criterion": "kit blank < 0.1 OD；反应 30 min、37 °C（参数域内）",
+   "anchor": "case.json#parameter_domains[1]"
+  },
+  {
+   "id": "S5",
+   "name": "Read absorbance 490/650 nm on plate reader",
+   "duration_days": 1,
+   "depends_on": [
+    "S4"
+   ],
+   "equipment_id": "EQ-READER",
+   "inputs": "显色反应板",
+   "outputs": "原始吸光度 CSV、板质控记录",
+   "criterion": "复孔 CV ≤10%（D2 判据）；外协设备等待 3 天计入工期",
+   "anchor": "case.json#resource_contracts.resources[2]"
+  },
+  {
+   "id": "S6",
+   "name": "Analysis: %LDH release, ANOVA and trend test; report",
+   "duration_days": 2,
+   "depends_on": [
+    "S5"
+   ],
+   "inputs": "原始吸光度 CSV、排板与暴露记录",
+   "outputs": "剂量—效应表、QC 报告与结论",
+   "criterion": "按 D1/D2 判读并归档可复核的中间产物",
+   "anchor": "case.json#required_validation[0]"
+  }
+ ],
+ "samples": {
+  "required": 48,
+  "available": 48,
+  "unit": "wells",
+  "note": "每处理 3 复孔 × 2 板；6 块 96 孔板可提供 48 个有效样本"
+ },
+ "line_items": [
+  {
+   "item": "LDH assay kit",
+   "spec": "96-well",
+   "qty": 1,
+   "unit_price": 3600,
+   "currency": "CNY",
+   "lead_time_days": 6,
+   "category": "material",
+   "anchor": "case.json#price_contracts[0]"
+  },
+  {
+   "item": "96-well culture plate",
+   "spec": "flat bottom, sterile",
+   "qty": 6,
+   "unit_price": 45,
+   "currency": "CNY",
+   "lead_time_days": 2,
+   "category": "consumable",
+   "anchor": "case.json#price_contracts[1]"
+  },
+  {
+   "item": "Triton X-100",
+   "spec": "100 mL",
+   "qty": 1,
+   "unit_price": 380,
+   "currency": "CNY",
+   "lead_time_days": 3,
+   "category": "reagent",
+   "anchor": "case.json#price_contracts[2]"
+  },
+  {
+   "item": "PBS",
+   "spec": "500 mL",
+   "qty": 1,
+   "unit_price": 60,
+   "currency": "CNY",
+   "lead_time_days": 2,
+   "category": "reagent",
+   "anchor": "case.json#price_contracts[3]"
+  }
+ ],
+ "decision_criteria": [
+  {
+   "id": "D1",
+   "hypothesis_id": "H1",
+   "endpoint": "%LDH release at 0/25/50 µg/mL (vehicle-adjusted)",
+   "analysis": "单因素 ANOVA + 线性趋势检验（n=3 复孔/组）",
+   "success_criterion": "相对溶剂对照，50 µg/mL 的 %LDH 升高 ≥15 个百分点且趋势检验 p < 0.05",
+   "failure_criterion": "无单调趋势或 50 µg/mL 差值 <5 个百分点；记录为零响应并转入风险 R3 的 48 h 复测路径"
+  },
+  {
+   "id": "D2",
+   "hypothesis_id": "H2",
+   "endpoint": "溶剂对照 LDH 与孔间接种密度 CV",
+   "analysis": "描述统计与复孔 CV",
+   "success_criterion": "溶剂相对空白 <5 个百分点且接种密度 CV ≤10%",
+   "failure_criterion": "溶剂 >10 个百分点或 CV >15%；按风险 R2 排除/重接种后重算"
+  }
+ ],
+ "risks": [
+  {
+   "id": "R1",
+   "risk": "外协酶标仪预约延期导致读板超窗",
+   "trigger": "S4 结束前 EQ-READER 未确认预约（等待 >3 天）",
+   "alternative": "把读板顺延 ≤2 天并优先改用内部酶标仪（校准核查后）；仍不行则重读备用板",
+   "severity": "medium"
+  },
+  {
+   "id": "R2",
+   "risk": "孔间细胞密度差异 >15% 引入 LDH 假差异",
+   "trigger": "暴露前计数 CV >15% 或复孔 CV >10%",
+   "alternative": "暴露前重接种受影响板并记录排除；分析按记录剔除并报告敏感性分析",
+   "severity": "high"
+  },
+  {
+   "id": "R3",
+   "risk": "24 h 暴露下未观察到 LDH 释放响应（假阴性）",
+   "trigger": "50 µg/mL 相对溶剂差值 <5 个百分点（D1 失败判据）",
+   "alternative": "在 42 天窗口内把暴露延长至 48 h 并在同一参数域内复测 50 µg/mL；仍无响应则报告零结果，不扩大到参数域之外",
+   "severity": "medium"
+  }
+ ],
+ "confirmations": [
+  {
+   "id": "C1",
+   "topic": "safety_ethics",
+   "question": "A549 细胞与二氧化硅纳米颗粒废液是否需要生物安全或危废特殊处置审批？",
+   "why": "涉及生物材料与纳米颗粒废液；未确认前不能把处置流程写成已批准。",
+   "owner": "实验室生物安全负责人",
+   "status": "open"
+  },
+  {
+   "id": "C2",
+   "topic": "equipment_availability",
+   "question": "第 9 天的外协酶标仪 EQ-READER 是否可预约？等待 3 天是否准确？",
+   "why": "外协设备为唯一读板路径；排期变化会改变工期与风险 R1 的触发。",
+   "owner": "平台设备管理员",
+   "status": "open"
+  },
+  {
+   "id": "C3",
+   "topic": "expert",
+   "question": "PI 是否确认 50 µg/mL 为最高测试浓度、8,000 cells/well 为优化接种密度？",
+   "why": "参数来自文献与协议的允许区间；最终取值需专家确认后用于执行。",
+   "owner": "项目负责人（PI）",
+   "status": "open"
+  },
+  {
+   "id": "C4",
+   "topic": "materials",
+   "question": "LDH 试剂盒货期 6 天与 6 块 96 孔板库存能否在第 1 天到位？",
+   "why": "物料货期是工期项；短缺会触发采购替代与延期。",
+   "owner": "采购/实验室管理员",
+   "status": "open"
+  }
+ ],
+ "assumptions": [
+  "organizer 资源合同（EQ-READER external、等待 3 天）是规划口径，不代表已预约成功。",
+  "LDH 释放百分比按 SRC-1 公式 (样本−空白)/(阳性−空白)×100 计算，取复孔均值。",
+  "工期按保守下界模型估算：关键路径 + max(货期, 审批) + 设备等待。"
+ ],
+ "uncertainties": [
+  "纳米颗粒沉降与细胞密度混杂需要溶剂对照与密度记录来界定（SRC-2 提及）。",
+  "48 个样本（wells）与 6 块板/每处理 3 复孔的对应关系需在排板时逐板核对。"
+ ],
+ "accepted_deviations": [],
+ "manual_validations": []
+}

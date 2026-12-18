@@ -1,0 +1,43 @@
+{
+  "case_id": "<原样保留>",
+  "status": "ok",
+  "plan_status": "ready_with_confirmations",
+  "experimental_plan": "experimental_plan.md",
+  "basis_and_risks": "risks.json",
+  "confirmations": "confirmations.json",
+  "evidence": "evidence.json",
+  "change_log": "change_log.json",
+  "summary": {
+    "objective": "<objective>",
+    "based_on": "P2",
+    "recommended_version": "P2",
+    "cost_total": 0, "currency": "CNY", "budget_limit": 0, "budget_within": true,
+    "duration_days": 0, "window_days": 0, "time_within": true,
+    "samples": {"required": 48, "available": 48, "shortage": 0, "unit": "wells"},
+    "counts": {"hypotheses": 2, "variables": 4, "controls": 3, "steps": 6,
+               "decision_criteria": 2, "risks": 3, "confirmations": 4},
+    "validations_passed": true,
+    "six_elements": {"hypotheses_variables": true, "controls": true, "equipment_materials": true,
+                     "time_cost": true, "parameter_ranges": true, "risks_exceptions": true}
+  },
+  "deliverables": {
+    "experimental_plan.md": "可执行实验方案",
+    "plan.json": "最终方案 + 重算摘要",
+    "calculations.json": "确定性重算",
+    "revisions.json": "版本判定与优化记录",
+    "risks.json": "风险清单",
+    "confirmations.json": "人工确认项",
+    "evidence.json": "锚点与合同/来源定位",
+    "audit_report.md": "校验与覆盖报告",
+    "validation.json": "机器可读校验",
+    "change_log.json": "生成/修改记录",
+    "result.json": "结果元数据"
+  },
+  "files": ["..."],
+  "output_contract": {"case_id": "...", "experimental_plan": "...", "basis_and_risks": "...", "confirmations": "...", "evidence": "...", "change_log": "..."},
+  "contract_field_map": {"experimental_plan": "experimental_plan.md", "basis_and_risks": "risks.json"},
+  "sources": {"inputs": [], "contracts_ref": "evidence.json#contract_refs", "anchors_ref": "evidence.json#anchors"},
+  "uncertainty": {"open_confirmations": [], "accepted_deviations": [], "warnings": [], "limitations": [], "statement": "..."},
+  "validation": {"status": "PASS", "checks": [], "violations": 0, "warnings": 0},
+  "self_check": {"commands": [], "final_plan_sha256": "", "revisions_sha256": "", "calculations_sha256": ""}
+}
