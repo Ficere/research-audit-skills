@@ -1,0 +1,17 @@
+{
+  "schema": "uncertainties/v1",
+  "limitations": [
+    "Only two soluble constructs and a single bench-scale reactor were tested; the membrane target was not significant; nucleotide depletion was not measured."
+  ],
+  "uncertainties": [
+    "The paper's main text gives no confidence intervals for the 42% gain."
+  ],
+  "source_gaps": [
+    "Figure 1 is a synthetic placeholder image in this selfcheck (not from a real paper)."
+  ],
+  "source_parse_issues": [],
+  "render_limitations": [
+    "LibreOffice not available: previews are drawn from the PPTX object geometry/text with Pillow. They are inspection aids, not a pixel-exact PowerPoint render."
+  ],
+  "build_warnings": []
+}

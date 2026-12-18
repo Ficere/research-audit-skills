@@ -1,0 +1,22 @@
+{
+  "case_id": "SYNTH-PRES-01",
+  "task_instruction": "Synthetic selfcheck case (NOT a formal case). Organize the paper into a 5-minute, 7-slide lab-meeting deck for collaborators using template.pptx; adapt starting_deck.pptx when asked.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "deliverable": "可编辑演示文件",
+    "evidence_map": "页级证据映射",
+    "render_record": "渲染与版本记录",
+    "change_log": "修改记录"
+  },
+  "source": {
+    "title": "Fed-batch cell-free protein synthesis at bench scale",
+    "doi": null
+  },
+  "constraints": {
+    "duration_min": 5,
+    "slide_count": {
+      "target": 7
+    },
+    "audience": "lab meeting collaborators"
+  }
+}

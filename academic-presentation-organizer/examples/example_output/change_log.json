@@ -1,0 +1,71 @@
+{
+  "schema": "change-log/v1",
+  "generated_at": "2026-12-18T21:06:57Z",
+  "entries": [
+    {
+      "source": "plan",
+      "slide": "S01",
+      "action": "Opened with takeaway + boundary instead of abstract",
+      "reason": "lab meeting cares about progress and risks"
+    },
+    {
+      "source": "plan",
+      "slide": "S05",
+      "action": "Kept robustness slide but listed the negative membrane result",
+      "reason": "avoid overgeneralizing"
+    },
+    {
+      "source": "plan",
+      "slide": "S02",
+      "action": "Moved CFPS background into notes",
+      "reason": "5-minute budget"
+    },
+    {
+      "source": "build",
+      "action": "built deck from template base with template template.pptx",
+      "reason": "organizer template/layout constraints"
+    },
+    {
+      "source": "build",
+      "slide": "S01",
+      "action": "layout=Title Slide"
+    },
+    {
+      "source": "build",
+      "slide": "S02",
+      "action": "layout=Title and Content"
+    },
+    {
+      "source": "build",
+      "slide": "S03",
+      "action": "layout=Title and Content"
+    },
+    {
+      "source": "build",
+      "slide": "S04",
+      "action": "layout=Title and Content"
+    },
+    {
+      "source": "build",
+      "slide": "S05",
+      "action": "layout=Title and Content"
+    },
+    {
+      "source": "build",
+      "slide": "S06",
+      "action": "layout=Title and Content"
+    },
+    {
+      "source": "build",
+      "slide": "S07",
+      "action": "layout=Title and Content"
+    },
+    {
+      "source": "render",
+      "action": "render route=pillow-object-preview",
+      "reason": "inspection previews",
+      "images": 7,
+      "pdf": null
+    }
+  ]
+}

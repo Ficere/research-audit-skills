@@ -1,0 +1,190 @@
+{
+  "schema": "page-evidence-map/v1",
+  "narrative": {
+    "arc": [
+      "Problem",
+      "Approach",
+      "Key result",
+      "Boundary",
+      "Takeaway"
+    ],
+    "mainline": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S06",
+      "S07"
+    ],
+    "tradeoffs": [
+      "Merged the two results slides into one key-result slide (S04) and kept robustness on S05",
+      "Moved detailed CFPS background to speaker notes to fit 5 minutes"
+    ]
+  },
+  "slides": [
+    {
+      "slide_id": "S01",
+      "title": "Fed-batch cell-free protein synthesis at bench scale",
+      "claim": "",
+      "strength": null,
+      "evidence": [],
+      "visual": {
+        "kind": "none"
+      },
+      "time_sec": 20
+    },
+    {
+      "slide_id": "S02",
+      "title": "Why fed-batch CFPS is worth testing",
+      "claim": "Batch CFPS is limited by energy supply, so extending the reaction window is a testable hypothesis.",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "source_file": "paper.md",
+          "block": "b0003",
+          "locator": "b0003",
+          "quote": "However, the supply of energy and precursors limits yields in batch formats.",
+          "supports": "moderate",
+          "note": "States the energy/precursor bottleneck that motivates fed-batch."
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "time_sec": 40
+    },
+    {
+      "slide_id": "S03",
+      "title": "A 10 mL reactor with glucose pulses",
+      "claim": "A 10 mL stirred reactor with glucose pulses every 30 min isolates the fed-batch effect against a batch control.",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "source_file": "paper.md",
+          "block": "b0004",
+          "locator": "b0004",
+          "quote": "Fed-batch glucose was added at 2 g/L every 30 min for 4 h.",
+          "supports": "background",
+          "note": "Protocol parameters for the feeding schedule."
+        },
+        {
+          "source_id": "S02",
+          "source_file": "supplement.pdf",
+          "block": "b0001",
+          "locator": "b0001",
+          "quote": "Pulse duration was fixed at 4 h for all fed-batch runs.",
+          "supports": "background",
+          "note": "Supplementary note confirming the same pulse duration for all runs."
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "time_sec": 55
+    },
+    {
+      "slide_id": "S04",
+      "title": "Fed-batch raises GFP yield by 42%",
+      "claim": "Fed-batch CFPS raised final GFP yield by 42% across three independent runs.",
+      "strength": "strong",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "source_file": "paper.md",
+          "block": "b0005",
+          "locator": "b0005",
+          "quote": "Fed-batch CFPS increased final GFP yield by 42% compared with the batch control across three independent runs.",
+          "supports": "strong",
+          "note": "Headline result with control and independent runs."
+        }
+      ],
+      "visual": {
+        "kind": "figure",
+        "ref": "Figure 1",
+        "caption": "Volumetric productivity increased 1.8-fold under fed-batch operation",
+        "block": "b0005",
+        "asset": "/tmp/pres-selfcheck/case/fig1.png"
+      },
+      "time_sec": 60
+    },
+    {
+      "slide_id": "S05",
+      "title": "Robust for soluble constructs",
+      "claim": "The productivity gain held for two soluble constructs, so it is not a single-construct artifact.",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "source_file": "paper.md",
+          "block": "b0005",
+          "locator": "b0005",
+          "quote": "The effect was robust for the soluble construct and the second cytosolic construct.",
+          "supports": "moderate",
+          "note": "Robustness across two soluble constructs."
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "time_sec": 45
+    },
+    {
+      "slide_id": "S06",
+      "title": "Boundary: what this evidence does not show",
+      "claim": "Bench-scale evidence supports a productivity benefit but not a mechanism.",
+      "strength": "weak",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "source_file": "paper.md",
+          "block": "b0006",
+          "locator": "b0006",
+          "quote": "Our data support a productivity benefit at bench scale but do not establish a mechanism.",
+          "supports": "weak",
+          "note": "Authors explicitly stop short of a mechanism."
+        },
+        {
+          "source_id": "S01",
+          "source_file": "paper.md",
+          "block": "b0007",
+          "locator": "b0007",
+          "quote": "The study used only two soluble constructs and a single reactor scale.",
+          "supports": "moderate",
+          "note": "Scope limitation: two constructs, one scale."
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "time_sec": 45
+    },
+    {
+      "slide_id": "S07",
+      "title": "What we take away",
+      "claim": "Fed-batch glucose is a practical yield lever; mechanism and scale-up remain open.",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "source_file": "paper.md",
+          "block": "b0006",
+          "locator": "b0006",
+          "quote": "Our data support a productivity benefit at bench scale but do not establish a mechanism.",
+          "supports": "moderate",
+          "note": "Supports the productivity benefit while bounding the claim."
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "time_sec": 35
+    }
+  ],
+  "coverage": {
+    "slides": 7,
+    "slides_with_evidence": 6,
+    "evidence_items": 8
+  }
+}

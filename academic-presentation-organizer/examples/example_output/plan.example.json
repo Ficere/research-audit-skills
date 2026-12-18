@@ -1,0 +1,337 @@
+{
+  "schema": "presentation-plan/v1",
+  "case_id": "SYNTH-PRES-01",
+  "title": "Fed-batch cell-free protein synthesis at bench scale",
+  "goal": {
+    "objective": "Make collaborators understand that fed-batch CFPS gives a reproducible bench-scale yield gain, while mechanism and scale-up remain open.",
+    "success_criteria": [
+      "Collaborators can state the 42% yield gain and that it comes from three independent runs",
+      "Collaborators can name the two boundaries: membrane target not significant, single reactor scale"
+    ],
+    "desired_takeaway": "A simple feeding change buys 42% yield at bench scale; the mechanism and scale-up are still open."
+  },
+  "audience": {
+    "who": "Lab-meeting collaborators (synthetic)",
+    "prior_knowledge": "Know CFPS basics; want progress and risks rather than textbook background.",
+    "concerns": [
+      "Is the gain reproducible?",
+      "Does it hold for our membrane targets?",
+      "What should we do next?"
+    ],
+    "objections": [
+      "Could the gain be a batch-control artifact?",
+      "Is one reactor size enough?"
+    ]
+  },
+  "constraints": {
+    "duration_min": 5,
+    "slide_count": {
+      "target": 7,
+      "min": 7,
+      "max": 7
+    },
+    "language": "en",
+    "template": "template.pptx",
+    "starting_deck": "starting_deck.pptx",
+    "base_deck": "template",
+    "required_sections": [
+      "method",
+      "result",
+      "limitations"
+    ],
+    "must_include": [
+      "42%"
+    ],
+    "deliverable_name": "deck.pptx",
+    "qa_required": true
+  },
+  "narrative": {
+    "arc": [
+      "Problem",
+      "Approach",
+      "Key result",
+      "Boundary",
+      "Takeaway"
+    ],
+    "mainline": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S06",
+      "S07"
+    ],
+    "tradeoffs": [
+      "Merged the two results slides into one key-result slide (S04) and kept robustness on S05",
+      "Moved detailed CFPS background to speaker notes to fit 5 minutes"
+    ]
+  },
+  "slides": [
+    {
+      "id": "S01",
+      "kind": "title",
+      "layout": "Title Slide",
+      "source_slide": 1,
+      "title": "Fed-batch cell-free protein synthesis at bench scale",
+      "subtitle": "Lab meeting · 5 min · synthetic selfcheck",
+      "claim": "",
+      "bullets": [],
+      "evidence": [],
+      "visual": {
+        "kind": "none"
+      },
+      "notes": "Open with the question: can a simple feeding change extend the CFPS reaction window at bench scale? Tell the group the takeaway up front: 42% more GFP, with clear boundaries.",
+      "time_sec": 20,
+      "qa": []
+    },
+    {
+      "id": "S02",
+      "kind": "background",
+      "layout": "Title and Content",
+      "source_slide": 2,
+      "title": "Why fed-batch CFPS is worth testing",
+      "claim": "Batch CFPS is limited by energy supply, so extending the reaction window is a testable hypothesis.",
+      "bullets": [
+        "CFPS enables rapid construct screening",
+        "Batch formats run out of energy and precursors",
+        "Fed-batch may extend the reaction window"
+      ],
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0003",
+          "quote": "However, the supply of energy and precursors limits yields in batch formats.",
+          "supports": "moderate",
+          "note": "States the energy/precursor bottleneck that motivates fed-batch."
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "notes": "This is the motivation the group already shares, so I keep it to one slide. The key sentence from the introduction is that energy and precursors limit batch formats; that is the gap we tested.",
+      "time_sec": 40,
+      "strength": "moderate",
+      "qa": [
+        {
+          "question": "Why not just increase batch glucose?",
+          "answer": "Fed-batch spreads the same glucose over time; we did not test a single-bolus optimization here.",
+          "backup": "S03"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "kind": "method",
+      "layout": "Title and Content",
+      "title": "A 10 mL reactor with glucose pulses",
+      "claim": "A 10 mL stirred reactor with glucose pulses every 30 min isolates the fed-batch effect against a batch control.",
+      "bullets": [
+        "10 mL stirred reactors at 30 °C",
+        "Glucose 2 g/L every 30 min for 4 h",
+        "Batch control; three independent runs"
+      ],
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0004",
+          "quote": "Fed-batch glucose was added at 2 g/L every 30 min for 4 h.",
+          "supports": "background",
+          "note": "Protocol parameters for the feeding schedule."
+        },
+        {
+          "source_id": "S02",
+          "block": "b0001",
+          "quote": "Pulse duration was fixed at 4 h for all fed-batch runs.",
+          "supports": "background",
+          "note": "Supplementary note confirming the same pulse duration for all runs."
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "notes": "For the group: each run is a 10 mL stirred reactor at 30 °C, glucose added at 2 g/L every 30 minutes for four hours, with a batch control and three independent runs. The supplement confirms the pulse duration was fixed across all fed-batch runs.",
+      "time_sec": 55,
+      "strength": "moderate",
+      "qa": []
+    },
+    {
+      "id": "S04",
+      "kind": "result",
+      "layout": "Title and Content",
+      "title": "Fed-batch raises GFP yield by 42%",
+      "claim": "Fed-batch CFPS raised final GFP yield by 42% across three independent runs.",
+      "bullets": [
+        "42% higher final GFP yield vs batch",
+        "1.8-fold higher volumetric productivity",
+        "Consistent across three independent runs"
+      ],
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0005",
+          "quote": "Fed-batch CFPS increased final GFP yield by 42% compared with the batch control across three independent runs.",
+          "supports": "strong",
+          "note": "Headline result with control and independent runs."
+        }
+      ],
+      "visual": {
+        "kind": "figure",
+        "ref": "Figure 1",
+        "caption": "Volumetric productivity increased 1.8-fold under fed-batch operation",
+        "block": "b0005",
+        "asset": "/tmp/pres-selfcheck/case/fig1.png"
+      },
+      "notes": "Here is the main result: 42% higher final GFP yield than the batch control, seen in three independent runs, and volumetric productivity is 1.8-fold higher as shown in Figure 1. This is the strongest evidence in the paper.",
+      "time_sec": 60,
+      "strength": "strong",
+      "qa": [
+        {
+          "question": "Is the 42% within run-to-run variation?",
+          "answer": "The paper reports the 42% gain across three independent runs; it does not report confidence intervals in the main text.",
+          "backup": "S05"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "kind": "result",
+      "layout": "Title and Content",
+      "title": "Robust for soluble constructs",
+      "claim": "The productivity gain held for two soluble constructs, so it is not a single-construct artifact.",
+      "bullets": [
+        "Robust for the soluble construct",
+        "Also seen for the second cytosolic construct",
+        "Membrane protein target: not significant"
+      ],
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0005",
+          "quote": "The effect was robust for the soluble construct and the second cytosolic construct.",
+          "supports": "moderate",
+          "note": "Robustness across two soluble constructs."
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "notes": "The effect is not limited to one reporter: both soluble constructs improved. But be careful, the membrane protein target did not reach significance, so we cannot generalize yet.",
+      "time_sec": 45,
+      "strength": "moderate",
+      "qa": []
+    },
+    {
+      "id": "S06",
+      "kind": "limitations",
+      "layout": "Title and Content",
+      "title": "Boundary: what this evidence does not show",
+      "claim": "Bench-scale evidence supports a productivity benefit but not a mechanism.",
+      "bullets": [
+        "Two soluble constructs only",
+        "Single reactor scale",
+        "Membrane target showed no significant improvement",
+        "Nucleotide depletion not measured"
+      ],
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0006",
+          "quote": "Our data support a productivity benefit at bench scale but do not establish a mechanism.",
+          "supports": "weak",
+          "note": "Authors explicitly stop short of a mechanism."
+        },
+        {
+          "source_id": "S01",
+          "block": "b0007",
+          "quote": "The study used only two soluble constructs and a single reactor scale.",
+          "supports": "moderate",
+          "note": "Scope limitation: two constructs, one scale."
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "notes": "This slide is the boundary. The authors themselves say the data support a productivity benefit at bench scale but not a mechanism, and the study covers only two soluble constructs at one scale. Treat the mechanism and scale-up as open questions.",
+      "time_sec": 45,
+      "strength": "weak",
+      "qa": []
+    },
+    {
+      "id": "S07",
+      "kind": "conclusion",
+      "layout": "Title and Content",
+      "title": "What we take away",
+      "claim": "Fed-batch glucose is a practical yield lever; mechanism and scale-up remain open.",
+      "bullets": [
+        "Use fed-batch feeding for soluble constructs",
+        "Plan the membrane target as a separate test",
+        "Next: measure nucleotide depletion and scale up"
+      ],
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0006",
+          "quote": "Our data support a productivity benefit at bench scale but do not establish a mechanism.",
+          "supports": "moderate",
+          "note": "Supports the productivity benefit while bounding the claim."
+        }
+      ],
+      "visual": {
+        "kind": "none"
+      },
+      "notes": "So the takeaway is practical: fed-batch glucose gives a 42% yield gain for soluble constructs, and we should test it in our own target. Mechanism and scale-up are the next experiments, not claims from this paper. Thanks, questions welcome.",
+      "time_sec": 35,
+      "strength": "moderate",
+      "qa": [
+        {
+          "question": "What would make you trust the mechanism claim?",
+          "answer": "Direct measurement of nucleotide depletion plus a dose-response of feeding, which this paper did not measure.",
+          "backup": "S06"
+        }
+      ]
+    }
+  ],
+  "qa_prep": [
+    {
+      "question": "Could the gain come from the batch control being poorly optimized?",
+      "answer": "The paper compares against a batch control with the same constructs and three independent runs, but it does not optimize the batch arm; this is a fair limitation to raise.",
+      "refer_to": "S03",
+      "backup": "S05",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0004",
+          "quote": "All experiments included three independent biological replicates and a batch control.",
+          "supports": "moderate",
+          "note": "Control design."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Only two soluble constructs and a single bench-scale reactor were tested; the membrane target was not significant; nucleotide depletion was not measured."
+  ],
+  "uncertainties": [
+    "The paper's main text gives no confidence intervals for the 42% gain."
+  ],
+  "source_gaps": [
+    "Figure 1 is a synthetic placeholder image in this selfcheck (not from a real paper)."
+  ],
+  "change_log": [
+    {
+      "slide": "S01",
+      "action": "Opened with takeaway + boundary instead of abstract",
+      "reason": "lab meeting cares about progress and risks"
+    },
+    {
+      "slide": "S05",
+      "action": "Kept robustness slide but listed the negative membrane result",
+      "reason": "avoid overgeneralizing"
+    },
+    {
+      "slide": "S02",
+      "action": "Moved CFPS background into notes",
+      "reason": "5-minute budget"
+    }
+  ]
+}

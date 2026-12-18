@@ -1,0 +1,106 @@
+{
+  "schema": "presentation-plan/v1",
+  "case_id": "REPLACE-WITH-case.json.case_id",
+  "title": "Deck title (replace)",
+  "goal": {
+    "objective": "What this talk must achieve for this specific audience (e.g. reviewers accept the method's novelty; collaborators understand schedule risk).",
+    "success_criteria": [
+      "A checkable outcome 1 (e.g. audience can state the main claim and its evidence strength)",
+      "A checkable outcome 2"
+    ],
+    "desired_takeaway": "One sentence the audience should remember."
+  },
+  "audience": {
+    "who": "Who is in the room (reviewers / lab meeting / thesis committee / collaborators).",
+    "prior_knowledge": "What they already know; what must be explained.",
+    "concerns": ["What they care about", "What might worry them"],
+    "objections": ["Likely challenge 1", "Likely challenge 2"]
+  },
+  "constraints": {
+    "duration_min": 10,
+    "slide_count": {"target": 10, "min": 8, "max": 12},
+    "language": "en",
+    "template": "REPLACE template filename (leave empty if none)",
+    "starting_deck": "REPLACE starting deck filename (leave empty if none)",
+    "base_deck": "template",
+    "required_sections": [],
+    "must_include": [],
+    "deliverable_name": "deck.pptx",
+    "qa_required": true
+  },
+  "narrative": {
+    "arc": ["Problem", "Approach", "Key result", "Boundary", "Takeaway"],
+    "mainline": ["S01", "S02", "S03", "S04", "S05", "S06", "S07"],
+    "tradeoffs": ["What was cut from the paper and why"]
+  },
+  "slides": [
+    {
+      "id": "S01",
+      "kind": "title",
+      "layout": "Title Slide",
+      "source_slide": null,
+      "title": "Paper title / talk title",
+      "subtitle": "Presenter · venue · date",
+      "claim": "",
+      "bullets": [],
+      "evidence": [],
+      "visual": {"kind": "none"},
+      "notes": "Opening script: who you are, why this question matters, what the audience will leave with (15-30 s).",
+      "time_sec": 20,
+      "strength": null,
+      "qa": []
+    },
+    {
+      "id": "S02",
+      "kind": "background",
+      "layout": "Title and Content",
+      "title": "The gap this work addresses",
+      "claim": "One sentence the audience should take from this page.",
+      "bullets": [
+        "Short bullet grounded in the source",
+        "Second bullet, at most ~12 words",
+        "Third bullet"
+      ],
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0001",
+          "locator": "",
+          "quote": "Exact sentence copied verbatim from the source block.",
+          "supports": "strong",
+          "note": "Why this quote supports the claim (evidence, not assertion)."
+        }
+      ],
+      "visual": {"kind": "none"},
+      "notes": "What you say (not a copy of the bullets): explain the gap, connect to the audience's concern, hand off to the next slide.",
+      "time_sec": 55,
+      "strength": "moderate",
+      "qa": [
+        {"question": "Anticipated question", "answer": "Answer grounded in the source", "backup": "S08"}
+      ]
+    }
+  ],
+  "qa_prep": [
+    {
+      "question": "Likely challenge about mechanism / data / controls / limitations",
+      "answer": "Answer with the precise evidence and its strength.",
+      "refer_to": "S02",
+      "backup": "S08",
+      "evidence": [
+        {"source_id": "S01", "block": "b0001", "quote": "Exact supporting sentence from the source."}
+      ]
+    }
+  ],
+  "limitations": [
+    "At least one real limitation from the paper (sample size, cohort, design, scope) — never present only strengths."
+  ],
+  "uncertainties": [
+    "Things the source does not say, missing figures/tables, low-quality PDF extraction, etc."
+  ],
+  "source_gaps": [
+    "Figure/table assets that were not available, if any."
+  ],
+  "change_log": [
+    {"slide": "S02", "action": "Cut the detailed protocol from the paper into speaker notes only", "reason": "fixed 10-min / 10-slide budget for reviewers"}
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "case_id": "SYNTH-PRES-01",
+  "status": "ok",
+  "summary": "7 slides, 8 evidence links, 6 evidenced slides, 4 Q&A, 5 min, template layouts used: 2, render=pillow-object-preview, status=ok.",
+  "title": "Fed-batch cell-free protein synthesis at bench scale",
+  "goal": {
+    "objective": "Make collaborators understand that fed-batch CFPS gives a reproducible bench-scale yield gain, while mechanism and scale-up remain open.",
+    "success_criteria": [
+      "Collaborators can state the 42% yield gain and that it comes from three independent runs",
+      "Collaborators can name the two boundaries: membrane target not significant, single reactor scale"
+    ],
+    "desired_takeaway": "A simple feeding change buys 42% yield at bench scale; the mechanism and scale-up are still open."
+  },
+  "audience": {
+    "who": "Lab-meeting collaborators (synthetic)",
+    "prior_knowledge": "Know CFPS basics; want progress and risks rather than textbook background.",
+    "concerns": [
+      "Is the gain reproducible?",
+      "Does it hold for our membrane targets?",
+      "What should we do next?"
+    ],
+    "objections": [
+      "Could the gain be a batch-control artifact?",
+      "Is one reactor size enough?"
+    ]
+  },
+  "slide_count": 7,
+  "duration_min": 5,
+  "deliverable": "deck.pptx",
+  "evidence_map": "evidence_map.json",
+  "render_record": "render_record.json",
+  "change_log": "change_log.json",
+  "speaker_notes": "speaker_notes.md",
+  "qa_prep": "qa_prep.md",
+  "deck_outline": "deck_outline.md",
+  "uncertainties_file": "uncertainties.json",
+  "artifacts": {
+    "deck": "deck.pptx",
+    "preview_images": [
+      {
+        "slide": 1,
+        "file": "preview/slide-01.png"
+      },
+      {
+        "slide": 2,
+        "file": "preview/slide-02.png"
+      },
+      {
+        "slide": 3,
+        "file": "preview/slide-03.png"
+      },
+      {
+        "slide": 4,
+        "file": "preview/slide-04.png"
+      },
+      {
+        "slide": 5,
+        "file": "preview/slide-05.png"
+      },
+      {
+        "slide": 6,
+        "file": "preview/slide-06.png"
+      },
+      {
+        "slide": 7,
+        "file": "preview/slide-07.png"
+      }
+    ],
+    "preview_pdf": null,
+    "evidence_map": "evidence_map.json",
+    "render_record": "render_record.json",
+    "change_log": "change_log.json",
+    "speaker_notes": "speaker_notes.md",
+    "qa_prep": "qa_prep.md",
+    "deck_outline": "deck_outline.md",
+    "uncertainties": "uncertainties.json"
+  },
+  "sources": [
+    {
+      "source_id": "S01",
+      "file": "paper.md",
+      "sha256": "651b3977259a77e1",
+      "pages": 1,
+      "parse_status": "ok"
+    },
+    {
+      "source_id": "S02",
+      "file": "supplement.pdf",
+      "sha256": "8bd8922a768df0e6",
+      "pages": 1,
+      "parse_status": "ok"
+    }
+  ],
+  "limitations": [
+    "Only two soluble constructs and a single bench-scale reactor were tested; the membrane target was not significant; nucleotide depletion was not measured."
+  ],
+  "uncertainties": [
+    "The paper's main text gives no confidence intervals for the 42% gain."
+  ],
+  "source_gaps": [
+    "Figure 1 is a synthetic placeholder image in this selfcheck (not from a real paper)."
+  ],
+  "partial_reasons": [],
+  "generated_at": "2026-12-18T21:06:57Z",
+  "skill": {
+    "name": "evidence-based-presentation-organizer",
+    "version": "1.0.0"
+  },
+  "run": {
+    "python": "3.12.14",
+    "python_pptx": "1.0.2",
+    "pdf_route": "builtin-pdf-fallback",
+    "slide_size_in": [
+      13.33,
+      7.5
+    ]
+  }
+}

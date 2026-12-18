@@ -1,0 +1,83 @@
+{
+  "schema": "render-record/v1",
+  "deck": "deck.pptx",
+  "deck_sha256": "3f7d58641cd91aaac70705c405c71440c636dc34ac38af74e22e69387d2996c3",
+  "render": {
+    "route": "pillow-object-preview",
+    "ok": true,
+    "pdf": null,
+    "images": [
+      {
+        "slide": 1,
+        "file": "preview/slide-01.png"
+      },
+      {
+        "slide": 2,
+        "file": "preview/slide-02.png"
+      },
+      {
+        "slide": 3,
+        "file": "preview/slide-03.png"
+      },
+      {
+        "slide": 4,
+        "file": "preview/slide-04.png"
+      },
+      {
+        "slide": 5,
+        "file": "preview/slide-05.png"
+      },
+      {
+        "slide": 6,
+        "file": "preview/slide-06.png"
+      },
+      {
+        "slide": 7,
+        "file": "preview/slide-07.png"
+      }
+    ],
+    "font_file": "/Library/Fonts/Arial Unicode.ttf",
+    "overflow_warnings": [],
+    "warnings": [],
+    "errors": [],
+    "note": "LibreOffice not available: previews are drawn from the PPTX object geometry/text with Pillow. They are inspection aids, not a pixel-exact PowerPoint render."
+  },
+  "template": {
+    "file": "template.pptx",
+    "sha256": "440859f1ce335ec5",
+    "slide_size": {
+      "width_emu": 12191695,
+      "height_emu": 6858000,
+      "width_in": 13.333,
+      "height_in": 7.5,
+      "ratio": "16:9"
+    },
+    "layouts": [
+      "Title Slide",
+      "Title and Content",
+      "Section Header",
+      "Two Content",
+      "Comparison",
+      "Title Only",
+      "Blank",
+      "Content with Caption",
+      "Picture with Caption",
+      "Title and Vertical Text",
+      "Vertical Title and Text"
+    ],
+    "theme_fonts": "Calibri"
+  },
+  "version": {
+    "skill": {
+      "name": "evidence-based-presentation-organizer",
+      "version": "1.0.0"
+    },
+    "built_at": "2026-12-18T21:06:56.948689Z",
+    "plan_checksum_ok": true,
+    "slides": 7,
+    "base_deck": "template",
+    "python": "3.12.14",
+    "python_pptx": "1.0.2"
+  },
+  "generated_at": "2026-12-18T21:06:57Z"
+}
