@@ -77,8 +77,8 @@ change_log）；不编造材料外数据或引用。
 2. **提取**：`extract_proposal.py` 从指南解析出 24 个月、600,000 CNY、ethics_required、
    人员/数据/截止与 3 条引用候选；`proposal.draft.json` 生成。
 3. **成稿**：`proposal.md` 11,902 bytes、11 章节齐全；`proposal.docx` 7 个表格、260 段落；
-   `preview.png` 1654×2339（3 页预览）；`proposal.pdf` 3 页；`evidence_map.json` 8 条
-   论断映射；`result.json` 回填 `deliverable=proposal.md`、`preserved_facts` 6 条、
+   `preview.png` 1654×2339（3 页预览，运行时生成）；`proposal.pdf` 3 页（运行时生成）；
+   `evidence_map.json` 8 条论断映射；`result.json` 回填 `deliverable=proposal.md`、`preserved_facts` 6 条、
    `evidence_map`、`change_log` 7 条、`status=completed`。
 4. **确定性**：同 `proposal.json` 两次渲染，`proposal.md` 与 `evidence_map.json` 的
    sha256 一致（`selfcheck.py` 内置断言）。

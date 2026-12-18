@@ -175,7 +175,7 @@
     },
     "proposal.docx": {
       "bytes": 43212,
-      "sha256": "989dbc1abc68707a274ca61ee931fcac73859b54476098b28a4ec045f77e12e6"
+      "sha256": "2c600b53a67076cb47af6021e5617831f73060eada745e1ad040a6d5e1600bc4"
     },
     "proposal.md": {
       "bytes": 11902,
@@ -183,11 +183,11 @@
     },
     "proposal.pdf": {
       "bytes": 924226,
-      "sha256": "27528178b5c0aebefc025b563f75be2110d7941b1f2afbfd9d552e5305364f4e"
+      "sha256": "69bed701bc87165aeed9dd3a64f169e768b0eb31801cefe7384b6c5af3905f86"
     },
     "result.json": {
       "bytes": 13709,
-      "sha256": "9f5843a13b147acef9c408eef28383f4d96ce3933e93f089d84466e29305a740"
+      "sha256": "efd178f2a807eca2f874c4901af131c0744707b1175d943f7f64cc7bd384e8b9"
     }
   },
   "limitations": "",

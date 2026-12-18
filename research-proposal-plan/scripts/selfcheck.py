@@ -226,8 +226,10 @@ def main():
         if exp.exists():
             shutil.rmtree(exp)
         core.ensure_dir(exp)
+        skip_bin = ("preview.png", "preview_p2.png", "preview_p3.png", "preview_p4.png",
+                    "proposal.pdf")
         for f in sorted(out.glob("*")):
-            if f.is_file():
+            if f.is_file() and f.name not in skip_bin:
                 shutil.copyfile(f, exp / f.name)
         shutil.copyfile(wdir / "proposal.json", exp / "proposal.json")
         shutil.copyfile(wdir / "validation_report.json", exp / "validation_report.json")

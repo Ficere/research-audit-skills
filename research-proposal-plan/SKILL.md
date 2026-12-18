@@ -273,10 +273,10 @@ python3 "$SKILL/scripts/finalize.py" --input "$IN" --work "$W" --output "$O"
   `prelim_data.md`（前期 log2FC、生存率、样本量、捕获数）、`references.md`（C1–C3）、
   `task.md`、`case.json`（字段→说明契约）、`proposal.json`（2 问题/3 目标/3 工作包/
   4 里程碑/4 风险/3 成果/6 预算项（合计 56 万）/8 论断/3 引用）。
-- `examples/example_output/`：合成样例的 `proposal.md`、`proposal.docx`、`preview.png`
-  （+ `preview_p2.png`/`preview_p3.png`）、`proposal.pdf`、`evidence_map.json`、
-  `change_log.json`、`changes.md`、`result.json`、`proposal.json`、
-  `validation_report.json`（**示意输出，非正式案例结果**）。
+- `examples/example_output/`：合成样例的 `proposal.md`、`proposal.docx`、
+  `evidence_map.json`、`change_log.json`、`changes.md`、`result.json`、`proposal.json`、
+  `validation_report.json`（**示意输出，非正式案例结果**）；`preview*.png`/`proposal.pdf`
+  为运行时产物，未随包分发（体积原因，运行 Step 5 即生成）。
 - `reference/proposal_model.md`、`reference/writing_rules.md`、
   `reference/input_contract.md`、`reference/quality_checklist.md`。
 - `scripts/probe_env.py`、`read_case.py`、`extract_proposal.py`、

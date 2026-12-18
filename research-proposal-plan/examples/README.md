@@ -31,8 +31,8 @@ python3 scripts/selfcheck.py --work /tmp/proposal_selfcheck --export-examples
 |---|---|
 | `proposal.md` | 可编辑 Markdown 成稿（11 章节 + 表格 + `[K]`/`[C]` 标记） |
 | `proposal.docx` | 可编辑 Word（Heading/表格/列表；7 表格、260 段落） |
-| `preview.png` / `preview_p2.png` / `preview_p3.png` | 真实排版预览页（1654×2339） |
-| `proposal.pdf` | PDF（本机无 LibreOffice → Pillow 页面图 PDF，3 页） |
+| `preview.png` / `preview_p*.png` | 真实排版预览页（1654×2339，3 页）— **运行时生成**，因二进制体积不随包分发 |
+| `proposal.pdf` | PDF（本机无 LibreOffice → Pillow 页面图 PDF，3 页）— **运行时生成**，不随包分发 |
 | `evidence_map.json` | 论断 → 证据 → 引用/源数据映射与引用使用表 |
 | `change_log.json` | 修改动作/原因/人工确认 + 系统动作 |
 | `changes.md` | 来源与修改记录（约束/可行性、七要素覆盖、证据表、引用、导出检查、校验、不确定性） |
