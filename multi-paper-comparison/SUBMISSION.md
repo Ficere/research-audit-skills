@@ -73,7 +73,7 @@ python3 "$SKILL/scripts/assemble_outputs.py" --input "$I" --work "$W" --output "
   （extractions/answers/overview 模板）、`examples/`（合成 4 篇语料 + 完整示例输出，明确标注
   非正式案例）、`selfcheck.py`（51 项断言，含 12 个负例）。
 
-**文件清单**（28 个文本文件，约 272 KB，无二进制/符号链接）：
+**文件清单**（37 个文本文件，约 344 KB，无二进制/符号链接）：
 
 | 目录 | 内容 |
 |---|---|
