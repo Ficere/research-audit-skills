@@ -1,0 +1,161 @@
+{
+  "records": [
+    {
+      "source": "crossref",
+      "source_id": "cr-new-100",
+      "title": "Graph neural networks for materials discovery",
+      "doi": "10.5555/gnn.2026.001",
+      "arxiv_id": "2411.99999",
+      "journal": "Journal of Synthetic Results",
+      "published": "2026-11-03",
+      "indexed_at": "2026-11-04T01:00:00Z",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Chen",
+          "given": "L"
+        }
+      ],
+      "_ingest_path": "records"
+    },
+    {
+      "source": "arxiv",
+      "source_id": "arx-2411.99999v2",
+      "title": "Graph Neural Networks for Materials Discovery.",
+      "arxiv_id": "2411.99999v2",
+      "published": "2026-11-02",
+      "indexed_at": "2026-11-03T02:00:00Z",
+      "type": "preprint",
+      "authors": [
+        {
+          "family": "Chen",
+          "given": "L"
+        }
+      ],
+      "_ingest_path": "records"
+    },
+    {
+      "source": "crossref",
+      "source_id": "cr-w2-dup",
+      "title": "Graph Neural Networks for Materials Discovery",
+      "doi": "10.5555/gnn.2026.001",
+      "published": "2026-11-03",
+      "indexed_at": "2026-11-04T03:00:00Z",
+      "type": "article",
+      "_ingest_path": "records"
+    },
+    {
+      "source": "crossref",
+      "source_id": "cr-upd-200",
+      "title": "Graph Neural Networks for Materials Discovery",
+      "doi": "10.5555/gnn.2026.002",
+      "arxiv_id": "2410.12345",
+      "journal": "Journal of Synthetic Results",
+      "published": "2026-11-05",
+      "indexed_at": "2026-11-06T00:00:00Z",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Chen",
+          "given": "L"
+        }
+      ],
+      "_ingest_path": "records"
+    },
+    {
+      "source": "pubmed",
+      "source_id": "pm-old-300",
+      "title": "A very old paper on attention",
+      "doi": "10.5555/old.2019.300",
+      "journal": "Journal of Old Results",
+      "published": "2019-03-01",
+      "indexed_at": "2026-11-04T05:00:00Z",
+      "type": "article",
+      "_ingest_path": "records"
+    },
+    {
+      "source": "crossref",
+      "source_id": "cr-retract-400",
+      "title": "Retraction: Old work on sleep and attention",
+      "type": "retraction",
+      "retracts": "10.5555/old.2020.001",
+      "published": "2026-11-05",
+      "indexed_at": "2026-11-05T07:00:00Z",
+      "_ingest_path": "records"
+    },
+    {
+      "source": "crossref",
+      "source_id": "cr-corr-500",
+      "title": "Correction: Graph neural networks for materials discovery",
+      "type": "correction",
+      "corrects_doi": "10.5555/gnn.2026.001",
+      "published": "2026-11-07",
+      "indexed_at": "2026-11-07T03:00:00Z",
+      "_ingest_path": "records"
+    },
+    {
+      "source": "crossref",
+      "source_id": "cr-dup-001",
+      "title": "Old work on sleep and attention",
+      "doi": "10.5555/old.2020.001",
+      "published": "2020-05-01",
+      "indexed_at": "2026-11-04T09:00:00Z",
+      "type": "article",
+      "_ingest_path": "records"
+    },
+    {
+      "source": "arxiv",
+      "source_id": "arx-out-600",
+      "title": "An earlier 2026 preprint outside the window",
+      "arxiv_id": "2601.00006",
+      "published": "2026-10-01",
+      "indexed_at": "2026-10-02T00:00:00Z",
+      "type": "preprint",
+      "_ingest_path": "records"
+    }
+  ],
+  "sources_status": [
+    {
+      "source": "crossref",
+      "status": "ok",
+      "ok": true,
+      "window_covered": true,
+      "_ingest_path": "sources_status"
+    },
+    {
+      "source": "arxiv",
+      "status": "ok",
+      "ok": true,
+      "window_covered": true,
+      "_ingest_path": "sources_status"
+    },
+    {
+      "source": "pubmed",
+      "status": "rate_limited",
+      "ok": false,
+      "window_covered": false,
+      "error": "HTTP 429 after 3 retries",
+      "_ingest_path": "sources_status"
+    }
+  ],
+  "provenance": {
+    "current": [
+      {
+        "path": "records",
+        "count": 9
+      }
+    ],
+    "previous": [
+      {
+        "path": "previous_snapshot",
+        "count": 2
+      }
+    ],
+    "files": [
+      {
+        "path": "case.json",
+        "kind": "case"
+      }
+    ]
+  }
+}

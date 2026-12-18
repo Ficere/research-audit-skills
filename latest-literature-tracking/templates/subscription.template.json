@@ -1,0 +1,20 @@
+{
+  "case_id": "<from case.json>",
+  "subscription_id": "<SUB-01>",
+  "topic": "<research topic>",
+  "query": "<query string>",
+  "queries": ["<query string>"],
+  "sources": ["<source names as in records/sources_status>"],
+  "timezone": "UTC",
+  "window": {"start": "<YYYY-MM-DDTHH:MM:SSZ>", "end": "<YYYY-MM-DDTHH:MM:SSZ>"},
+  "watermark": "<previous end / last seen timestamp>",
+  "alert_policy": {
+    "max_items_per_digest": 20,
+    "suppress_duplicates": true,
+    "include_version_updates": true,
+    "include_retractions": true,
+    "include_corrections": true,
+    "include_backfill": false,
+    "cooldown_hours": 0
+  }
+}

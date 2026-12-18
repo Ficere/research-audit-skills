@@ -1,0 +1,72 @@
+{
+  "case_id": "SYN-L01",
+  "window": {
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-11-08T00:00:00Z",
+    "timezone": "UTC"
+  },
+  "window_key": "w_3b54833728c9",
+  "new_items": [
+    {
+      "event_id": "E0004",
+      "event_key": "w_3b54833728c9|doi:10.5555/gnn.2026.001|new",
+      "window_key": "w_3b54833728c9",
+      "work_key": "doi:10.5555/gnn.2026.001",
+      "type": "new_discovery",
+      "subtype": "",
+      "title": "Graph neural networks for materials discovery",
+      "doi": "10.5555/gnn.2026.001",
+      "arxiv": "2411.99999",
+      "pmid": "",
+      "journal": "Journal of Synthetic Results",
+      "published": "2026-11-02T00:00:00Z",
+      "published_state": "published",
+      "status": "corrected",
+      "aliases": [
+        "arxiv:2411.99999",
+        "doi:10.5555/gnn.2026.001",
+        "title:a2ea36a5480d"
+      ],
+      "alert": true,
+      "alert_reason": "new_work",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-new-100",
+          "title": "Graph neural networks for materials discovery",
+          "doi": "10.5555/gnn.2026.001",
+          "arxiv": "2411.99999",
+          "type": "published",
+          "event_time": "2026-11-04T01:00:00Z",
+          "published": "2026-11-03",
+          "indexed_at": "2026-11-04T01:00:00Z",
+          "provenance": "records"
+        },
+        {
+          "source": "arxiv",
+          "source_id": "arx-2411.99999v2",
+          "title": "Graph Neural Networks for Materials Discovery.",
+          "doi": "",
+          "arxiv": "2411.99999",
+          "type": "preprint",
+          "event_time": "2026-11-03T02:00:00Z",
+          "published": "2026-11-02",
+          "indexed_at": "2026-11-03T02:00:00Z",
+          "provenance": "records"
+        },
+        {
+          "source": "crossref",
+          "source_id": "cr-w2-dup",
+          "title": "Graph Neural Networks for Materials Discovery",
+          "doi": "10.5555/gnn.2026.001",
+          "arxiv": "",
+          "type": "published",
+          "event_time": "2026-11-04T03:00:00Z",
+          "published": "2026-11-03",
+          "indexed_at": "2026-11-04T03:00:00Z",
+          "provenance": "records"
+        }
+      ]
+    }
+  ]
+}

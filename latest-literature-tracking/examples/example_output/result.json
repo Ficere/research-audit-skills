@@ -1,0 +1,1300 @@
+{
+  "case_id": "SYN-L01",
+  "status": "partial",
+  "skill": "latest-literature-tracking",
+  "generated_at": "2026-11-08T00:00:00Z",
+  "result": {
+    "subscription": {
+      "subscription_id": "SYN-SUB-01",
+      "topic": "Graph neural networks for materials discovery",
+      "query": "graph neural networks materials discovery",
+      "sources": [
+        "crossref",
+        "arxiv",
+        "pubmed"
+      ],
+      "timezone": "UTC",
+      "window": {
+        "start": "2026-11-01T00:00:00Z",
+        "end": "2026-11-08T00:00:00Z"
+      },
+      "alert_policy": {
+        "max_items_per_digest": 10,
+        "suppress_duplicates": true,
+        "include_version_updates": true,
+        "include_retractions": true,
+        "include_corrections": true,
+        "include_backfill": false,
+        "cooldown_hours": 0
+      }
+    },
+    "window": {
+      "start": "2026-11-01T00:00:00Z",
+      "end": "2026-11-08T00:00:00Z",
+      "timezone": "UTC"
+    },
+    "window_key": "w_3b54833728c9",
+    "continuity": {
+      "status": "contiguous",
+      "previous_end": "2026-11-01T00:00:00Z",
+      "start": "2026-11-01T00:00:00Z",
+      "gap_seconds": 0
+    },
+    "counts": {
+      "records_in": 9,
+      "works_in": 5,
+      "events": 7,
+      "new_discovery": 1,
+      "version_update": 1,
+      "metadata_update": 0,
+      "retraction": 1,
+      "correction": 1,
+      "backfill_old": 1,
+      "duplicate_existing": 1,
+      "out_of_window": 1,
+      "unchanged": 0,
+      "undated": 0,
+      "unlinked_notice": 0,
+      "alert_items": 3,
+      "deferred": 0,
+      "suppressed_total": 3
+    },
+    "new_items": [
+      {
+        "event_id": "E0004",
+        "event_key": "w_3b54833728c9|doi:10.5555/gnn.2026.001|new",
+        "window_key": "w_3b54833728c9",
+        "work_key": "doi:10.5555/gnn.2026.001",
+        "type": "new_discovery",
+        "subtype": "",
+        "title": "Graph neural networks for materials discovery",
+        "doi": "10.5555/gnn.2026.001",
+        "arxiv": "2411.99999",
+        "pmid": "",
+        "journal": "Journal of Synthetic Results",
+        "published": "2026-11-02T00:00:00Z",
+        "published_state": "published",
+        "status": "corrected",
+        "aliases": [
+          "arxiv:2411.99999",
+          "doi:10.5555/gnn.2026.001",
+          "title:a2ea36a5480d"
+        ],
+        "alert": true,
+        "alert_reason": "new_work",
+        "evidence": [
+          {
+            "source": "crossref",
+            "source_id": "cr-new-100",
+            "title": "Graph neural networks for materials discovery",
+            "doi": "10.5555/gnn.2026.001",
+            "arxiv": "2411.99999",
+            "type": "published",
+            "event_time": "2026-11-04T01:00:00Z",
+            "published": "2026-11-03",
+            "indexed_at": "2026-11-04T01:00:00Z",
+            "provenance": "records"
+          },
+          {
+            "source": "arxiv",
+            "source_id": "arx-2411.99999v2",
+            "title": "Graph Neural Networks for Materials Discovery.",
+            "doi": "",
+            "arxiv": "2411.99999",
+            "type": "preprint",
+            "event_time": "2026-11-03T02:00:00Z",
+            "published": "2026-11-02",
+            "indexed_at": "2026-11-03T02:00:00Z",
+            "provenance": "records"
+          },
+          {
+            "source": "crossref",
+            "source_id": "cr-w2-dup",
+            "title": "Graph Neural Networks for Materials Discovery",
+            "doi": "10.5555/gnn.2026.001",
+            "arxiv": "",
+            "type": "published",
+            "event_time": "2026-11-04T03:00:00Z",
+            "published": "2026-11-03",
+            "indexed_at": "2026-11-04T03:00:00Z",
+            "provenance": "records"
+          }
+        ]
+      }
+    ],
+    "updates": [
+      {
+        "event_id": "E0007",
+        "event_key": "w_3b54833728c9|arxiv:2410.12345|version|a42d520fea65",
+        "window_key": "w_3b54833728c9",
+        "work_key": "arxiv:2410.12345",
+        "type": "version_update",
+        "subtype": "preprint_to_published",
+        "title": "Graph Neural Networks for Materials Discovery",
+        "doi": "10.5555/gnn.2026.002",
+        "arxiv": "2410.12345",
+        "pmid": "",
+        "journal": "Journal of Synthetic Results",
+        "published": "2026-11-05T00:00:00Z",
+        "published_state": "published",
+        "status": "active",
+        "aliases": [
+          "arxiv:2410.12345",
+          "doi:10.5555/gnn.2026.002",
+          "title:a2ea36a5480d"
+        ],
+        "alert": true,
+        "alert_reason": "preprint_to_published",
+        "evidence": [
+          {
+            "source": "crossref",
+            "source_id": "cr-upd-200",
+            "title": "Graph Neural Networks for Materials Discovery",
+            "doi": "10.5555/gnn.2026.002",
+            "arxiv": "2410.12345",
+            "type": "published",
+            "event_time": "2026-11-06T00:00:00Z",
+            "published": "2026-11-05",
+            "indexed_at": "2026-11-06T00:00:00Z",
+            "provenance": "records"
+          }
+        ],
+        "previous_published_state": "preprint"
+      }
+    ],
+    "retractions": [
+      {
+        "event_id": "E0006",
+        "event_key": "w_3b54833728c9|doi:10.5555/old.2020.001|retraction|792686bf77de",
+        "window_key": "w_3b54833728c9",
+        "work_key": "doi:10.5555/old.2020.001",
+        "type": "retraction",
+        "subtype": "",
+        "title": "Old work on sleep and attention",
+        "doi": "10.5555/old.2020.001",
+        "arxiv": "",
+        "pmid": "",
+        "journal": "",
+        "published": "2020-05-01T00:00:00Z",
+        "published_state": "published",
+        "status": "retracted",
+        "aliases": [
+          "doi:10.5555/old.2020.001",
+          "title:28c013ed4bd6"
+        ],
+        "alert": true,
+        "alert_reason": "new_retraction_notice",
+        "evidence": [
+          {
+            "source": "crossref",
+            "source_id": "cr-retract-400",
+            "title": "Retraction: Old work on sleep and attention",
+            "doi": "",
+            "arxiv": "",
+            "type": "retraction",
+            "event_time": "2026-11-05T07:00:00Z",
+            "published": "2026-11-05",
+            "indexed_at": "2026-11-05T07:00:00Z",
+            "provenance": "records"
+          }
+        ]
+      }
+    ],
+    "corrections": [
+      {
+        "event_id": "E0002",
+        "event_key": "w_3b54833728c9|doi:10.5555/gnn.2026.001|correction|12b785d912be",
+        "window_key": "w_3b54833728c9",
+        "work_key": "doi:10.5555/gnn.2026.001",
+        "type": "correction",
+        "subtype": "",
+        "title": "Graph neural networks for materials discovery",
+        "doi": "10.5555/gnn.2026.001",
+        "arxiv": "2411.99999",
+        "pmid": "",
+        "journal": "Journal of Synthetic Results",
+        "published": "2026-11-02T00:00:00Z",
+        "published_state": "published",
+        "status": "corrected",
+        "aliases": [
+          "arxiv:2411.99999",
+          "doi:10.5555/gnn.2026.001",
+          "title:a2ea36a5480d"
+        ],
+        "alert": true,
+        "alert_reason": "new_correction_notice",
+        "evidence": [
+          {
+            "source": "crossref",
+            "source_id": "cr-corr-500",
+            "title": "Correction: Graph neural networks for materials discovery",
+            "doi": "",
+            "arxiv": "",
+            "type": "correction",
+            "event_time": "2026-11-07T03:00:00Z",
+            "published": "2026-11-07",
+            "indexed_at": "2026-11-07T03:00:00Z",
+            "provenance": "records"
+          }
+        ]
+      }
+    ],
+    "digest": {
+      "digest_id": "D_0f62d8681d66",
+      "subscription_id": "SYN-SUB-01",
+      "window_key": "w_3b54833728c9",
+      "window": {
+        "start": "2026-11-01T00:00:00Z",
+        "end": "2026-11-08T00:00:00Z",
+        "timezone": "UTC"
+      },
+      "generated_at": "2026-11-08T00:00:00Z",
+      "policy": {
+        "max_items_per_digest": 10,
+        "include": {
+          "new_discovery": true,
+          "version_update": true,
+          "retraction": true,
+          "correction": true,
+          "backfill_old": false
+        },
+        "cooldown_hours": 0.0
+      },
+      "items": [
+        {
+          "item_id": "A001",
+          "work_key": "doi:10.5555/old.2020.001",
+          "title": "Old work on sleep and attention",
+          "doi": "10.5555/old.2020.001",
+          "arxiv": "",
+          "published": "2020-05-01T00:00:00Z",
+          "types": [
+            "retraction"
+          ],
+          "event_keys": [
+            "w_3b54833728c9|doi:10.5555/old.2020.001|retraction|792686bf77de"
+          ],
+          "event_ids": [
+            "E0006"
+          ],
+          "events": [
+            {
+              "type": "retraction",
+              "subtype": "",
+              "event_key": "w_3b54833728c9|doi:10.5555/old.2020.001|retraction|792686bf77de",
+              "event_id": "E0006",
+              "evidence": [
+                {
+                  "source": "crossref",
+                  "source_id": "cr-retract-400",
+                  "title": "Retraction: Old work on sleep and attention",
+                  "doi": "",
+                  "arxiv": "",
+                  "type": "retraction",
+                  "event_time": "2026-11-05T07:00:00Z",
+                  "published": "2026-11-05",
+                  "indexed_at": "2026-11-05T07:00:00Z",
+                  "provenance": "records"
+                }
+              ]
+            }
+          ],
+          "summary": "retraction notice"
+        },
+        {
+          "item_id": "A002",
+          "work_key": "doi:10.5555/gnn.2026.001",
+          "title": "Graph neural networks for materials discovery",
+          "doi": "10.5555/gnn.2026.001",
+          "arxiv": "2411.99999",
+          "published": "2026-11-02T00:00:00Z",
+          "types": [
+            "correction",
+            "new_discovery"
+          ],
+          "event_keys": [
+            "w_3b54833728c9|doi:10.5555/gnn.2026.001|correction|12b785d912be",
+            "w_3b54833728c9|doi:10.5555/gnn.2026.001|new"
+          ],
+          "event_ids": [
+            "E0002",
+            "E0004"
+          ],
+          "events": [
+            {
+              "type": "correction",
+              "subtype": "",
+              "event_key": "w_3b54833728c9|doi:10.5555/gnn.2026.001|correction|12b785d912be",
+              "event_id": "E0002",
+              "evidence": [
+                {
+                  "source": "crossref",
+                  "source_id": "cr-corr-500",
+                  "title": "Correction: Graph neural networks for materials discovery",
+                  "doi": "",
+                  "arxiv": "",
+                  "type": "correction",
+                  "event_time": "2026-11-07T03:00:00Z",
+                  "published": "2026-11-07",
+                  "indexed_at": "2026-11-07T03:00:00Z",
+                  "provenance": "records"
+                }
+              ]
+            },
+            {
+              "type": "new_discovery",
+              "subtype": "",
+              "event_key": "w_3b54833728c9|doi:10.5555/gnn.2026.001|new",
+              "event_id": "E0004",
+              "evidence": [
+                {
+                  "source": "crossref",
+                  "source_id": "cr-new-100",
+                  "title": "Graph neural networks for materials discovery",
+                  "doi": "10.5555/gnn.2026.001",
+                  "arxiv": "2411.99999",
+                  "type": "published",
+                  "event_time": "2026-11-04T01:00:00Z",
+                  "published": "2026-11-03",
+                  "indexed_at": "2026-11-04T01:00:00Z",
+                  "provenance": "records"
+                },
+                {
+                  "source": "arxiv",
+                  "source_id": "arx-2411.99999v2",
+                  "title": "Graph Neural Networks for Materials Discovery.",
+                  "doi": "",
+                  "arxiv": "2411.99999",
+                  "type": "preprint",
+                  "event_time": "2026-11-03T02:00:00Z",
+                  "published": "2026-11-02",
+                  "indexed_at": "2026-11-03T02:00:00Z",
+                  "provenance": "records"
+                },
+                {
+                  "source": "crossref",
+                  "source_id": "cr-w2-dup",
+                  "title": "Graph Neural Networks for Materials Discovery",
+                  "doi": "10.5555/gnn.2026.001",
+                  "arxiv": "",
+                  "type": "published",
+                  "event_time": "2026-11-04T03:00:00Z",
+                  "published": "2026-11-03",
+                  "indexed_at": "2026-11-04T03:00:00Z",
+                  "provenance": "records"
+                }
+              ]
+            }
+          ],
+          "summary": "correction/erratum notice; new to the tracker in this window"
+        },
+        {
+          "item_id": "A003",
+          "work_key": "arxiv:2410.12345",
+          "title": "Graph Neural Networks for Materials Discovery",
+          "doi": "10.5555/gnn.2026.002",
+          "arxiv": "2410.12345",
+          "published": "2026-11-05T00:00:00Z",
+          "types": [
+            "version_update"
+          ],
+          "event_keys": [
+            "w_3b54833728c9|arxiv:2410.12345|version|a42d520fea65"
+          ],
+          "event_ids": [
+            "E0007"
+          ],
+          "events": [
+            {
+              "type": "version_update",
+              "subtype": "preprint_to_published",
+              "event_key": "w_3b54833728c9|arxiv:2410.12345|version|a42d520fea65",
+              "event_id": "E0007",
+              "evidence": [
+                {
+                  "source": "crossref",
+                  "source_id": "cr-upd-200",
+                  "title": "Graph Neural Networks for Materials Discovery",
+                  "doi": "10.5555/gnn.2026.002",
+                  "arxiv": "2410.12345",
+                  "type": "published",
+                  "event_time": "2026-11-06T00:00:00Z",
+                  "published": "2026-11-05",
+                  "indexed_at": "2026-11-06T00:00:00Z",
+                  "provenance": "records"
+                }
+              ]
+            }
+          ],
+          "summary": "version update (preprint_to_published)"
+        }
+      ],
+      "deferred": [],
+      "suppressed_counts": {
+        "duplicates": 1,
+        "backfill": 1,
+        "out_of_window": 1,
+        "unchanged": 0,
+        "undated": 0,
+        "unlinked_notice": 0,
+        "already_alerted": 0,
+        "cooldown": 0
+      },
+      "counts": {
+        "items": 3,
+        "deferred": 0,
+        "candidates": 4
+      }
+    },
+    "suppressed_counts": {
+      "duplicates": 1,
+      "backfill": 1,
+      "out_of_window": 1,
+      "unchanged": 0,
+      "undated": 0,
+      "unlinked_notice": 0,
+      "already_alerted": 0,
+      "cooldown": 0
+    },
+    "source_coverage": {
+      "configured": [
+        "crossref",
+        "arxiv",
+        "pubmed"
+      ],
+      "observed": [
+        "arxiv",
+        "crossref",
+        "pubmed"
+      ],
+      "missing": [],
+      "status_events": [
+        {
+          "source": "crossref",
+          "status": "ok",
+          "ok": true,
+          "window_covered": true,
+          "_ingest_path": "sources_status"
+        },
+        {
+          "source": "arxiv",
+          "status": "ok",
+          "ok": true,
+          "window_covered": true,
+          "_ingest_path": "sources_status"
+        },
+        {
+          "source": "pubmed",
+          "status": "rate_limited",
+          "ok": false,
+          "window_covered": false,
+          "error": "HTTP 429 after 3 retries",
+          "_ingest_path": "sources_status"
+        }
+      ],
+      "incomplete": true,
+      "bad_status_count": 1
+    },
+    "report": "tracking_report.md"
+  },
+  "claims": [
+    {
+      "claim_id": "E0001",
+      "kind": "backfill_old",
+      "subtype": "",
+      "claim": "旧文献延迟入库: A very old paper on attention",
+      "source_id": "doi:10.5555/old.2019.300",
+      "location": "window 2026-11-01T00:00:00Z..2026-11-08T00:00:00Z; records=pubmed:pm-old-300",
+      "evidence": [
+        {
+          "source": "pubmed",
+          "source_id": "pm-old-300",
+          "title": "A very old paper on attention",
+          "doi": "10.5555/old.2019.300",
+          "arxiv": "",
+          "type": "published",
+          "event_time": "2026-11-04T05:00:00Z",
+          "published": "2019-03-01",
+          "indexed_at": "2026-11-04T05:00:00Z",
+          "provenance": "records"
+        }
+      ],
+      "alert": false,
+      "alert_reason": "published_before_window"
+    },
+    {
+      "claim_id": "E0002",
+      "kind": "correction",
+      "subtype": "",
+      "claim": "更正/勘误: Graph neural networks for materials discovery",
+      "source_id": "doi:10.5555/gnn.2026.001",
+      "location": "window 2026-11-01T00:00:00Z..2026-11-08T00:00:00Z; records=crossref:cr-corr-500",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-corr-500",
+          "title": "Correction: Graph neural networks for materials discovery",
+          "doi": "",
+          "arxiv": "",
+          "type": "correction",
+          "event_time": "2026-11-07T03:00:00Z",
+          "published": "2026-11-07",
+          "indexed_at": "2026-11-07T03:00:00Z",
+          "provenance": "records"
+        }
+      ],
+      "alert": true,
+      "alert_reason": "new_correction_notice"
+    },
+    {
+      "claim_id": "E0003",
+      "kind": "duplicate_existing",
+      "subtype": "",
+      "claim": "已见重复: Old work on sleep and attention",
+      "source_id": "doi:10.5555/old.2020.001",
+      "location": "window 2026-11-01T00:00:00Z..2026-11-08T00:00:00Z; records=crossref:cr-dup-001",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-dup-001",
+          "title": "Old work on sleep and attention",
+          "doi": "10.5555/old.2020.001",
+          "arxiv": "",
+          "type": "published",
+          "event_time": "2026-11-04T09:00:00Z",
+          "published": "2020-05-01",
+          "indexed_at": "2026-11-04T09:00:00Z",
+          "provenance": "records"
+        }
+      ],
+      "alert": false,
+      "alert_reason": "same_identity_already_seen"
+    },
+    {
+      "claim_id": "E0004",
+      "kind": "new_discovery",
+      "subtype": "",
+      "claim": "新发现: Graph neural networks for materials discovery",
+      "source_id": "doi:10.5555/gnn.2026.001",
+      "location": "window 2026-11-01T00:00:00Z..2026-11-08T00:00:00Z; records=crossref:cr-new-100,arxiv:arx-2411.99999v2,crossref:cr-w2-dup",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-new-100",
+          "title": "Graph neural networks for materials discovery",
+          "doi": "10.5555/gnn.2026.001",
+          "arxiv": "2411.99999",
+          "type": "published",
+          "event_time": "2026-11-04T01:00:00Z",
+          "published": "2026-11-03",
+          "indexed_at": "2026-11-04T01:00:00Z",
+          "provenance": "records"
+        },
+        {
+          "source": "arxiv",
+          "source_id": "arx-2411.99999v2",
+          "title": "Graph Neural Networks for Materials Discovery.",
+          "doi": "",
+          "arxiv": "2411.99999",
+          "type": "preprint",
+          "event_time": "2026-11-03T02:00:00Z",
+          "published": "2026-11-02",
+          "indexed_at": "2026-11-03T02:00:00Z",
+          "provenance": "records"
+        },
+        {
+          "source": "crossref",
+          "source_id": "cr-w2-dup",
+          "title": "Graph Neural Networks for Materials Discovery",
+          "doi": "10.5555/gnn.2026.001",
+          "arxiv": "",
+          "type": "published",
+          "event_time": "2026-11-04T03:00:00Z",
+          "published": "2026-11-03",
+          "indexed_at": "2026-11-04T03:00:00Z",
+          "provenance": "records"
+        }
+      ],
+      "alert": true,
+      "alert_reason": "new_work"
+    },
+    {
+      "claim_id": "E0005",
+      "kind": "out_of_window",
+      "subtype": "",
+      "claim": "窗口外: An earlier 2026 preprint outside the window",
+      "source_id": "arxiv:2601.00006",
+      "location": "window 2026-11-01T00:00:00Z..2026-11-08T00:00:00Z; records=arxiv:arx-out-600",
+      "evidence": [
+        {
+          "source": "arxiv",
+          "source_id": "arx-out-600",
+          "title": "An earlier 2026 preprint outside the window",
+          "doi": "",
+          "arxiv": "2601.00006",
+          "type": "preprint",
+          "event_time": "2026-10-02T00:00:00Z",
+          "published": "2026-10-01",
+          "indexed_at": "2026-10-02T00:00:00Z",
+          "provenance": "records"
+        }
+      ],
+      "alert": false,
+      "alert_reason": "indexed_before_window"
+    },
+    {
+      "claim_id": "E0006",
+      "kind": "retraction",
+      "subtype": "",
+      "claim": "撤稿: Old work on sleep and attention",
+      "source_id": "doi:10.5555/old.2020.001",
+      "location": "window 2026-11-01T00:00:00Z..2026-11-08T00:00:00Z; records=crossref:cr-retract-400",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-retract-400",
+          "title": "Retraction: Old work on sleep and attention",
+          "doi": "",
+          "arxiv": "",
+          "type": "retraction",
+          "event_time": "2026-11-05T07:00:00Z",
+          "published": "2026-11-05",
+          "indexed_at": "2026-11-05T07:00:00Z",
+          "provenance": "records"
+        }
+      ],
+      "alert": true,
+      "alert_reason": "new_retraction_notice"
+    },
+    {
+      "claim_id": "E0007",
+      "kind": "version_update",
+      "subtype": "preprint_to_published",
+      "claim": "版本更新: Graph Neural Networks for Materials Discovery",
+      "source_id": "arxiv:2410.12345",
+      "location": "window 2026-11-01T00:00:00Z..2026-11-08T00:00:00Z; records=crossref:cr-upd-200",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-upd-200",
+          "title": "Graph Neural Networks for Materials Discovery",
+          "doi": "10.5555/gnn.2026.002",
+          "arxiv": "2410.12345",
+          "type": "published",
+          "event_time": "2026-11-06T00:00:00Z",
+          "published": "2026-11-05",
+          "indexed_at": "2026-11-06T00:00:00Z",
+          "provenance": "records"
+        }
+      ],
+      "alert": true,
+      "alert_reason": "preprint_to_published"
+    }
+  ],
+  "candidates": [
+    {
+      "event_id": "E0004",
+      "event_key": "w_3b54833728c9|doi:10.5555/gnn.2026.001|new",
+      "window_key": "w_3b54833728c9",
+      "work_key": "doi:10.5555/gnn.2026.001",
+      "type": "new_discovery",
+      "subtype": "",
+      "title": "Graph neural networks for materials discovery",
+      "doi": "10.5555/gnn.2026.001",
+      "arxiv": "2411.99999",
+      "pmid": "",
+      "journal": "Journal of Synthetic Results",
+      "published": "2026-11-02T00:00:00Z",
+      "published_state": "published",
+      "status": "corrected",
+      "aliases": [
+        "arxiv:2411.99999",
+        "doi:10.5555/gnn.2026.001",
+        "title:a2ea36a5480d"
+      ],
+      "alert": true,
+      "alert_reason": "new_work",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-new-100",
+          "title": "Graph neural networks for materials discovery",
+          "doi": "10.5555/gnn.2026.001",
+          "arxiv": "2411.99999",
+          "type": "published",
+          "event_time": "2026-11-04T01:00:00Z",
+          "published": "2026-11-03",
+          "indexed_at": "2026-11-04T01:00:00Z",
+          "provenance": "records"
+        },
+        {
+          "source": "arxiv",
+          "source_id": "arx-2411.99999v2",
+          "title": "Graph Neural Networks for Materials Discovery.",
+          "doi": "",
+          "arxiv": "2411.99999",
+          "type": "preprint",
+          "event_time": "2026-11-03T02:00:00Z",
+          "published": "2026-11-02",
+          "indexed_at": "2026-11-03T02:00:00Z",
+          "provenance": "records"
+        },
+        {
+          "source": "crossref",
+          "source_id": "cr-w2-dup",
+          "title": "Graph Neural Networks for Materials Discovery",
+          "doi": "10.5555/gnn.2026.001",
+          "arxiv": "",
+          "type": "published",
+          "event_time": "2026-11-04T03:00:00Z",
+          "published": "2026-11-03",
+          "indexed_at": "2026-11-04T03:00:00Z",
+          "provenance": "records"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "E0001",
+      "event_key": "w_3b54833728c9|doi:10.5555/old.2019.300|backfill",
+      "window_key": "w_3b54833728c9",
+      "work_key": "doi:10.5555/old.2019.300",
+      "type": "backfill_old",
+      "subtype": "",
+      "title": "A very old paper on attention",
+      "doi": "10.5555/old.2019.300",
+      "arxiv": "",
+      "pmid": "",
+      "journal": "Journal of Old Results",
+      "published": "2019-03-01T00:00:00Z",
+      "published_state": "published",
+      "status": "active",
+      "aliases": [
+        "doi:10.5555/old.2019.300",
+        "title:401996579cb4"
+      ],
+      "alert": false,
+      "alert_reason": "published_before_window",
+      "evidence": [
+        {
+          "source": "pubmed",
+          "source_id": "pm-old-300",
+          "title": "A very old paper on attention",
+          "doi": "10.5555/old.2019.300",
+          "arxiv": "",
+          "type": "published",
+          "event_time": "2026-11-04T05:00:00Z",
+          "published": "2019-03-01",
+          "indexed_at": "2026-11-04T05:00:00Z",
+          "provenance": "records"
+        }
+      ],
+      "published_age_days": 2802
+    },
+    {
+      "event_id": "E0002",
+      "event_key": "w_3b54833728c9|doi:10.5555/gnn.2026.001|correction|12b785d912be",
+      "window_key": "w_3b54833728c9",
+      "work_key": "doi:10.5555/gnn.2026.001",
+      "type": "correction",
+      "subtype": "",
+      "title": "Graph neural networks for materials discovery",
+      "doi": "10.5555/gnn.2026.001",
+      "arxiv": "2411.99999",
+      "pmid": "",
+      "journal": "Journal of Synthetic Results",
+      "published": "2026-11-02T00:00:00Z",
+      "published_state": "published",
+      "status": "corrected",
+      "aliases": [
+        "arxiv:2411.99999",
+        "doi:10.5555/gnn.2026.001",
+        "title:a2ea36a5480d"
+      ],
+      "alert": true,
+      "alert_reason": "new_correction_notice",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-corr-500",
+          "title": "Correction: Graph neural networks for materials discovery",
+          "doi": "",
+          "arxiv": "",
+          "type": "correction",
+          "event_time": "2026-11-07T03:00:00Z",
+          "published": "2026-11-07",
+          "indexed_at": "2026-11-07T03:00:00Z",
+          "provenance": "records"
+        }
+      ]
+    },
+    {
+      "event_id": "E0003",
+      "event_key": "w_3b54833728c9|doi:10.5555/old.2020.001|dup|73485c2b9925",
+      "window_key": "w_3b54833728c9",
+      "work_key": "doi:10.5555/old.2020.001",
+      "type": "duplicate_existing",
+      "subtype": "",
+      "title": "Old work on sleep and attention",
+      "doi": "10.5555/old.2020.001",
+      "arxiv": "",
+      "pmid": "",
+      "journal": "",
+      "published": "2020-05-01T00:00:00Z",
+      "published_state": "published",
+      "status": "retracted",
+      "aliases": [
+        "doi:10.5555/old.2020.001",
+        "title:28c013ed4bd6"
+      ],
+      "alert": false,
+      "alert_reason": "same_identity_already_seen",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-dup-001",
+          "title": "Old work on sleep and attention",
+          "doi": "10.5555/old.2020.001",
+          "arxiv": "",
+          "type": "published",
+          "event_time": "2026-11-04T09:00:00Z",
+          "published": "2020-05-01",
+          "indexed_at": "2026-11-04T09:00:00Z",
+          "provenance": "records"
+        }
+      ]
+    },
+    {
+      "event_id": "E0004",
+      "event_key": "w_3b54833728c9|doi:10.5555/gnn.2026.001|new",
+      "window_key": "w_3b54833728c9",
+      "work_key": "doi:10.5555/gnn.2026.001",
+      "type": "new_discovery",
+      "subtype": "",
+      "title": "Graph neural networks for materials discovery",
+      "doi": "10.5555/gnn.2026.001",
+      "arxiv": "2411.99999",
+      "pmid": "",
+      "journal": "Journal of Synthetic Results",
+      "published": "2026-11-02T00:00:00Z",
+      "published_state": "published",
+      "status": "corrected",
+      "aliases": [
+        "arxiv:2411.99999",
+        "doi:10.5555/gnn.2026.001",
+        "title:a2ea36a5480d"
+      ],
+      "alert": true,
+      "alert_reason": "new_work",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-new-100",
+          "title": "Graph neural networks for materials discovery",
+          "doi": "10.5555/gnn.2026.001",
+          "arxiv": "2411.99999",
+          "type": "published",
+          "event_time": "2026-11-04T01:00:00Z",
+          "published": "2026-11-03",
+          "indexed_at": "2026-11-04T01:00:00Z",
+          "provenance": "records"
+        },
+        {
+          "source": "arxiv",
+          "source_id": "arx-2411.99999v2",
+          "title": "Graph Neural Networks for Materials Discovery.",
+          "doi": "",
+          "arxiv": "2411.99999",
+          "type": "preprint",
+          "event_time": "2026-11-03T02:00:00Z",
+          "published": "2026-11-02",
+          "indexed_at": "2026-11-03T02:00:00Z",
+          "provenance": "records"
+        },
+        {
+          "source": "crossref",
+          "source_id": "cr-w2-dup",
+          "title": "Graph Neural Networks for Materials Discovery",
+          "doi": "10.5555/gnn.2026.001",
+          "arxiv": "",
+          "type": "published",
+          "event_time": "2026-11-04T03:00:00Z",
+          "published": "2026-11-03",
+          "indexed_at": "2026-11-04T03:00:00Z",
+          "provenance": "records"
+        }
+      ]
+    },
+    {
+      "event_id": "E0005",
+      "event_key": "w_3b54833728c9|arxiv:2601.00006|out",
+      "window_key": "w_3b54833728c9",
+      "work_key": "arxiv:2601.00006",
+      "type": "out_of_window",
+      "subtype": "",
+      "title": "An earlier 2026 preprint outside the window",
+      "doi": "",
+      "arxiv": "2601.00006",
+      "pmid": "",
+      "journal": "",
+      "published": "2026-10-01T00:00:00Z",
+      "published_state": "preprint",
+      "status": "active",
+      "aliases": [
+        "arxiv:2601.00006",
+        "title:29a7b8bbeacd"
+      ],
+      "alert": false,
+      "alert_reason": "indexed_before_window",
+      "evidence": [
+        {
+          "source": "arxiv",
+          "source_id": "arx-out-600",
+          "title": "An earlier 2026 preprint outside the window",
+          "doi": "",
+          "arxiv": "2601.00006",
+          "type": "preprint",
+          "event_time": "2026-10-02T00:00:00Z",
+          "published": "2026-10-01",
+          "indexed_at": "2026-10-02T00:00:00Z",
+          "provenance": "records"
+        }
+      ]
+    },
+    {
+      "event_id": "E0006",
+      "event_key": "w_3b54833728c9|doi:10.5555/old.2020.001|retraction|792686bf77de",
+      "window_key": "w_3b54833728c9",
+      "work_key": "doi:10.5555/old.2020.001",
+      "type": "retraction",
+      "subtype": "",
+      "title": "Old work on sleep and attention",
+      "doi": "10.5555/old.2020.001",
+      "arxiv": "",
+      "pmid": "",
+      "journal": "",
+      "published": "2020-05-01T00:00:00Z",
+      "published_state": "published",
+      "status": "retracted",
+      "aliases": [
+        "doi:10.5555/old.2020.001",
+        "title:28c013ed4bd6"
+      ],
+      "alert": true,
+      "alert_reason": "new_retraction_notice",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-retract-400",
+          "title": "Retraction: Old work on sleep and attention",
+          "doi": "",
+          "arxiv": "",
+          "type": "retraction",
+          "event_time": "2026-11-05T07:00:00Z",
+          "published": "2026-11-05",
+          "indexed_at": "2026-11-05T07:00:00Z",
+          "provenance": "records"
+        }
+      ]
+    },
+    {
+      "event_id": "E0007",
+      "event_key": "w_3b54833728c9|arxiv:2410.12345|version|a42d520fea65",
+      "window_key": "w_3b54833728c9",
+      "work_key": "arxiv:2410.12345",
+      "type": "version_update",
+      "subtype": "preprint_to_published",
+      "title": "Graph Neural Networks for Materials Discovery",
+      "doi": "10.5555/gnn.2026.002",
+      "arxiv": "2410.12345",
+      "pmid": "",
+      "journal": "Journal of Synthetic Results",
+      "published": "2026-11-05T00:00:00Z",
+      "published_state": "published",
+      "status": "active",
+      "aliases": [
+        "arxiv:2410.12345",
+        "doi:10.5555/gnn.2026.002",
+        "title:a2ea36a5480d"
+      ],
+      "alert": true,
+      "alert_reason": "preprint_to_published",
+      "evidence": [
+        {
+          "source": "crossref",
+          "source_id": "cr-upd-200",
+          "title": "Graph Neural Networks for Materials Discovery",
+          "doi": "10.5555/gnn.2026.002",
+          "arxiv": "2410.12345",
+          "type": "published",
+          "event_time": "2026-11-06T00:00:00Z",
+          "published": "2026-11-05",
+          "indexed_at": "2026-11-06T00:00:00Z",
+          "provenance": "records"
+        }
+      ],
+      "previous_published_state": "preprint"
+    }
+  ],
+  "digest": {
+    "digest_id": "D_0f62d8681d66",
+    "subscription_id": "SYN-SUB-01",
+    "window_key": "w_3b54833728c9",
+    "window": {
+      "start": "2026-11-01T00:00:00Z",
+      "end": "2026-11-08T00:00:00Z",
+      "timezone": "UTC"
+    },
+    "generated_at": "2026-11-08T00:00:00Z",
+    "policy": {
+      "max_items_per_digest": 10,
+      "include": {
+        "new_discovery": true,
+        "version_update": true,
+        "retraction": true,
+        "correction": true,
+        "backfill_old": false
+      },
+      "cooldown_hours": 0.0
+    },
+    "items": [
+      {
+        "item_id": "A001",
+        "work_key": "doi:10.5555/old.2020.001",
+        "title": "Old work on sleep and attention",
+        "doi": "10.5555/old.2020.001",
+        "arxiv": "",
+        "published": "2020-05-01T00:00:00Z",
+        "types": [
+          "retraction"
+        ],
+        "event_keys": [
+          "w_3b54833728c9|doi:10.5555/old.2020.001|retraction|792686bf77de"
+        ],
+        "event_ids": [
+          "E0006"
+        ],
+        "events": [
+          {
+            "type": "retraction",
+            "subtype": "",
+            "event_key": "w_3b54833728c9|doi:10.5555/old.2020.001|retraction|792686bf77de",
+            "event_id": "E0006",
+            "evidence": [
+              {
+                "source": "crossref",
+                "source_id": "cr-retract-400",
+                "title": "Retraction: Old work on sleep and attention",
+                "doi": "",
+                "arxiv": "",
+                "type": "retraction",
+                "event_time": "2026-11-05T07:00:00Z",
+                "published": "2026-11-05",
+                "indexed_at": "2026-11-05T07:00:00Z",
+                "provenance": "records"
+              }
+            ]
+          }
+        ],
+        "summary": "retraction notice"
+      },
+      {
+        "item_id": "A002",
+        "work_key": "doi:10.5555/gnn.2026.001",
+        "title": "Graph neural networks for materials discovery",
+        "doi": "10.5555/gnn.2026.001",
+        "arxiv": "2411.99999",
+        "published": "2026-11-02T00:00:00Z",
+        "types": [
+          "correction",
+          "new_discovery"
+        ],
+        "event_keys": [
+          "w_3b54833728c9|doi:10.5555/gnn.2026.001|correction|12b785d912be",
+          "w_3b54833728c9|doi:10.5555/gnn.2026.001|new"
+        ],
+        "event_ids": [
+          "E0002",
+          "E0004"
+        ],
+        "events": [
+          {
+            "type": "correction",
+            "subtype": "",
+            "event_key": "w_3b54833728c9|doi:10.5555/gnn.2026.001|correction|12b785d912be",
+            "event_id": "E0002",
+            "evidence": [
+              {
+                "source": "crossref",
+                "source_id": "cr-corr-500",
+                "title": "Correction: Graph neural networks for materials discovery",
+                "doi": "",
+                "arxiv": "",
+                "type": "correction",
+                "event_time": "2026-11-07T03:00:00Z",
+                "published": "2026-11-07",
+                "indexed_at": "2026-11-07T03:00:00Z",
+                "provenance": "records"
+              }
+            ]
+          },
+          {
+            "type": "new_discovery",
+            "subtype": "",
+            "event_key": "w_3b54833728c9|doi:10.5555/gnn.2026.001|new",
+            "event_id": "E0004",
+            "evidence": [
+              {
+                "source": "crossref",
+                "source_id": "cr-new-100",
+                "title": "Graph neural networks for materials discovery",
+                "doi": "10.5555/gnn.2026.001",
+                "arxiv": "2411.99999",
+                "type": "published",
+                "event_time": "2026-11-04T01:00:00Z",
+                "published": "2026-11-03",
+                "indexed_at": "2026-11-04T01:00:00Z",
+                "provenance": "records"
+              },
+              {
+                "source": "arxiv",
+                "source_id": "arx-2411.99999v2",
+                "title": "Graph Neural Networks for Materials Discovery.",
+                "doi": "",
+                "arxiv": "2411.99999",
+                "type": "preprint",
+                "event_time": "2026-11-03T02:00:00Z",
+                "published": "2026-11-02",
+                "indexed_at": "2026-11-03T02:00:00Z",
+                "provenance": "records"
+              },
+              {
+                "source": "crossref",
+                "source_id": "cr-w2-dup",
+                "title": "Graph Neural Networks for Materials Discovery",
+                "doi": "10.5555/gnn.2026.001",
+                "arxiv": "",
+                "type": "published",
+                "event_time": "2026-11-04T03:00:00Z",
+                "published": "2026-11-03",
+                "indexed_at": "2026-11-04T03:00:00Z",
+                "provenance": "records"
+              }
+            ]
+          }
+        ],
+        "summary": "correction/erratum notice; new to the tracker in this window"
+      },
+      {
+        "item_id": "A003",
+        "work_key": "arxiv:2410.12345",
+        "title": "Graph Neural Networks for Materials Discovery",
+        "doi": "10.5555/gnn.2026.002",
+        "arxiv": "2410.12345",
+        "published": "2026-11-05T00:00:00Z",
+        "types": [
+          "version_update"
+        ],
+        "event_keys": [
+          "w_3b54833728c9|arxiv:2410.12345|version|a42d520fea65"
+        ],
+        "event_ids": [
+          "E0007"
+        ],
+        "events": [
+          {
+            "type": "version_update",
+            "subtype": "preprint_to_published",
+            "event_key": "w_3b54833728c9|arxiv:2410.12345|version|a42d520fea65",
+            "event_id": "E0007",
+            "evidence": [
+              {
+                "source": "crossref",
+                "source_id": "cr-upd-200",
+                "title": "Graph Neural Networks for Materials Discovery",
+                "doi": "10.5555/gnn.2026.002",
+                "arxiv": "2410.12345",
+                "type": "published",
+                "event_time": "2026-11-06T00:00:00Z",
+                "published": "2026-11-05",
+                "indexed_at": "2026-11-06T00:00:00Z",
+                "provenance": "records"
+              }
+            ]
+          }
+        ],
+        "summary": "version update (preprint_to_published)"
+      }
+    ],
+    "deferred": [],
+    "suppressed_counts": {
+      "duplicates": 1,
+      "backfill": 1,
+      "out_of_window": 1,
+      "unchanged": 0,
+      "undated": 0,
+      "unlinked_notice": 0,
+      "already_alerted": 0,
+      "cooldown": 0
+    },
+    "counts": {
+      "items": 3,
+      "deferred": 0,
+      "candidates": 4
+    }
+  },
+  "uncertainties": [
+    "1 source fetch/status problem(s) reported; coverage may be incomplete",
+    "提醒内容仅表示追踪事件（新增/版本更新/撤稿/更正），不是科学结论。"
+  ],
+  "source_coverage": {
+    "configured": [
+      "crossref",
+      "arxiv",
+      "pubmed"
+    ],
+    "observed": [
+      "arxiv",
+      "crossref",
+      "pubmed"
+    ],
+    "missing": [],
+    "status_events": [
+      {
+        "source": "crossref",
+        "status": "ok",
+        "ok": true,
+        "window_covered": true,
+        "_ingest_path": "sources_status"
+      },
+      {
+        "source": "arxiv",
+        "status": "ok",
+        "ok": true,
+        "window_covered": true,
+        "_ingest_path": "sources_status"
+      },
+      {
+        "source": "pubmed",
+        "status": "rate_limited",
+        "ok": false,
+        "window_covered": false,
+        "error": "HTTP 429 after 3 retries",
+        "_ingest_path": "sources_status"
+      }
+    ],
+    "incomplete": true,
+    "bad_status_count": 1
+  },
+  "artifacts": {
+    "report": "tracking_report.md",
+    "new_items": "new_items.json",
+    "events": "events.json",
+    "digest": "digest.json",
+    "evidence": "evidence.json",
+    "state": "state.json",
+    "replay": "replay.json",
+    "run_notes": "run_notes.md"
+  }
+}

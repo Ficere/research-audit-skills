@@ -1,0 +1,74 @@
+{
+  "case_id": "<from case.json>",
+  "status": "answered",
+  "review_targets": [
+    {
+      "source_id": "S1",
+      "title": "<paper title or material name>",
+      "role": "under_review",
+      "version": "published|preprint|unknown",
+      "doi": "<if present>",
+      "notes": "<what is being audited>"
+    }
+  ],
+  "review_scope": {
+    "method": "<how claims were located and checked>",
+    "sections": [
+      {"section": "abstract", "checked": true, "note": ""},
+      {"section": "methods", "checked": true, "note": ""},
+      {"section": "results", "checked": true, "note": ""},
+      {"section": "discussion", "checked": true, "note": ""},
+      {"section": "references", "checked": true, "note": ""}
+    ],
+    "limits": ["<what could not be checked and why>"]
+  },
+  "category_coverage": {
+    "factual_verification": {"status": "covered", "note": "<what was checked>"},
+    "citation_support": {"status": "covered", "note": "<what was checked>"},
+    "method_design": {"status": "covered", "note": "<what was checked>"},
+    "statistical_reporting": {"status": "covered", "note": "<what was checked>"},
+    "argument_chain": {"status": "covered", "note": "<what was checked>"},
+    "academic_norms": {"status": "covered", "note": "<what was checked>"}
+  },
+  "findings": [
+    {
+      "finding_id": "F01",
+      "title": "<short title>",
+      "category": "citation_support",
+      "status": "issue",
+      "severity": "major",
+      "verdict": "partially_supported",
+      "confidence": "high",
+      "claim": "<claim/sentence being checked>",
+      "claim_location": {"source_id": "S1", "page": 1, "block_id": "b0001", "quote": "<verbatim quote>"},
+      "cited_work": "<cited work: authors, year, title/DOI>",
+      "support_gap": "<what the cited work does and does not support>",
+      "evidence": [
+        {"source_id": "S1", "page": 1, "block_id": "b0002", "quote": "<verbatim quote>", "note": "<why it decides>"}
+      ],
+      "why": "<>=20 chars reasoning>",
+      "suggestion": "<specific change: rewrite/support/remove/recode/declare>"
+    },
+    {
+      "finding_id": "F02",
+      "title": "<short title>",
+      "category": "statistical_reporting",
+      "status": "issue",
+      "severity": "minor",
+      "verdict": "contradicted",
+      "confidence": "high",
+      "claim": "<numeric claim>",
+      "claim_location": {"source_id": "S1", "page": 1, "block_id": "b0003", "quote": "<verbatim quote>"},
+      "evidence": [
+        {"source_id": "S1", "page": 1, "block_id": "b0004", "quote": "<verbatim quote>", "note": "<why it decides>"}
+      ],
+      "quantities": [
+        {"label": "<metric + unit>", "reported": "<value + where>", "elsewhere": "<other value + where>", "note": "<difference and impact>"}
+      ],
+      "why": "<>=20 chars reasoning>",
+      "suggestion": "<specific fix>"
+    }
+  ],
+  "uncertainties": ["<not reported / unverifiable / conflict items>"],
+  "contract_fields": {}
+}

@@ -1,0 +1,329 @@
+{
+  "case_id": "SYN-C01",
+  "generated_at": "2026-12-18T23:49:26Z",
+  "status": "answered",
+  "counts": {
+    "total": 9,
+    "by_category": {
+      "factual_verification": 2,
+      "citation_support": 2,
+      "method_design": 1,
+      "statistical_reporting": 2,
+      "argument_chain": 1,
+      "academic_norms": 1
+    },
+    "by_status": {
+      "issue": 7,
+      "no_issue": 1,
+      "needs_review": 1
+    },
+    "by_severity": {
+      "critical": 0,
+      "major": 4,
+      "minor": 3,
+      "info": 0,
+      "none": 2
+    },
+    "issue": 7,
+    "no_issue": 1,
+    "needs_review": 1
+  },
+  "findings": [
+    {
+      "finding_id": "F01",
+      "title": "摘要因果表述超出横断面设计与所引研究",
+      "category": "citation_support",
+      "status": "issue",
+      "severity": "major",
+      "verdict": "partially_supported",
+      "confidence": "high",
+      "claim": "Our results show that sleep deprivation causes attention deficits in university students.",
+      "claim_location": {
+        "source_id": "S2",
+        "page": 1,
+        "block_id": "b0005",
+        "quote": "Our results show that sleep deprivation causes attention deficits in university students."
+      },
+      "cited_work": "Smith et al. (2018), Sleep restriction and vigilance in healthy adults, doi:10.9999/jsr.2018.0001",
+      "support_gap": "手稿为单次横断面自报睡眠调查；所引 Smith (2018) 在文中仅被转述为限制睡眠后警觉性下降 20%，没有提供可推出因果的随机对照或机制证据。",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0009",
+          "quote": "We conducted a cross-sectional survey at one university in spring 2025.",
+          "note": "设计为横断面，只能支持关联"
+        },
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0013",
+          "quote": "Because the design was cross-sectional, we cannot exclude reverse causation",
+          "note": "作者自认无法排除反向因果，和摘要的 causes 直接冲突"
+        }
+      ],
+      "why": "摘要从横断面关联直接跳到 causes；引用只支持限制睡眠与警觉性下降的关联，不能支持因果方向；讨论部分也承认无法排除反向因果。",
+      "suggestion": "把摘要改为 'was associated with lower attention scores' 并写明横断面设计；引用 Smith (2018) 时补充其设计与样本，删除因果措辞。"
+    },
+    {
+      "finding_id": "F02",
+      "title": "样本量 120 与 108 不一致且排除流程未说明",
+      "category": "statistical_reporting",
+      "status": "issue",
+      "severity": "major",
+      "verdict": "contradicted",
+      "confidence": "high",
+      "claim": "Methods 称 120 人全部完成问卷与任务，Results 称排除 12 人后 108 人分析。",
+      "claim_location": {
+        "source_id": "S2",
+        "page": 1,
+        "block_id": "b0009",
+        "quote": "Invitations were sent to 120 enrolled undergraduates; all 120 completed the online sleep questionnaire and the attention task."
+      },
+      "evidence": [
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0011",
+          "quote": "After excluding 12 participants with incomplete task data, 108 participants remained for analysis.",
+          "note": "结果分析样本为 108，与方法的 120 冲突"
+        }
+      ],
+      "quantities": [
+        {
+          "label": "分析样本量（人）",
+          "reported": "120（方法：全部完成）",
+          "elsewhere": "108（结果：排除 12 人后）",
+          "note": "未报告排除标准与流程图"
+        }
+      ],
+      "why": "方法说 120 人全部完成问卷和任务，结果又说排除 12 人后剩 108 人，两处对已完成样本量的报告互相矛盾，且没有说明 12 人的排除标准、时点或缺失机制。",
+      "suggestion": "在 Methods 写明 12 人被排除的具体原因与流程（如 CONSORT/STROBE 流程图），全文统一报告样本量并说明分析集定义。"
+    },
+    {
+      "finding_id": "F03",
+      "title": "平均睡眠时长：摘要 6.2 h 与结果 5.9 h 不一致",
+      "category": "factual_verification",
+      "status": "issue",
+      "severity": "minor",
+      "verdict": "contradicted",
+      "confidence": "high",
+      "claim": "摘要报告平均自报睡眠 6.2 小时/晚，结果报告分析样本 5.9 小时/晚。",
+      "claim_location": {
+        "source_id": "S2",
+        "page": 1,
+        "block_id": "b0005",
+        "quote": "The mean self-reported sleep duration was 6.2 hours per night."
+      },
+      "evidence": [
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0011",
+          "quote": "The mean self-reported sleep duration in the analyzed sample was 5.9 hours per night.",
+          "note": "结果段给出的是 5.9 小时"
+        }
+      ],
+      "quantities": [
+        {
+          "label": "平均睡眠时长（小时/晚）",
+          "reported": "6.2（摘要）",
+          "elsewhere": "5.9（结果，分析样本 n=108）",
+          "note": "摘要数值来自全部 120 人还是分析样本未说明"
+        }
+      ],
+      "why": "摘要与结果对同一指标给出不同数字（6.2 vs 5.9），且未说明各自对应哪个样本；如果摘要用 120 人、结果用 108 人，也需要明确标注。",
+      "suggestion": "确认 5.9 是分析样本均值；统一摘要与结果数值，并在摘要注明 n=108 及排除情况。"
+    },
+    {
+      "finding_id": "F04",
+      "title": "混杂因素未采集，仅有单条目自报睡眠，缺少对照",
+      "category": "method_design",
+      "status": "issue",
+      "severity": "major",
+      "verdict": "partially_supported",
+      "confidence": "medium",
+      "claim": "Methods 只用一条自报问题测量睡眠，并明确未采集咖啡因、饮酒、年级和测试时段。",
+      "claim_location": {
+        "source_id": "S2",
+        "page": 1,
+        "block_id": "b0009",
+        "quote": "Sleep duration was assessed with one self-report item:"
+      },
+      "evidence": [
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0009",
+          "quote": "No information about caffeine intake, alcohol use, study year, or time of day of testing was collected.",
+          "note": "关键混杂因素均未采集"
+        },
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0013",
+          "quote": "we did not adjust for caffeine use or time of testing",
+          "note": "讨论承认未调整这些混杂"
+        }
+      ],
+      "why": "单条目自报睡眠容易受回忆与报告偏差影响；咖啡因、饮酒和测试时段都影响警觉性却没有采集或调整；横断面设计也没有可比对照组，关联难以归因于睡眠时长。",
+      "suggestion": "增加客观睡眠测量（如体动记录/睡眠日记）与测试时段固定；补采咖啡因、饮酒、年级等协变量并做调整；至少报告未调整与调整后的效应。"
+    },
+    {
+      "finding_id": "F05",
+      "title": "讨论由关联推断因果并据此建议强制睡眠政策",
+      "category": "argument_chain",
+      "status": "issue",
+      "severity": "major",
+      "verdict": "not_supported",
+      "confidence": "high",
+      "claim": "讨论把横断面关联称作因果解释，并据此提出'学生必须睡够 6 小时'的政策要求。",
+      "claim_location": {
+        "source_id": "S2",
+        "page": 1,
+        "block_id": "b0013",
+        "quote": "This causal interpretation is supported by the strong association observed in our sample."
+      },
+      "evidence": [
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0013",
+          "quote": "Because the design was cross-sectional, we cannot exclude reverse causation",
+          "note": "作者在同一段承认无法排除反向因果"
+        },
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0013",
+          "quote": "students should be required to sleep at least 6 hours per night",
+          "note": "政策建议建立在未经检验的因果假设上"
+        }
+      ],
+      "why": "用'强关联'支持'因果解释'是循环论证：关联本身不能区分因果方向；据此直接提出强制性政策要求，缺少剂量-反应、时序或干预证据，属于结论跳跃和过度外推。",
+      "suggestion": "将因果解释改为假设性表述；明确列出需要纵向/干预设计验证；把政策建议降级为'值得进一步检验的方向'，避免在摘要和讨论中使用 causes/required。"
+    },
+    {
+      "finding_id": "F06",
+      "title": "伦理审批与知情同意未报告，数据共享安排不具体",
+      "category": "academic_norms",
+      "status": "issue",
+      "severity": "minor",
+      "verdict": "partially_supported",
+      "confidence": "medium",
+      "claim": "手稿只写数据可向通讯作者索取，未报告伦理审批、知情同意、数据许可或代码可用性。",
+      "claim_location": {
+        "source_id": "S2",
+        "page": 1,
+        "block_id": "b0015",
+        "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request."
+      },
+      "evidence": [
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0009",
+          "quote": "Invitations were sent to 120 enrolled undergraduates; all 120 completed the online sleep questionnaire and the attention task.",
+          "note": "涉及学生人群与个人数据，却未见伦理审批/知情同意声明"
+        }
+      ],
+      "why": "涉及人类受试者与个人睡眠/注意力数据的研究需要伦理审批号和知情同意说明；'合理请求'式数据声明既未说明去标识化与许可，也未给出代码可用性，无法支撑可复现性。",
+      "suggestion": "补充 IRB/伦理审批号与知情同意方式；说明数据去标识化与共享许可（或受限原因），提供分析代码/仓库链接或明确不可共享的理由。"
+    },
+    {
+      "finding_id": "F07",
+      "title": "引用条目与参考文献列表一致，可解析",
+      "category": "citation_support",
+      "status": "no_issue",
+      "severity": "none",
+      "verdict": "no_defect_found",
+      "confidence": "medium",
+      "claim": "正文 Lee (2019) 引用可对应到参考文献列表中的条目（作者、年份、标题、期刊、DOI 齐全）。",
+      "claim_location": {
+        "source_id": "S2",
+        "page": 1,
+        "block_id": "b0007",
+        "quote": "Lee (2019) found that daytime napping improved attention scores by 15%."
+      },
+      "cited_work": "Lee (2019), Daytime napping and attention in college students, Journal of Behavioral Sleep, doi:10.9999/jbs.2019.0042",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0020",
+          "quote": "Lee K. (2019). Daytime napping and attention in college students. Journal of Behavioral Sleep, 12(2), 88-95.",
+          "note": "参考文献条目存在且作者/年份/主题一致"
+        }
+      ],
+      "why": "仅就'引用可解析到参考文献条目'这一项检查：正文作者年份与文献表条目一致，条目含标题、期刊与 DOI，属于引用存在性合格；数值 15% 是否与原论文一致不在本条判断范围内，见 F09 待复核。",
+      "suggestion": "无需修改；若投稿，建议在正文同时核对 Lee (2019) 原文的样本与效应量。"
+    },
+    {
+      "finding_id": "F08",
+      "title": "摘要 18% 与结果 22% 不一致，p 值缺少效应量与区间",
+      "category": "statistical_reporting",
+      "status": "issue",
+      "severity": "minor",
+      "verdict": "contradicted",
+      "confidence": "high",
+      "claim": "摘要报告短睡组注意力得分低 18%（Table 1），结果报告低 22%（Table 2），p 均为 0.04 且无效应量/置信区间。",
+      "claim_location": {
+        "source_id": "S2",
+        "page": 1,
+        "block_id": "b0005",
+        "quote": "Participants reporting less than 6 hours of sleep had 18% lower attention scores than those reporting 6 hours or more (p = 0.04, Table 1)."
+      },
+      "evidence": [
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0011",
+          "quote": "Short sleepers (<6 hours) scored 22% lower on the attention task than adequate sleepers (p = 0.04; Table 2).",
+          "note": "结果段为 22% 且指向 Table 2"
+        },
+        {
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0011",
+          "quote": "No effect size or confidence interval was reported.",
+          "note": "作者明确未报告效应量与区间"
+        }
+      ],
+      "quantities": [
+        {
+          "label": "短睡组注意力得分差",
+          "reported": "18%（摘要，Table 1）",
+          "elsewhere": "22%（结果，Table 2）",
+          "note": "同一比较出现两个数值；两表未随包提供"
+        },
+        {
+          "label": "统计报告",
+          "reported": "p = 0.04",
+          "elsewhere": "无 t 值/自由度/效应量/CI",
+          "note": "无法判断差异的实际大小与不确定性"
+        }
+      ],
+      "why": "同一比较在摘要与结果中给出 18% 与 22% 两个数字，表格编号也互相矛盾（Table 1 vs Table 2）；只报 p 值而不报检验统计量、效应量与置信区间，读者无法判断差异的稳健性与实际意义。",
+      "suggestion": "统一为同一数值并统一表格编号；补报 t 值/自由度、Cohen's d（或均值差）及 95% 置信区间；在摘要注明比较的样本量。"
+    },
+    {
+      "finding_id": "F09",
+      "title": "外部版本与撤稿状态无法离线核实（Smith 2018 数值，Lee 2019 状态）",
+      "category": "factual_verification",
+      "status": "needs_review",
+      "severity": "none",
+      "verdict": "unverifiable",
+      "confidence": "low",
+      "claim": "引言转述 Smith (2018) 的 20% 警觉性下降，并引用 Lee (2019) 的 15% 改善；两条外部来源未随包提供全文。",
+      "claim_location": {
+        "source_id": "S2",
+        "page": 1,
+        "block_id": "b0007",
+        "quote": "Smith et al. (2018) reported a 20% reduction in vigilance after a single night of restricted sleep."
+      },
+      "evidence": [],
+      "why": "包内只有参考文献列表，没有两篇被引论文的原文、版本或撤稿记录；离线环境无法访问数据库，不能确认 20%/15% 数值与原文一致，也不能确认是否存在更正或撤稿。",
+      "suggestion": "在有网络权限时用 Crossref/PubMed/出版社页面核对 DOI、版本与撤稿状态并保存快照；若无法访问，保持'待复核'并在稿件中避免把转述数值当已核实事实。"
+    }
+  ]
+}

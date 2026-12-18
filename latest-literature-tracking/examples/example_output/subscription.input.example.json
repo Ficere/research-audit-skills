@@ -1,0 +1,54 @@
+{
+  "case_id": "SYN-L01",
+  "subscription_id": "SYN-SUB-01",
+  "subscriber": "synthetic-researcher",
+  "topic": "Graph neural networks for materials discovery",
+  "query": "graph neural networks materials discovery",
+  "queries": [
+    "graph neural networks materials discovery",
+    "GNN interatomic potentials"
+  ],
+  "sources": [
+    "crossref",
+    "arxiv",
+    "pubmed"
+  ],
+  "timezone": "UTC",
+  "window": {
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-11-08T00:00:00Z"
+  },
+  "watermark": "2026-11-01T00:00:00Z",
+  "alert_policy": {
+    "max_items_per_digest": 10,
+    "suppress_duplicates": true,
+    "include_version_updates": true,
+    "include_retractions": true,
+    "include_corrections": true,
+    "include_backfill": false,
+    "cooldown_hours": 0
+  },
+  "schedule": "weekly",
+  "notes": "",
+  "provenance": {
+    "subscription": "subscription",
+    "current": [
+      {
+        "path": "records",
+        "count": 9
+      }
+    ],
+    "previous": [
+      {
+        "path": "previous_snapshot",
+        "count": 2
+      }
+    ],
+    "sources_status": [
+      {
+        "path": "sources_status",
+        "count": 3
+      }
+    ]
+  }
+}

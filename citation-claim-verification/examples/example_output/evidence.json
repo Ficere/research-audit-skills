@@ -1,0 +1,101 @@
+{
+  "case_id": "SYN-C01",
+  "generated_at": "2026-12-18T23:49:26Z",
+  "sources": [
+    {
+      "source_id": "S1",
+      "path": "case.json",
+      "kind": "text",
+      "route": "json-flatten",
+      "sha256": "69a55b3532f2e8cc5bcfad0316882747e7b8785f7bea401d7ed2ee7a31037bd7",
+      "bytes": 1132,
+      "errors": []
+    },
+    {
+      "source_id": "S2",
+      "path": "material.md",
+      "kind": "text",
+      "route": "text",
+      "sha256": "1711bc9ae6454f84d22afe33894ca801bf2aa60e3586129abd409e2f2c866293",
+      "bytes": 3525,
+      "errors": []
+    }
+  ],
+  "review_targets": [
+    {
+      "source_id": "S2",
+      "title": "Sleep duration and attention in undergraduate students: a cross-sectional survey",
+      "role": "under_review",
+      "version": "synthetic manuscript (fictional)",
+      "doi": "not assigned (synthetic)",
+      "notes": "all authors, numbers and DOIs are invented for demo"
+    }
+  ],
+  "locators": [
+    {
+      "finding_id": "F01",
+      "claim_location": "S2:p1:b0005",
+      "evidence": [
+        "S2:p1:b0009",
+        "S2:p1:b0013"
+      ]
+    },
+    {
+      "finding_id": "F02",
+      "claim_location": "S2:p1:b0009",
+      "evidence": [
+        "S2:p1:b0011"
+      ]
+    },
+    {
+      "finding_id": "F03",
+      "claim_location": "S2:p1:b0005",
+      "evidence": [
+        "S2:p1:b0011"
+      ]
+    },
+    {
+      "finding_id": "F04",
+      "claim_location": "S2:p1:b0009",
+      "evidence": [
+        "S2:p1:b0009",
+        "S2:p1:b0013"
+      ]
+    },
+    {
+      "finding_id": "F05",
+      "claim_location": "S2:p1:b0013",
+      "evidence": [
+        "S2:p1:b0013",
+        "S2:p1:b0013"
+      ]
+    },
+    {
+      "finding_id": "F06",
+      "claim_location": "S2:p1:b0015",
+      "evidence": [
+        "S2:p1:b0009"
+      ]
+    },
+    {
+      "finding_id": "F07",
+      "claim_location": "S2:p1:b0007",
+      "evidence": [
+        "S2:p1:b0020"
+      ]
+    },
+    {
+      "finding_id": "F08",
+      "claim_location": "S2:p1:b0005",
+      "evidence": [
+        "S2:p1:b0011",
+        "S2:p1:b0011"
+      ]
+    },
+    {
+      "finding_id": "F09",
+      "claim_location": "S2:p1:b0007",
+      "evidence": []
+    }
+  ]
+}

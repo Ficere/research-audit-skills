@@ -1,0 +1,42 @@
+{
+  "subscription_id": "SYN-SUB-01",
+  "last_window": {
+    "start": "2026-10-25T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z"
+  },
+  "watermark": "2026-11-01T00:00:00Z",
+  "snapshot": {},
+  "previous_records": [
+    {
+      "source": "crossref",
+      "source_id": "cr-old-001",
+      "title": "Old work on sleep and attention",
+      "doi": "10.5555/old.2020.001",
+      "journal": "Journal of Synthetic Results",
+      "published": "2020-05-01",
+      "indexed_at": "2020-05-02T00:00:00Z",
+      "type": "article",
+      "_ingest_path": "previous_snapshot"
+    },
+    {
+      "source": "arxiv",
+      "source_id": "arx-2410.12345v1",
+      "title": "Graph Neural Networks for Materials Discovery",
+      "arxiv_id": "2410.12345v1",
+      "published": "2026-09-20",
+      "indexed_at": "2026-09-21T00:00:00Z",
+      "type": "preprint",
+      "authors": [
+        {
+          "family": "Chen",
+          "given": "L"
+        }
+      ],
+      "_ingest_path": "previous_snapshot"
+    }
+  ],
+  "alerts": [],
+  "alerted_event_keys": [],
+  "pending_alerts": [],
+  "last_run": null
+}

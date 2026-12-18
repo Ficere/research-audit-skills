@@ -1,0 +1,22 @@
+{
+  "subscription_id": "<SUB-01>",
+  "last_window": {"start": "<previous start or null>", "end": "<previous end or null>"},
+  "watermark": "<previous watermark or null>",
+  "snapshot": {},
+  "previous_records": [
+    {
+      "source": "<source>",
+      "source_id": "<id>",
+      "title": "<title as seen last time>",
+      "doi": "<DOI if any>",
+      "arxiv_id": "<arXiv if any>",
+      "published": "<date>",
+      "indexed_at": "<timestamp>",
+      "type": "article|preprint",
+      "record_fingerprints_note": "fingerprints/aliases are computed by track.py when previous_records are provided"
+    }
+  ],
+  "alerts": [],
+  "alerted_event_keys": [],
+  "pending_alerts": []
+}

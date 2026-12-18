@@ -1,0 +1,27 @@
+{
+  "records": [
+    {
+      "source": "<crossref|arxiv|pubmed|...>",
+      "source_id": "<source record id (unique within source)>",
+      "title": "<title verbatim>",
+      "doi": "<DOI if present, any format; normalized by engine>",
+      "arxiv_id": "<arXiv id; version suffix stripped by engine>",
+      "pmid": "<PMID if present>",
+      "journal": "<journal/venue>",
+      "published": "<YYYY-MM-DD or ISO datetime>",
+      "online": "<optional online date>",
+      "indexed_at": "<when the source first indexed/returned it; preferred event time>",
+      "updated": "<optional source update time>",
+      "type": "article|preprint|correction|retraction|erratum",
+      "version": "<e.g. v2; optional>",
+      "authors": [{"family": "<Family>", "given": "<Given>"}],
+      "abstract": "<optional>",
+      "url": "<optional>",
+      "_retraction_target_template": "use retracts/retracts_doi/corrects_doi + type=retraction|correction for notices"
+    }
+  ],
+  "sources_status": [
+    {"source": "<source>", "status": "ok|rate_limited|error|timeout|partial", "ok": true,
+     "window_covered": true, "error": "<optional>"}
+  ]
+}

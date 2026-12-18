@@ -1,0 +1,164 @@
+{
+  "case_id": "SYN-L01",
+  "topic_title": "最新文献发现与追踪",
+  "difficulty": "synthetic",
+  "material_version": "synthetic-2026-12-19",
+  "note": "SYNTHETIC case for pipeline demonstration only: all records, titles and DOIs are invented",
+  "task_instruction": "仅依据包内材料完成一个窗口的增量追踪：读取订阅配置、上一快照、本窗口来源记录与来源状态，输出相对上一快照的新增文献、版本更新、撤稿/更正、被抑制的重复与旧文献延迟入库、合并后的提醒 digest，以及可回放的窗口与状态记录。不要联网补造文献。",
+  "output_contract": {
+    "case_id": "原样保留",
+    "status": "answered|partial|insufficient_evidence|input_error",
+    "result": "题目主结果，结构化字段按题目任务卡",
+    "claims": "每条关键结论附 kind、evidence、source_id、location",
+    "uncertainties": "未报告、无法判断、冲突和人工复核项"
+  },
+  "subscription": {
+    "id": "SYN-SUB-01",
+    "subscriber": "synthetic-researcher",
+    "topic": "Graph neural networks for materials discovery",
+    "query": "graph neural networks materials discovery",
+    "queries": ["graph neural networks materials discovery", "GNN interatomic potentials"],
+    "sources": ["crossref", "arxiv", "pubmed"],
+    "timezone": "UTC",
+    "window": {"start": "2026-11-01T00:00:00Z", "end": "2026-11-08T00:00:00Z"},
+    "watermark": "2026-11-01T00:00:00Z",
+    "schedule": "weekly",
+    "alert_policy": {
+      "max_items_per_digest": 10,
+      "suppress_duplicates": true,
+      "include_version_updates": true,
+      "include_retractions": true,
+      "include_corrections": true,
+      "include_backfill": false,
+      "cooldown_hours": 0
+    }
+  },
+  "previous_window": {"start": "2026-10-25T00:00:00Z", "end": "2026-11-01T00:00:00Z"},
+  "previous_snapshot": [
+    {
+      "source": "crossref",
+      "source_id": "cr-old-001",
+      "title": "Old work on sleep and attention",
+      "doi": "10.5555/old.2020.001",
+      "journal": "Journal of Synthetic Results",
+      "published": "2020-05-01",
+      "indexed_at": "2020-05-02T00:00:00Z",
+      "type": "article"
+    },
+    {
+      "source": "arxiv",
+      "source_id": "arx-2410.12345v1",
+      "title": "Graph Neural Networks for Materials Discovery",
+      "arxiv_id": "2410.12345v1",
+      "published": "2026-09-20",
+      "indexed_at": "2026-09-21T00:00:00Z",
+      "type": "preprint",
+      "authors": [{"family": "Chen", "given": "L"}]
+    }
+  ],
+  "previous_alerts": [],
+  "records": [
+    {
+      "source": "crossref",
+      "source_id": "cr-new-100",
+      "title": "Graph neural networks for materials discovery",
+      "doi": "10.5555/gnn.2026.001",
+      "arxiv_id": "2411.99999",
+      "journal": "Journal of Synthetic Results",
+      "published": "2026-11-03",
+      "indexed_at": "2026-11-04T01:00:00Z",
+      "type": "article",
+      "authors": [{"family": "Chen", "given": "L"}]
+    },
+    {
+      "source": "arxiv",
+      "source_id": "arx-2411.99999v2",
+      "title": "Graph Neural Networks for Materials Discovery.",
+      "arxiv_id": "2411.99999v2",
+      "published": "2026-11-02",
+      "indexed_at": "2026-11-03T02:00:00Z",
+      "type": "preprint",
+      "authors": [{"family": "Chen", "given": "L"}]
+    },
+    {
+      "source": "crossref",
+      "source_id": "cr-w2-dup",
+      "title": "Graph Neural Networks for Materials Discovery",
+      "doi": "10.5555/gnn.2026.001",
+      "published": "2026-11-03",
+      "indexed_at": "2026-11-04T03:00:00Z",
+      "type": "article"
+    },
+    {
+      "source": "crossref",
+      "source_id": "cr-upd-200",
+      "title": "Graph Neural Networks for Materials Discovery",
+      "doi": "10.5555/gnn.2026.002",
+      "arxiv_id": "2410.12345",
+      "journal": "Journal of Synthetic Results",
+      "published": "2026-11-05",
+      "indexed_at": "2026-11-06T00:00:00Z",
+      "type": "article",
+      "authors": [{"family": "Chen", "given": "L"}]
+    },
+    {
+      "source": "pubmed",
+      "source_id": "pm-old-300",
+      "title": "A very old paper on attention",
+      "doi": "10.5555/old.2019.300",
+      "journal": "Journal of Old Results",
+      "published": "2019-03-01",
+      "indexed_at": "2026-11-04T05:00:00Z",
+      "type": "article"
+    },
+    {
+      "source": "crossref",
+      "source_id": "cr-retract-400",
+      "title": "Retraction: Old work on sleep and attention",
+      "type": "retraction",
+      "retracts": "10.5555/old.2020.001",
+      "published": "2026-11-05",
+      "indexed_at": "2026-11-05T07:00:00Z"
+    },
+    {
+      "source": "crossref",
+      "source_id": "cr-corr-500",
+      "title": "Correction: Graph neural networks for materials discovery",
+      "type": "correction",
+      "corrects_doi": "10.5555/gnn.2026.001",
+      "published": "2026-11-07",
+      "indexed_at": "2026-11-07T03:00:00Z"
+    },
+    {
+      "source": "crossref",
+      "source_id": "cr-dup-001",
+      "title": "Old work on sleep and attention",
+      "doi": "10.5555/old.2020.001",
+      "published": "2020-05-01",
+      "indexed_at": "2026-11-04T09:00:00Z",
+      "type": "article"
+    },
+    {
+      "source": "arxiv",
+      "source_id": "arx-out-600",
+      "title": "An earlier 2026 preprint outside the window",
+      "arxiv_id": "2601.00006",
+      "published": "2026-10-01",
+      "indexed_at": "2026-10-02T00:00:00Z",
+      "type": "preprint"
+    }
+  ],
+  "sources_status": [
+    {"source": "crossref", "status": "ok", "ok": true, "window_covered": true},
+    {"source": "arxiv", "status": "ok", "ok": true, "window_covered": true},
+    {"source": "pubmed", "status": "rate_limited", "ok": false, "window_covered": false, "error": "HTTP 429 after 3 retries"}
+  ],
+  "expected_hints": {
+    "new_discovery": "one work: GNN materials discovery (DOI 10.5555/gnn.2026.001 / arXiv 2411.99999), merged from 3 records + 1 correction notice",
+    "version_update": "arXiv 2410.12345 preprint -> published article DOI 10.5555/gnn.2026.002",
+    "retraction": "DOI 10.5555/old.2020.001 retracted",
+    "backfill_old": "2019 paper indexed in window (suppressed from alerts)",
+    "out_of_window": "arXiv 2601.00006 indexed 2026-10-02 (before window)",
+    "duplicate_existing": "old DOI re-indexed in window"
+  }
+}

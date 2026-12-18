@@ -1,0 +1,17 @@
+{
+  "case_id": "SYN-C01",
+  "topic_id": "引用与事实核验",
+  "topic_title": "论文质量审查：发现问题，也给出证据",
+  "difficulty": "synthetic",
+  "domain": "虚构：大学生睡眠时长与注意力的横断面调查（仅用于演示流程，不是真实论文）",
+  "material_version": "synthetic-2026-12-19",
+  "task_instruction": "仅依据包内材料完成引用与事实核验审查：对每个案例输出逐条问题清单（位置、原文、判定、严重度、修改建议），覆盖事实核验、引用支持、方法设计、统计报告、论证链、学术规范六类；无法确认的标记待复核，不得联网补写。",
+  "output_contract": {
+    "case_id": "原样保留",
+    "status": "answered|partial|insufficient_evidence|input_error",
+    "result": "题目主结果，结构化字段按题目任务卡",
+    "claims": "每条关键结论附 kind、evidence、source_id、location",
+    "uncertainties": "未报告、无法判断、冲突和人工复核项"
+  },
+  "note": "synthetic example: all people, numbers, DOIs and findings are invented for pipeline demonstration"
+}
