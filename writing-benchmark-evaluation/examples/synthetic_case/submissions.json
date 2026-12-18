@@ -1,0 +1,28 @@
+{
+  "submissions": [
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "model_or_author": "model-alpha",
+      "text": "Editorial note for the results paragraph: the reported 82% residual activity at 40 °C and 64% at 50 °C after 30 min are conditional on the assay definition. Residual activity is defined as the fraction of initial catalytic rate remaining after incubation, and samples were quenched on ice before the colorimetric readout. This note preserves the original values and records the measurement conditions for comparison with other studies."
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "model_or_author": "model-beta",
+      "text": "The enzyme is very stable at high temperatures and works well in many conditions. It keeps most of its activity and the method is simple and useful for industry."
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "model_or_author": "model-alpha",
+      "text": "Methods summary: residual activity is defined as the fraction of initial catalytic rate remaining after incubation. Samples were quenched on ice before the colorimetric readout, and three independent preparations were tested. Limitations: temperatures above 50 °C were not tested, and earlier reports describing a 45 °C half-life of 12 min conflict with the present 40 °C data because buffer composition differs between studies; this conflict remains unresolved."
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "model_or_author": "model-beta",
+      "text": "The paper describes an enzyme that works well under many conditions and has good stability. The method uses a colorimetric readout and the results are promising for industrial use, although more work is needed."
+    }
+  ]
+}

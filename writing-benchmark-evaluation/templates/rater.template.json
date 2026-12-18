@@ -1,0 +1,19 @@
+{
+  "rater": "A",
+  "pass_order": "first",
+  "blind_to_other": true,
+  "independence_note": "Describe that this pass used only the prompt, anchors and submission text; the second pass did not reuse these scores.",
+  "ratings": [
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "task_fulfillment",
+      "level": 3,
+      "evidence": [
+        {"locator": "SUB:S1", "quote": "EXACT VERBATIM QUOTE FROM THE SUBMISSION"}
+      ],
+      "failure_type": "none",
+      "note": ""
+    }
+  ]
+}

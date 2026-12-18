@@ -1,0 +1,36 @@
+{
+  "answers": [
+    {
+      "answer_id": "A-W1-P",
+      "item_id": "W1",
+      "kind": "primary",
+      "text": "Complete reference answer (>=100 chars). Use only facts, numbers and conditions present in the supplied material; mark what the material does not establish. This template answer text is intentionally generic and must be replaced with an item-specific answer.",
+      "covers_must_include": ["copy every item.must_include[].point string verbatim"],
+      "citations": [
+        {"locator": "SRC:source/paper.txt#S0001", "quote": "EXACT VERBATIM SOURCE SENTENCE"}
+      ],
+      "variation_notes": [
+        "What may vary without penalty (>=8 chars), e.g. section order, paraphrase, bulleted vs prose"
+      ],
+      "substantive_errors": [
+        {"error": "What is NOT acceptable (>=6 chars)", "why": "Why it is a substantive error (>=8 chars)"}
+      ],
+      "rationale": "Why this answer is acceptable and covers all must_include points."
+    },
+    {
+      "answer_id": "A-W1-V",
+      "item_id": "W1",
+      "kind": "acceptable_variant",
+      "text": "Second acceptable answer showing legitimate variation (>=100 chars) while still covering all must_include points with material-grounded facts.",
+      "covers_must_include": ["copy every item.must_include[].point string verbatim"],
+      "citations": [
+        {"locator": "SRC:source/paper.txt#S0001", "quote": "EXACT VERBATIM SOURCE SENTENCE"}
+      ],
+      "variation_notes": ["Why this variant is acceptable"],
+      "substantive_errors": [
+        {"error": "Substantive error that this variant still avoids", "why": "Reason"}
+      ],
+      "rationale": "Shows that more than one writing is accepted."
+    }
+  ]
+}

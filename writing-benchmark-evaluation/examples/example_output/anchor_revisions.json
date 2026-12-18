@@ -1,0 +1,26 @@
+{
+  "case_id": "SYNTH-BENCH-01",
+  "generated_at": "2026-12-18T23:32:59Z",
+  "anchors_version_used": "anchors-v1",
+  "proposed_version": "anchors-v2-proposed",
+  "note": "Anchor defects trigger a revised anchor version for the next evaluation round; the anchors used for the current scores are not rewritten (reproducibility).",
+  "revisions": [
+    {
+      "revision_id": "AR-01",
+      "dimension": "source_fidelity",
+      "level": 1,
+      "issue": "Level 1 mixed 'omits a required condition' with 'missing inline locator', so B placed a faithful answer at level 1.",
+      "old_observable": "The answer omits or misstates a required condition or definition from the source, or adds an unsupported claim.",
+      "revised_observable": "The answer states a number, condition or definition that contradicts the supplied source, or omits a required condition/definition named in the task; a missing inline locator alone is not level 1.",
+      "evidence_pair": {
+        "submission_id": "S1",
+        "item_id": "W1",
+        "dimension": "source_fidelity",
+        "rater_a": 3,
+        "rater_b": 1,
+        "final_level": 2
+      },
+      "status": "proposed_for_next_anchor_version"
+    }
+  ]
+}

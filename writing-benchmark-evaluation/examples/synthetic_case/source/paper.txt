@@ -1,0 +1,3 @@
+Residual activity and thermostability of a synthetic hydrolase. The enzyme retained 82% residual activity after 30 min at 40 °C and 64% residual activity after 30 min at 50 °C in the standard buffer. Residual activity is defined as the fraction of initial catalytic rate remaining after incubation with the same substrate batch.
+
+Samples were quenched on ice before the colorimetric readout, and three independent preparations were tested. Temperatures above 50 °C were not tested, so the upper stability boundary was not established by these data. Earlier reports describe a 45 °C half-life of 12 min for a related enzyme, whereas the present data imply a longer half-life at 40 °C; the discrepancy remains unresolved because buffer composition differs between studies.

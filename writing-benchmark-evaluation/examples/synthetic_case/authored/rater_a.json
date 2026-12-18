@@ -1,0 +1,288 @@
+{
+  "rater": "A",
+  "pass_order": "first",
+  "blind_to_other": true,
+  "independence_note": "Pass A completed before seeing pass B; text + anchors only.",
+  "ratings": [
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "task_fulfillment",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "completeness",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "structure_editability",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "task_fulfillment",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on task_fulfillment for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on source_fidelity for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "prompt_ambiguity",
+      "note": "A notes a concrete gap on citation_integrity for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "completeness",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on completeness for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "structure_editability",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on structure_editability for S2"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "task_fulfillment",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "source_fidelity",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "citation_integrity",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on citation_integrity for S3"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "completeness",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "structure_editability",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "task_fulfillment",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on task_fulfillment for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "source_fidelity",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "reference_gap",
+      "note": "A notes a concrete gap on source_fidelity for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "citation_integrity",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on citation_integrity for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "completeness",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on completeness for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "structure_editability",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on structure_editability for S4"
+    }
+  ]
+}

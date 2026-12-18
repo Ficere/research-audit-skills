@@ -1,0 +1,117 @@
+{
+  "n_pairs": 20,
+  "scale": {
+    "min": 0,
+    "max": 3
+  },
+  "dimensions": {
+    "citation_integrity": {
+      "n": 4,
+      "exact_agreement": 0.75,
+      "adjacent_agreement": 0.75,
+      "mean_abs_diff": 0.5,
+      "max_abs_diff": 2,
+      "quadratic_weighted_kappa": 0.5,
+      "kappa_note": ""
+    },
+    "completeness": {
+      "n": 4,
+      "exact_agreement": 0.75,
+      "adjacent_agreement": 1.0,
+      "mean_abs_diff": 0.25,
+      "max_abs_diff": 1,
+      "quadratic_weighted_kappa": 0.8571,
+      "kappa_note": ""
+    },
+    "source_fidelity": {
+      "n": 4,
+      "exact_agreement": 0.5,
+      "adjacent_agreement": 0.75,
+      "mean_abs_diff": 0.75,
+      "max_abs_diff": 2,
+      "quadratic_weighted_kappa": 0.2857,
+      "kappa_note": ""
+    },
+    "structure_editability": {
+      "n": 4,
+      "exact_agreement": 1.0,
+      "adjacent_agreement": 1.0,
+      "mean_abs_diff": 0.0,
+      "max_abs_diff": 0,
+      "quadratic_weighted_kappa": 1.0,
+      "kappa_note": ""
+    },
+    "task_fulfillment": {
+      "n": 4,
+      "exact_agreement": 0.75,
+      "adjacent_agreement": 1.0,
+      "mean_abs_diff": 0.25,
+      "max_abs_diff": 1,
+      "quadratic_weighted_kappa": 0.75,
+      "kappa_note": ""
+    }
+  },
+  "overall": {
+    "n": 20,
+    "exact_agreement": 0.75,
+    "adjacent_agreement": 0.9,
+    "mean_abs_diff": 0.35,
+    "max_abs_diff": 2,
+    "quadratic_weighted_kappa": 0.6497,
+    "kappa_note": ""
+  },
+  "major_disagreements": [
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "rater_a": 3,
+      "rater_b": 1,
+      "diff": 2
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "rater_a": 2,
+      "rater_b": 0,
+      "diff": 2
+    }
+  ],
+  "minor_disagreements": [
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "task_fulfillment",
+      "rater_a": 2,
+      "rater_b": 1,
+      "diff": 1
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "completeness",
+      "rater_a": 3,
+      "rater_b": 2,
+      "diff": 1
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "source_fidelity",
+      "rater_a": 1,
+      "rater_b": 2,
+      "diff": 1
+    }
+  ],
+  "exact_count": 15,
+  "case_id": "SYNTH-BENCH-01",
+  "generated_at": "2026-12-18T23:32:59Z",
+  "rater_a_pass": "first",
+  "rater_b_pass": "second",
+  "independence_note": "Pass A completed before seeing pass B; text + anchors only.",
+  "adjudicated_pairs": 2,
+  "adjudicated_major": 2,
+  "adjudicated_minor": 0,
+  "unadjudicated_major": []
+}

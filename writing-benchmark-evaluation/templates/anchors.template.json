@@ -1,0 +1,19 @@
+{
+  "version": "anchors-v1",
+  "score_scale": {"min": 0, "max": 3},
+  "disagreement_policy": "When two raters differ by 2 or more levels on the same submission x item x dimension, the pair is adjudicated with a quoted passage from the submission, a written rationale and a cause; a difference of exactly one level is averaged half up; identical ratings stand.",
+  "revision_policy": "If adjudication attributes a disagreement of more than one level to anchor ambiguity, write an anchor_revision (dimension, level, issue, revised observable); anchor defects are fixed in the next anchor version, never by silently changing the current scores.",
+  "dimensions": [
+    {
+      "dimension": "task_fulfillment",
+      "weight": 1.0,
+      "definition": "REPLACE: definition of the dimension (>=20 chars) in terms of what the answer must do.",
+      "levels": [
+        {"level": 0, "label": "missing/wrong", "observable": "What a rater can see in the text at this level (>=25 chars).", "example": "Concrete example (>=10 chars)."},
+        {"level": 1, "label": "major gap", "observable": "What a rater can see in the text at this level (>=25 chars).", "example": "Concrete example."},
+        {"level": 2, "label": "minor issue", "observable": "What a rater can see in the text at this level (>=25 chars).", "example": "Concrete example."},
+        {"level": 3, "label": "fully meets", "observable": "What a rater can see in the text at this level (>=25 chars).", "example": "Concrete example."}
+      ]
+    }
+  ]
+}

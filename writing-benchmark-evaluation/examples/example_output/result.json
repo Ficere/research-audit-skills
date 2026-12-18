@@ -1,0 +1,135 @@
+{
+  "case_id": "SYNTH-BENCH-01",
+  "status": "ok",
+  "generated_at": "2026-12-18T23:32:59Z",
+  "summary": {
+    "items": 2,
+    "reference_answers": 4,
+    "dimensions": 5,
+    "scale": {
+      "min": 0,
+      "max": 3
+    },
+    "submissions": 4,
+    "rater_pairs": 20,
+    "exact_agreement": 0.75,
+    "major_disagreements": 2,
+    "adjudicated_pairs": 2,
+    "anchor_revisions": 1,
+    "overall_scores": {
+      "S1": 93.33,
+      "S2": 46.67,
+      "S3": 93.33,
+      "S4": 53.33
+    },
+    "item_scores": {
+      "W1": 70.0,
+      "W2": 73.33
+    },
+    "failure_counts": {
+      "execution_error": 19,
+      "prompt_ambiguity": 3,
+      "anchor_ambiguity": 1,
+      "reference_gap": 1
+    },
+    "same_agent_dual_pass": true
+  },
+  "output_contract_fields": {
+    "case_id": "SYNTH-BENCH-01",
+    "deliverable": "items.json",
+    "reference_answers": "reference_answers.json",
+    "anchors": "anchors.json",
+    "scores": "scores.json",
+    "report": "evaluation_report.md",
+    "evidence_map": "evidence_map.json",
+    "change_log": "change_log.json"
+  },
+  "deliverable": "items.json",
+  "reference_answers": "reference_answers.json",
+  "anchors": "anchors.json",
+  "scores": "scores.json",
+  "report": "evaluation_report.md",
+  "evidence_map": "evidence_map.json",
+  "change_log": "change_log.json",
+  "deliverables": {
+    "evaluation_report": "evaluation_report.md",
+    "items": "items.json",
+    "reference_answers": "reference_answers.json",
+    "anchors": "anchors.json",
+    "anchor_revisions": "anchor_revisions.json",
+    "submissions": "submissions.json",
+    "ratings": "ratings.json",
+    "agreement": "agreement.json",
+    "scores": "scores.json",
+    "failure_analysis": "failure_analysis.json",
+    "evidence_map": "evidence_map.json",
+    "change_log": "change_log.json",
+    "reproducibility": "reproducibility.json",
+    "status": "status.json"
+  },
+  "sources": {
+    "input_files": [
+      {
+        "path": "case.json",
+        "size": 1110,
+        "sha256": "098b8cf9ac253bf4e21fed888fcae3d4252bfd056be6f1d7840991048eff0218"
+      },
+      {
+        "path": "source/paper.txt",
+        "size": 775,
+        "sha256": "6904c05b5d5234bb23f90e39cb4a336b09f7ae22a35b253cf94ed42424ff8e9c"
+      },
+      {
+        "path": "submissions.json",
+        "size": 1785,
+        "sha256": "8295cc196e28ec94c7409e01a450cf64cc26165fe77d2ed1e3414c1c5f221316"
+      },
+      {
+        "path": "task.md",
+        "size": 72,
+        "sha256": "56c23a56634b161fef26c623fe3072b07089ec686a12e34b53466624e16dff44"
+      },
+      {
+        "path": "tasks.json",
+        "size": 495,
+        "sha256": "41a502008f9825a5fa8421ac56c6d8a44a0b8e53503d6bea14db8fc75660acf0"
+      }
+    ],
+    "materials": [
+      {
+        "path": "source/paper.txt",
+        "sha256": "6904c05b5d5234bb23f90e39cb4a336b09f7ae22a35b253cf94ed42424ff8e9c",
+        "blocks": 2,
+        "chars": 770
+      }
+    ]
+  },
+  "uncertainty": [
+    {
+      "pair": "S1/W1/source_fidelity",
+      "cause": "anchor_ambiguity",
+      "rater_a": 3,
+      "rater_b": 1,
+      "final_level": 2
+    },
+    {
+      "pair": "S2/W1/citation_integrity",
+      "cause": "prompt_ambiguity",
+      "rater_a": 2,
+      "rater_b": 0,
+      "final_level": 1
+    }
+  ],
+  "limitations": [
+    "Dual rating is two independent blind passes by the same Agent, not independent human raters.",
+    "Calibration submissions (if any) are synthetic and not official case outputs.",
+    "Anchor revisions are proposed for the next version and do not change the current scores."
+  ],
+  "run": {
+    "skill": "academic-writing-benchmark-evaluation",
+    "python": "3.14.6",
+    "work_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/benchmark-d57ad64a/work/_selfcheck/work",
+    "outputs_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/benchmark-d57ad64a/work/_selfcheck/outputs",
+    "template_used": "none"
+  }
+}

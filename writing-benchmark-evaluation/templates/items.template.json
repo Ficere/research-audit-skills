@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "item_id": "W1",
+      "title": "REPLACE-WITH-SHORT-TITLE",
+      "type": "edit | summarize | critique | draft | extract",
+      "difficulty": "basic | intermediate | advanced",
+      "prompt": "Self-contained prompt (>=60 chars): role, audience, the supplied material locator (SRC:...), task, genre/format, required sections/points, word count and citation rule.",
+      "input_refs": ["SRC:source/paper.txt#S0001"],
+      "must_include": [
+        {
+          "point": "Observable required point (>=8 chars)",
+          "evidence": [
+            {"locator": "SRC:source/paper.txt#S0001", "quote": "EXACT VERBATIM SENTENCE FROM THE SOURCE BLOCK"}
+          ]
+        }
+      ],
+      "acceptable_variants": [
+        "Concrete legitimate variation (>=10 chars), e.g. ordering, structure or paraphrase that stays faithful"
+      ],
+      "forbidden_errors": [
+        "Concrete substantive error (>=6 chars), e.g. changing a reported number or inventing a condition"
+      ],
+      "completion_rule": "Observable pass condition two raters can agree on without discussion (>=20 chars).",
+      "source_fidelity": "Numbers, units, conditions, terms and citations must come from the supplied material; unresolved source conflicts stay unresolved."
+    }
+  ]
+}

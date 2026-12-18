@@ -1,0 +1,166 @@
+{
+  "version": "anchors-v1",
+  "score_scale": {
+    "min": 0,
+    "max": 3
+  },
+  "disagreement_policy": "When two raters differ by 2 or more levels on the same submission x item x dimension, the pair is adjudicated with a quoted passage from the submission, a written rationale and a cause; the final level is recorded; differing by exactly one level is averaged half up; identical ratings stand.",
+  "revision_policy": "If adjudication attributes a disagreement of more than one level to anchor ambiguity, the rater writes an anchor_revision (dimension, level, issue, revised observable). Anchor defects are fixed by revising the anchor in the next anchor version, never by silently changing the current scores.",
+  "dimensions": [
+    {
+      "dimension": "task_fulfillment",
+      "weight": 1.0,
+      "definition": "任务完成（体裁/受众/格式/字数/指令）；按可观察文本现象判定，不按主观好感。",
+      "levels": [
+        {
+          "level": 0,
+          "label": "缺失/错误",
+          "observable": "The answer does not attempt the requested task or delivers a different artifact.",
+          "example": "An answer that only lists unrelated facts."
+        },
+        {
+          "level": 1,
+          "label": "主要缺口",
+          "observable": "The answer attempts the task but misses required elements such as the annotation label, the audience or the requested format.",
+          "example": "An annotation that rewrites the paragraph without an editorial label."
+        },
+        {
+          "level": 2,
+          "label": "轻微问题",
+          "observable": "The answer performs the requested task with a minor format or length deviation.",
+          "example": "An annotation with the right content but not in a separate block."
+        },
+        {
+          "level": 3,
+          "label": "完全满足",
+          "observable": "The answer performs exactly the requested task in the requested format and length.",
+          "example": "A labelled annotation block that keeps the paragraph intact."
+        }
+      ]
+    },
+    {
+      "dimension": "source_fidelity",
+      "weight": 1.0,
+      "definition": "事实保真（数字/术语/条件与来源一致，不编造）；按可观察文本现象判定，不按主观好感。",
+      "levels": [
+        {
+          "level": 0,
+          "label": "缺失/错误",
+          "observable": "The answer contradicts the supplied source numbers, conditions or definitions.",
+          "example": "Reporting 99% instead of 82%."
+        },
+        {
+          "level": 1,
+          "label": "主要缺口",
+          "observable": "The answer omits or misstates a required condition or definition from the source, or adds an unsupported claim.",
+          "example": "Dropping the assay definition or inventing a 60 °C test."
+        },
+        {
+          "level": 2,
+          "label": "轻微问题",
+          "observable": "The answer stays faithful but paraphrases one condition imprecisely while keeping the numbers correct.",
+          "example": "Saying 'after incubation' without '30 min'."
+        },
+        {
+          "level": 3,
+          "label": "完全满足",
+          "observable": "Every number, unit and condition in the answer matches the supplied source and no unsupported claim is added.",
+          "example": "82% at 40 °C and 64% at 50 °C after 30 min, all from the source."
+        }
+      ]
+    },
+    {
+      "dimension": "citation_integrity",
+      "weight": 1.0,
+      "definition": "引用完整（引用/编号/来源锚点对得上）；按可观察文本现象判定，不按主观好感。",
+      "levels": [
+        {
+          "level": 0,
+          "label": "缺失/错误",
+          "observable": "The answer includes no citation or cites a source that is not in the supplied material.",
+          "example": "An invented reference [7]."
+        },
+        {
+          "level": 1,
+          "label": "主要缺口",
+          "observable": "The answer has a citation but it does not support the stated claim or is mislabelled.",
+          "example": "Citing the definition for the 82% value."
+        },
+        {
+          "level": 2,
+          "label": "轻微问题",
+          "observable": "The answer cites the source correctly for most claims but misses one locator.",
+          "example": "Quotes the values but not the limitation sentence."
+        },
+        {
+          "level": 3,
+          "label": "完全满足",
+          "observable": "Every factual claim is traceable to a quoted or located passage in the supplied source.",
+          "example": "All claims carry [S1] locators."
+        }
+      ]
+    },
+    {
+      "dimension": "completeness",
+      "weight": 1.0,
+      "definition": "内容完整（必需要点/小节齐全）；按可观察文本现象判定，不按主观好感。",
+      "levels": [
+        {
+          "level": 0,
+          "label": "缺失/错误",
+          "observable": "The answer omits most required points (fewer than half are present).",
+          "example": "A generic paragraph with no values or limitation."
+        },
+        {
+          "level": 1,
+          "label": "主要缺口",
+          "observable": "The answer covers only some required points and omits at least one key point.",
+          "example": "Values present, definition and limitation missing."
+        },
+        {
+          "level": 2,
+          "label": "轻微问题",
+          "observable": "The answer covers all required points but one is only implicit.",
+          "example": "Limitation implied by 'not tested above 50 °C' without stating it as a limitation."
+        },
+        {
+          "level": 3,
+          "label": "完全满足",
+          "observable": "The answer covers every required point explicitly.",
+          "example": "Values, definition, limitation and conflict all stated."
+        }
+      ]
+    },
+    {
+      "dimension": "structure_editability",
+      "weight": 1.0,
+      "definition": "结构与可编辑/可复核（返修只需局部改动）；按可观察文本现象判定，不按主观好感。",
+      "levels": [
+        {
+          "level": 0,
+          "label": "缺失/错误",
+          "observable": "The answer has no usable structure and cannot be inserted into the manuscript without rewriting it.",
+          "example": "A single run-on sentence mixing original and editorial text."
+        },
+        {
+          "level": 1,
+          "label": "主要缺口",
+          "observable": "The answer has structure but mixes original text and editorial commentary so a local revision is not possible.",
+          "example": "Original paragraph text rewritten with commentary inside it."
+        },
+        {
+          "level": 2,
+          "label": "轻微问题",
+          "observable": "The answer is editable with minor restructuring needed to separate original and editorial content.",
+          "example": "Commentary inline but clearly marked."
+        },
+        {
+          "level": 3,
+          "label": "完全满足",
+          "observable": "The answer is directly editable: original text unchanged and the editorial additions are clearly separate and labelled.",
+          "example": "A separate marked annotation block after the unchanged paragraph."
+        }
+      ]
+    }
+  ]
+}

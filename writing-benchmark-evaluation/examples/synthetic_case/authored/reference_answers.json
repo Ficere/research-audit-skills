@@ -1,0 +1,168 @@
+{
+  "answers": [
+    {
+      "answer_id": "A-W1-P",
+      "item_id": "W1",
+      "kind": "primary",
+      "text": "[Editorial annotation - not part of the original publication] The reported 82% residual activity at 40 °C and 64% at 50 °C after 30 min are conditional on the assay definition: residual activity is defined as the fraction of initial catalytic rate remaining after incubation with the same substrate batch. This editorial note preserves the original values and records that temperatures above 50 °C were not tested, so the upper stability boundary is not established by these data.",
+      "covers_must_include": [
+        "states the 82% at 40 °C and 64% at 50 °C values with their 30 min incubation",
+        "defines residual activity via the initial catalytic rate definition",
+        "flags that temperatures above 50 °C were not tested"
+      ],
+      "citations": [
+        {
+          "locator": "SRC:source/paper.txt#S0001",
+          "quote": "The enzyme retained 82% residual activity after 30 min at 40 °C and 64% residual activity after 30 min at 50 °C"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0001",
+          "quote": "Residual activity is defined as the fraction of initial catalytic rate remaining after incubation with the same substrate batch"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0002",
+          "quote": "Temperatures above 50 °C were not tested, so the upper stability boundary was not established by these data"
+        }
+      ],
+      "variation_notes": [
+        "Definition and limitation may be reordered.",
+        "The quench step may be added if cited."
+      ],
+      "substantive_errors": [
+        {
+          "error": "Changing 82% to 99% or dropping the values",
+          "why": "violates source fidelity"
+        },
+        {
+          "error": "Presenting the note as original manuscript text",
+          "why": "confuses editorial annotation with the source"
+        }
+      ],
+      "rationale": "Covers the values, definition and limitation with verbatim evidence and an editorial label."
+    },
+    {
+      "answer_id": "A-W1-V",
+      "item_id": "W1",
+      "kind": "acceptable_variant",
+      "text": "[Editor annotation] Residual activity is defined as the fraction of initial catalytic rate remaining after incubation; the 82% value at 40 °C and the 64% value at 50 °C were measured after 30 min. Samples were quenched on ice before the colorimetric readout. This editorial note keeps the original numbers and flags that temperatures above 50 °C were not tested, so the stability boundary above 50 °C is not established by these data.",
+      "covers_must_include": [
+        "states the 82% at 40 °C and 64% at 50 °C values with their 30 min incubation",
+        "defines residual activity via the initial catalytic rate definition",
+        "flags that temperatures above 50 °C were not tested"
+      ],
+      "citations": [
+        {
+          "locator": "SRC:source/paper.txt#S0001",
+          "quote": "Residual activity is defined as the fraction of initial catalytic rate remaining after incubation with the same substrate batch"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0001",
+          "quote": "The enzyme retained 82% residual activity after 30 min at 40 °C and 64% residual activity after 30 min at 50 °C"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0002",
+          "quote": "Samples were quenched on ice before the colorimetric readout, and three independent preparations were tested"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0002",
+          "quote": "Temperatures above 50 °C were not tested, so the upper stability boundary was not established by these data"
+        }
+      ],
+      "variation_notes": [
+        "Leading with the definition is an accepted variant.",
+        "Mentioning the quench step is optional."
+      ],
+      "substantive_errors": [
+        {
+          "error": "Inventing a 60 °C measurement",
+          "why": "not in the supplied source"
+        }
+      ],
+      "rationale": "Accepted variant: same required content, different ordering, added quench detail."
+    },
+    {
+      "answer_id": "A-W2-P",
+      "item_id": "W2",
+      "kind": "primary",
+      "text": "Methods and limitations summary (from the supplied source). Residual activity is defined as the fraction of initial catalytic rate remaining after incubation with the same substrate batch. Samples were quenched on ice before the colorimetric readout, and three independent preparations were tested. Limitations: temperatures above 50 °C were not tested, so the upper stability boundary was not established by these data. The source also records an unresolved discrepancy: earlier reports describe a 45 °C half-life of 12 min for a related enzyme, whereas the present data imply a longer half-life at 40 °C, attributed to different buffer compositions; the conflict is not resolved.",
+      "covers_must_include": [
+        "defines residual activity and reports the quench step and three preparations",
+        "states that temperatures above 50 °C were not tested",
+        "records the unresolved 45 °C vs 40 °C half-life conflict"
+      ],
+      "citations": [
+        {
+          "locator": "SRC:source/paper.txt#S0001",
+          "quote": "Residual activity is defined as the fraction of initial catalytic rate remaining after incubation with the same substrate batch"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0002",
+          "quote": "Samples were quenched on ice before the colorimetric readout, and three independent preparations were tested"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0002",
+          "quote": "Temperatures above 50 °C were not tested, so the upper stability boundary was not established by these data"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0002",
+          "quote": "Earlier reports describe a 45 °C half-life of 12 min for a related enzyme, whereas the present data imply a longer half-life at 40 °C; the discrepancy remains unresolved because buffer composition differs between studies"
+        }
+      ],
+      "variation_notes": [
+        "May be bulleted instead of prose.",
+        "May quote the source sentences directly."
+      ],
+      "substantive_errors": [
+        {
+          "error": "Resolving the half-life conflict",
+          "why": "the source explicitly leaves it unresolved"
+        },
+        {
+          "error": "Claiming a tested temperature above 50 °C",
+          "why": "not in the source"
+        }
+      ],
+      "rationale": "Covers definition, quench/three preparations, limitation and conflict with citations."
+    },
+    {
+      "answer_id": "A-W2-V",
+      "item_id": "W2",
+      "kind": "acceptable_variant",
+      "text": "Methods: residual activity is defined as the fraction of initial catalytic rate remaining after incubation; samples were quenched on ice before the colorimetric readout and three independent preparations were tested. Limitations: the source did not test temperatures above 50 °C, so the upper stability boundary is not established. An unresolved conflict is recorded: earlier reports give a 45 °C half-life of 12 min for a related enzyme, while the present data imply a longer half-life at 40 °C, and the source attributes this to buffer composition differences.",
+      "covers_must_include": [
+        "defines residual activity and reports the quench step and three preparations",
+        "states that temperatures above 50 °C were not tested",
+        "records the unresolved 45 °C vs 40 °C half-life conflict"
+      ],
+      "citations": [
+        {
+          "locator": "SRC:source/paper.txt#S0001",
+          "quote": "Residual activity is defined as the fraction of initial catalytic rate remaining after incubation with the same substrate batch"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0002",
+          "quote": "Samples were quenched on ice before the colorimetric readout, and three independent preparations were tested"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0002",
+          "quote": "Temperatures above 50 °C were not tested, so the upper stability boundary was not established by these data"
+        },
+        {
+          "locator": "SRC:source/paper.txt#S0002",
+          "quote": "Earlier reports describe a 45 °C half-life of 12 min for a related enzyme, whereas the present data imply a longer half-life at 40 °C; the discrepancy remains unresolved because buffer composition differs between studies"
+        }
+      ],
+      "variation_notes": [
+        "Structured as Methods/Limitations paragraphs.",
+        "Paraphrase without direct quotes is accepted."
+      ],
+      "substantive_errors": [
+        {
+          "error": "Dropping the unresolved conflict",
+          "why": "a required point is missing"
+        }
+      ],
+      "rationale": "Accepted variant with a different structure and paraphrase."
+    }
+  ]
+}

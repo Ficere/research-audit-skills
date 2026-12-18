@@ -1,0 +1,95 @@
+{
+  "case_id": "SYNTH-BENCH-01",
+  "generated_at": "2026-12-18T23:32:59Z",
+  "items": 2,
+  "summary": {
+    "items": 2,
+    "reference_answers": 4,
+    "acceptable_variants": 2,
+    "anchors_version": "anchors-v1",
+    "dimensions": 5,
+    "levels": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "submissions": 4,
+    "provided_submissions": 4,
+    "calibration_submissions": 0,
+    "rater_pairs": 20,
+    "major_disagreements": 2,
+    "minor_disagreements": 3,
+    "adjudicated_pairs": 2,
+    "anchor_revisions": 1
+  },
+  "changes": [
+    {
+      "change": "item set authored/validated",
+      "detail": "2 items with source-anchored must_include, acceptable variants, forbidden errors and completion rules"
+    },
+    {
+      "change": "reference answers",
+      "detail": "4 answers; primary + acceptable variants; substantive errors separated from style variations"
+    },
+    {
+      "change": "scoring anchors",
+      "detail": "anchors-v1 with 5 dimensions x 4 observable levels"
+    },
+    {
+      "change": "dual blind rating",
+      "detail": "20 pairs rated independently; exact agreement 0.75"
+    },
+    {
+      "change": "adjudication",
+      "detail": [
+        {
+          "pair": "S1/W1/source_fidelity",
+          "rater_a": 3,
+          "rater_b": 1,
+          "final_level": 2,
+          "cause": "anchor_ambiguity"
+        },
+        {
+          "pair": "S2/W1/citation_integrity",
+          "rater_a": 2,
+          "rater_b": 0,
+          "final_level": 1,
+          "cause": "prompt_ambiguity"
+        }
+      ]
+    },
+    {
+      "change": "anchor revisions proposed",
+      "detail": [
+        "AR-01 source_fidelity L1"
+      ]
+    },
+    {
+      "change": "failure-driven improvements",
+      "detail": [
+        {
+          "failure_type": "execution_error",
+          "count": 19,
+          "suggestion": "候选稿问题：按题面反馈并给出对应锚点与必需要点，保留为失败样本/训练信号。"
+        },
+        {
+          "failure_type": "prompt_ambiguity",
+          "count": 3,
+          "suggestion": "改题面：补齐输入材料与引用要求、明确体裁/受众/字数/必需要点与完成判定，使两名评分员不商量也能判出同一通过与否。"
+        },
+        {
+          "failure_type": "anchor_ambiguity",
+          "count": 1,
+          "suggestion": "改锚点：把该档写成可观察现象（文本里能看到的事实/引用/小节/局部返修），并更新 anchor_revisions。"
+        },
+        {
+          "failure_type": "reference_gap",
+          "count": 1,
+          "suggestion": "补参考答案：加入可接受写法变体并写明不可接受的实质错误，避免把唯一范文当唯一正解。"
+        }
+      ]
+    }
+  ],
+  "version": "evaluation-v1"
+}

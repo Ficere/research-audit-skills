@@ -1,0 +1,32 @@
+{
+  "case_id": "SYNTH-BENCH-01",
+  "generated_at": "2026-12-18T23:32:59Z",
+  "status": "ok",
+  "items": 2,
+  "submissions": 4,
+  "provided_submissions": 4,
+  "calibration_submissions": 0,
+  "rater_pairs": 20,
+  "exact_agreement": 0.75,
+  "major_disagreements": 2,
+  "adjudicated_pairs": 2,
+  "anchor_revisions": 1,
+  "anchors_version": "anchors-v1",
+  "completed": [
+    "item set with source-anchored must_include points, acceptable variants, forbidden errors, completion rules",
+    "reference answers (primary + acceptable variants) with verbatim citations and substantive-error lists",
+    "observable anchors for every dimension and level, with disagreement and revision policies",
+    "independent dual-pass ratings with verbatim evidence, agreement statistics and adjudication",
+    "deterministic item/submission scores, failure analysis and anchor revisions",
+    "evaluation report, evidence map and reproducibility record"
+  ],
+  "not_completed": [
+    "no independent human raters (same-agent dual blind pass)",
+    "anchor revisions are proposed for the next anchor version, not applied to current scores"
+  ],
+  "limitations": [
+    "Dual rating is two independent blind passes by the same Agent, not independent human raters.",
+    "Calibration submissions (if any) are synthetic and not official case outputs.",
+    "Anchor revisions are proposed for the next version and do not change the current scores."
+  ]
+}

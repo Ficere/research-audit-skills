@@ -1,0 +1,46 @@
+{
+  "pairs": [
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "rater_a": 3,
+      "rater_b": 1,
+      "resolution": {
+        "final_level": 2,
+        "rationale": "S1 states the 82%/64% values, the definition and the limitation but does not give a locator for the limitation; A read that as full compliance, B treated the missing locator as a missing condition. Level 2 is the observable midpoint: faithful content with one imprecise condition.",
+        "evidence": [
+          {
+            "locator": "SUB:S1",
+            "quote": "82% residual activity at 40 °C"
+          }
+        ]
+      },
+      "cause": "anchor_ambiguity",
+      "anchor_revision": {
+        "dimension": "source_fidelity",
+        "level": 1,
+        "issue": "Level 1 mixed 'omits a required condition' with 'missing inline locator', so B placed a faithful answer at level 1.",
+        "revised_observable": "The answer states a number, condition or definition that contradicts the supplied source, or omits a required condition/definition named in the task; a missing inline locator alone is not level 1."
+      }
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "rater_a": 2,
+      "rater_b": 0,
+      "resolution": {
+        "final_level": 1,
+        "rationale": "S2 names no source, no locator and no quoted statement. The prompt asks for editorial notes grounded in the supplied source, so the absence of any citation is a real failure, but the prompt does not fix a citation format; level 1 reflects 'citation missing for a task that asks for grounding'.",
+        "evidence": [
+          {
+            "locator": "SUB:S2",
+            "quote": "The enzyme is very stable at high temperatures"
+          }
+        ]
+      },
+      "cause": "prompt_ambiguity"
+    }
+  ]
+}

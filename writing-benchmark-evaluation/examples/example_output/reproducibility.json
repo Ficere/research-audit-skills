@@ -1,0 +1,99 @@
+{
+  "case_id": "SYNTH-BENCH-01",
+  "generated_at": "2026-12-18T23:32:59Z",
+  "input_files": [
+    {
+      "path": "case.json",
+      "size": 1110,
+      "sha256": "098b8cf9ac253bf4e21fed888fcae3d4252bfd056be6f1d7840991048eff0218"
+    },
+    {
+      "path": "source/paper.txt",
+      "size": 775,
+      "sha256": "6904c05b5d5234bb23f90e39cb4a336b09f7ae22a35b253cf94ed42424ff8e9c"
+    },
+    {
+      "path": "submissions.json",
+      "size": 1785,
+      "sha256": "8295cc196e28ec94c7409e01a450cf64cc26165fe77d2ed1e3414c1c5f221316"
+    },
+    {
+      "path": "task.md",
+      "size": 72,
+      "sha256": "56c23a56634b161fef26c623fe3072b07089ec686a12e34b53466624e16dff44"
+    },
+    {
+      "path": "tasks.json",
+      "size": 495,
+      "sha256": "41a502008f9825a5fa8421ac56c6d8a44a0b8e53503d6bea14db8fc75660acf0"
+    }
+  ],
+  "file_sha256": {
+    "items.json": "9bff1945afe59c099c23f0b16e05cf390fe0a27158e334ff3d25050cd0709523",
+    "reference_answers.json": "023f8b3c32ce8cf6dc233b747d52ae107ccd5f72b17364692b9b6fe03c7e2f1b",
+    "anchors.json": "36d17858833e4e2159de00893eba6eebd6da8a1ced5a47cd66a03a579ee0869b",
+    "anchor_revisions.json": "4fa515af4e47c6fc3e256a711140757b0583f470e7a2583116b9b4f4031cf16b",
+    "submissions.json": "2a6e6e36aac9dcda5b67a184695940f18e1ed639987d176d9627fab9f3f5fe2f",
+    "ratings.json": "c81499230d90cbf861e3eff18896966bce929cc0ab284568029f9f5c6a09a227",
+    "agreement.json": "b87c8d6a3b401e9e8f830afa1ab9e51d8e6e1bf49cda7cbf2e18f9a7320aadcb",
+    "scores.json": "148ae57bad59061918787e7082460f383ca6cee32bfd999ec37213f4c4aa617b",
+    "failure_analysis.json": "c8435c72716273ce962fbe6d4c8e1ca7a0a6a8949a206105353570ad3fb033d5",
+    "evidence_map.json": "157d186488c101bc13872a69a077e1981e2958b87a4de6a00f6ae225e15cf37f",
+    "change_log.json": "f5fbfb9657f87c81ab89ac503e88434e7d8e7ef199fafdabee631ddf97df3424",
+    "evaluation_report.md": "c264675e88eb0a6ce3c36cb62707da26693888dc0eaddd6e3e8b573b095947cf"
+  },
+  "digest": {
+    "items": "9bff1945afe59c099c23f0b16e05cf390fe0a27158e334ff3d25050cd0709523",
+    "reference_answers": "023f8b3c32ce8cf6dc233b747d52ae107ccd5f72b17364692b9b6fe03c7e2f1b",
+    "anchors": "36d17858833e4e2159de00893eba6eebd6da8a1ced5a47cd66a03a579ee0869b",
+    "rater_a": "33bb94a39584eb919b62aa98b54c37b1a9dd1654fa5f8d4911e121d5875eb429",
+    "rater_b": "0f5538636189d73707c35098b9d7c7e5402178ed79cf65b8e1c4bab833f0eb97",
+    "adjudication": "aabd3046930f72f19124a0c0ed59f889df49c12a4e9ec949c39fcf42164d18d1"
+  },
+  "commands": [
+    "python3 scripts/ingest.py --input /input --work /app/work",
+    "python3 scripts/check_design.py --work /app/work",
+    "python3 scripts/compare_ratings.py --work /app/work",
+    "python3 scripts/score.py --work /app/work",
+    "python3 scripts/build_report.py --work /app/work --outputs /app/output"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "stdlib_only": true,
+    "network": false,
+    "model_or_rater": "same-agent dual blind pass (rater A then rater B)",
+    "tool_permissions": "filesystem read/write under /app only; no network",
+    "budget": {}
+  },
+  "scale": {
+    "min": 0,
+    "max": 3
+  },
+  "dimensions": [
+    "task_fulfillment",
+    "source_fidelity",
+    "citation_integrity",
+    "completeness",
+    "structure_editability"
+  ],
+  "repeat_runs": [
+    {
+      "run": 1,
+      "determinism_digest": "c06a647758d9a2bbabbe61bae086c950da09520517c4978f42155b1bde3fecf8",
+      "identical": true,
+      "note": "score.py run 1 (deterministic recomputation)"
+    },
+    {
+      "run": 2,
+      "determinism_digest": "c06a647758d9a2bbabbe61bae086c950da09520517c4978f42155b1bde3fecf8",
+      "identical": true,
+      "note": "score.py run 2; identical digest means same input -> same scores"
+    }
+  ],
+  "determinism_claim": "Re-running score.py on the same items/submissions/anchors/ratings/adjudication yields byte-identical scores.json and failure_analysis.json content (digest match).",
+  "limitations": [
+    "Dual rating is two independent blind passes by the same Agent, not independent human raters.",
+    "Calibration submissions (if any) are synthetic and not official case outputs.",
+    "Anchor revisions are proposed for the next version and do not change the current scores."
+  ]
+}

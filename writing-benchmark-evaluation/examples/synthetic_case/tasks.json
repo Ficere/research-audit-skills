@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": "W1",
+      "type": "edit",
+      "difficulty": "basic",
+      "prompt": "Annotate the results paragraph with source-grounded editorial notes on the measured conditions; preserve the original wording."
+    },
+    {
+      "id": "W2",
+      "type": "summarize",
+      "difficulty": "intermediate",
+      "prompt": "Write a methods-and-limitations summary for a review article, including the unstated upper stability limit and the unresolved conflict."
+    }
+  ]
+}

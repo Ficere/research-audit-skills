@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "item_id": "W1",
+      "title": "Editorial annotation of the results paragraph",
+      "type": "edit",
+      "difficulty": "basic",
+      "prompt": "You are editing the results paragraph of a manuscript that reports residual activity at 40 °C and 50 °C. Add one substantive editorial annotation (2-4 sentences) that states the measurement conditions and assay definition from the supplied source, marks itself as an editorial note (not original text), keeps numbers and units unchanged, and names the unresolved limitation. Deliver in Markdown as an inserted annotation block; do not rewrite the original paragraph.",
+      "input_refs": [
+        "SRC:source/paper.txt#S0001",
+        "SRC:source/paper.txt#S0001"
+      ],
+      "must_include": [
+        {
+          "point": "states the 82% at 40 °C and 64% at 50 °C values with their 30 min incubation",
+          "evidence": [
+            {
+              "locator": "SRC:source/paper.txt#S0001",
+              "quote": "The enzyme retained 82% residual activity after 30 min at 40 °C and 64% residual activity after 30 min at 50 °C"
+            }
+          ]
+        },
+        {
+          "point": "defines residual activity via the initial catalytic rate definition",
+          "evidence": [
+            {
+              "locator": "SRC:source/paper.txt#S0001",
+              "quote": "Residual activity is defined as the fraction of initial catalytic rate remaining after incubation with the same substrate batch"
+            }
+          ]
+        },
+        {
+          "point": "flags that temperatures above 50 °C were not tested",
+          "evidence": [
+            {
+              "locator": "SRC:source/paper.txt#S0002",
+              "quote": "Temperatures above 50 °C were not tested, so the upper stability boundary was not established by these data"
+            }
+          ]
+        }
+      ],
+      "acceptable_variants": [
+        "May put the definition before or after the values; may use an additional sentence for the limitation.",
+        "May mention the quench step if it cites the source."
+      ],
+      "forbidden_errors": [
+        "Changes or drops the 82%/64% values",
+        "Presents the annotation as original text without an editorial label",
+        "Invents an experiment or a new temperature point"
+      ],
+      "completion_rule": "A reader can find the 82%/64% values, the assay definition and the >50 °C limitation, and can tell which sentences are editorial annotation.",
+      "source_fidelity": "All numbers, units and conditions must come from the supplied source; no new facts."
+    },
+    {
+      "item_id": "W2",
+      "title": "Methods and limitations summary for a review",
+      "type": "summarize",
+      "difficulty": "intermediate",
+      "prompt": "Write a 120-200 word methods-and-limitations summary for a review article on thermostable hydrolases. Cover the assay definition, the quench step, the number of independent preparations, the untested >50 °C range and the unresolved half-life discrepancy. Use only the supplied source, cite its statements with quotation marks or bracketed locators, and state explicitly what the source does not establish.",
+      "input_refs": [
+        "SRC:source/paper.txt#S0001",
+        "SRC:source/paper.txt#S0002",
+        "SRC:source/paper.txt#S0002",
+        "SRC:source/paper.txt#S0002"
+      ],
+      "must_include": [
+        {
+          "point": "defines residual activity and reports the quench step and three preparations",
+          "evidence": [
+            {
+              "locator": "SRC:source/paper.txt#S0001",
+              "quote": "Residual activity is defined as the fraction of initial catalytic rate remaining after incubation with the same substrate batch"
+            },
+            {
+              "locator": "SRC:source/paper.txt#S0002",
+              "quote": "Samples were quenched on ice before the colorimetric readout, and three independent preparations were tested"
+            }
+          ]
+        },
+        {
+          "point": "states that temperatures above 50 °C were not tested",
+          "evidence": [
+            {
+              "locator": "SRC:source/paper.txt#S0002",
+              "quote": "Temperatures above 50 °C were not tested, so the upper stability boundary was not established by these data"
+            }
+          ]
+        },
+        {
+          "point": "records the unresolved 45 °C vs 40 °C half-life conflict",
+          "evidence": [
+            {
+              "locator": "SRC:source/paper.txt#S0002",
+              "quote": "Earlier reports describe a 45 °C half-life of 12 min for a related enzyme, whereas the present data imply a longer half-life at 40 °C; the discrepancy remains unresolved because buffer composition differs between studies"
+            }
+          ]
+        }
+      ],
+      "acceptable_variants": [
+        "May present methods and limitations in separate paragraphs or as bullet points.",
+        "May quote the source sentences instead of paraphrasing."
+      ],
+      "forbidden_errors": [
+        "Adds an untested temperature or a fabricated buffer name",
+        "Resolves the half-life conflict without evidence",
+        "Omits the limitation or the definition"
+      ],
+      "completion_rule": "The summary contains the definition/quench/three-preparations point, the >50 °C limitation and the unresolved conflict, and labels them as the source's statements.",
+      "source_fidelity": "Only the supplied source facts; the conflict stays unresolved."
+    }
+  ]
+}

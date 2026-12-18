@@ -1,0 +1,37 @@
+{
+  "case_id": "SYNTH-BENCH-01",
+  "task_instruction": "Design a two-item writing benchmark from the supplied source, provide reference answers and observable scoring anchors, rate the four supplied submissions with two independent passes, adjudicate disagreements, and report item scores, evidence, failure types and improvements.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "deliverable": "题集与评测交付物",
+    "reference_answers": "参考答案",
+    "anchors": "评分锚点",
+    "scores": "逐题评分",
+    "report": "评测报告",
+    "evidence_map": "证据映射",
+    "change_log": "修改与决定记录"
+  },
+  "config": {
+    "item_count": 2,
+    "score_scale": {
+      "min": 0,
+      "max": 3
+    },
+    "dimensions": [
+      "task_fulfillment",
+      "source_fidelity",
+      "citation_integrity",
+      "completeness",
+      "structure_editability"
+    ],
+    "repeat_runs": 2
+  },
+  "focus_directions": [
+    "task set design",
+    "reference answers",
+    "scoring anchors",
+    "annotation consistency",
+    "run reproducibility",
+    "evaluation report"
+  ]
+}

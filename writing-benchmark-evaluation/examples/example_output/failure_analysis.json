@@ -1,0 +1,111 @@
+{
+  "case_id": "SYNTH-BENCH-01",
+  "generated_at": "2026-12-18T23:32:59Z",
+  "failure_type_labels": {
+    "none": "无失败",
+    "prompt_ambiguity": "题面缺陷（输入/指令/格式/要点不清，评分员无法判定）",
+    "reference_gap": "参考答案缺陷（缺少可接受变体/未区分实质错误）",
+    "anchor_ambiguity": "评分锚点缺陷（现象不可观察/分档重叠，评分员落点不稳）",
+    "execution_error": "执行/写作失败（候选稿确实不满足要求）",
+    "rater_error": "评分员错误（看漏/误用锚点）",
+    "other": "其他（需说明）"
+  },
+  "total_failure_counts": {
+    "execution_error": 19,
+    "prompt_ambiguity": 3,
+    "anchor_ambiguity": 1,
+    "reference_gap": 1
+  },
+  "items": [
+    {
+      "item_id": "W1",
+      "type": "edit",
+      "difficulty": "basic",
+      "failure_counts": {
+        "execution_error": 8,
+        "prompt_ambiguity": 3
+      },
+      "dominant_failure_types": [
+        "execution_error"
+      ],
+      "per_submission": [
+        {
+          "submission_id": "S1",
+          "failure_types": [
+            "execution_error"
+          ]
+        },
+        {
+          "submission_id": "S2",
+          "failure_types": [
+            "execution_error",
+            "prompt_ambiguity"
+          ]
+        }
+      ],
+      "suggestions": [
+        {
+          "failure_type": "execution_error",
+          "suggestion": "候选稿问题：按题面反馈并给出对应锚点与必需要点，保留为失败样本/训练信号。"
+        }
+      ]
+    },
+    {
+      "item_id": "W2",
+      "type": "summarize",
+      "difficulty": "intermediate",
+      "failure_counts": {
+        "execution_error": 11,
+        "anchor_ambiguity": 1,
+        "reference_gap": 1
+      },
+      "dominant_failure_types": [
+        "execution_error"
+      ],
+      "per_submission": [
+        {
+          "submission_id": "S3",
+          "failure_types": [
+            "anchor_ambiguity",
+            "execution_error"
+          ]
+        },
+        {
+          "submission_id": "S4",
+          "failure_types": [
+            "execution_error",
+            "reference_gap"
+          ]
+        }
+      ],
+      "suggestions": [
+        {
+          "failure_type": "execution_error",
+          "suggestion": "候选稿问题：按题面反馈并给出对应锚点与必需要点，保留为失败样本/训练信号。"
+        }
+      ]
+    }
+  ],
+  "overall_suggestions": [
+    {
+      "failure_type": "execution_error",
+      "count": 19,
+      "suggestion": "候选稿问题：按题面反馈并给出对应锚点与必需要点，保留为失败样本/训练信号。"
+    },
+    {
+      "failure_type": "prompt_ambiguity",
+      "count": 3,
+      "suggestion": "改题面：补齐输入材料与引用要求、明确体裁/受众/字数/必需要点与完成判定，使两名评分员不商量也能判出同一通过与否。"
+    },
+    {
+      "failure_type": "anchor_ambiguity",
+      "count": 1,
+      "suggestion": "改锚点：把该档写成可观察现象（文本里能看到的事实/引用/小节/局部返修），并更新 anchor_revisions。"
+    },
+    {
+      "failure_type": "reference_gap",
+      "count": 1,
+      "suggestion": "补参考答案：加入可接受写法变体并写明不可接受的实质错误，避免把唯一范文当唯一正解。"
+    }
+  ]
+}

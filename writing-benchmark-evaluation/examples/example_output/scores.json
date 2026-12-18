@@ -1,0 +1,155 @@
+{
+  "item_scores": [
+    {
+      "item_id": "W1",
+      "type": "edit",
+      "difficulty": "basic",
+      "submissions": [
+        {
+          "submission_id": "S1",
+          "levels": {
+            "task_fulfillment": 3,
+            "source_fidelity": 2,
+            "citation_integrity": 3,
+            "completeness": 3,
+            "structure_editability": 3
+          },
+          "raw_sum": 14.0,
+          "max_sum": 15.0,
+          "score_percent": 93.33,
+          "complete": true
+        },
+        {
+          "submission_id": "S2",
+          "levels": {
+            "task_fulfillment": 2,
+            "source_fidelity": 1,
+            "citation_integrity": 1,
+            "completeness": 1,
+            "structure_editability": 2
+          },
+          "raw_sum": 7.0,
+          "max_sum": 15.0,
+          "score_percent": 46.67,
+          "complete": true
+        }
+      ],
+      "mean_score_percent": 70.0,
+      "min_score_percent": 46.67,
+      "max_score_percent": 93.33
+    },
+    {
+      "item_id": "W2",
+      "type": "summarize",
+      "difficulty": "intermediate",
+      "submissions": [
+        {
+          "submission_id": "S3",
+          "levels": {
+            "task_fulfillment": 3,
+            "source_fidelity": 3,
+            "citation_integrity": 2,
+            "completeness": 3,
+            "structure_editability": 3
+          },
+          "raw_sum": 14.0,
+          "max_sum": 15.0,
+          "score_percent": 93.33,
+          "complete": true
+        },
+        {
+          "submission_id": "S4",
+          "levels": {
+            "task_fulfillment": 2,
+            "source_fidelity": 2,
+            "citation_integrity": 1,
+            "completeness": 1,
+            "structure_editability": 2
+          },
+          "raw_sum": 8.0,
+          "max_sum": 15.0,
+          "score_percent": 53.33,
+          "complete": true
+        }
+      ],
+      "mean_score_percent": 73.33,
+      "min_score_percent": 53.33,
+      "max_score_percent": 93.33
+    }
+  ],
+  "submission_overall": [
+    {
+      "submission_id": "S1",
+      "source": "provided",
+      "mean_score_percent": 93.33,
+      "n_items": 1
+    },
+    {
+      "submission_id": "S2",
+      "source": "provided",
+      "mean_score_percent": 46.67,
+      "n_items": 1
+    },
+    {
+      "submission_id": "S3",
+      "source": "provided",
+      "mean_score_percent": 93.33,
+      "n_items": 1
+    },
+    {
+      "submission_id": "S4",
+      "source": "provided",
+      "mean_score_percent": 53.33,
+      "n_items": 1
+    }
+  ],
+  "per_dimension": {
+    "task_fulfillment": {
+      "mean_level": 2.5,
+      "n": 4,
+      "label": "任务完成（体裁/受众/格式/字数/指令）"
+    },
+    "source_fidelity": {
+      "mean_level": 2.0,
+      "n": 4,
+      "label": "事实保真（数字/术语/条件与来源一致，不编造）"
+    },
+    "citation_integrity": {
+      "mean_level": 1.75,
+      "n": 4,
+      "label": "引用完整（引用/编号/来源锚点对得上）"
+    },
+    "completeness": {
+      "mean_level": 2.0,
+      "n": 4,
+      "label": "内容完整（必需要点/小节齐全）"
+    },
+    "structure_editability": {
+      "mean_level": 2.5,
+      "n": 4,
+      "label": "结构与可编辑/可复核（返修只需局部改动）"
+    }
+  },
+  "scale": {
+    "min": 0,
+    "max": 3
+  },
+  "dimensions": [
+    "task_fulfillment",
+    "source_fidelity",
+    "citation_integrity",
+    "completeness",
+    "structure_editability"
+  ],
+  "weights": {
+    "task_fulfillment": 1.0,
+    "source_fidelity": 1.0,
+    "citation_integrity": 1.0,
+    "completeness": 1.0,
+    "structure_editability": 1.0
+  },
+  "formula": "score_percent = sum_d weight_d * (level_d - min) / (sum_d weight_d * (max - min)) * 100",
+  "case_id": "SYNTH-BENCH-01",
+  "generated_at": "2026-12-18T23:32:59Z",
+  "determinism_digest": "c06a647758d9a2bbabbe61bae086c950da09520517c4978f42155b1bde3fecf8"
+}

@@ -1,0 +1,800 @@
+{
+  "case_id": "SYNTH-BENCH-01",
+  "generated_at": "2026-12-18T23:32:59Z",
+  "scale": {
+    "min": 0,
+    "max": 3
+  },
+  "dimensions": [
+    "task_fulfillment",
+    "source_fidelity",
+    "citation_integrity",
+    "completeness",
+    "structure_editability"
+  ],
+  "rater_a": [
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "task_fulfillment",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "completeness",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "structure_editability",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "task_fulfillment",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on task_fulfillment for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on source_fidelity for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "prompt_ambiguity",
+      "note": "A notes a concrete gap on citation_integrity for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "completeness",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on completeness for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "structure_editability",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on structure_editability for S2"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "task_fulfillment",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "source_fidelity",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "citation_integrity",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on citation_integrity for S3"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "completeness",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "structure_editability",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "task_fulfillment",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on task_fulfillment for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "source_fidelity",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "reference_gap",
+      "note": "A notes a concrete gap on source_fidelity for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "citation_integrity",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on citation_integrity for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "completeness",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on completeness for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "structure_editability",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "A notes a concrete gap on structure_editability for S4"
+    }
+  ],
+  "rater_b": [
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "task_fulfillment",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "B notes a concrete gap on source_fidelity for S1"
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "completeness",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "structure_editability",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "task_fulfillment",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "prompt_ambiguity",
+      "note": "B notes a concrete gap on task_fulfillment for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "B notes a concrete gap on source_fidelity for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "level": 0,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "prompt_ambiguity",
+      "note": "B notes a concrete gap on citation_integrity for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "completeness",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "B notes a concrete gap on completeness for S2"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "structure_editability",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "B notes a concrete gap on structure_editability for S2"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "task_fulfillment",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "source_fidelity",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "citation_integrity",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "B notes a concrete gap on citation_integrity for S3"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "completeness",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "anchor_ambiguity",
+      "note": "B notes a concrete gap on completeness for S3"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "structure_editability",
+      "level": 3,
+      "evidence": [
+        {
+          "locator": "SUB:S3",
+          "quote": "Samples were quenched on ice before the colorimetric readout"
+        }
+      ],
+      "failure_type": "none",
+      "note": ""
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "task_fulfillment",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "B notes a concrete gap on task_fulfillment for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "source_fidelity",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "B notes a concrete gap on source_fidelity for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "citation_integrity",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "B notes a concrete gap on citation_integrity for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "completeness",
+      "level": 1,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "B notes a concrete gap on completeness for S4"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "structure_editability",
+      "level": 2,
+      "evidence": [
+        {
+          "locator": "SUB:S4",
+          "quote": "works well under many conditions"
+        }
+      ],
+      "failure_type": "execution_error",
+      "note": "B notes a concrete gap on structure_editability for S4"
+    }
+  ],
+  "final": [
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "level": 3,
+      "rater_a": 3,
+      "rater_b": 3,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "completeness",
+      "level": 3,
+      "rater_a": 3,
+      "rater_b": 3,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "level": 2,
+      "rater_a": 3,
+      "rater_b": 1,
+      "method": "adjudicated",
+      "rationale": "S1 states the 82%/64% values, the definition and the limitation but does not give a locator for the limitation; A read that as full compliance, B treated the missing locator as a missing condition. Level 2 is the observable midpoint: faithful content with one imprecise condition.",
+      "evidence": [
+        {
+          "locator": "SUB:S1",
+          "quote": "82% residual activity at 40 °C"
+        }
+      ],
+      "cause": "anchor_ambiguity"
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "structure_editability",
+      "level": 3,
+      "rater_a": 3,
+      "rater_b": 3,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "task_fulfillment",
+      "level": 3,
+      "rater_a": 3,
+      "rater_b": 3,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "level": 1,
+      "rater_a": 2,
+      "rater_b": 0,
+      "method": "adjudicated",
+      "rationale": "S2 names no source, no locator and no quoted statement. The prompt asks for editorial notes grounded in the supplied source, so the absence of any citation is a real failure, but the prompt does not fix a citation format; level 1 reflects 'citation missing for a task that asks for grounding'.",
+      "evidence": [
+        {
+          "locator": "SUB:S2",
+          "quote": "The enzyme is very stable at high temperatures"
+        }
+      ],
+      "cause": "prompt_ambiguity"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "completeness",
+      "level": 1,
+      "rater_a": 1,
+      "rater_b": 1,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "level": 1,
+      "rater_a": 1,
+      "rater_b": 1,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "structure_editability",
+      "level": 2,
+      "rater_a": 2,
+      "rater_b": 2,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "task_fulfillment",
+      "level": 2,
+      "rater_a": 2,
+      "rater_b": 1,
+      "method": "mean_rounded"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "citation_integrity",
+      "level": 2,
+      "rater_a": 2,
+      "rater_b": 2,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "completeness",
+      "level": 3,
+      "rater_a": 3,
+      "rater_b": 2,
+      "method": "mean_rounded"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "source_fidelity",
+      "level": 3,
+      "rater_a": 3,
+      "rater_b": 3,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "structure_editability",
+      "level": 3,
+      "rater_a": 3,
+      "rater_b": 3,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S3",
+      "item_id": "W2",
+      "dimension": "task_fulfillment",
+      "level": 3,
+      "rater_a": 3,
+      "rater_b": 3,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "citation_integrity",
+      "level": 1,
+      "rater_a": 1,
+      "rater_b": 1,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "completeness",
+      "level": 1,
+      "rater_a": 1,
+      "rater_b": 1,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "source_fidelity",
+      "level": 2,
+      "rater_a": 1,
+      "rater_b": 2,
+      "method": "mean_rounded"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "structure_editability",
+      "level": 2,
+      "rater_a": 2,
+      "rater_b": 2,
+      "method": "exact_agreement"
+    },
+    {
+      "submission_id": "S4",
+      "item_id": "W2",
+      "dimension": "task_fulfillment",
+      "level": 2,
+      "rater_a": 2,
+      "rater_b": 2,
+      "method": "exact_agreement"
+    }
+  ],
+  "adjudicated": [
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "rater_a": 3,
+      "rater_b": 1,
+      "final_level": 2,
+      "cause": "anchor_ambiguity",
+      "rationale": "S1 states the 82%/64% values, the definition and the limitation but does not give a locator for the limitation; A read that as full compliance, B treated the missing locator as a missing condition. Level 2 is the observable midpoint: faithful content with one imprecise condition."
+    },
+    {
+      "submission_id": "S2",
+      "item_id": "W1",
+      "dimension": "citation_integrity",
+      "rater_a": 2,
+      "rater_b": 0,
+      "final_level": 1,
+      "cause": "prompt_ambiguity",
+      "rationale": "S2 names no source, no locator and no quoted statement. The prompt asks for editorial notes grounded in the supplied source, so the absence of any citation is a real failure, but the prompt does not fix a citation format; level 1 reflects 'citation missing for a task that asks for grounding'."
+    }
+  ],
+  "method_note": "final level = adjudicated final_level for adjudicated pairs; otherwise mean of A/B rounded half up (exact agreement keeps the value)."
+}

@@ -1,0 +1,25 @@
+{
+  "pairs": [
+    {
+      "submission_id": "S1",
+      "item_id": "W1",
+      "dimension": "source_fidelity",
+      "rater_a": 3,
+      "rater_b": 1,
+      "resolution": {
+        "final_level": 2,
+        "rationale": "Concrete rationale (>=25 chars) grounded in the submission text and the anchor level description.",
+        "evidence": [
+          {"locator": "SUB:S1", "quote": "EXACT VERBATIM QUOTE FROM THE SUBMISSION"}
+        ]
+      },
+      "cause": "anchor_ambiguity",
+      "anchor_revision": {
+        "dimension": "source_fidelity",
+        "level": 1,
+        "issue": "What is wrong/ambiguous in the anchor at this level (>=20 chars).",
+        "revised_observable": "New observable phenomenon for the next anchor version (>=30 chars)."
+      }
+    }
+  ]
+}
