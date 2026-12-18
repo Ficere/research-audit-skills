@@ -1,0 +1,5 @@
+source_document_id,task,dataset,material,pollutant,metric,units,budget,value,conclusion,limitation
+D1,degrade rhodamine B,dataset A,TiO2,rhodamine B,removal efficiency,percent,500 USD,92.0 percent,TiO2 achieved 92.0 percent removal efficiency of rhodamine B within 30 min.,no dark adsorption control was reported
+D2,degrade rhodamine B,dataset A,TiO2,rhodamine B,removal efficiency,percent,500 USD,95.0 percent,TiO2 reached 95.0 percent removal efficiency of rhodamine B.,no reusability cycles were tested
+D3,remove methylene blue,dataset B,ZnO,methylene blue,adsorption capacity,mg/g,2000 USD,120.0 mg/g,ZnO adsorbent reached 120 mg/g adsorption capacity.,only one initial concentration was tested
+D4,degrade rhodamine B,dataset C,TiO2,rhodamine B,residual concentration,mg/L,<not_reported>,5.2 mg/L,Residual rhodamine B concentration reached 5.2 mg/L with TiO2.,budget information was not reported

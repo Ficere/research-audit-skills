@@ -1,0 +1,518 @@
+{
+  "case_id": "SELF-CMP-01",
+  "generated_at": "2026-12-18T23:09:54Z",
+  "status": "ok",
+  "document_ids": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "fields": [
+    {
+      "name": "task",
+      "description": ""
+    },
+    {
+      "name": "dataset",
+      "description": ""
+    },
+    {
+      "name": "material",
+      "description": ""
+    },
+    {
+      "name": "pollutant",
+      "description": ""
+    },
+    {
+      "name": "metric",
+      "description": ""
+    },
+    {
+      "name": "units",
+      "description": ""
+    },
+    {
+      "name": "budget",
+      "description": ""
+    },
+    {
+      "name": "value",
+      "description": ""
+    },
+    {
+      "name": "conclusion",
+      "description": ""
+    },
+    {
+      "name": "limitation",
+      "description": ""
+    }
+  ],
+  "dimensions": [
+    "task",
+    "metric",
+    "units",
+    "material",
+    "pollutant",
+    "budget",
+    "dataset"
+  ],
+  "interpretation": "One cell per (source_document_id, field). status: reported | not_reported | unclear | not_applicable. Every reported/unclear cell carries paragraph_id + verbatim quote; missing/unreported values are never 0.",
+  "rows": [
+    {
+      "source_document_id": "D1",
+      "field": "task",
+      "value": "degrade rhodamine B",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p002",
+      "quote": "We study the degradation of rhodamine B using TiO2",
+      "note": "",
+      "anchor": "D1#p002"
+    },
+    {
+      "source_document_id": "D1",
+      "field": "dataset",
+      "value": "dataset A",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p003",
+      "quote": "with 10 mg/L rhodamine B in dataset A at pH 7",
+      "note": "",
+      "anchor": "D1#p003"
+    },
+    {
+      "source_document_id": "D1",
+      "field": "material",
+      "value": "TiO2",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p002",
+      "quote": "using TiO2 under UV irradiation",
+      "note": "",
+      "anchor": "D1#p002"
+    },
+    {
+      "source_document_id": "D1",
+      "field": "pollutant",
+      "value": "rhodamine B",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p002",
+      "quote": "degradation of rhodamine B using TiO2",
+      "note": "",
+      "anchor": "D1#p002"
+    },
+    {
+      "source_document_id": "D1",
+      "field": "metric",
+      "value": "removal efficiency",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "the removal efficiency was 92.0 percent",
+      "note": "",
+      "anchor": "D1#p004"
+    },
+    {
+      "source_document_id": "D1",
+      "field": "units",
+      "value": "percent",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "92.0 percent at 25 degrees C",
+      "note": "",
+      "anchor": "D1#p004"
+    },
+    {
+      "source_document_id": "D1",
+      "field": "budget",
+      "value": "500 USD",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p003",
+      "quote": "The total material budget was 500 USD.",
+      "note": "",
+      "anchor": "D1#p003"
+    },
+    {
+      "source_document_id": "D1",
+      "field": "value",
+      "value": 92.0,
+      "unit": "percent",
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "92.0 percent at 25 degrees C",
+      "note": "",
+      "anchor": "D1#p004"
+    },
+    {
+      "source_document_id": "D1",
+      "field": "conclusion",
+      "value": "TiO2 achieved 92.0 percent removal efficiency of rhodamine B within 30 min.",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p005",
+      "quote": "TiO2 achieved 92.0 percent removal efficiency of rhodamine B within 30 min.",
+      "note": "",
+      "anchor": "D1#p005"
+    },
+    {
+      "source_document_id": "D1",
+      "field": "limitation",
+      "value": "no dark adsorption control was reported",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p006",
+      "quote": "No dark adsorption control was reported.",
+      "note": "",
+      "anchor": "D1#p006"
+    },
+    {
+      "source_document_id": "D2",
+      "field": "task",
+      "value": "degrade rhodamine B",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p002",
+      "quote": "We evaluate the degradation of rhodamine B with TiO2",
+      "note": "",
+      "anchor": "D2#p002"
+    },
+    {
+      "source_document_id": "D2",
+      "field": "dataset",
+      "value": "dataset A",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p003",
+      "quote": "with 10 mg/L rhodamine B in dataset A at pH 7",
+      "note": "",
+      "anchor": "D2#p003"
+    },
+    {
+      "source_document_id": "D2",
+      "field": "material",
+      "value": "TiO2",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p003",
+      "quote": "The reaction used TiO2 with 10 mg/L rhodamine B",
+      "note": "",
+      "anchor": "D2#p003"
+    },
+    {
+      "source_document_id": "D2",
+      "field": "pollutant",
+      "value": "rhodamine B",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p002",
+      "quote": "degradation of rhodamine B with TiO2",
+      "note": "",
+      "anchor": "D2#p002"
+    },
+    {
+      "source_document_id": "D2",
+      "field": "metric",
+      "value": "removal efficiency",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "The removal efficiency was 95.0 percent",
+      "note": "",
+      "anchor": "D2#p004"
+    },
+    {
+      "source_document_id": "D2",
+      "field": "units",
+      "value": "percent",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "95.0 percent after 30 min",
+      "note": "",
+      "anchor": "D2#p004"
+    },
+    {
+      "source_document_id": "D2",
+      "field": "budget",
+      "value": "500 USD",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p003",
+      "quote": "the material budget was 500 USD.",
+      "note": "",
+      "anchor": "D2#p003"
+    },
+    {
+      "source_document_id": "D2",
+      "field": "value",
+      "value": 95.0,
+      "unit": "percent",
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "95.0 percent after 30 min",
+      "note": "",
+      "anchor": "D2#p004"
+    },
+    {
+      "source_document_id": "D2",
+      "field": "conclusion",
+      "value": "TiO2 reached 95.0 percent removal efficiency of rhodamine B.",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p005",
+      "quote": "TiO2 reached 95.0 percent removal efficiency of rhodamine B.",
+      "note": "",
+      "anchor": "D2#p005"
+    },
+    {
+      "source_document_id": "D2",
+      "field": "limitation",
+      "value": "no reusability cycles were tested",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p006",
+      "quote": "No reusability cycles were tested.",
+      "note": "",
+      "anchor": "D2#p006"
+    },
+    {
+      "source_document_id": "D3",
+      "field": "task",
+      "value": "remove methylene blue",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p002",
+      "quote": "investigates the removal of methylene blue by ZnO",
+      "note": "",
+      "anchor": "D3#p002"
+    },
+    {
+      "source_document_id": "D3",
+      "field": "dataset",
+      "value": "dataset B",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p003",
+      "quote": "Batch adsorption used ZnO in dataset B",
+      "note": "",
+      "anchor": "D3#p003"
+    },
+    {
+      "source_document_id": "D3",
+      "field": "material",
+      "value": "ZnO",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p003",
+      "quote": "used ZnO in dataset B",
+      "note": "",
+      "anchor": "D3#p003"
+    },
+    {
+      "source_document_id": "D3",
+      "field": "pollutant",
+      "value": "methylene blue",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p002",
+      "quote": "removal of methylene blue by ZnO",
+      "note": "",
+      "anchor": "D3#p002"
+    },
+    {
+      "source_document_id": "D3",
+      "field": "metric",
+      "value": "adsorption capacity",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "The adsorption capacity was 120 mg/g",
+      "note": "",
+      "anchor": "D3#p004"
+    },
+    {
+      "source_document_id": "D3",
+      "field": "units",
+      "value": "mg/g",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "120 mg/g for methylene blue",
+      "note": "",
+      "anchor": "D3#p004"
+    },
+    {
+      "source_document_id": "D3",
+      "field": "budget",
+      "value": "2000 USD",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p003",
+      "quote": "a project budget of 2000 USD.",
+      "note": "",
+      "anchor": "D3#p003"
+    },
+    {
+      "source_document_id": "D3",
+      "field": "value",
+      "value": 120.0,
+      "unit": "mg/g",
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "The adsorption capacity was 120 mg/g",
+      "note": "",
+      "anchor": "D3#p004"
+    },
+    {
+      "source_document_id": "D3",
+      "field": "conclusion",
+      "value": "ZnO adsorbent reached 120 mg/g adsorption capacity.",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p005",
+      "quote": "ZnO adsorbent reached 120 mg/g adsorption capacity.",
+      "note": "",
+      "anchor": "D3#p005"
+    },
+    {
+      "source_document_id": "D3",
+      "field": "limitation",
+      "value": "only one initial concentration was tested",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p006",
+      "quote": "Only one initial concentration was tested.",
+      "note": "",
+      "anchor": "D3#p006"
+    },
+    {
+      "source_document_id": "D4",
+      "field": "task",
+      "value": "degrade rhodamine B",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p002",
+      "quote": "We measured the degradation of rhodamine B by TiO2",
+      "note": "",
+      "anchor": "D4#p002"
+    },
+    {
+      "source_document_id": "D4",
+      "field": "dataset",
+      "value": "dataset C",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p002",
+      "quote": "rhodamine B by TiO2 in dataset C",
+      "note": "",
+      "anchor": "D4#p002"
+    },
+    {
+      "source_document_id": "D4",
+      "field": "material",
+      "value": "TiO2",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p003",
+      "quote": "Experiments used TiO2 with rhodamine B",
+      "note": "",
+      "anchor": "D4#p003"
+    },
+    {
+      "source_document_id": "D4",
+      "field": "pollutant",
+      "value": "rhodamine B",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p002",
+      "quote": "degradation of rhodamine B by TiO2",
+      "note": "",
+      "anchor": "D4#p002"
+    },
+    {
+      "source_document_id": "D4",
+      "field": "metric",
+      "value": "residual concentration",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "The residual concentration fell to 5.2 mg/L",
+      "note": "",
+      "anchor": "D4#p004"
+    },
+    {
+      "source_document_id": "D4",
+      "field": "units",
+      "value": "mg/L",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "5.2 mg/L for rhodamine B",
+      "note": "",
+      "anchor": "D4#p004"
+    },
+    {
+      "source_document_id": "D4",
+      "field": "budget",
+      "value": null,
+      "unit": null,
+      "status": "not_reported",
+      "paragraph_id": null,
+      "quote": null,
+      "note": "the report states the budget was not stated; searched all paragraphs",
+      "anchor": null
+    },
+    {
+      "source_document_id": "D4",
+      "field": "value",
+      "value": 5.2,
+      "unit": "mg/L",
+      "status": "reported",
+      "paragraph_id": "p004",
+      "quote": "5.2 mg/L for rhodamine B",
+      "note": "",
+      "anchor": "D4#p004"
+    },
+    {
+      "source_document_id": "D4",
+      "field": "conclusion",
+      "value": "Residual rhodamine B concentration reached 5.2 mg/L with TiO2.",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p005",
+      "quote": "Residual rhodamine B concentration reached 5.2 mg/L with TiO2.",
+      "note": "",
+      "anchor": "D4#p005"
+    },
+    {
+      "source_document_id": "D4",
+      "field": "limitation",
+      "value": "budget information was not reported",
+      "unit": null,
+      "status": "reported",
+      "paragraph_id": "p006",
+      "quote": "Budget information was not reported.",
+      "note": "",
+      "anchor": "D4#p006"
+    }
+  ],
+  "counts": {
+    "reported": 39,
+    "not_reported": 1,
+    "unclear": 0,
+    "not_applicable": 0,
+    "missing": 0
+  },
+  "reported_documents": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ]
+}

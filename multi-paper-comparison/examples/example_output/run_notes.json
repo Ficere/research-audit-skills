@@ -1,0 +1,43 @@
+{
+  "case_id": "SELF-CMP-01",
+  "generated_at": "2026-12-18T23:09:54Z",
+  "status": "ok",
+  "status_reason": "common-field matrix validated; comparability gates recomputed; synthesis restricted to comparable groups",
+  "validation_ok": true,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "counts": {
+    "documents": 4,
+    "documents_with_reported_cells": 4,
+    "fields": 10,
+    "dimensions": 7,
+    "cells": 40,
+    "cell_status": {
+      "reported": 39,
+      "not_reported": 1,
+      "unclear": 0,
+      "not_applicable": 0,
+      "missing": 0
+    },
+    "comparable_groups": 1,
+    "pooled_documents": 2,
+    "answers": 1,
+    "missing_documents": 0
+  },
+  "files": [
+    "comparison_matrix.json",
+    "comparison_matrix.csv",
+    "comparison_matrix.md",
+    "comparability.json",
+    "synthesis.json",
+    "evidence_cards.json",
+    "answers.md",
+    "report.md",
+    "run_notes.json",
+    "result.json"
+  ],
+  "run": {
+    "budget": "64 model requests / 900 s / 16384 tokens per response",
+    "transport": "official DeepSeek Harness; skill installed at /skills/weekly-skill"
+  }
+}

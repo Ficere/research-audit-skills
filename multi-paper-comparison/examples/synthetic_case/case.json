@@ -1,0 +1,13 @@
+{
+  "case_id": "SELF-CMP-01",
+  "task_instruction": "# Synthetic multi-paper comparison task (self-check case)\n\nRead /input/comparison-workorder.json and all corpus documents. Build a common-field\ncomparison matrix with exact source_document_id and paragraph_id, test comparability of\ntask, metric, units, material, pollutant, budget and dataset before any quantitative\nsynthesis, keep noncomparable and unreported conditions, and answer Q1 with evidence.\n",
+  "output_contract": {
+    "case_id": "原样保留",
+    "comparison_matrix": "共同字段比较矩阵",
+    "comparability": "可比性判定",
+    "synthesis": "可比组内的定量整合",
+    "evidence_cards": "证据卡片",
+    "answers": "问题回答与证据",
+    "report": "完整报告"
+  }
+}

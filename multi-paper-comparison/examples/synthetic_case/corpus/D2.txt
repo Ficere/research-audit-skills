@@ -1,0 +1,16 @@
+Repeated TiO2 photocatalysis of rhodamine B in dataset A
+
+1. Introduction
+We evaluate the degradation of rhodamine B with TiO2 in a second laboratory.
+
+2. Methods
+The reaction used TiO2 with 10 mg/L rhodamine B in dataset A at pH 7, and the material budget was 500 USD.
+
+3. Results
+The removal efficiency was 95.0 percent after 30 min.
+
+4. Conclusion
+TiO2 reached 95.0 percent removal efficiency of rhodamine B.
+
+5. Limitations
+No reusability cycles were tested.

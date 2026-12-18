@@ -1,0 +1,459 @@
+{
+  "case_id": "SELF-CMP-01",
+  "generated_at": "2026-12-18T23:09:54Z",
+  "dimensions": [
+    "task",
+    "metric",
+    "units",
+    "material",
+    "pollutant",
+    "budget",
+    "dataset"
+  ],
+  "equivalence_rules_used": {},
+  "documents": [
+    {
+      "source_document_id": "D1",
+      "gates": {
+        "task": {
+          "status": "reported",
+          "value": "degrade rhodamine B"
+        },
+        "metric": {
+          "status": "reported",
+          "value": "removal efficiency"
+        },
+        "units": {
+          "status": "reported",
+          "value": "percent"
+        },
+        "material": {
+          "status": "reported",
+          "value": "TiO2"
+        },
+        "pollutant": {
+          "status": "reported",
+          "value": "rhodamine B"
+        },
+        "budget": {
+          "status": "reported",
+          "value": "500 USD"
+        },
+        "dataset": {
+          "status": "reported",
+          "value": "dataset A"
+        }
+      },
+      "comparable_group": "G1",
+      "poolable": true
+    },
+    {
+      "source_document_id": "D2",
+      "gates": {
+        "task": {
+          "status": "reported",
+          "value": "degrade rhodamine B"
+        },
+        "metric": {
+          "status": "reported",
+          "value": "removal efficiency"
+        },
+        "units": {
+          "status": "reported",
+          "value": "percent"
+        },
+        "material": {
+          "status": "reported",
+          "value": "TiO2"
+        },
+        "pollutant": {
+          "status": "reported",
+          "value": "rhodamine B"
+        },
+        "budget": {
+          "status": "reported",
+          "value": "500 USD"
+        },
+        "dataset": {
+          "status": "reported",
+          "value": "dataset A"
+        }
+      },
+      "comparable_group": "G1",
+      "poolable": true
+    },
+    {
+      "source_document_id": "D3",
+      "gates": {
+        "task": {
+          "status": "reported",
+          "value": "remove methylene blue"
+        },
+        "metric": {
+          "status": "reported",
+          "value": "adsorption capacity"
+        },
+        "units": {
+          "status": "reported",
+          "value": "mg/g"
+        },
+        "material": {
+          "status": "reported",
+          "value": "ZnO"
+        },
+        "pollutant": {
+          "status": "reported",
+          "value": "methylene blue"
+        },
+        "budget": {
+          "status": "reported",
+          "value": "2000 USD"
+        },
+        "dataset": {
+          "status": "reported",
+          "value": "dataset B"
+        }
+      },
+      "comparable_group": null,
+      "poolable": false
+    },
+    {
+      "source_document_id": "D4",
+      "gates": {
+        "task": {
+          "status": "reported",
+          "value": "degrade rhodamine B"
+        },
+        "metric": {
+          "status": "reported",
+          "value": "residual concentration"
+        },
+        "units": {
+          "status": "reported",
+          "value": "mg/L"
+        },
+        "material": {
+          "status": "reported",
+          "value": "TiO2"
+        },
+        "pollutant": {
+          "status": "reported",
+          "value": "rhodamine B"
+        },
+        "budget": {
+          "status": "not_reported",
+          "value": null
+        },
+        "dataset": {
+          "status": "reported",
+          "value": "dataset C"
+        }
+      },
+      "comparable_group": null,
+      "poolable": false
+    }
+  ],
+  "pairs": [
+    {
+      "a": "D1",
+      "b": "D2",
+      "verdict": "comparable",
+      "differing_dimensions": [],
+      "unreported_dimensions": []
+    },
+    {
+      "a": "D1",
+      "b": "D3",
+      "verdict": "noncomparable",
+      "differing_dimensions": [
+        {
+          "dimension": "task",
+          "a": "degrade rhodamine B",
+          "b": "remove methylene blue"
+        },
+        {
+          "dimension": "metric",
+          "a": "removal efficiency",
+          "b": "adsorption capacity"
+        },
+        {
+          "dimension": "units",
+          "a": "percent",
+          "b": "mg/g"
+        },
+        {
+          "dimension": "material",
+          "a": "TiO2",
+          "b": "ZnO"
+        },
+        {
+          "dimension": "pollutant",
+          "a": "rhodamine B",
+          "b": "methylene blue"
+        },
+        {
+          "dimension": "budget",
+          "a": "500 USD",
+          "b": "2000 USD"
+        },
+        {
+          "dimension": "dataset",
+          "a": "dataset A",
+          "b": "dataset B"
+        }
+      ],
+      "unreported_dimensions": []
+    },
+    {
+      "a": "D1",
+      "b": "D4",
+      "verdict": "noncomparable",
+      "differing_dimensions": [
+        {
+          "dimension": "metric",
+          "a": "removal efficiency",
+          "b": "residual concentration"
+        },
+        {
+          "dimension": "units",
+          "a": "percent",
+          "b": "mg/L"
+        },
+        {
+          "dimension": "dataset",
+          "a": "dataset A",
+          "b": "dataset C"
+        }
+      ],
+      "unreported_dimensions": [
+        {
+          "dimension": "budget",
+          "a_status": "reported",
+          "b_status": "not_reported"
+        }
+      ]
+    },
+    {
+      "a": "D2",
+      "b": "D3",
+      "verdict": "noncomparable",
+      "differing_dimensions": [
+        {
+          "dimension": "task",
+          "a": "degrade rhodamine B",
+          "b": "remove methylene blue"
+        },
+        {
+          "dimension": "metric",
+          "a": "removal efficiency",
+          "b": "adsorption capacity"
+        },
+        {
+          "dimension": "units",
+          "a": "percent",
+          "b": "mg/g"
+        },
+        {
+          "dimension": "material",
+          "a": "TiO2",
+          "b": "ZnO"
+        },
+        {
+          "dimension": "pollutant",
+          "a": "rhodamine B",
+          "b": "methylene blue"
+        },
+        {
+          "dimension": "budget",
+          "a": "500 USD",
+          "b": "2000 USD"
+        },
+        {
+          "dimension": "dataset",
+          "a": "dataset A",
+          "b": "dataset B"
+        }
+      ],
+      "unreported_dimensions": []
+    },
+    {
+      "a": "D2",
+      "b": "D4",
+      "verdict": "noncomparable",
+      "differing_dimensions": [
+        {
+          "dimension": "metric",
+          "a": "removal efficiency",
+          "b": "residual concentration"
+        },
+        {
+          "dimension": "units",
+          "a": "percent",
+          "b": "mg/L"
+        },
+        {
+          "dimension": "dataset",
+          "a": "dataset A",
+          "b": "dataset C"
+        }
+      ],
+      "unreported_dimensions": [
+        {
+          "dimension": "budget",
+          "a_status": "reported",
+          "b_status": "not_reported"
+        }
+      ]
+    },
+    {
+      "a": "D3",
+      "b": "D4",
+      "verdict": "noncomparable",
+      "differing_dimensions": [
+        {
+          "dimension": "task",
+          "a": "remove methylene blue",
+          "b": "degrade rhodamine B"
+        },
+        {
+          "dimension": "metric",
+          "a": "adsorption capacity",
+          "b": "residual concentration"
+        },
+        {
+          "dimension": "units",
+          "a": "mg/g",
+          "b": "mg/L"
+        },
+        {
+          "dimension": "material",
+          "a": "ZnO",
+          "b": "TiO2"
+        },
+        {
+          "dimension": "pollutant",
+          "a": "methylene blue",
+          "b": "rhodamine B"
+        },
+        {
+          "dimension": "dataset",
+          "a": "dataset B",
+          "b": "dataset C"
+        }
+      ],
+      "unreported_dimensions": [
+        {
+          "dimension": "budget",
+          "a_status": "reported",
+          "b_status": "not_reported"
+        }
+      ]
+    }
+  ],
+  "comparable_groups": [
+    {
+      "documents": [
+        "D1",
+        "D2"
+      ],
+      "signature": {
+        "task": "degrade rhodamine b",
+        "metric": "removal efficiency",
+        "units": "percent",
+        "material": "tio2",
+        "pollutant": "rhodamine b",
+        "budget": "500 usd",
+        "dataset": "dataset a"
+      },
+      "group_id": "G1"
+    }
+  ],
+  "unreported_groups": [
+    {
+      "documents": [
+        "D4"
+      ],
+      "signature": {
+        "task": "degrade rhodamine b",
+        "metric": "residual concentration",
+        "units": "mg/l",
+        "material": "tio2",
+        "pollutant": "rhodamine b",
+        "budget": null,
+        "dataset": "dataset c"
+      },
+      "unreported_gates": {
+        "budget": "<not_reported>"
+      }
+    }
+  ],
+  "noncomparable_singletons": [
+    {
+      "documents": [
+        "D3"
+      ],
+      "signature": {
+        "task": "remove methylene blue",
+        "metric": "adsorption capacity",
+        "units": "mg/g",
+        "material": "zno",
+        "pollutant": "methylene blue",
+        "budget": "2000 usd",
+        "dataset": "dataset b"
+      },
+      "difference_reasons": [
+        {
+          "dimension": "task",
+          "this": "remove methylene blue",
+          "other": "degrade rhodamine B",
+          "other_document": "D1"
+        },
+        {
+          "dimension": "metric",
+          "this": "adsorption capacity",
+          "other": "removal efficiency",
+          "other_document": "D1"
+        },
+        {
+          "dimension": "units",
+          "this": "mg/g",
+          "other": "percent",
+          "other_document": "D1"
+        },
+        {
+          "dimension": "material",
+          "this": "ZnO",
+          "other": "TiO2",
+          "other_document": "D1"
+        },
+        {
+          "dimension": "pollutant",
+          "this": "methylene blue",
+          "other": "rhodamine B",
+          "other_document": "D1"
+        },
+        {
+          "dimension": "budget",
+          "this": "2000 USD",
+          "other": "500 USD",
+          "other_document": "D1"
+        },
+        {
+          "dimension": "dataset",
+          "this": "dataset B",
+          "other": "dataset A",
+          "other_document": "D1"
+        }
+      ]
+    }
+  ],
+  "rules": "Comparable only when every gate dimension is reported in both papers and normalises to the same value; unreported gates ⇒ not pooled; differing gates ⇒ noncomparable with reasons.",
+  "counts": {
+    "comparable_pairs": 1,
+    "noncomparable_pairs": 5,
+    "unreported_pairs": 0,
+    "comparable_groups": 1,
+    "unreported_groups": 1,
+    "singletons": 1
+  }
+}

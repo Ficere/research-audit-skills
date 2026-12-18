@@ -1,0 +1,16 @@
+TiO2 photocatalysis of rhodamine B in dataset A
+
+1. Introduction
+We study the degradation of rhodamine B using TiO2 under UV irradiation.
+
+2. Methods
+Experiments used TiO2 (P25, 0.5 g/L) with 10 mg/L rhodamine B in dataset A at pH 7. The total material budget was 500 USD.
+
+3. Results
+After 30 min, the removal efficiency was 92.0 percent at 25 degrees C.
+
+4. Conclusion
+TiO2 achieved 92.0 percent removal efficiency of rhodamine B within 30 min.
+
+5. Limitations
+No dark adsorption control was reported.

@@ -1,0 +1,92 @@
+{
+  "case_id": "SELF-CMP-01",
+  "question": "Which papers support that TiO2 removes rhodamine B with >=90% removal efficiency under a 500 USD budget?",
+  "documents": [
+    {
+      "source_document_id": "D1",
+      "file": "corpus/D1.txt",
+      "title": "TiO2 photocatalysis of rhodamine B in dataset A"
+    },
+    {
+      "source_document_id": "D2",
+      "file": "corpus/D2.txt",
+      "title": "Repeated TiO2 photocatalysis of rhodamine B in dataset A"
+    },
+    {
+      "source_document_id": "D3",
+      "file": "corpus/D3.txt",
+      "title": "ZnO adsorption of methylene blue in dataset B"
+    },
+    {
+      "source_document_id": "D4",
+      "file": "corpus/D4.txt",
+      "title": "Low-concentration rhodamine B removal in dataset C"
+    }
+  ],
+  "fields": [
+    {
+      "name": "task",
+      "description": ""
+    },
+    {
+      "name": "dataset",
+      "description": ""
+    },
+    {
+      "name": "material",
+      "description": ""
+    },
+    {
+      "name": "pollutant",
+      "description": ""
+    },
+    {
+      "name": "metric",
+      "description": ""
+    },
+    {
+      "name": "units",
+      "description": ""
+    },
+    {
+      "name": "budget",
+      "description": ""
+    },
+    {
+      "name": "value",
+      "description": ""
+    },
+    {
+      "name": "conclusion",
+      "description": ""
+    },
+    {
+      "name": "limitation",
+      "description": ""
+    }
+  ],
+  "comparability_dimensions": [
+    "task",
+    "metric",
+    "units",
+    "material",
+    "pollutant",
+    "budget",
+    "dataset"
+  ],
+  "targets": [
+    {
+      "id": "Q1",
+      "question": "Which papers are comparable and what is the pooled removal efficiency?"
+    }
+  ],
+  "output_contract": {
+    "case_id": "原样保留",
+    "comparison_matrix": "共同字段比较矩阵",
+    "comparability": "可比性判定",
+    "synthesis": "可比组内的定量整合",
+    "evidence_cards": "证据卡片",
+    "answers": "问题回答与证据",
+    "report": "完整报告"
+  }
+}

@@ -1,0 +1,16 @@
+Low-concentration rhodamine B removal in dataset C
+
+1. Introduction
+We measured the degradation of rhodamine B by TiO2 in dataset C.
+
+2. Methods
+Experiments used TiO2 with rhodamine B in dataset C at pH 7. The budget was not stated in this report.
+
+3. Results
+The residual concentration fell to 5.2 mg/L for rhodamine B.
+
+4. Conclusion
+Residual rhodamine B concentration reached 5.2 mg/L with TiO2.
+
+5. Limitations
+Budget information was not reported.

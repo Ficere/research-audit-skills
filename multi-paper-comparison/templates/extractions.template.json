@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "source_document_id": "REPLACE_DOC_ID",
+      "fields": {
+        "task": {"status": "reported", "value": "…", "unit": null, "paragraph_id": "p001", "quote": "逐字片段"},
+        "dataset": {"status": "reported", "value": "…", "unit": null, "paragraph_id": "p001", "quote": "逐字片段"},
+        "material": {"status": "reported", "value": "…", "unit": null, "paragraph_id": "p001", "quote": "逐字片段"},
+        "pollutant": {"status": "reported", "value": "…", "unit": null, "paragraph_id": "p001", "quote": "逐字片段"},
+        "metric": {"status": "reported", "value": "…", "unit": null, "paragraph_id": "p001", "quote": "逐字片段"},
+        "units": {"status": "reported", "value": "…", "unit": null, "paragraph_id": "p001", "quote": "逐字片段"},
+        "budget": {"status": "not_reported", "value": null, "unit": null,
+                   "note": "通读全文未见预算信息"},
+        "value": {"status": "reported", "value": 0.0, "unit": "…", "paragraph_id": "p001", "quote": "逐字片段"},
+        "conclusion": {"status": "reported", "value": "…", "unit": null, "paragraph_id": "p001", "quote": "逐字片段"},
+        "limitation": {"status": "not_reported", "value": null, "unit": null,
+                       "note": "原文未单列局限性"}
+      }
+    }
+  ]
+}

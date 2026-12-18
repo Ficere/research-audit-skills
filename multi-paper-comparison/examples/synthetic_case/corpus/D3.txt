@@ -1,0 +1,16 @@
+ZnO adsorption of methylene blue in dataset B
+
+1. Introduction
+This work investigates the removal of methylene blue by ZnO.
+
+2. Methods
+Batch adsorption used ZnO in dataset B with a project budget of 2000 USD.
+
+3. Results
+The adsorption capacity was 120 mg/g for methylene blue.
+
+4. Conclusion
+ZnO adsorbent reached 120 mg/g adsorption capacity.
+
+5. Limitations
+Only one initial concentration was tested.

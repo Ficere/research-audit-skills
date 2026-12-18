@@ -1,0 +1,225 @@
+{
+  "case_id": "SELF-CMP-01",
+  "status": "ok",
+  "status_reason": "common-field matrix validated; comparability gates recomputed; synthesis restricted to comparable groups",
+  "generated_at": "2026-12-18T23:09:54Z",
+  "summary": "Four papers were mapped onto ten common fields with paragraph-anchored quotes. D1 and D2 are comparable (rhodamine B/TiO2/dataset A/removal efficiency/percent/500 USD) and their removal efficiency pools to a mean of 93.5 percent; D3 (methylene blue/ZnO) and D4 (dataset C, mg/L, unreported budget) are not pooled.",
+  "output_contract": {
+    "case_id": "result.json",
+    "comparison_matrix": "comparison_matrix.json",
+    "comparability": "comparability.json",
+    "synthesis": "synthesis.json",
+    "evidence_cards": "evidence_cards.json",
+    "answers": "answers.md",
+    "report": "report.md"
+  },
+  "outputs": {
+    "case_id": "result.json",
+    "comparison_matrix": "comparison_matrix.json",
+    "comparability": "comparability.json",
+    "synthesis": "synthesis.json",
+    "evidence_cards": "evidence_cards.json",
+    "answers": "answers.md",
+    "report": "report.md"
+  },
+  "files": [
+    "answers.md",
+    "comparability.json",
+    "comparison_matrix.csv",
+    "comparison_matrix.json",
+    "comparison_matrix.md",
+    "evidence_cards.json",
+    "report.md",
+    "result.json",
+    "run_notes.json",
+    "synthesis.json"
+  ],
+  "documents": [
+    {
+      "source_document_id": "D1",
+      "file": "corpus/D1.txt",
+      "title": "TiO2 photocatalysis of rhodamine B in dataset A",
+      "paragraphs": 6,
+      "status": "ok"
+    },
+    {
+      "source_document_id": "D2",
+      "file": "corpus/D2.txt",
+      "title": "Repeated TiO2 photocatalysis of rhodamine B in dataset A",
+      "paragraphs": 6,
+      "status": "ok"
+    },
+    {
+      "source_document_id": "D3",
+      "file": "corpus/D3.txt",
+      "title": "ZnO adsorption of methylene blue in dataset B",
+      "paragraphs": 6,
+      "status": "ok"
+    },
+    {
+      "source_document_id": "D4",
+      "file": "corpus/D4.txt",
+      "title": "Low-concentration rhodamine B removal in dataset C",
+      "paragraphs": 6,
+      "status": "ok"
+    }
+  ],
+  "fields": [
+    "task",
+    "dataset",
+    "material",
+    "pollutant",
+    "metric",
+    "units",
+    "budget",
+    "value",
+    "conclusion",
+    "limitation"
+  ],
+  "dimensions": [
+    "task",
+    "metric",
+    "units",
+    "material",
+    "pollutant",
+    "budget",
+    "dataset"
+  ],
+  "matrix_counts": {
+    "documents": 4,
+    "fields": 10,
+    "cells": 40,
+    "cell_status": {
+      "reported": 39,
+      "not_reported": 1,
+      "unclear": 0,
+      "not_applicable": 0,
+      "missing": 0
+    },
+    "reported_documents": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ]
+  },
+  "comparability_summary": {
+    "comparable_groups": [
+      {
+        "documents": [
+          "D1",
+          "D2"
+        ],
+        "signature": {
+          "task": "degrade rhodamine b",
+          "metric": "removal efficiency",
+          "units": "percent",
+          "material": "tio2",
+          "pollutant": "rhodamine b",
+          "budget": "500 usd",
+          "dataset": "dataset a"
+        },
+        "group_id": "G1"
+      }
+    ],
+    "counts": {
+      "comparable_pairs": 1,
+      "noncomparable_pairs": 5,
+      "unreported_pairs": 0,
+      "comparable_groups": 1,
+      "unreported_groups": 1,
+      "singletons": 1
+    }
+  },
+  "synthesis_summary": {
+    "groups": 1,
+    "pooled_documents": [
+      "D1",
+      "D2"
+    ],
+    "excluded": [
+      {
+        "documents": [
+          "D3"
+        ],
+        "reason": "gate values differ from every other document",
+        "difference_reasons": [
+          {
+            "dimension": "task",
+            "this": "remove methylene blue",
+            "other": "degrade rhodamine B",
+            "other_document": "D1"
+          },
+          {
+            "dimension": "metric",
+            "this": "adsorption capacity",
+            "other": "removal efficiency",
+            "other_document": "D1"
+          },
+          {
+            "dimension": "units",
+            "this": "mg/g",
+            "other": "percent",
+            "other_document": "D1"
+          },
+          {
+            "dimension": "material",
+            "this": "ZnO",
+            "other": "TiO2",
+            "other_document": "D1"
+          },
+          {
+            "dimension": "pollutant",
+            "this": "methylene blue",
+            "other": "rhodamine B",
+            "other_document": "D1"
+          },
+          {
+            "dimension": "budget",
+            "this": "2000 USD",
+            "other": "500 USD",
+            "other_document": "D1"
+          },
+          {
+            "dimension": "dataset",
+            "this": "dataset B",
+            "other": "dataset A",
+            "other_document": "D1"
+          }
+        ]
+      },
+      {
+        "documents": [
+          "D4"
+        ],
+        "reason": "one or more comparability gates are unreported",
+        "unreported_gates": {
+          "budget": "<not_reported>"
+        }
+      }
+    ]
+  },
+  "answers": "answers.md",
+  "limitations": [
+    "Synthetic self-check corpus; not a hidden case.",
+    "Only reported numeric values are pooled; no meta-analysis weighting is applied."
+  ],
+  "missing_documents": [],
+  "sources": [
+    "corpus/D1.txt",
+    "corpus/D2.txt",
+    "corpus/D3.txt",
+    "corpus/D4.txt"
+  ],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "run_notes": "run_notes.json",
+  "comparison_matrix": "comparison_matrix.json",
+  "comparability": "comparability.json",
+  "synthesis": "synthesis.json",
+  "evidence_cards": "evidence_cards.json",
+  "report": "report.md"
+}

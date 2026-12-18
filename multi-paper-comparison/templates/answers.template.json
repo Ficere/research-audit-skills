@@ -1,0 +1,16 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "question": "workorder 的问题原文（可省）",
+      "kind": "synthesis",
+      "cross_document": true,
+      "answer": "带来源的结论（≥8 字；引用可比组统计时与 synthesis.json 一致）",
+      "evidence": [
+        {"source_document_id": "D1", "paragraph_id": "p001", "quote": "逐字片段"},
+        {"source_document_id": "D2", "paragraph_id": "p002", "quote": "逐字片段"}
+      ],
+      "note": ""
+    }
+  ]
+}
