@@ -1,0 +1,148 @@
+{
+  "case_id": "SELF-TR-01",
+  "generated_at": "2026-12-18T23:14:19Z",
+  "status": "ok",
+  "note": "key claims mapped to source segments + verbatim quotes; glossary terms mapped to source segments; acknowledged flags and omissions are listed for human review",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "TiO2 removes 92.5% of rhodamine B within 30 min at 25 °C.",
+      "segment_id": "s003",
+      "source_anchor": "manuscript.txt#s003",
+      "source_quote": "removes 92.5% of rhodamine B within 30 min at 25 °C",
+      "translation_quote": "在 25 °C 下于 30 min 内去除了 92.5% 的罗丹明 B",
+      "translation_segment_id": "s003",
+      "case_id": "SELF-TR-01"
+    },
+    {
+      "id": "C2",
+      "claim": "The maximum adsorption capacity was 45.2 mg/g.",
+      "segment_id": "s004",
+      "source_anchor": "manuscript.txt#s004",
+      "source_quote": "The maximum adsorption capacity was 45.2 mg/g",
+      "translation_quote": "最大吸附容量为 45.2 mg/g",
+      "translation_segment_id": "s004",
+      "case_id": "SELF-TR-01"
+    },
+    {
+      "id": "C3",
+      "claim": "The process is not effective at pH 2.",
+      "segment_id": "s005",
+      "source_anchor": "manuscript.txt#s005",
+      "source_quote": "it is not effective at pH 2 [1,2]",
+      "translation_quote": "在 pH 2 时并不有效 [1,2]",
+      "translation_segment_id": "s005",
+      "case_id": "SELF-TR-01"
+    },
+    {
+      "id": "C4",
+      "claim": "The reusability test was not performed at 5 °C.",
+      "segment_id": "s017",
+      "source_anchor": "manuscript.txt#s017",
+      "source_quote": "The reusability test was not performed at 5 °C",
+      "translation_quote": "可重复使用性测试未在 5 °C 下进行",
+      "translation_segment_id": "s017",
+      "case_id": "SELF-TR-01"
+    }
+  ],
+  "glossary": [
+    {
+      "source_term": "Visible light",
+      "target_term": "可见光",
+      "segments": [
+        "s001"
+      ],
+      "source_refs": [],
+      "locked": true
+    },
+    {
+      "source_term": "TiO2",
+      "target_term": "TiO2",
+      "segments": [
+        "s001",
+        "s003",
+        "s011"
+      ],
+      "source_refs": [
+        "manuscript.txt#s001",
+        "manuscript.txt#s003",
+        "manuscript.txt#s011",
+        "manuscript.txt#s020"
+      ],
+      "locked": true
+    },
+    {
+      "source_term": "Rhodamine B",
+      "target_term": "罗丹明 B",
+      "segments": [
+        "s001",
+        "s003",
+        "s008",
+        "s011"
+      ],
+      "source_refs": [
+        "manuscript.txt#s008"
+      ],
+      "locked": true
+    },
+    {
+      "source_term": "adsorption capacity",
+      "target_term": "吸附容量",
+      "segments": [
+        "s004"
+      ],
+      "source_refs": [
+        "manuscript.txt#s004"
+      ],
+      "locked": false
+    },
+    {
+      "source_term": "removal efficiency",
+      "target_term": "去除率",
+      "segments": [
+        "s009",
+        "s014"
+      ],
+      "source_refs": [
+        "manuscript.txt#s009",
+        "manuscript.txt#s014"
+      ],
+      "locked": false
+    },
+    {
+      "source_term": "catalyst",
+      "target_term": "催化剂",
+      "segments": [
+        "s009"
+      ],
+      "source_refs": [
+        "manuscript.txt#s009"
+      ],
+      "locked": false
+    },
+    {
+      "source_term": "reusability",
+      "target_term": "可重复使用性",
+      "segments": [
+        "s017"
+      ],
+      "source_refs": [
+        "manuscript.txt#s017"
+      ],
+      "locked": false
+    },
+    {
+      "source_term": "dye",
+      "target_term": "染料",
+      "segments": [
+        "s008"
+      ],
+      "source_refs": [
+        "manuscript.txt#s008"
+      ],
+      "locked": false
+    }
+  ],
+  "acknowledged_flags": [],
+  "omissions": []
+}

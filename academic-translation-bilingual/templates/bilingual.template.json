@@ -1,0 +1,11 @@
+{
+  "case_id": "REPLACE_CASE_ID",
+  "source_language": "en",
+  "target_language": "zh",
+  "segments": [
+    {"segment_id": "s001", "source_text": "逐字源句（可省）", "translation": "译文"},
+    {"segment_id": "s002", "source_text": "逐字源句", "translation": "译文", "notes": ""}
+  ],
+  "omissions": [],
+  "term_exceptions": []
+}

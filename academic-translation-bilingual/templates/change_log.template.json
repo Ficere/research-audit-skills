@@ -1,0 +1,11 @@
+{
+  "modifications": [
+    {"segment_id": "s003", "description": "改了什么/为何这样译", "reason": "保留数字/否定/限定等依据"}
+  ],
+  "term_decisions": [
+    {"source_term": "TiO2", "decision": "保留化学式不译", "reason": "输入术语表与学科惯例"}
+  ],
+  "acknowledged_flags": [],
+  "human_confirmations": [],
+  "unresolved": []
+}

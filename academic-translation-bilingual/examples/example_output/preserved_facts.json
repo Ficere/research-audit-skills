@@ -1,0 +1,522 @@
+{
+  "case_id": "SELF-TR-01",
+  "generated_at": "2026-12-18T23:14:19Z",
+  "status": "ok",
+  "note": "deterministic per-segment preservation records: every source number/unit/citation/term is compared with its translation; unmatched items are flags (see translation_checks.json)",
+  "numbers": {
+    "matched_per_segment": [
+      {
+        "segment_id": "s001",
+        "source": [
+          "2"
+        ],
+        "target": [
+          "2"
+        ]
+      },
+      {
+        "segment_id": "s002",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s003",
+        "source": [
+          "2",
+          "92.5",
+          "30",
+          "25"
+        ],
+        "target": [
+          "2",
+          "25",
+          "30",
+          "92.5"
+        ]
+      },
+      {
+        "segment_id": "s004",
+        "source": [
+          "45.2",
+          "3"
+        ],
+        "target": [
+          "45.2",
+          "3"
+        ]
+      },
+      {
+        "segment_id": "s005",
+        "source": [
+          "2",
+          "1",
+          "2"
+        ],
+        "target": [
+          "2",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "segment_id": "s006",
+        "source": [
+          "2019"
+        ],
+        "target": [
+          "2019"
+        ]
+      },
+      {
+        "segment_id": "s007",
+        "source": [
+          "1"
+        ],
+        "target": [
+          "1"
+        ]
+      },
+      {
+        "segment_id": "s008",
+        "source": [
+          "3"
+        ],
+        "target": [
+          "3"
+        ]
+      },
+      {
+        "segment_id": "s009",
+        "source": [
+          "0.50"
+        ],
+        "target": [
+          "0.50"
+        ]
+      },
+      {
+        "segment_id": "s010",
+        "source": [
+          "2"
+        ],
+        "target": [
+          "2"
+        ]
+      },
+      {
+        "segment_id": "s011",
+        "source": [
+          "0.50",
+          "0.25",
+          "2"
+        ],
+        "target": [
+          "0.50",
+          "0.25",
+          "2"
+        ]
+      },
+      {
+        "segment_id": "s012",
+        "source": [
+          "500"
+        ],
+        "target": [
+          "500"
+        ]
+      },
+      {
+        "segment_id": "s013",
+        "source": [
+          "3"
+        ],
+        "target": [
+          "3"
+        ]
+      },
+      {
+        "segment_id": "s014",
+        "source": [
+          "92.5",
+          "30",
+          "1"
+        ],
+        "target": [
+          "30",
+          "92.5",
+          "1"
+        ]
+      },
+      {
+        "segment_id": "s015",
+        "source": [
+          "5"
+        ],
+        "target": [
+          "5"
+        ]
+      },
+      {
+        "segment_id": "s016",
+        "source": [
+          "4"
+        ],
+        "target": [
+          "4"
+        ]
+      },
+      {
+        "segment_id": "s017",
+        "source": [
+          "5"
+        ],
+        "target": [
+          "5"
+        ]
+      },
+      {
+        "segment_id": "s018",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s019",
+        "source": [
+          "1",
+          "2019",
+          "12",
+          "100",
+          "110"
+        ],
+        "target": [
+          "1",
+          "2019",
+          "12",
+          "100",
+          "110"
+        ]
+      },
+      {
+        "segment_id": "s020",
+        "source": [
+          "2",
+          "2020",
+          "2",
+          "45",
+          "55",
+          "60"
+        ],
+        "target": [
+          "2",
+          "2020",
+          "2",
+          "45",
+          "55",
+          "60"
+        ]
+      },
+      {
+        "segment_id": "s021",
+        "source": [
+          "3",
+          "2018",
+          "30",
+          "1",
+          "9"
+        ],
+        "target": [
+          "3",
+          "2018",
+          "30",
+          "1",
+          "9"
+        ]
+      }
+    ]
+  },
+  "units": {
+    "per_segment": [
+      {
+        "segment_id": "s001",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s002",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s003",
+        "source": [
+          "%",
+          "min",
+          "°C"
+        ],
+        "target": [
+          "°C",
+          "min",
+          "%"
+        ]
+      },
+      {
+        "segment_id": "s004",
+        "source": [
+          "mg/g"
+        ],
+        "target": [
+          "mg/g"
+        ]
+      },
+      {
+        "segment_id": "s005",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s006",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s007",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s008",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s009",
+        "source": [
+          "mg/L"
+        ],
+        "target": [
+          "mg/L"
+        ]
+      },
+      {
+        "segment_id": "s010",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s011",
+        "source": [
+          "mg/L",
+          "g/L"
+        ],
+        "target": [
+          "mg/L",
+          "g/L"
+        ]
+      },
+      {
+        "segment_id": "s012",
+        "source": [
+          "USD"
+        ],
+        "target": [
+          "USD"
+        ]
+      },
+      {
+        "segment_id": "s013",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s014",
+        "source": [
+          "%",
+          "min"
+        ],
+        "target": [
+          "min",
+          "%"
+        ]
+      },
+      {
+        "segment_id": "s015",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s016",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s017",
+        "source": [
+          "°C"
+        ],
+        "target": [
+          "°C"
+        ]
+      },
+      {
+        "segment_id": "s018",
+        "source": [],
+        "target": []
+      },
+      {
+        "segment_id": "s019",
+        "source": [
+          "J",
+          "J"
+        ],
+        "target": [
+          "J",
+          "J"
+        ]
+      },
+      {
+        "segment_id": "s020",
+        "source": [
+          "K"
+        ],
+        "target": [
+          "K"
+        ]
+      },
+      {
+        "segment_id": "s021",
+        "source": [
+          "L"
+        ],
+        "target": [
+          "L"
+        ]
+      }
+    ]
+  },
+  "citations": {
+    "flags": []
+  },
+  "terms": [
+    {
+      "source_term": "Visible light",
+      "target_term": "可见光",
+      "locked": true,
+      "segments": [
+        "s001"
+      ],
+      "missing_segments": [],
+      "exceptions": []
+    },
+    {
+      "source_term": "TiO2",
+      "target_term": "TiO2",
+      "locked": true,
+      "segments": [
+        "s001",
+        "s003",
+        "s011"
+      ],
+      "missing_segments": [],
+      "exceptions": []
+    },
+    {
+      "source_term": "Rhodamine B",
+      "target_term": "罗丹明 B",
+      "locked": true,
+      "segments": [
+        "s001",
+        "s003",
+        "s008",
+        "s011"
+      ],
+      "missing_segments": [],
+      "exceptions": []
+    },
+    {
+      "source_term": "adsorption capacity",
+      "target_term": "吸附容量",
+      "locked": false,
+      "segments": [
+        "s004"
+      ],
+      "missing_segments": [],
+      "exceptions": []
+    },
+    {
+      "source_term": "removal efficiency",
+      "target_term": "去除率",
+      "locked": false,
+      "segments": [
+        "s009",
+        "s014"
+      ],
+      "missing_segments": [],
+      "exceptions": []
+    },
+    {
+      "source_term": "catalyst",
+      "target_term": "催化剂",
+      "locked": false,
+      "segments": [
+        "s009"
+      ],
+      "missing_segments": [],
+      "exceptions": []
+    },
+    {
+      "source_term": "reusability",
+      "target_term": "可重复使用性",
+      "locked": false,
+      "segments": [
+        "s017"
+      ],
+      "missing_segments": [],
+      "exceptions": []
+    },
+    {
+      "source_term": "dye",
+      "target_term": "染料",
+      "locked": false,
+      "segments": [
+        "s008"
+      ],
+      "missing_segments": [],
+      "exceptions": []
+    }
+  ],
+  "flags": {
+    "total": 0,
+    "unacknowledged": [],
+    "acknowledged": []
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "TiO2 removes 92.5% of rhodamine B within 30 min at 25 °C.",
+      "segment_id": "s003",
+      "source_quote": "removes 92.5% of rhodamine B within 30 min at 25 °C",
+      "translation_quote": "在 25 °C 下于 30 min 内去除了 92.5% 的罗丹明 B"
+    },
+    {
+      "id": "C2",
+      "claim": "The maximum adsorption capacity was 45.2 mg/g.",
+      "segment_id": "s004",
+      "source_quote": "The maximum adsorption capacity was 45.2 mg/g",
+      "translation_quote": "最大吸附容量为 45.2 mg/g"
+    },
+    {
+      "id": "C3",
+      "claim": "The process is not effective at pH 2.",
+      "segment_id": "s005",
+      "source_quote": "it is not effective at pH 2 [1,2]",
+      "translation_quote": "在 pH 2 时并不有效 [1,2]"
+    },
+    {
+      "id": "C4",
+      "claim": "The reusability test was not performed at 5 °C.",
+      "segment_id": "s017",
+      "source_quote": "The reusability test was not performed at 5 °C",
+      "translation_quote": "可重复使用性测试未在 5 °C 下进行"
+    }
+  ]
+}

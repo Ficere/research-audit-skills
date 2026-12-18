@@ -1,0 +1,32 @@
+{
+  "case_id": "SELF-TR-01",
+  "generated_at": "2026-12-18T23:14:19Z",
+  "status": "ok",
+  "modifications": [
+    {
+      "segment_id": "s015",
+      "description": "将 'no significant loss' 译为 '未观察到活性显著损失'",
+      "reason": "保留否定范围与不确定性，避免误读为“无损失”"
+    }
+  ],
+  "term_decisions": [
+    {
+      "source_term": "TiO2",
+      "decision": "保留化学式 TiO2，不译成中文名称",
+      "reason": "输入术语表要求与学科写作惯例"
+    }
+  ],
+  "acknowledged_flags": [],
+  "human_confirmations": [],
+  "unresolved": [],
+  "omitted_segments": [],
+  "flags_summary": {
+    "total": 0,
+    "unacknowledged": 0,
+    "acknowledged": 0,
+    "by_type": {}
+  },
+  "glossary_terms": 8,
+  "auto_resolved_flags": [],
+  "note": "modifications/term_decisions/human_confirmations/unresolved are authored by the agent; acknowledged flags must match translation_checks.json entries; omissions come from bilingual.json"
+}

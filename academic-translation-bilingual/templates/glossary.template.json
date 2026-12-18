@@ -1,0 +1,7 @@
+{
+  "terms": [
+    {"source_term": "REPLACE_SOURCE_TERM", "target_term": "目标术语", "note": "依据/说明"},
+    {"source_term": "REPLACE_CHEMICAL_FORMULA", "target_term": "保留原化学式", "note": "不译"},
+    {"source_term": "REPLACE_METRIC", "target_term": "指标译名", "note": "全篇统一"}
+  ]
+}

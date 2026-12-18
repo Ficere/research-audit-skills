@@ -1,0 +1,29 @@
+Rapid removal of rhodamine B by TiO2 under visible light
+
+Abstract
+
+We report that TiO2 removes 92.5% of rhodamine B within 30 min at 25 °C. The maximum adsorption capacity was 45.2 mg/g (n = 3 replicates). These results suggest that the process may be reused, but it is not effective at pH 2 [1,2]. Previous work (Smith et al., 2019) showed similar behavior.
+
+1. Introduction
+
+Rhodamine B is a common model dye [3]. However, the removal efficiency may depend on the catalyst, and no study has reported the effect at low concentration (0.50 mg/L) in detail.
+
+2. Methods
+
+Samples were prepared with 0.50 mg/L rhodamine B and 0.25 g/L TiO2. The budget was 500 USD.
+
+3. Results
+
+The removal efficiency was 92.5% after 30 min (Table 1). We observed no significant loss of activity after 5 cycles.
+
+4. Limitations
+
+The reusability test was not performed at 5 °C and the long-term stability remains unclear.
+
+References
+
+[1] Smith, J. et al. (2019). Visible-light photocatalysis. J. Catal. 12, 100-110.
+
+[2] Lee, K. (2020). TiO2 surfaces. Surf. Sci. 45, 55-60.
+
+[3] Wang, L. (2018). Dye degradation. Water Res. 30, 1-9.

@@ -1,0 +1,6 @@
+{
+  "claims": [
+    {"id": "C1", "claim": "关键论断（含数字/否定/限定时写全）", "segment_id": "s003",
+     "source_quote": "该段逐字原文片段", "translation_quote": "该段译文逐字片段"}
+  ]
+}

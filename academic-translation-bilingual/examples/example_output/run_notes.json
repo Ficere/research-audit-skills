@@ -1,0 +1,36 @@
+{
+  "case_id": "SELF-TR-01",
+  "generated_at": "2026-12-18T23:14:19Z",
+  "status": "ok",
+  "status_reason": "all source segments translated; checks passed (flags acknowledged with human confirmations if any)",
+  "validation_ok": true,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "counts": {
+    "source_segments": 21,
+    "translated_segments": 21,
+    "omitted_segments": 0,
+    "flags_total": 0,
+    "flags_unacknowledged": 0,
+    "flags_acknowledged": 0,
+    "glossary_terms": 8,
+    "claims": 4,
+    "change_log_modifications": 1,
+    "human_confirmations": 0,
+    "unresolved": 0
+  },
+  "files": [
+    "translation.md",
+    "bilingual.md",
+    "preserved_facts.json",
+    "evidence_map.json",
+    "change_log.json",
+    "report.md",
+    "run_notes.json",
+    "result.json"
+  ],
+  "run": {
+    "budget": "64 model requests / 900 s / 16384 tokens per response",
+    "transport": "official DeepSeek Harness; skill installed at /skills/weekly-skill"
+  }
+}

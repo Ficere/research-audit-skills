@@ -1,0 +1,155 @@
+{
+  "case_id": "SELF-TR-01",
+  "status": "ok",
+  "status_reason": "all source segments translated; checks passed (flags acknowledged with human confirmations if any)",
+  "generated_at": "2026-12-18T23:14:19Z",
+  "summary": "21 个源段落已译为中文并逐段对齐；输入术语表 3 条与 8 条锁定术语在译文中一致；数字、单位、引用与模糊限制语/否定核验无未确认标记；参考文献原样保留。",
+  "output_contract": {
+    "case_id": "result.json",
+    "deliverable": "translation.md",
+    "preserved_facts": "preserved_facts.json",
+    "evidence_map": "evidence_map.json",
+    "change_log": "change_log.json"
+  },
+  "outputs": {
+    "case_id": "result.json",
+    "deliverable": "translation.md",
+    "preserved_facts": "preserved_facts.json",
+    "evidence_map": "evidence_map.json",
+    "change_log": "change_log.json"
+  },
+  "files": [
+    "bilingual.md",
+    "change_log.json",
+    "evidence_map.json",
+    "preserved_facts.json",
+    "report.md",
+    "result.json",
+    "run_notes.json",
+    "translation.md"
+  ],
+  "source_language": "en",
+  "target_language": "zh",
+  "counts": {
+    "segments_source": 21,
+    "translated": 21,
+    "omitted": 0,
+    "flags_total": 0,
+    "flags_unacknowledged": 0,
+    "flags_acknowledged": 0,
+    "glossary_terms": 8,
+    "claims": 4
+  },
+  "flags": {
+    "by_type": {},
+    "unacknowledged": [],
+    "acknowledged": []
+  },
+  "glossary": [
+    {
+      "source_term": "Visible light",
+      "target_term": "可见光",
+      "note": "photocatalysis context",
+      "source_file": "glossary.csv",
+      "locked": true
+    },
+    {
+      "source_term": "TiO2",
+      "target_term": "TiO2",
+      "note": "keep chemical formula",
+      "source_file": "glossary.csv",
+      "locked": true
+    },
+    {
+      "source_term": "Rhodamine B",
+      "target_term": "罗丹明 B",
+      "note": "dye name",
+      "source_file": "glossary.csv",
+      "locked": true
+    },
+    {
+      "source_term": "adsorption capacity",
+      "target_term": "吸附容量",
+      "note": "mg/g metric",
+      "source_ref": null,
+      "locked": false
+    },
+    {
+      "source_term": "removal efficiency",
+      "target_term": "去除率",
+      "note": "percent metric",
+      "source_ref": null,
+      "locked": false
+    },
+    {
+      "source_term": "catalyst",
+      "target_term": "催化剂",
+      "note": "",
+      "source_ref": null,
+      "locked": false
+    },
+    {
+      "source_term": "reusability",
+      "target_term": "可重复使用性",
+      "note": "reuse after cycles",
+      "source_ref": null,
+      "locked": false
+    },
+    {
+      "source_term": "dye",
+      "target_term": "染料",
+      "note": "",
+      "source_ref": null,
+      "locked": false
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "TiO2 removes 92.5% of rhodamine B within 30 min at 25 °C.",
+      "segment_id": "s003",
+      "source_quote": "removes 92.5% of rhodamine B within 30 min at 25 °C",
+      "translation_quote": "在 25 °C 下于 30 min 内去除了 92.5% 的罗丹明 B"
+    },
+    {
+      "id": "C2",
+      "claim": "The maximum adsorption capacity was 45.2 mg/g.",
+      "segment_id": "s004",
+      "source_quote": "The maximum adsorption capacity was 45.2 mg/g",
+      "translation_quote": "最大吸附容量为 45.2 mg/g"
+    },
+    {
+      "id": "C3",
+      "claim": "The process is not effective at pH 2.",
+      "segment_id": "s005",
+      "source_quote": "it is not effective at pH 2 [1,2]",
+      "translation_quote": "在 pH 2 时并不有效 [1,2]"
+    },
+    {
+      "id": "C4",
+      "claim": "The reusability test was not performed at 5 °C.",
+      "segment_id": "s017",
+      "source_quote": "The reusability test was not performed at 5 °C",
+      "translation_quote": "可重复使用性测试未在 5 °C 下进行"
+    }
+  ],
+  "human_confirmations": [],
+  "unresolved": [],
+  "limitations": [
+    "合成自检案例，非隐藏/正式案例。",
+    "未做学科专家逐句审校。"
+  ],
+  "sources": [
+    "manuscript.txt"
+  ],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "run_notes": "run_notes.json",
+  "deliverable": "translation.md",
+  "preserved_facts": "preserved_facts.json",
+  "evidence_map": "evidence_map.json",
+  "change_log": "change_log.json"
+}
