@@ -40,3 +40,5 @@ python3 scripts/selfcheck.py --work /tmp/proposal_selfcheck --export-examples
 | `proposal.json` / `validation_report.json` | 本次运行的内容模型与校验报告 |
 
 > 这些输出是**示意输出**，仅展示接口与完整流程，不冒充正式案例结果。
+> `result.json.files` / `checks` 记录的是完整运行（含运行时生成的 `preview*.png` 与
+> `proposal.pdf`）；后两者因体积原因未随包分发，运行 `render_proposal.py` 即会生成。
