@@ -1,0 +1,554 @@
+{
+  "claims": [
+    {
+      "claim_id": "C1",
+      "claim_text": "In the 2024 trial of 64 healthy adults, rhythmic light reduced sleep onset latency by 7.5 minutes compared with dim light (p=0.004).",
+      "constraints": {},
+      "atoms": [
+        {
+          "atom_id": "C1.A1",
+          "claim_id": "C1",
+          "text": "In the 2024 trial of 64 healthy adults, rhythmic light reduced sleep onset latency by 7.5 minutes compared with dim light (p=0.004).",
+          "type": "comparison",
+          "interrogative": false,
+          "comparator": "reduced",
+          "direction": "decrease",
+          "direction_word": "reduced",
+          "negation": false,
+          "significance": [
+            "p=0.004"
+          ],
+          "quantities": [
+            "64",
+            "7.5 minutes",
+            "p=0.004"
+          ],
+          "scope": [
+            "of 64 healthy adults"
+          ],
+          "conditions": [
+            "In the 2024 trial of 64 healthy adults",
+            "compared with dim light (p=0"
+          ],
+          "required_evidence": [
+            "source reports the same quantities/statistics or an explicit null result",
+            "source reports the comparator and direction (both arms if between-group)",
+            "source covers the same population/duration/sample scope"
+          ],
+          "search_terms": [
+            "2024",
+            "trial",
+            "64",
+            "healthy",
+            "adults",
+            "rhythmic",
+            "light",
+            "reduced",
+            "sleep",
+            "onset",
+            "latency",
+            "7.5",
+            "minutes",
+            "compared",
+            "dim",
+            "0.004"
+          ],
+          "preserved": {
+            "comparator": "reduced",
+            "direction": "decrease",
+            "negation": false,
+            "significance": [
+              "p=0.004"
+            ],
+            "quantities": [
+              "64",
+              "7.5 minutes",
+              "p=0.004"
+            ],
+            "scope": [
+              "of 64 healthy adults"
+            ],
+            "conditions": [
+              "In the 2024 trial of 64 healthy adults",
+              "compared with dim light (p=0"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "minimal_sufficiency_rule": "choose the smallest contiguous quote (sentence(s) in one block) that contains the quantity/comparator/scope needed for this atom; keep both arms for comparison and both sources for conflict"
+        }
+      ],
+      "decomposition_method": "sentence + contrast/; + conditional-and split"
+    },
+    {
+      "claim_id": "C2",
+      "claim_text": "In the 2024 trial of 64 healthy adults, rhythmic light increased sleep onset latency by 7.5 minutes compared with dim light.",
+      "constraints": {},
+      "atoms": [
+        {
+          "atom_id": "C2.A1",
+          "claim_id": "C2",
+          "text": "In the 2024 trial of 64 healthy adults, rhythmic light increased sleep onset latency by 7.5 minutes compared with dim light.",
+          "type": "comparison",
+          "interrogative": false,
+          "comparator": "increased",
+          "direction": "increase",
+          "direction_word": "increased",
+          "negation": false,
+          "significance": [],
+          "quantities": [
+            "64",
+            "7.5 minutes"
+          ],
+          "scope": [
+            "of 64 healthy adults"
+          ],
+          "conditions": [
+            "In the 2024 trial of 64 healthy adults",
+            "compared with dim light"
+          ],
+          "required_evidence": [
+            "source reports the same quantities/statistics or an explicit null result",
+            "source reports the comparator and direction (both arms if between-group)",
+            "source covers the same population/duration/sample scope"
+          ],
+          "search_terms": [
+            "2024",
+            "trial",
+            "64",
+            "healthy",
+            "adults",
+            "rhythmic",
+            "light",
+            "increased",
+            "sleep",
+            "onset",
+            "latency",
+            "7.5",
+            "minutes",
+            "compared",
+            "dim"
+          ],
+          "preserved": {
+            "comparator": "increased",
+            "direction": "increase",
+            "negation": false,
+            "significance": [],
+            "quantities": [
+              "64",
+              "7.5 minutes"
+            ],
+            "scope": [
+              "of 64 healthy adults"
+            ],
+            "conditions": [
+              "In the 2024 trial of 64 healthy adults",
+              "compared with dim light"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "minimal_sufficiency_rule": "choose the smallest contiguous quote (sentence(s) in one block) that contains the quantity/comparator/scope needed for this atom; keep both arms for comparison and both sources for conflict"
+        }
+      ],
+      "decomposition_method": "sentence + contrast/; + conditional-and split"
+    },
+    {
+      "claim_id": "C3",
+      "claim_text": "Rhythmic light reduced sleep onset latency by 7.5 minutes in older adults with insomnia.",
+      "constraints": {},
+      "atoms": [
+        {
+          "atom_id": "C3.A1",
+          "claim_id": "C3",
+          "text": "Rhythmic light reduced sleep onset latency by 7.5 minutes in older adults with insomnia.",
+          "type": "comparison",
+          "interrogative": false,
+          "comparator": "reduced",
+          "direction": "decrease",
+          "direction_word": "reduced",
+          "negation": false,
+          "significance": [],
+          "quantities": [
+            "7.5 minutes"
+          ],
+          "scope": [
+            "in older adults"
+          ],
+          "conditions": [
+            "in older adults with insomnia"
+          ],
+          "required_evidence": [
+            "source reports the same quantities/statistics or an explicit null result",
+            "source reports the comparator and direction (both arms if between-group)",
+            "source covers the same population/duration/sample scope"
+          ],
+          "search_terms": [
+            "Rhythmic",
+            "light",
+            "reduced",
+            "sleep",
+            "onset",
+            "latency",
+            "7.5",
+            "minutes",
+            "older",
+            "adults",
+            "insomnia"
+          ],
+          "preserved": {
+            "comparator": "reduced",
+            "direction": "decrease",
+            "negation": false,
+            "significance": [],
+            "quantities": [
+              "7.5 minutes"
+            ],
+            "scope": [
+              "in older adults"
+            ],
+            "conditions": [
+              "in older adults with insomnia"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "minimal_sufficiency_rule": "choose the smallest contiguous quote (sentence(s) in one block) that contains the quantity/comparator/scope needed for this atom; keep both arms for comparison and both sources for conflict"
+        }
+      ],
+      "decomposition_method": "sentence + contrast/; + conditional-and split"
+    },
+    {
+      "claim_id": "C4",
+      "claim_text": "Rhythmic light improved memory performance after 12 months.",
+      "constraints": {},
+      "atoms": [
+        {
+          "atom_id": "C4.A1",
+          "claim_id": "C4",
+          "text": "Rhythmic light improved memory performance after 12 months.",
+          "type": "comparison",
+          "interrogative": false,
+          "comparator": "improved",
+          "direction": "increase",
+          "direction_word": "improved",
+          "negation": false,
+          "significance": [],
+          "quantities": [
+            "12 months"
+          ],
+          "scope": [
+            "after 12 months"
+          ],
+          "conditions": [
+            "after 12 months"
+          ],
+          "required_evidence": [
+            "source reports the same quantities/statistics or an explicit null result",
+            "source reports the comparator and direction (both arms if between-group)",
+            "source covers the same population/duration/sample scope"
+          ],
+          "search_terms": [
+            "Rhythmic",
+            "light",
+            "improved",
+            "memory",
+            "performance",
+            "12",
+            "months"
+          ],
+          "preserved": {
+            "comparator": "improved",
+            "direction": "increase",
+            "negation": false,
+            "significance": [],
+            "quantities": [
+              "12 months"
+            ],
+            "scope": [
+              "after 12 months"
+            ],
+            "conditions": [
+              "after 12 months"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "minimal_sufficiency_rule": "choose the smallest contiguous quote (sentence(s) in one block) that contains the quantity/comparator/scope needed for this atom; keep both arms for comparison and both sources for conflict"
+        }
+      ],
+      "decomposition_method": "sentence + contrast/; + conditional-and split"
+    },
+    {
+      "claim_id": "C5",
+      "claim_text": "In the 2024 trial, rhythmic light reduced sleep onset latency (p=0.004) and increased total sleep time.",
+      "constraints": {},
+      "atoms": [
+        {
+          "atom_id": "C5.A1",
+          "claim_id": "C5",
+          "text": "In the 2024 trial, rhythmic light reduced sleep onset latency (p=0.004)",
+          "type": "comparison",
+          "interrogative": false,
+          "comparator": "reduced",
+          "direction": "decrease",
+          "direction_word": "reduced",
+          "negation": false,
+          "significance": [
+            "p=0.004"
+          ],
+          "quantities": [
+            "p=0.004"
+          ],
+          "scope": [],
+          "conditions": [
+            "In the 2024 trial",
+            "In the 2024 trial,"
+          ],
+          "required_evidence": [
+            "source reports the same quantities/statistics or an explicit null result",
+            "source reports the comparator and direction (both arms if between-group)"
+          ],
+          "search_terms": [
+            "2024",
+            "trial",
+            "rhythmic",
+            "light",
+            "reduced",
+            "sleep",
+            "onset",
+            "latency",
+            "0.004"
+          ],
+          "preserved": {
+            "comparator": "reduced",
+            "direction": "decrease",
+            "negation": false,
+            "significance": [
+              "p=0.004"
+            ],
+            "quantities": [
+              "p=0.004"
+            ],
+            "scope": [],
+            "conditions": [
+              "In the 2024 trial",
+              "In the 2024 trial,"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "minimal_sufficiency_rule": "choose the smallest contiguous quote (sentence(s) in one block) that contains the quantity/comparator/scope needed for this atom; keep both arms for comparison and both sources for conflict"
+        },
+        {
+          "atom_id": "C5.A2",
+          "claim_id": "C5",
+          "text": "In the 2024 trial, increased total sleep time.",
+          "type": "comparison",
+          "interrogative": false,
+          "comparator": "increased",
+          "direction": "increase",
+          "direction_word": "increased",
+          "negation": false,
+          "significance": [],
+          "quantities": [],
+          "scope": [],
+          "conditions": [
+            "In the 2024 trial",
+            "In the 2024 trial,"
+          ],
+          "required_evidence": [
+            "source reports the comparator and direction (both arms if between-group)"
+          ],
+          "search_terms": [
+            "2024",
+            "trial",
+            "increased",
+            "total",
+            "sleep",
+            "time"
+          ],
+          "preserved": {
+            "comparator": "increased",
+            "direction": "increase",
+            "negation": false,
+            "significance": [],
+            "quantities": [],
+            "scope": [],
+            "conditions": [
+              "In the 2024 trial",
+              "In the 2024 trial,"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "minimal_sufficiency_rule": "choose the smallest contiguous quote (sentence(s) in one block) that contains the quantity/comparator/scope needed for this atom; keep both arms for comparison and both sources for conflict"
+        }
+      ],
+      "decomposition_method": "sentence + contrast/; + conditional-and split"
+    },
+    {
+      "claim_id": "C6",
+      "claim_text": "Rhythmic light reduces sleep onset latency in adults.",
+      "constraints": {},
+      "atoms": [
+        {
+          "atom_id": "C6.A1",
+          "claim_id": "C6",
+          "text": "Rhythmic light reduces sleep onset latency in adults.",
+          "type": "comparison",
+          "interrogative": false,
+          "comparator": "reduces",
+          "direction": "decrease",
+          "direction_word": "reduces",
+          "negation": false,
+          "significance": [],
+          "quantities": [],
+          "scope": [
+            "in adults"
+          ],
+          "conditions": [
+            "in adults"
+          ],
+          "required_evidence": [
+            "source reports the comparator and direction (both arms if between-group)",
+            "source covers the same population/duration/sample scope"
+          ],
+          "search_terms": [
+            "Rhythmic",
+            "light",
+            "reduces",
+            "sleep",
+            "onset",
+            "latency",
+            "adults"
+          ],
+          "preserved": {
+            "comparator": "reduces",
+            "direction": "decrease",
+            "negation": false,
+            "significance": [],
+            "quantities": [],
+            "scope": [
+              "in adults"
+            ],
+            "conditions": [
+              "in adults"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "minimal_sufficiency_rule": "choose the smallest contiguous quote (sentence(s) in one block) that contains the quantity/comparator/scope needed for this atom; keep both arms for comparison and both sources for conflict"
+        }
+      ],
+      "decomposition_method": "sentence + contrast/; + conditional-and split"
+    },
+    {
+      "claim_id": "C7",
+      "claim_text": "In the 2024 trial, rhythmic light did not reduce sleep onset latency.",
+      "constraints": {},
+      "atoms": [
+        {
+          "atom_id": "C7.A1",
+          "claim_id": "C7",
+          "text": "In the 2024 trial, rhythmic light did not reduce sleep onset latency.",
+          "type": "numeric",
+          "interrogative": false,
+          "comparator": "",
+          "direction": "decrease",
+          "direction_word": "reduce",
+          "negation": true,
+          "significance": [],
+          "quantities": [],
+          "scope": [],
+          "conditions": [
+            "In the 2024 trial",
+            "In the 2024 trial,"
+          ],
+          "required_evidence": [
+            "source supports the negation (null result), not the affirmative"
+          ],
+          "search_terms": [
+            "2024",
+            "trial",
+            "rhythmic",
+            "light",
+            "reduce",
+            "sleep",
+            "onset",
+            "latency"
+          ],
+          "preserved": {
+            "comparator": null,
+            "direction": "decrease",
+            "negation": true,
+            "significance": [],
+            "quantities": [],
+            "scope": [],
+            "conditions": [
+              "In the 2024 trial",
+              "In the 2024 trial,"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "minimal_sufficiency_rule": "choose the smallest contiguous quote (sentence(s) in one block) that contains the quantity/comparator/scope needed for this atom; keep both arms for comparison and both sources for conflict"
+        }
+      ],
+      "decomposition_method": "sentence + contrast/; + conditional-and split"
+    },
+    {
+      "claim_id": "C8",
+      "claim_text": "Rhythmic light causes lasting improvements in sleep quality.",
+      "constraints": {},
+      "atoms": [
+        {
+          "atom_id": "C8.A1",
+          "claim_id": "C8",
+          "text": "Rhythmic light causes lasting improvements in sleep quality.",
+          "type": "causal",
+          "interrogative": false,
+          "comparator": "",
+          "direction": "increase",
+          "direction_word": "improvements",
+          "negation": false,
+          "significance": [],
+          "quantities": [],
+          "scope": [],
+          "conditions": [
+            "in sleep quality"
+          ],
+          "required_evidence": [
+            "source explicitly supports a causal/experimental claim, not only association"
+          ],
+          "search_terms": [
+            "Rhythmic",
+            "light",
+            "causes",
+            "lasting",
+            "improvements",
+            "sleep",
+            "quality"
+          ],
+          "preserved": {
+            "comparator": null,
+            "direction": "increase",
+            "negation": false,
+            "significance": [],
+            "quantities": [],
+            "scope": [],
+            "conditions": [
+              "in sleep quality"
+            ],
+            "causal_vs_associative": "causal",
+            "interrogative": false
+          },
+          "minimal_sufficiency_rule": "choose the smallest contiguous quote (sentence(s) in one block) that contains the quantity/comparator/scope needed for this atom; keep both arms for comparison and both sources for conflict"
+        }
+      ],
+      "decomposition_method": "sentence + contrast/; + conditional-and split"
+    }
+  ],
+  "n_claims": 8,
+  "n_atoms": 9
+}

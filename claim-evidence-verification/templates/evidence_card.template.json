@@ -1,0 +1,29 @@
+{
+  "_note": "One evidence card (the chain claim -> atom -> quote -> locator -> verdict -> reason). Assembled by assemble_outputs.py from assessments.json.",
+  "card_id": "EC-C01.A1",
+  "claim_id": "C01",
+  "atom_id": "C01.A1",
+  "claim_text": "<full claim>",
+  "atom_text": "<atomic sub-claim with preserved conditions>",
+  "atom_type": "comparison",
+  "preserved": {
+    "comparator": "reduced",
+    "direction": "decrease",
+    "negation": false,
+    "significance": ["p=0.004"],
+    "quantities": ["7.5 minutes"],
+    "scope": ["of 64 healthy adults"],
+    "conditions": ["In the 2024 trial,"]
+  },
+  "verdict": "supported",
+  "confidence": "high",
+  "rationale": "<why this verdict, which constraints are met or missing>",
+  "evidence": [
+    {"relation": "supports", "locator": "S1:p1:b0003@0-285", "quote": "<verbatim>",
+     "source_id": "S1", "page": 1, "block_id": "b0003", "section": "Abstract"}
+  ],
+  "conflicts": [],
+  "limitations": [],
+  "unverified_aspects": [],
+  "searched": {"n_candidates": 8, "terms": ["rhythmic", "light", "reduced"]}
+}

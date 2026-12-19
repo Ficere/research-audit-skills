@@ -1,0 +1,46 @@
+{
+  "case_id": "SELF-CLAIMS-01",
+  "note": "Synthetic example only (not a hidden organizer case). Claims are questions, not facts.",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "In the 2024 trial of 64 healthy adults, rhythmic light reduced sleep onset latency by 7.5 minutes compared with dim light (p=0.004)."
+    },
+    {
+      "id": "C2",
+      "claim": "In the 2024 trial of 64 healthy adults, rhythmic light increased sleep onset latency by 7.5 minutes compared with dim light."
+    },
+    {
+      "id": "C3",
+      "claim": "Rhythmic light reduced sleep onset latency by 7.5 minutes in older adults with insomnia."
+    },
+    {
+      "id": "C4",
+      "claim": "Rhythmic light improved memory performance after 12 months."
+    },
+    {
+      "id": "C5",
+      "claim": "In the 2024 trial, rhythmic light reduced sleep onset latency (p=0.004) and increased total sleep time."
+    },
+    {
+      "id": "C6",
+      "claim": "Rhythmic light reduces sleep onset latency in adults."
+    },
+    {
+      "id": "C7",
+      "claim": "In the 2024 trial, rhythmic light did not reduce sleep onset latency."
+    },
+    {
+      "id": "C8",
+      "claim": "Rhythmic light causes lasting improvements in sleep quality."
+    }
+  ],
+  "output_contract": {
+    "case_id": "原样保留",
+    "status": "ok|partial|failed",
+    "claims": "每条论断及子判断的判定（supported|partially_supported|contradicted|insufficient_evidence）",
+    "evidence_cards": "证据卡片：论断→证据片段→原文定位→支持度判定→判定理由",
+    "conflicts": "来源冲突双方的原话与位置",
+    "uncertainties": "证据不足、范围限制与无法由原文确定的内容"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "n": 7,
+  "items": [
+    {
+      "claim_id": "C2",
+      "atom_id": "C2.A1",
+      "verdict": "contradicted",
+      "detail": "The source reports a reduction of 7.5 minutes, not an increase; the comparator direction is explicitly opposite to the claim while the trial, population and quantity match.",
+      "limitations": [],
+      "unverified_aspects": []
+    },
+    {
+      "claim_id": "C3",
+      "atom_id": "C3.A1",
+      "verdict": "partially_supported",
+      "detail": "The 7.5-minute reduction was observed in healthy adults aged 18-45; the trial explicitly did not test older adults or people with insomnia, so the population scope is not supported.",
+      "limitations": [
+        "population scope (older adults with insomnia) not studied; source enrolled healthy adults aged 18-45"
+      ],
+      "unverified_aspects": [
+        "effect in older adults with insomnia"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "atom_id": "C4.A1",
+      "verdict": "insufficient_evidence",
+      "detail": "The source says memory performance was not assessed and there was no follow-up beyond 14 days; the claim is unsupported rather than disproved.",
+      "limitations": [
+        "memory performance not measured; no 12-month follow-up"
+      ],
+      "unverified_aspects": [
+        "memory performance after 12 months"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "atom_id": "C5.A2",
+      "verdict": "contradicted",
+      "detail": "The 2024 trial reports that total sleep time did not differ between conditions (p=0.41), which refutes the asserted increase in total sleep time.",
+      "limitations": [],
+      "unverified_aspects": []
+    },
+    {
+      "claim_id": "C6",
+      "atom_id": "C6.A1",
+      "verdict": "partially_supported",
+      "detail": "The 2024 trial supports a reduction in adults, while a second community cohort reports an increase; both sources are kept with locations and the verdict is qualified, not averaged.",
+      "limitations": [
+        "sources disagree on direction; population/device/protocol differ"
+      ],
+      "unverified_aspects": [
+        "which direction generalizes outside these two cohorts"
+      ]
+    },
+    {
+      "claim_id": "C7",
+      "atom_id": "C7.A1",
+      "verdict": "contradicted",
+      "detail": "The claim negates the reduction, but the 2024 trial affirmatively reports a 7.5-minute reduction with p=0.004; the affirmative result refutes the negative claim.",
+      "limitations": [],
+      "unverified_aspects": []
+    },
+    {
+      "claim_id": "C8",
+      "atom_id": "C8.A1",
+      "verdict": "insufficient_evidence",
+      "detail": "The source did not measure long-term sleep quality and did not test causal mechanisms; the causal claim is unsupported, not experimentally disproved.",
+      "limitations": [
+        "long-term sleep quality not measured",
+        "causal mechanisms not tested"
+      ],
+      "unverified_aspects": [
+        "lasting causal effect on sleep quality"
+      ]
+    }
+  ]
+}

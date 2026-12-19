@@ -1,0 +1,444 @@
+{
+  "n_sources": 2,
+  "n_sentences": 53,
+  "sources": [
+    {
+      "source_id": "S1",
+      "path": "paper_source.txt",
+      "sha256": "65e83442df5f0d62",
+      "route": "text",
+      "pages": 1,
+      "errors": []
+    },
+    {
+      "source_id": "S2",
+      "path": "second_source.txt",
+      "sha256": "12d94492ea572a26",
+      "route": "text",
+      "pages": 1,
+      "errors": []
+    }
+  ],
+  "atoms": [
+    {
+      "atom_id": "C1.A1",
+      "search": {
+        "terms": [
+          "2024",
+          "trial",
+          "64",
+          "healthy",
+          "adults",
+          "rhythmic",
+          "light",
+          "reduced",
+          "sleep",
+          "onset",
+          "latency",
+          "7.5",
+          "minutes",
+          "compared",
+          "dim",
+          "0.004"
+        ],
+        "n_units": 53,
+        "n_windows": 31,
+        "n_sources": 2
+      },
+      "top": [
+        {
+          "locator": "S1:p1:b0003@0-285",
+          "score": 112.16,
+          "quote": "In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0009@0-163",
+          "score": 95.48,
+          "quote": "Sixty-four participants completed both conditions. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0003@173-285",
+          "score": 73.48,
+          "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0003@173-346",
+          "score": 65.48,
+          "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light. Total sleep time did not differ between conditions (p=0.41)."
+        },
+        {
+          "locator": "S1:p1:b0003@0-172",
+          "score": 37.06,
+          "quote": "In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition."
+        }
+      ]
+    },
+    {
+      "atom_id": "C2.A1",
+      "search": {
+        "terms": [
+          "2024",
+          "trial",
+          "64",
+          "healthy",
+          "adults",
+          "rhythmic",
+          "light",
+          "increased",
+          "sleep",
+          "onset",
+          "latency",
+          "7.5",
+          "minutes",
+          "compared",
+          "dim"
+        ],
+        "n_units": 53,
+        "n_windows": 31,
+        "n_sources": 2
+      },
+      "top": [
+        {
+          "locator": "S1:p1:b0003@0-285",
+          "score": 77.02,
+          "quote": "In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0009@0-163",
+          "score": 59.19,
+          "quote": "Sixty-four participants completed both conditions. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0003@0-172",
+          "score": 38.92,
+          "quote": "In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition."
+        },
+        {
+          "locator": "S2:p1:b0016@87-297",
+          "score": 38.25,
+          "quote": "In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light. The direction of the effect differed from the earlier 2024 crossover trial."
+        },
+        {
+          "locator": "S1:p1:b0003@173-285",
+          "score": 37.19,
+          "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        }
+      ]
+    },
+    {
+      "atom_id": "C3.A1",
+      "search": {
+        "terms": [
+          "Rhythmic",
+          "light",
+          "reduced",
+          "sleep",
+          "onset",
+          "latency",
+          "7.5",
+          "minutes",
+          "older",
+          "adults",
+          "insomnia"
+        ],
+        "n_units": 53,
+        "n_windows": 31,
+        "n_sources": 2
+      },
+      "top": [
+        {
+          "locator": "S1:p1:b0003@0-285",
+          "score": 68.45,
+          "quote": "In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0003@173-285",
+          "score": 64.0,
+          "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0009@0-163",
+          "score": 64.0,
+          "quote": "Sixty-four participants completed both conditions. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0003@173-346",
+          "score": 56.0,
+          "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light. Total sleep time did not differ between conditions (p=0.41)."
+        },
+        {
+          "locator": "S1:p1:b0011@0-282",
+          "score": 39.77,
+          "quote": "Rhythmic light shortened sleep onset latency in this small crossover trial of healthy adults aged 18-45 years. The trial did not test older adults, participants with insomnia, or outcomes beyond 14 days, so the findings may not generalize to those populations or to lasting effects."
+        }
+      ]
+    },
+    {
+      "atom_id": "C4.A1",
+      "search": {
+        "terms": [
+          "Rhythmic",
+          "light",
+          "improved",
+          "memory",
+          "performance",
+          "12",
+          "months"
+        ],
+        "n_units": 53,
+        "n_windows": 31,
+        "n_sources": 2
+      },
+      "top": [
+        {
+          "locator": "S1:p1:b0007@313-363",
+          "score": 15.98,
+          "quote": "Memory performance was not assessed in this trial."
+        },
+        {
+          "locator": "S1:p1:b0007@242-363",
+          "score": 15.98,
+          "quote": "Sleep onset latency was measured by polysomnography on nights 6 and 7. Memory performance was not assessed in this trial."
+        },
+        {
+          "locator": "S1:p1:b0007@313-416",
+          "score": 15.98,
+          "quote": "Memory performance was not assessed in this trial. No long-term follow-up beyond 14 days was performed."
+        },
+        {
+          "locator": "S2:p1:b0016@87-221",
+          "score": 14.38,
+          "quote": "In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light."
+        },
+        {
+          "locator": "S2:p1:b0020@0-118",
+          "score": 14.38,
+          "quote": "Rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light."
+        }
+      ]
+    },
+    {
+      "atom_id": "C5.A1",
+      "search": {
+        "terms": [
+          "2024",
+          "trial",
+          "rhythmic",
+          "light",
+          "reduced",
+          "sleep",
+          "onset",
+          "latency",
+          "0.004"
+        ],
+        "n_units": 53,
+        "n_windows": 31,
+        "n_sources": 2
+      },
+      "top": [
+        {
+          "locator": "S1:p1:b0003@0-285",
+          "score": 91.0,
+          "quote": "In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0003@173-285",
+          "score": 77.86,
+          "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0009@0-163",
+          "score": 77.86,
+          "quote": "Sixty-four participants completed both conditions. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0003@173-346",
+          "score": 69.86,
+          "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light. Total sleep time did not differ between conditions (p=0.41)."
+        },
+        {
+          "locator": "S2:p1:b0016@87-297",
+          "score": 36.44,
+          "quote": "In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light. The direction of the effect differed from the earlier 2024 crossover trial."
+        }
+      ]
+    },
+    {
+      "atom_id": "C5.A2",
+      "search": {
+        "terms": [
+          "2024",
+          "trial",
+          "increased",
+          "total",
+          "sleep",
+          "time"
+        ],
+        "n_units": 53,
+        "n_windows": 31,
+        "n_sources": 2
+      },
+      "top": [
+        {
+          "locator": "S2:p1:b0016@87-297",
+          "score": 40.51,
+          "quote": "In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light. The direction of the effect differed from the earlier 2024 crossover trial."
+        },
+        {
+          "locator": "S2:p1:b0020@0-175",
+          "score": 35.43,
+          "quote": "Rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light. Total sleep time did not differ between groups (p=0.62)."
+        },
+        {
+          "locator": "S2:p1:b0016@0-221",
+          "score": 32.77,
+          "quote": "A total of 120 adults were randomized to rhythmic light or standard light for 14 days. In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light."
+        },
+        {
+          "locator": "S1:p1:b0003@286-346",
+          "score": 25.68,
+          "quote": "Total sleep time did not differ between conditions (p=0.41)."
+        },
+        {
+          "locator": "S2:p1:b0020@119-175",
+          "score": 25.68,
+          "quote": "Total sleep time did not differ between groups (p=0.62)."
+        }
+      ]
+    },
+    {
+      "atom_id": "C6.A1",
+      "search": {
+        "terms": [
+          "Rhythmic",
+          "light",
+          "reduces",
+          "sleep",
+          "onset",
+          "latency",
+          "adults"
+        ],
+        "n_units": 53,
+        "n_windows": 31,
+        "n_sources": 2
+      },
+      "top": [
+        {
+          "locator": "S1:p1:b0003@0-285",
+          "score": 48.46,
+          "quote": "In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S1:p1:b0011@0-110",
+          "score": 42.46,
+          "quote": "Rhythmic light shortened sleep onset latency in this small crossover trial of healthy adults aged 18-45 years."
+        },
+        {
+          "locator": "S1:p1:b0011@0-282",
+          "score": 42.46,
+          "quote": "Rhythmic light shortened sleep onset latency in this small crossover trial of healthy adults aged 18-45 years. The trial did not test older adults, participants with insomnia, or outcomes beyond 14 days, so the findings may not generalize to those populations or to lasting effects."
+        },
+        {
+          "locator": "S2:p1:b0016@0-221",
+          "score": 38.46,
+          "quote": "A total of 120 adults were randomized to rhythmic light or standard light for 14 days. In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light."
+        },
+        {
+          "locator": "S1:p1:b0003@173-285",
+          "score": 37.55,
+          "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        }
+      ]
+    },
+    {
+      "atom_id": "C7.A1",
+      "search": {
+        "terms": [
+          "2024",
+          "trial",
+          "rhythmic",
+          "light",
+          "reduce",
+          "sleep",
+          "onset",
+          "latency"
+        ],
+        "n_units": 53,
+        "n_windows": 31,
+        "n_sources": 2
+      },
+      "top": [
+        {
+          "locator": "S1:p1:b0003@0-285",
+          "score": 47.68,
+          "quote": "In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light."
+        },
+        {
+          "locator": "S2:p1:b0016@87-297",
+          "score": 37.68,
+          "quote": "In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light. The direction of the effect differed from the earlier 2024 crossover trial."
+        },
+        {
+          "locator": "S1:p1:b0011@0-282",
+          "score": 37.49,
+          "quote": "Rhythmic light shortened sleep onset latency in this small crossover trial of healthy adults aged 18-45 years. The trial did not test older adults, participants with insomnia, or outcomes beyond 14 days, so the findings may not generalize to those populations or to lasting effects."
+        },
+        {
+          "locator": "S1:p1:b0003@173-346",
+          "score": 37.04,
+          "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light. Total sleep time did not differ between conditions (p=0.41)."
+        },
+        {
+          "locator": "S2:p1:b0022@0-181",
+          "score": 35.8,
+          "quote": "The direction of the effect on sleep onset latency was opposite to that reported in the 2024 trial. Differences in device, population and light protocol may explain the discrepancy."
+        }
+      ]
+    },
+    {
+      "atom_id": "C8.A1",
+      "search": {
+        "terms": [
+          "Rhythmic",
+          "light",
+          "causes",
+          "lasting",
+          "improvements",
+          "sleep",
+          "quality"
+        ],
+        "n_units": 53,
+        "n_windows": 31,
+        "n_sources": 2
+      },
+      "top": [
+        {
+          "locator": "S1:p1:b0011@111-333",
+          "score": 22.73,
+          "quote": "The trial did not test older adults, participants with insomnia, or outcomes beyond 14 days, so the findings may not generalize to those populations or to lasting effects. Sleep quality over the long term was not measured."
+        },
+        {
+          "locator": "S1:p1:b0011@0-282",
+          "score": 22.61,
+          "quote": "Rhythmic light shortened sleep onset latency in this small crossover trial of healthy adults aged 18-45 years. The trial did not test older adults, participants with insomnia, or outcomes beyond 14 days, so the findings may not generalize to those populations or to lasting effects."
+        },
+        {
+          "locator": "S2:p1:b0016@87-221",
+          "score": 19.1,
+          "quote": "In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light."
+        },
+        {
+          "locator": "S2:p1:b0020@0-118",
+          "score": 19.1,
+          "quote": "Rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light."
+        },
+        {
+          "locator": "S2:p1:b0016@0-221",
+          "score": 19.1,
+          "quote": "A total of 120 adults were randomized to rhythmic light or standard light for 14 days. In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light."
+        }
+      ]
+    }
+  ],
+  "note": "Retrieval is lexical/numeric; every verdict must cite a quote verified by validate_assessment.py. Sources are only the provided materials."
+}

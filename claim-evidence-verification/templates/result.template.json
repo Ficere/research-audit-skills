@@ -1,0 +1,32 @@
+{
+  "case_id": "<from claims/case or derived>",
+  "status": "ok|partial|failed",
+  "summary": {
+    "n_claims": 0,
+    "n_atoms": 0,
+    "n_cards": 0,
+    "verdict_counts": {"supported": 0, "partially_supported": 0, "contradicted": 0, "insufficient_evidence": 0},
+    "n_conflicts": 0,
+    "n_uncertainties": 0,
+    "n_sources": 0,
+    "validation": "PASS|FAIL|NOT_RUN",
+    "claims": []
+  },
+  "claims": [],
+  "evidence_cards": "evidence_cards.json",
+  "cards": [],
+  "atoms": [],
+  "conflicts": [],
+  "uncertainties": [],
+  "limitations": [],
+  "evidence": {"file": "evidence.json", "n": 0},
+  "sources": [],
+  "search_log": {"file": "search_log.json"},
+  "validation": {"status": "PASS", "violations": [], "n_passed": 0},
+  "global_notes": {},
+  "files": [],
+  "deliverables": {},
+  "output_contract": {},
+  "contract_field_map": {},
+  "run": {}
+}

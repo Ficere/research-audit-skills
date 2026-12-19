@@ -1,0 +1,113 @@
+{
+  "n": 9,
+  "items": [
+    {
+      "card_id": "EC-C1.A1",
+      "claim_id": "C1",
+      "atom_id": "C1.A1",
+      "verdict": "supported",
+      "relation": "supports",
+      "locator": "S1:p1:b0003@0-172",
+      "quote": "In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition.",
+      "source_id": "S1",
+      "page": 1,
+      "section": "Abstract"
+    },
+    {
+      "card_id": "EC-C1.A1",
+      "claim_id": "C1",
+      "atom_id": "C1.A1",
+      "verdict": "supported",
+      "relation": "supports",
+      "locator": "S1:p1:b0003@173-285",
+      "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+      "source_id": "S1",
+      "page": 1,
+      "section": "Abstract"
+    },
+    {
+      "card_id": "EC-C2.A1",
+      "claim_id": "C2",
+      "atom_id": "C2.A1",
+      "verdict": "contradicted",
+      "relation": "contradicts",
+      "locator": "S1:p1:b0003@173-285",
+      "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+      "source_id": "S1",
+      "page": 1,
+      "section": "Abstract"
+    },
+    {
+      "card_id": "EC-C3.A1",
+      "claim_id": "C3",
+      "atom_id": "C3.A1",
+      "verdict": "partially_supported",
+      "relation": "supports",
+      "locator": "S1:p1:b0003@173-285",
+      "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+      "source_id": "S1",
+      "page": 1,
+      "section": "Abstract"
+    },
+    {
+      "card_id": "EC-C5.A1",
+      "claim_id": "C5",
+      "atom_id": "C5.A1",
+      "verdict": "supported",
+      "relation": "supports",
+      "locator": "S1:p1:b0003@173-285",
+      "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+      "source_id": "S1",
+      "page": 1,
+      "section": "Abstract"
+    },
+    {
+      "card_id": "EC-C5.A2",
+      "claim_id": "C5",
+      "atom_id": "C5.A2",
+      "verdict": "contradicted",
+      "relation": "contradicts",
+      "locator": "S1:p1:b0003@286-346",
+      "quote": "Total sleep time did not differ between conditions (p=0.41).",
+      "source_id": "S1",
+      "page": 1,
+      "section": "Abstract"
+    },
+    {
+      "card_id": "EC-C6.A1",
+      "claim_id": "C6",
+      "atom_id": "C6.A1",
+      "verdict": "partially_supported",
+      "relation": "supports",
+      "locator": "S1:p1:b0003@173-285",
+      "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+      "source_id": "S1",
+      "page": 1,
+      "section": "Abstract"
+    },
+    {
+      "card_id": "EC-C6.A1",
+      "claim_id": "C6",
+      "atom_id": "C6.A1",
+      "verdict": "partially_supported",
+      "relation": "contradicts",
+      "locator": "S2:p1:b0016@87-162",
+      "quote": "In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes",
+      "source_id": "S2",
+      "page": 1,
+      "section": "Abstract"
+    },
+    {
+      "card_id": "EC-C7.A1",
+      "claim_id": "C7",
+      "atom_id": "C7.A1",
+      "verdict": "contradicted",
+      "relation": "contradicts",
+      "locator": "S1:p1:b0003@173-285",
+      "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+      "source_id": "S1",
+      "page": 1,
+      "section": "Abstract"
+    }
+  ]
+}

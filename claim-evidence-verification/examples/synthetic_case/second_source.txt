@@ -1,0 +1,17 @@
+Efficacy of Rhythmic Light in a Community Cohort
+
+Abstract
+
+A total of 120 adults were randomized to rhythmic light or standard light for 14 days. In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light. The direction of the effect differed from the earlier 2024 crossover trial.
+
+1. Methods
+
+Adults aged 18-60 years were recruited from the community. Sleep onset latency was measured by actigraphy for 14 days. No memory testing was performed.
+
+2. Results
+
+Rhythmic light increased sleep onset latency by 2.1 minutes (95% CI -0.7 to 4.9; p=0.18) compared with standard light. Total sleep time did not differ between groups (p=0.62).
+
+3. Discussion
+
+The direction of the effect on sleep onset latency was opposite to that reported in the 2024 trial. Differences in device, population and light protocol may explain the discrepancy. Causal mechanisms were not tested.

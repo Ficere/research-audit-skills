@@ -1,0 +1,528 @@
+{
+  "case_id": "SELF-CLAIMS-01",
+  "draft": false,
+  "claims": [
+    {
+      "claim_id": "C1",
+      "claim_text": "In the 2024 trial of 64 healthy adults, rhythmic light reduced sleep onset latency by 7.5 minutes compared with dim light (p=0.004).",
+      "verdict": "supported",
+      "verdict_qualified": "supported",
+      "atoms": [
+        {
+          "atom_id": "C1.A1",
+          "text": "In the 2024 trial of 64 healthy adults, rhythmic light reduced sleep onset latency by 7.5 minutes compared with dim light (p=0.004).",
+          "type": "comparison",
+          "preserved": {
+            "comparator": "reduced",
+            "direction": "decrease",
+            "negation": false,
+            "significance": [
+              "p=0.004"
+            ],
+            "quantities": [
+              "64",
+              "7.5 minutes",
+              "p=0.004"
+            ],
+            "scope": [
+              "of 64 healthy adults"
+            ],
+            "conditions": [
+              "In the 2024 trial of 64 healthy adults",
+              "compared with dim light (p=0"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "required_evidence": [
+            "source reports the same quantities/statistics or an explicit null result",
+            "source reports the comparator and direction (both arms if between-group)",
+            "source covers the same population/duration/sample scope"
+          ],
+          "verdict": "supported",
+          "confidence": "high",
+          "rationale": "The 2024 trial enrolled 64 healthy adults and reported that rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1-10.9; p=0.004) versus dim light; scope, direction and all quantities are present.",
+          "evidence": [
+            {
+              "relation": "supports",
+              "locator": "S1:p1:b0003@0-172",
+              "quote": "In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition.",
+              "source_id": "S1",
+              "page": 1,
+              "block_id": "b0003",
+              "section": "Abstract"
+            },
+            {
+              "relation": "supports",
+              "locator": "S1:p1:b0003@173-285",
+              "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+              "source_id": "S1",
+              "page": 1,
+              "block_id": "b0003",
+              "section": "Abstract"
+            }
+          ],
+          "conflicts": [],
+          "limitations": [],
+          "unverified_aspects": []
+        }
+      ],
+      "conflicts": [],
+      "limitations": [],
+      "notes": "Reviewed against full quoted context (self-check fixture)."
+    },
+    {
+      "claim_id": "C2",
+      "claim_text": "In the 2024 trial of 64 healthy adults, rhythmic light increased sleep onset latency by 7.5 minutes compared with dim light.",
+      "verdict": "contradicted",
+      "verdict_qualified": "contradicted",
+      "atoms": [
+        {
+          "atom_id": "C2.A1",
+          "text": "In the 2024 trial of 64 healthy adults, rhythmic light increased sleep onset latency by 7.5 minutes compared with dim light.",
+          "type": "comparison",
+          "preserved": {
+            "comparator": "increased",
+            "direction": "increase",
+            "negation": false,
+            "significance": [],
+            "quantities": [
+              "64",
+              "7.5 minutes"
+            ],
+            "scope": [
+              "of 64 healthy adults"
+            ],
+            "conditions": [
+              "In the 2024 trial of 64 healthy adults",
+              "compared with dim light"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "required_evidence": [
+            "source reports the same quantities/statistics or an explicit null result",
+            "source reports the comparator and direction (both arms if between-group)",
+            "source covers the same population/duration/sample scope"
+          ],
+          "verdict": "contradicted",
+          "confidence": "high",
+          "rationale": "The source reports a reduction of 7.5 minutes, not an increase; the comparator direction is explicitly opposite to the claim while the trial, population and quantity match.",
+          "evidence": [
+            {
+              "relation": "contradicts",
+              "locator": "S1:p1:b0003@173-285",
+              "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+              "source_id": "S1",
+              "page": 1,
+              "block_id": "b0003",
+              "section": "Abstract"
+            }
+          ],
+          "conflicts": [],
+          "limitations": [],
+          "unverified_aspects": []
+        }
+      ],
+      "conflicts": [],
+      "limitations": [],
+      "notes": "Reviewed against full quoted context (self-check fixture)."
+    },
+    {
+      "claim_id": "C3",
+      "claim_text": "Rhythmic light reduced sleep onset latency by 7.5 minutes in older adults with insomnia.",
+      "verdict": "partially_supported",
+      "verdict_qualified": "partially_supported",
+      "atoms": [
+        {
+          "atom_id": "C3.A1",
+          "text": "Rhythmic light reduced sleep onset latency by 7.5 minutes in older adults with insomnia.",
+          "type": "comparison",
+          "preserved": {
+            "comparator": "reduced",
+            "direction": "decrease",
+            "negation": false,
+            "significance": [],
+            "quantities": [
+              "7.5 minutes"
+            ],
+            "scope": [
+              "in older adults"
+            ],
+            "conditions": [
+              "in older adults with insomnia"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "required_evidence": [
+            "source reports the same quantities/statistics or an explicit null result",
+            "source reports the comparator and direction (both arms if between-group)",
+            "source covers the same population/duration/sample scope"
+          ],
+          "verdict": "partially_supported",
+          "confidence": "medium",
+          "rationale": "The 7.5-minute reduction was observed in healthy adults aged 18-45; the trial explicitly did not test older adults or people with insomnia, so the population scope is not supported.",
+          "evidence": [
+            {
+              "relation": "supports",
+              "locator": "S1:p1:b0003@173-285",
+              "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+              "source_id": "S1",
+              "page": 1,
+              "block_id": "b0003",
+              "section": "Abstract"
+            }
+          ],
+          "conflicts": [],
+          "limitations": [
+            "population scope (older adults with insomnia) not studied; source enrolled healthy adults aged 18-45"
+          ],
+          "unverified_aspects": [
+            "effect in older adults with insomnia"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "population scope (older adults with insomnia) not studied; source enrolled healthy adults aged 18-45"
+      ],
+      "notes": "Reviewed against full quoted context (self-check fixture)."
+    },
+    {
+      "claim_id": "C4",
+      "claim_text": "Rhythmic light improved memory performance after 12 months.",
+      "verdict": "insufficient_evidence",
+      "verdict_qualified": "insufficient_evidence",
+      "atoms": [
+        {
+          "atom_id": "C4.A1",
+          "text": "Rhythmic light improved memory performance after 12 months.",
+          "type": "comparison",
+          "preserved": {
+            "comparator": "improved",
+            "direction": "increase",
+            "negation": false,
+            "significance": [],
+            "quantities": [
+              "12 months"
+            ],
+            "scope": [
+              "after 12 months"
+            ],
+            "conditions": [
+              "after 12 months"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "required_evidence": [
+            "source reports the same quantities/statistics or an explicit null result",
+            "source reports the comparator and direction (both arms if between-group)",
+            "source covers the same population/duration/sample scope"
+          ],
+          "verdict": "insufficient_evidence",
+          "confidence": "low",
+          "rationale": "The source says memory performance was not assessed and there was no follow-up beyond 14 days; the claim is unsupported rather than disproved.",
+          "evidence": [],
+          "conflicts": [],
+          "limitations": [
+            "memory performance not measured; no 12-month follow-up"
+          ],
+          "unverified_aspects": [
+            "memory performance after 12 months"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "memory performance not measured; no 12-month follow-up"
+      ],
+      "notes": "Reviewed against full quoted context (self-check fixture)."
+    },
+    {
+      "claim_id": "C5",
+      "claim_text": "In the 2024 trial, rhythmic light reduced sleep onset latency (p=0.004) and increased total sleep time.",
+      "verdict": "partially_supported",
+      "verdict_qualified": "partially_supported",
+      "atoms": [
+        {
+          "atom_id": "C5.A1",
+          "text": "In the 2024 trial, rhythmic light reduced sleep onset latency (p=0.004)",
+          "type": "comparison",
+          "preserved": {
+            "comparator": "reduced",
+            "direction": "decrease",
+            "negation": false,
+            "significance": [
+              "p=0.004"
+            ],
+            "quantities": [
+              "p=0.004"
+            ],
+            "scope": [],
+            "conditions": [
+              "In the 2024 trial",
+              "In the 2024 trial,"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "required_evidence": [
+            "source reports the same quantities/statistics or an explicit null result",
+            "source reports the comparator and direction (both arms if between-group)"
+          ],
+          "verdict": "supported",
+          "confidence": "high",
+          "rationale": "The 2024 trial reported a reduction in sleep onset latency with p=0.004; direction and significance match the claim.",
+          "evidence": [
+            {
+              "relation": "supports",
+              "locator": "S1:p1:b0003@173-285",
+              "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+              "source_id": "S1",
+              "page": 1,
+              "block_id": "b0003",
+              "section": "Abstract"
+            }
+          ],
+          "conflicts": [],
+          "limitations": [],
+          "unverified_aspects": []
+        },
+        {
+          "atom_id": "C5.A2",
+          "text": "In the 2024 trial, increased total sleep time.",
+          "type": "comparison",
+          "preserved": {
+            "comparator": "increased",
+            "direction": "increase",
+            "negation": false,
+            "significance": [],
+            "quantities": [],
+            "scope": [],
+            "conditions": [
+              "In the 2024 trial",
+              "In the 2024 trial,"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "required_evidence": [
+            "source reports the comparator and direction (both arms if between-group)"
+          ],
+          "verdict": "contradicted",
+          "confidence": "high",
+          "rationale": "The 2024 trial reports that total sleep time did not differ between conditions (p=0.41), which refutes the asserted increase in total sleep time.",
+          "evidence": [
+            {
+              "relation": "contradicts",
+              "locator": "S1:p1:b0003@286-346",
+              "quote": "Total sleep time did not differ between conditions (p=0.41).",
+              "source_id": "S1",
+              "page": 1,
+              "block_id": "b0003",
+              "section": "Abstract"
+            }
+          ],
+          "conflicts": [],
+          "limitations": [],
+          "unverified_aspects": []
+        }
+      ],
+      "conflicts": [],
+      "limitations": [],
+      "notes": "Reviewed against full quoted context (self-check fixture)."
+    },
+    {
+      "claim_id": "C6",
+      "claim_text": "Rhythmic light reduces sleep onset latency in adults.",
+      "verdict": "partially_supported",
+      "verdict_qualified": "partially_supported — supported in the 2024 healthy-adult trial but opposite direction in the community cohort; both locations kept",
+      "atoms": [
+        {
+          "atom_id": "C6.A1",
+          "text": "Rhythmic light reduces sleep onset latency in adults.",
+          "type": "comparison",
+          "preserved": {
+            "comparator": "reduces",
+            "direction": "decrease",
+            "negation": false,
+            "significance": [],
+            "quantities": [],
+            "scope": [
+              "in adults"
+            ],
+            "conditions": [
+              "in adults"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "required_evidence": [
+            "source reports the comparator and direction (both arms if between-group)",
+            "source covers the same population/duration/sample scope"
+          ],
+          "verdict": "partially_supported",
+          "confidence": "medium",
+          "rationale": "The 2024 trial supports a reduction in adults, while a second community cohort reports an increase; both sources are kept with locations and the verdict is qualified, not averaged.",
+          "evidence": [
+            {
+              "relation": "supports",
+              "locator": "S1:p1:b0003@173-285",
+              "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+              "source_id": "S1",
+              "page": 1,
+              "block_id": "b0003",
+              "section": "Abstract"
+            },
+            {
+              "relation": "contradicts",
+              "locator": "S2:p1:b0016@87-162",
+              "quote": "In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes",
+              "source_id": "S2",
+              "page": 1,
+              "block_id": "b0016",
+              "section": "Abstract"
+            }
+          ],
+          "conflicts": [
+            {
+              "relation": "contradicts",
+              "locator": "S2:p1:b0016@87-162",
+              "quote": "In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes",
+              "source_id": "S2",
+              "page": 1,
+              "block_id": "b0016",
+              "section": "Abstract"
+            }
+          ],
+          "limitations": [
+            "sources disagree on direction; population/device/protocol differ"
+          ],
+          "unverified_aspects": [
+            "which direction generalizes outside these two cohorts"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "relation": "contradicts",
+          "locator": "S2:p1:b0016@87-162",
+          "quote": "In this cohort, rhythmic light increased sleep onset latency by 2.1 minutes",
+          "source_id": "S2",
+          "page": 1,
+          "block_id": "b0016",
+          "section": "Abstract"
+        }
+      ],
+      "limitations": [
+        "sources disagree on direction; population/device/protocol differ"
+      ],
+      "notes": "Reviewed against full quoted context (self-check fixture)."
+    },
+    {
+      "claim_id": "C7",
+      "claim_text": "In the 2024 trial, rhythmic light did not reduce sleep onset latency.",
+      "verdict": "contradicted",
+      "verdict_qualified": "contradicted",
+      "atoms": [
+        {
+          "atom_id": "C7.A1",
+          "text": "In the 2024 trial, rhythmic light did not reduce sleep onset latency.",
+          "type": "numeric",
+          "preserved": {
+            "comparator": null,
+            "direction": "decrease",
+            "negation": true,
+            "significance": [],
+            "quantities": [],
+            "scope": [],
+            "conditions": [
+              "In the 2024 trial",
+              "In the 2024 trial,"
+            ],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "required_evidence": [
+            "source supports the negation (null result), not the affirmative"
+          ],
+          "verdict": "contradicted",
+          "confidence": "high",
+          "rationale": "The claim negates the reduction, but the 2024 trial affirmatively reports a 7.5-minute reduction with p=0.004; the affirmative result refutes the negative claim.",
+          "evidence": [
+            {
+              "relation": "contradicts",
+              "locator": "S1:p1:b0003@173-285",
+              "quote": "Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light.",
+              "source_id": "S1",
+              "page": 1,
+              "block_id": "b0003",
+              "section": "Abstract"
+            }
+          ],
+          "conflicts": [],
+          "limitations": [],
+          "unverified_aspects": []
+        }
+      ],
+      "conflicts": [],
+      "limitations": [],
+      "notes": "Reviewed against full quoted context (self-check fixture)."
+    },
+    {
+      "claim_id": "C8",
+      "claim_text": "Rhythmic light causes lasting improvements in sleep quality.",
+      "verdict": "insufficient_evidence",
+      "verdict_qualified": "insufficient_evidence",
+      "atoms": [
+        {
+          "atom_id": "C8.A1",
+          "text": "Rhythmic light causes lasting improvements in sleep quality.",
+          "type": "causal",
+          "preserved": {
+            "comparator": null,
+            "direction": "increase",
+            "negation": false,
+            "significance": [],
+            "quantities": [],
+            "scope": [],
+            "conditions": [
+              "in sleep quality"
+            ],
+            "causal_vs_associative": "causal",
+            "interrogative": false
+          },
+          "required_evidence": [
+            "source explicitly supports a causal/experimental claim, not only association"
+          ],
+          "verdict": "insufficient_evidence",
+          "confidence": "low",
+          "rationale": "The source did not measure long-term sleep quality and did not test causal mechanisms; the causal claim is unsupported, not experimentally disproved.",
+          "evidence": [],
+          "conflicts": [],
+          "limitations": [
+            "long-term sleep quality not measured",
+            "causal mechanisms not tested"
+          ],
+          "unverified_aspects": [
+            "lasting causal effect on sleep quality"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "long-term sleep quality not measured",
+        "causal mechanisms not tested"
+      ],
+      "notes": "Reviewed against full quoted context (self-check fixture)."
+    }
+  ],
+  "global_notes": {
+    "searched": "2 provided sources, all sentences and 2-sentence windows (see search_log.json)",
+    "limitations": [
+      "only provided sources were used; no external literature lookup"
+    ]
+  }
+}

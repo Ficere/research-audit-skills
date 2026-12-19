@@ -1,0 +1,38 @@
+{
+  "case_id": "SELF-CLAIMS-01",
+  "status": "ok",
+  "actual_status": "ok",
+  "validation": {
+    "status": "PASS",
+    "violations": [],
+    "warnings": []
+  },
+  "limitations": [
+    "only provided sources were used; no external literature lookup",
+    "Verdicts are based only on the provided source materials; no external literature, retraction or supplementary-data lookup was performed.",
+    "Unsupported extrapolation is reported as insufficient_evidence/partially_supported, never as experimentally disproved.",
+    "Minimal-sufficient evidence is a single sentence or contiguous two-sentence window in one block; full context must be read for interpretation."
+  ],
+  "not_done": [
+    "no external literature/retraction lookup",
+    "no experimental reanalysis",
+    "no comparison score against a base agent (platform-provided)"
+  ],
+  "environment": {
+    "python": "3.14.6"
+  },
+  "claims_source": "claims-to-verify.json",
+  "files": [
+    "assessments.json",
+    "atoms.json",
+    "claims.json",
+    "conflicts.json",
+    "evidence.json",
+    "evidence_cards.json",
+    "result.json",
+    "search_log.json",
+    "uncertainties.json",
+    "validation.json",
+    "verification_report.md"
+  ]
+}

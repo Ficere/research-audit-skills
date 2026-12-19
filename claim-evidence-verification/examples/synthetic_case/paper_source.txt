@@ -1,0 +1,25 @@
+Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial
+
+Abstract
+
+In the 2024 trial, sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of a 7-day rhythmic light condition versus a 7-day dim light condition. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light. Total sleep time did not differ between conditions (p=0.41). The response rate was 82.4%.
+
+1. Introduction
+
+Circadian timing influences sleep onset. Light exposure in the evening can delay melatonin secretion and alter sleep timing. Previous observational studies reported mixed associations between evening light and sleep onset latency.
+
+2. Methods
+
+In the 2024 trial, adults aged 18-45 years without sleep disorders were enrolled at a single site. Participants were randomized to a sequence of a 7-day rhythmic light condition and a 7-day dim light condition, separated by a washout period. Sleep onset latency was measured by polysomnography on nights 6 and 7. Memory performance was not assessed in this trial. No long-term follow-up beyond 14 days was performed.
+
+3. Results
+
+Sixty-four participants completed both conditions. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light. Total sleep time did not differ between conditions (p=0.41). The response rate was 82.4% (95% CI 74.1-89.0).
+
+4. Discussion
+
+Rhythmic light shortened sleep onset latency in this small crossover trial of healthy adults aged 18-45 years. The trial did not test older adults, participants with insomnia, or outcomes beyond 14 days, so the findings may not generalize to those populations or to lasting effects. Sleep quality over the long term was not measured.
+
+References
+
+Alvarez, J., & Patel, R. (2021). Light exposure timing and sleep architecture. Sleep Medicine Reviews, 56, 101-112.

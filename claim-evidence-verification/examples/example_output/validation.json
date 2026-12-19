@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "n_passed": 0,
+  "n_violations": 0,
+  "violations": [],
+  "warnings": [],
+  "passed": [],
+  "n_atoms": 9,
+  "n_evidence_checked": 9,
+  "note": "Gate checks structure, coverage, verbatim evidence, locators, verdict consistency, preserved constraints and conflict qualification; semantic adequacy of each judgment still requires reading the quoted context."
+}

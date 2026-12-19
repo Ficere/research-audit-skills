@@ -1,0 +1,62 @@
+{
+  "_note": "Final assessment shape (write to /app/work/assessments.json). Remove _note, draft and hint fields in final output. Quotes must be verbatim substrings of the anchored block.",
+  "case_id": "<from claims/case>",
+  "draft": false,
+  "claims": [
+    {
+      "claim_id": "C01",
+      "claim_text": "<original claim from claims-to-verify.json>",
+      "verdict": "supported|partially_supported|contradicted|insufficient_evidence",
+      "verdict_qualified": "<required when conflicts exist: e.g. partially_supported — conflict noted>",
+      "atoms": [
+        {
+          "atom_id": "C01.A1",
+          "text": "<atomic sub-claim>",
+          "type": "factual|comparison|causal|association|numeric|scope",
+          "preserved": {
+            "comparator": null,
+            "direction": null,
+            "negation": false,
+            "significance": [],
+            "quantities": [],
+            "scope": [],
+            "conditions": [],
+            "causal_vs_associative": null,
+            "interrogative": false
+          },
+          "verdict": "supported|partially_supported|contradicted|insufficient_evidence",
+          "confidence": "high|medium|low",
+          "rationale": "<>=25 chars: which quote supports/refutes, what is missing/limited>",
+          "evidence": [
+            {
+              "relation": "supports|contradicts|context|limits",
+              "locator": "S1:p3:b0011@120-260",
+              "quote": "<verbatim substring of block S1:p3:b0011>",
+              "source_id": "S1",
+              "page": 3,
+              "block_id": "b0011",
+              "section": "Results"
+            }
+          ],
+          "conflicts": [
+            {
+              "relation": "contradicts",
+              "locator": "S2:p1:b0020@87-297",
+              "quote": "<verbatim opposite/conflicting quote>",
+              "source_id": "S2"
+            }
+          ],
+          "limitations": ["<scope/sample/duration/not measured>"],
+          "unverified_aspects": ["<cannot be determined from the sources>"]
+        }
+      ],
+      "conflicts": [],
+      "limitations": [],
+      "notes": ""
+    }
+  ],
+  "global_notes": {
+    "searched": "<sources, sentences/windows searched; see search_log.json>",
+    "limitations": ["only provided sources were used; no external literature lookup"]
+  }
+}
