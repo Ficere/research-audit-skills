@@ -1,0 +1,32 @@
+{
+  "_note": "Shape of library/_journal.json and output/journal.json. Rollback reverses move operations: final_path -> original_path, verifying sha256.",
+  "library_root": "/app/output/library",
+  "input_root": "/input",
+  "plan_hash": "<sha256 of plan/inventory>",
+  "created_at": "2026-01-01T00:00:00Z",
+  "n_operations": 2,
+  "operations": [
+    {
+      "seq": 1,
+      "file_id": "F01",
+      "action": "move",
+      "original_path": "paper_final_v3.txt",
+      "staged_path": "_inprogress/paper_final_v3.txt",
+      "final_path": "articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+      "sha256": "<sha256>",
+      "reason": "classified as journal-article by type; named by template",
+      "reversible": true
+    },
+    {
+      "seq": 2,
+      "file_id": "F02",
+      "action": "skip_existing_identical",
+      "original_path": "x.txt",
+      "staged_path": "_inprogress/x.txt",
+      "final_path": "articles/x.txt",
+      "sha256": "<sha256>",
+      "reason": "destination already has identical content (idempotent)"
+    }
+  ],
+  "rollback": "python3 scripts/rollback.py --library <library_dir> (moves final_path -> original_path in reverse order)"
+}

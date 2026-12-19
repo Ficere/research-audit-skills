@@ -1,0 +1,40 @@
+{
+  "_note": "Shape of result/manifest.json (one record per input file). Every record maps original_path -> final_path with sha256; final files live under library/.",
+  "n": 1,
+  "rules": {"naming_template": "{first_author}-{year}-{short_title}", "organize_by": "type"},
+  "records": [
+    {
+      "file_id": "F01",
+      "original_path": "/input-relative/original.txt",
+      "final_path": "articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+      "library_path": "/app/output/library/articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+      "exists": true,
+      "sha256": "<input sha256>",
+      "actual_sha256": "<final sha256; must equal sha256>",
+      "bytes": 0,
+      "action": "move",
+      "role_final": "document",
+      "category": "journal-article",
+      "folder": "articles",
+      "tags": ["rhythmic-light", "sleep-onset"],
+      "doc_type": "journal-article",
+      "version": "published",
+      "title": "<title>",
+      "authors": ["<given family>"],
+      "year": 2024,
+      "venue": "<venue>",
+      "doi": "10.5555/example.2024.001",
+      "arxiv_id": null,
+      "aliases": ["<alias token>"],
+      "status": "ok",
+      "duplicate_of": null,
+      "family_id": "WF-01",
+      "archive_reason": null,
+      "naming_degraded": [],
+      "reason": "classified as journal-article by type; named by template",
+      "inherited_from_parent": null,
+      "field_conflicts": [],
+      "recovered_fields": []
+    }
+  ]
+}

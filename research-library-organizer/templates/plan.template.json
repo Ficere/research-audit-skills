@@ -1,0 +1,59 @@
+{
+  "_note": "Shape of work/plan.json produced by plan_library.py. Deterministic; final paths are unique; nothing is deleted.",
+  "case_id": "<from case.json>",
+  "library_dir": "/input",
+  "rules": {
+    "naming_template": "{first_author}-{year}-{short_title}",
+    "organize_by": "type",
+    "taxonomy": ["journal-article", "preprint", "supplement", "thesis", "conference", "dataset", "review", "erratum", "book", "other"],
+    "archive_dir": "_archive",
+    "execute": true
+  },
+  "records": [
+    {
+      "file_id": "F01",
+      "original_path": "Smith2023_preprint.txt",
+      "final_path": "_archive/versions/WF-03/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-preprint.txt",
+      "action": "move",
+      "role_final": "archived_version",
+      "category": "preprint",
+      "folder": "_archive/versions/WF-03",
+      "tags": ["rhythmic-light", "sleep-onset", "pilot"],
+      "doc_type": "preprint",
+      "version": "preprint",
+      "status": "ok",
+      "title": "<from metadata/text/filename>",
+      "authors": ["<first> <last>"],
+      "year": 2023,
+      "venue": "<venue>",
+      "doi": null,
+      "sha256": "<sha256>",
+      "bytes": 0,
+      "duplicate_of": null,
+      "family_id": "WF-03",
+      "archive_reason": "preprint version archived; canonical is F07 (published)",
+      "naming_degraded": [],
+      "reason": "non-canonical version archived; canonical kept"
+    }
+  ],
+  "duplicate_groups": [
+    {"canonical_file_id": "F04", "duplicates": ["F08"], "match": "sha256", "sha256": "<prefix>", "evidence": ["..."]}
+  ],
+  "version_families": [
+    {
+      "family_id": "WF-03",
+      "work_key": "doi:10.5555/sleep.2024.001",
+      "canonical_file_id": "F07",
+      "title": "<work title>",
+      "doi": "10.5555/sleep.2024.001",
+      "members": [{"file_id": "F07", "version": "published", "doc_type": "journal-article", "original_path": "paper_final_v3.txt"}],
+      "relations": [{"type": "published_version_of", "source_file": "F07", "target_file": "F04", "locator": "README_versions.md#L3"}],
+      "supplements": ["F09"],
+      "errata": [],
+      "decision": "keep canonical in its category; archive other versions under _archive/versions/WF-03"
+    }
+  ],
+  "relations": [],
+  "aliases": {},
+  "note": "Plan is deterministic; applies only to the working copy under /app/output/library; reversible via _journal.json."
+}

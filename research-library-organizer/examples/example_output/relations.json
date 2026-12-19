@@ -1,0 +1,38 @@
+{
+  "n": 4,
+  "relations": [
+    {
+      "type": "published_version_of",
+      "source_file": "F07",
+      "target_file": "F04",
+      "raw": "- paper_final_v3.txt is the published version of Smith2023_preprint.txt.",
+      "locator": "README_versions.md#L3",
+      "note": "admin relation"
+    },
+    {
+      "type": "supplement_to",
+      "source_file": "F09",
+      "target_file": "F07",
+      "raw": "- supplementary_table_S1.txt is supplementary material for paper_final_v3.txt.",
+      "locator": "README_versions.md#L4",
+      "note": "admin relation"
+    },
+    {
+      "type": "duplicate_of",
+      "source_file": "F08",
+      "target_file": "F04",
+      "raw": "- smith_2023_duplicate_copy.txt is a duplicate download of Smith2023_preprint.txt.",
+      "locator": "README_versions.md#L5",
+      "note": "admin relation"
+    },
+    {
+      "type": "alias_of",
+      "alias": "publisher_final.pdf",
+      "source_file": "F07",
+      "target_file": "F07",
+      "raw": "- Alias: publisher_final.pdf -> paper_final_v3.txt",
+      "locator": "README_versions.md#L6",
+      "note": "alias token -> file"
+    }
+  ]
+}

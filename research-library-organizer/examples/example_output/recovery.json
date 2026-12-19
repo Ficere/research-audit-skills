@@ -1,0 +1,279 @@
+{
+  "n": 1,
+  "items": [
+    {
+      "file_id": "F06",
+      "original_path": "old_scan.txt",
+      "final_path": "_quarantine/articles/Brown-1998-Archived-Sleep-Survey-1998.txt",
+      "status": "empty",
+      "status_note": "zero-byte / no content",
+      "role_final": "quarantined",
+      "recovered_fields": [
+        "title",
+        "authors",
+        "year",
+        "venue",
+        "doc_type",
+        "version",
+        "keywords",
+        "abstract",
+        "notes"
+      ],
+      "action": "quarantined; metadata recovered from explicit sources; manual OCR/re-export recommended before returning to the main library",
+      "manual_follow_up": "verify recovered metadata against the original"
+    }
+  ],
+  "repairs": [
+    {
+      "file_id": "F01",
+      "type": "rename/move",
+      "from": "Jones2021_memory.txt",
+      "to": "articles/Jones-2021-Evening-Light-Working-Memory-Young-Adults.txt",
+      "reason": "classified as journal-article by type; named by template"
+    },
+    {
+      "file_id": "F02",
+      "type": "rename/move",
+      "from": "Kim2020_blue-light.txt",
+      "to": "reviews/Kim-2020-Blue-Light-Filters-Insomnia-Meta-Analysis.txt",
+      "reason": "classified as review by type; named by template"
+    },
+    {
+      "file_id": "F03",
+      "type": "rename/move",
+      "from": "README_versions.md",
+      "to": "_admin/README-versions.md",
+      "reason": "admin/metadata file kept for provenance"
+    },
+    {
+      "file_id": "F04",
+      "type": "rename/move",
+      "from": "Smith2023_preprint.txt",
+      "to": "_archive/versions/WF-03/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-preprint.txt",
+      "reason": "non-canonical version archived; canonical kept"
+    },
+    {
+      "file_id": "F04",
+      "type": "version_archived",
+      "from": "Smith2023_preprint.txt",
+      "to": "_archive/versions/WF-03/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-preprint.txt",
+      "family": "WF-03"
+    },
+    {
+      "file_id": "F05",
+      "type": "rename/move",
+      "from": "metadata.csv",
+      "to": "_admin/metadata.csv",
+      "reason": "admin/metadata file kept for provenance"
+    },
+    {
+      "file_id": "F06",
+      "type": "rename/move",
+      "from": "old_scan.txt",
+      "to": "_quarantine/articles/Brown-1998-Archived-Sleep-Survey-1998.txt",
+      "reason": "unreadable file quarantined with recovered metadata"
+    },
+    {
+      "file_id": "F07",
+      "type": "rename/move",
+      "from": "paper_final_v3.txt",
+      "to": "articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+      "reason": "classified as journal-article by type; named by template"
+    },
+    {
+      "file_id": "F08",
+      "type": "rename/move",
+      "from": "smith_2023_duplicate_copy.txt",
+      "to": "_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-duplicate.txt",
+      "reason": "exact duplicate archived (never deleted)"
+    },
+    {
+      "file_id": "F08",
+      "type": "duplicate_archived",
+      "from": "smith_2023_duplicate_copy.txt",
+      "to": "_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-duplicate.txt",
+      "canonical": "F04"
+    },
+    {
+      "file_id": "F09",
+      "type": "rename/move",
+      "from": "supplementary_table_S1.txt",
+      "to": "supplements/Smith-2024-Supplementary-Table-S1-Baseline-Characteristics.txt",
+      "reason": "classified as supplement by type; named by template"
+    }
+  ],
+  "unmatched_metadata": [],
+  "field_conflicts": [
+    {
+      "field": "title",
+      "chosen": "Evening Light and Working Memory in Young Adults",
+      "chosen_source": "metadata.csv#row7",
+      "other": [
+        {
+          "value": "Journal of Sleep 2021",
+          "source": "text:first_page",
+          "evidence": "Journal of Sleep 2021"
+        },
+        {
+          "value": "memory",
+          "source": "filename:title_hint",
+          "evidence": "memory"
+        }
+      ],
+      "note": "priority: explicit metadata > embedded PDF > first-page text > filename",
+      "file_id": "F01"
+    },
+    {
+      "field": "authors",
+      "chosen": [
+        "Dana Jones",
+        "Omar Haddad"
+      ],
+      "chosen_source": "metadata.csv#row7",
+      "other": [
+        {
+          "value": [
+            "Jones"
+          ],
+          "source": "filename:first_author",
+          "evidence": "Jones"
+        }
+      ],
+      "note": "priority: explicit metadata > embedded PDF > first-page text > filename",
+      "file_id": "F01"
+    },
+    {
+      "field": "title",
+      "chosen": "Blue Light Filters and Insomnia: A Meta-Analysis",
+      "chosen_source": "metadata.csv#row5",
+      "other": [
+        {
+          "value": "Sleep 2020",
+          "source": "text:first_page",
+          "evidence": "Sleep 2020"
+        },
+        {
+          "value": "blue light",
+          "source": "filename:title_hint",
+          "evidence": "blue light"
+        }
+      ],
+      "note": "priority: explicit metadata > embedded PDF > first-page text > filename",
+      "file_id": "F02"
+    },
+    {
+      "field": "authors",
+      "chosen": [
+        "Soo Kim",
+        "Hana Lee"
+      ],
+      "chosen_source": "metadata.csv#row5",
+      "other": [
+        {
+          "value": [
+            "Kim"
+          ],
+          "source": "filename:first_author",
+          "evidence": "Kim"
+        }
+      ],
+      "note": "priority: explicit metadata > embedded PDF > first-page text > filename",
+      "file_id": "F02"
+    },
+    {
+      "field": "title",
+      "chosen": "Rhythmic Light and Sleep Onset: A Pilot Study",
+      "chosen_source": "metadata.csv#row2",
+      "other": [
+        {
+          "value": "preprint",
+          "source": "filename:title_hint",
+          "evidence": "preprint"
+        }
+      ],
+      "note": "priority: explicit metadata > embedded PDF > first-page text > filename",
+      "file_id": "F04"
+    },
+    {
+      "field": "authors",
+      "chosen": [
+        "Alice Smith",
+        "Bob Lee"
+      ],
+      "chosen_source": "metadata.csv#row2",
+      "other": [
+        {
+          "value": [
+            "Smith"
+          ],
+          "source": "filename:first_author",
+          "evidence": "Smith"
+        }
+      ],
+      "note": "priority: explicit metadata > embedded PDF > first-page text > filename",
+      "file_id": "F04"
+    },
+    {
+      "field": "title",
+      "chosen": "Archived Sleep Survey 1998",
+      "chosen_source": "metadata.csv#row8",
+      "other": [
+        {
+          "value": "old scan",
+          "source": "filename:title_hint",
+          "evidence": "old scan"
+        }
+      ],
+      "note": "priority: explicit metadata > embedded PDF > first-page text > filename",
+      "file_id": "F06"
+    },
+    {
+      "field": "title",
+      "chosen": "Rhythmic Light and Sleep Onset: A Randomized Crossover Trial",
+      "chosen_source": "metadata.csv#row3",
+      "other": [
+        {
+          "value": "Journal of Sleep Research 2024",
+          "source": "text:first_page",
+          "evidence": "Journal of Sleep Research 2024"
+        },
+        {
+          "value": "paper final v3",
+          "source": "filename:title_hint",
+          "evidence": "paper final v3"
+        }
+      ],
+      "note": "priority: explicit metadata > embedded PDF > first-page text > filename",
+      "file_id": "F07"
+    },
+    {
+      "field": "title",
+      "chosen": "Rhythmic Light and Sleep Onset: A Pilot Study",
+      "chosen_source": "metadata.csv#row4",
+      "other": [
+        {
+          "value": "smith 2023 duplicate copy",
+          "source": "filename:title_hint",
+          "evidence": "smith 2023 duplicate copy"
+        }
+      ],
+      "note": "priority: explicit metadata > embedded PDF > first-page text > filename",
+      "file_id": "F08"
+    },
+    {
+      "field": "title",
+      "chosen": "Supplementary Table S1: Baseline Characteristics",
+      "chosen_source": "metadata.csv#row6",
+      "other": [
+        {
+          "value": "supplementary table S1",
+          "source": "filename:title_hint",
+          "evidence": "supplementary table S1"
+        }
+      ],
+      "note": "priority: explicit metadata > embedded PDF > first-page text > filename",
+      "file_id": "F09"
+    }
+  ],
+  "note": "Only explicit sidecar/admin metadata is used to recover unreadable files; no OCR result is invented. Quarantined files are kept, not deleted."
+}

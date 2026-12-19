@@ -1,0 +1,12 @@
+{
+  "n": 7,
+  "aliases": {
+    "smith2023preprint": "F04",
+    "smith_2023_pilot": "F04",
+    "publisher_final": "F07",
+    "final_v3": "F07",
+    "smith duplicate": "F08",
+    "publisher_final.pdf": "F07",
+    "smith2023preprint -> smith2023_preprint.txt": "F04"
+  }
+}

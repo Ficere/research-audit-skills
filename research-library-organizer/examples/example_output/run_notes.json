@@ -1,0 +1,48 @@
+{
+  "case_id": "SELF-LIBRARY-01",
+  "status": "partial",
+  "actual_status": "partial",
+  "validation": {
+    "status": "PASS",
+    "violations": [],
+    "warnings": []
+  },
+  "limitations": [
+    "分类/命名基于元数据与规则；无法读文本的扫描/加密 PDF 只按显式 sidecar/管理笔记归类并隔离，不做 OCR 伪造。",
+    "字段冲突按优先级（显式元数据/管理笔记 > PDF 内嵌 > 首页文本 > 文件名）取值并保留全部冲突来源；本次有字段冲突，见 recovery.json。",
+    "PDF 文本/内嵌元数据提取依赖运行时工具（pdftotext/pypdf/fitz/pdfplumber 或内置回退）；无文本层时标 scanned_no_text。",
+    "版本判定依据管理笔记/DOI/标题+作者+年份与文本/文件名信号；同一工作的边界情况需人工复核。",
+    "本 Skill 只在 /app/output 的工作副本上移动，不修改 /input；查询基于最终 manifest，不联网。",
+    "未做加载/不加载 Skill 的对照分数（由平台产生）。"
+  ],
+  "unmatched_metadata": 0,
+  "field_conflicts": 10,
+  "environment": {
+    "python": "3.14.6"
+  },
+  "rules": {
+    "naming_template": "{first_author}-{year}-{short_title}",
+    "organize_by": "type",
+    "taxonomy": [
+      "preprint",
+      "supplement"
+    ],
+    "archive_dir": "_archive",
+    "execute": true
+  },
+  "files": [
+    "aliases.json",
+    "duplicates.json",
+    "index.json",
+    "journal.json",
+    "library_report.md",
+    "manifest.csv",
+    "manifest.json",
+    "recovery.json",
+    "relations.json",
+    "search_results.json",
+    "validation.json",
+    "versions.json",
+    "library/"
+  ]
+}

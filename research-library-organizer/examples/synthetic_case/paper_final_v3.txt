@@ -1,0 +1,23 @@
+Journal of Sleep Research 2024
+
+Rhythmic Light and Sleep Onset: A Randomized Crossover Trial
+
+Alice Smith, Bob Lee, Carol Ng
+
+doi:10.5555/sleep.2024.001
+
+Abstract
+
+Sixty-four healthy adults aged 18-45 years completed a randomized crossover trial of rhythmic light versus dim light. Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004). Total sleep time did not differ between conditions (p=0.41).
+
+Methods
+
+Adults aged 18-45 years without sleep disorders were enrolled at a single site. Participants completed a 7-day rhythmic light condition and a 7-day dim light condition in randomized order.
+
+Results
+
+Rhythmic light reduced sleep onset latency by 7.5 minutes (95% CI 4.1 to 10.9; p=0.004) compared with dim light. Total sleep time did not differ between conditions (p=0.41).
+
+Discussion
+
+The findings may not generalize to older adults or to people with insomnia.

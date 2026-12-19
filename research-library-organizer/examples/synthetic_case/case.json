@@ -1,0 +1,14 @@
+{
+  "case_id": "SELF-LIBRARY-01",
+  "task_instruction": "Synthetic self-check case (not a hidden organizer case). Repair the 9-file research library: classify by document type, rename with the template in task.md, deduplicate by sha256/DOI/title+author+year, distinguish preprint/published/supplement versions using admin notes and metadata, quarantine unreadable files, record a reversible journal, rebuild the index and answer the questions in task.md. Never modify /input and never delete files.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "status": "ok|partial|failed",
+    "manifest": "每个输入文件的原始/最终路径、哈希、分类、标签、元数据与理由",
+    "duplicates": "重复组与归档项",
+    "versions": "版本族、canonical、补充材料/勘误与关系",
+    "journal": "可回滚的操作日志（original_path/final_path/sha256）",
+    "searches": "查询意图、答案与匹配文件",
+    "recovery": "不可读/隔离文件、已恢复字段与人工跟进"
+  }
+}

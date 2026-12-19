@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "n_passed": 6,
+  "n_violations": 0,
+  "violations": [],
+  "warnings": [],
+  "passed": [
+    "input files accounted for and /input unmodified",
+    "final files exist with matching hashes; 9 unique safe paths",
+    "duplicates archived with sha match, families have one canonical, supplements linked",
+    "metadata fields carry provenance; DOIs syntax-valid; unreadable files quarantined",
+    "journal reverse simulation restores all original paths/hashes",
+    "search results reference existing files (8 queries)"
+  ],
+  "n_manifest": 9,
+  "n_input_files": 9,
+  "note": "Gate checks invariants (presence, hashes, uniqueness, provenance, reversibility, queries); semantic classification/naming quality still needs human review against the task rules."
+}

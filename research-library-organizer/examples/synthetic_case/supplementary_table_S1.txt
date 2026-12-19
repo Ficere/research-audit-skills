@@ -1,0 +1,7 @@
+Supplementary Table S1: Baseline Characteristics
+
+Smith et al., Journal of Sleep Research 2024. doi:10.5555/sleep.2024.001
+
+Characteristic | Rhythmic light (n=32) | Dim light (n=32)
+Age, mean (SD) | 31.4 (7.2) | 30.8 (6.9)
+Female, n (%) | 18 (56.3) | 17 (53.1)

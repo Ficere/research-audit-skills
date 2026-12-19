@@ -1,0 +1,551 @@
+{
+  "n": 9,
+  "records": [
+    {
+      "file_id": "F01",
+      "original_path": "Jones2021_memory.txt",
+      "final_path": "articles/Jones-2021-Evening-Light-Working-Memory-Young-Adults.txt",
+      "library_path": "work/_selfcheck/out/library/articles/Jones-2021-Evening-Light-Working-Memory-Young-Adults.txt",
+      "exists": true,
+      "sha256": "81df8883a9ff456950ab68282150b29506ae482a87c5c8e7a760b01111da5f68",
+      "actual_sha256": "81df8883a9ff456950ab68282150b29506ae482a87c5c8e7a760b01111da5f68",
+      "bytes": 304,
+      "action": "move",
+      "role_final": "document",
+      "category": "journal-article",
+      "folder": "articles",
+      "tags": [
+        "evening-light",
+        "working-memory",
+        "young-adult"
+      ],
+      "doc_type": "journal-article",
+      "version": "published",
+      "title": "Evening Light and Working Memory in Young Adults",
+      "authors": [
+        "Dana Jones",
+        "Omar Haddad"
+      ],
+      "year": 2021,
+      "venue": "Journal of Sleep",
+      "doi": "10.5555/sleep.2021.017",
+      "arxiv_id": null,
+      "aliases": [],
+      "status": "ok",
+      "duplicate_of": null,
+      "family_id": "WF-01",
+      "archive_reason": null,
+      "naming_degraded": [],
+      "reason": "classified as journal-article by type; named by template",
+      "inherited_from_parent": null,
+      "field_conflicts": [
+        {
+          "field": "title",
+          "chosen": "Evening Light and Working Memory in Young Adults",
+          "chosen_source": "metadata.csv#row7",
+          "other": [
+            {
+              "value": "Journal of Sleep 2021",
+              "source": "text:first_page",
+              "evidence": "Journal of Sleep 2021"
+            },
+            {
+              "value": "memory",
+              "source": "filename:title_hint",
+              "evidence": "memory"
+            }
+          ],
+          "note": "priority: explicit metadata > embedded PDF > first-page text > filename"
+        },
+        {
+          "field": "authors",
+          "chosen": [
+            "Dana Jones",
+            "Omar Haddad"
+          ],
+          "chosen_source": "metadata.csv#row7",
+          "other": [
+            {
+              "value": [
+                "Jones"
+              ],
+              "source": "filename:first_author",
+              "evidence": "Jones"
+            }
+          ],
+          "note": "priority: explicit metadata > embedded PDF > first-page text > filename"
+        }
+      ],
+      "recovered_fields": []
+    },
+    {
+      "file_id": "F02",
+      "original_path": "Kim2020_blue-light.txt",
+      "final_path": "reviews/Kim-2020-Blue-Light-Filters-Insomnia-Meta-Analysis.txt",
+      "library_path": "work/_selfcheck/out/library/reviews/Kim-2020-Blue-Light-Filters-Insomnia-Meta-Analysis.txt",
+      "exists": true,
+      "sha256": "dbe2732aa2b1d491234f674695ac4e9b3e6cf854d5386c7e0782cf761c5f8f7e",
+      "actual_sha256": "dbe2732aa2b1d491234f674695ac4e9b3e6cf854d5386c7e0782cf761c5f8f7e",
+      "bytes": 310,
+      "action": "move",
+      "role_final": "document",
+      "category": "review",
+      "folder": "reviews",
+      "tags": [
+        "blue-light",
+        "insomnia",
+        "meta-analysis",
+        "filter"
+      ],
+      "doc_type": "review",
+      "version": "published",
+      "title": "Blue Light Filters and Insomnia: A Meta-Analysis",
+      "authors": [
+        "Soo Kim",
+        "Hana Lee"
+      ],
+      "year": 2020,
+      "venue": "Sleep",
+      "doi": "10.5555/sleep.2020.043",
+      "arxiv_id": null,
+      "aliases": [],
+      "status": "ok",
+      "duplicate_of": null,
+      "family_id": "WF-02",
+      "archive_reason": null,
+      "naming_degraded": [],
+      "reason": "classified as review by type; named by template",
+      "inherited_from_parent": null,
+      "field_conflicts": [
+        {
+          "field": "title",
+          "chosen": "Blue Light Filters and Insomnia: A Meta-Analysis",
+          "chosen_source": "metadata.csv#row5",
+          "other": [
+            {
+              "value": "Sleep 2020",
+              "source": "text:first_page",
+              "evidence": "Sleep 2020"
+            },
+            {
+              "value": "blue light",
+              "source": "filename:title_hint",
+              "evidence": "blue light"
+            }
+          ],
+          "note": "priority: explicit metadata > embedded PDF > first-page text > filename"
+        },
+        {
+          "field": "authors",
+          "chosen": [
+            "Soo Kim",
+            "Hana Lee"
+          ],
+          "chosen_source": "metadata.csv#row5",
+          "other": [
+            {
+              "value": [
+                "Kim"
+              ],
+              "source": "filename:first_author",
+              "evidence": "Kim"
+            }
+          ],
+          "note": "priority: explicit metadata > embedded PDF > first-page text > filename"
+        }
+      ],
+      "recovered_fields": []
+    },
+    {
+      "file_id": "F03",
+      "original_path": "README_versions.md",
+      "final_path": "_admin/README-versions.md",
+      "library_path": "work/_selfcheck/out/library/_admin/README-versions.md",
+      "exists": true,
+      "sha256": "d640d03c7cdc367b02eca0067a25461189101ff9c7aeaa9fb47e4eb2f20fa295",
+      "actual_sha256": "d640d03c7cdc367b02eca0067a25461189101ff9c7aeaa9fb47e4eb2f20fa295",
+      "bytes": 478,
+      "action": "move",
+      "role_final": "admin_notes",
+      "category": "admin_notes",
+      "folder": "_admin",
+      "tags": [],
+      "doc_type": "admin_notes",
+      "version": "admin",
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [],
+      "status": "ok",
+      "duplicate_of": null,
+      "family_id": null,
+      "archive_reason": null,
+      "naming_degraded": [],
+      "reason": "admin/metadata file kept for provenance",
+      "inherited_from_parent": null,
+      "field_conflicts": [],
+      "recovered_fields": []
+    },
+    {
+      "file_id": "F04",
+      "original_path": "Smith2023_preprint.txt",
+      "final_path": "_archive/versions/WF-03/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-preprint.txt",
+      "library_path": "work/_selfcheck/out/library/_archive/versions/WF-03/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-preprint.txt",
+      "exists": true,
+      "sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+      "actual_sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+      "bytes": 449,
+      "action": "move",
+      "role_final": "archived_version",
+      "category": "preprint",
+      "folder": "_archive/versions/WF-03",
+      "tags": [
+        "rhythmic-light",
+        "sleep-onset",
+        "pilot"
+      ],
+      "doc_type": "preprint",
+      "version": "preprint",
+      "title": "Rhythmic Light and Sleep Onset: A Pilot Study",
+      "authors": [
+        "Alice Smith",
+        "Bob Lee"
+      ],
+      "year": 2023,
+      "venue": "bioRxiv",
+      "doi": null,
+      "arxiv_id": "2301.00001",
+      "aliases": [
+        "smith2023preprint",
+        "Smith_2023_pilot",
+        "smith2023preprint -> smith2023_preprint.txt"
+      ],
+      "status": "ok",
+      "duplicate_of": null,
+      "family_id": "WF-03",
+      "archive_reason": "preprint version archived; canonical is F07 (published)",
+      "naming_degraded": [],
+      "reason": "non-canonical version archived; canonical kept",
+      "inherited_from_parent": null,
+      "field_conflicts": [
+        {
+          "field": "title",
+          "chosen": "Rhythmic Light and Sleep Onset: A Pilot Study",
+          "chosen_source": "metadata.csv#row2",
+          "other": [
+            {
+              "value": "preprint",
+              "source": "filename:title_hint",
+              "evidence": "preprint"
+            }
+          ],
+          "note": "priority: explicit metadata > embedded PDF > first-page text > filename"
+        },
+        {
+          "field": "authors",
+          "chosen": [
+            "Alice Smith",
+            "Bob Lee"
+          ],
+          "chosen_source": "metadata.csv#row2",
+          "other": [
+            {
+              "value": [
+                "Smith"
+              ],
+              "source": "filename:first_author",
+              "evidence": "Smith"
+            }
+          ],
+          "note": "priority: explicit metadata > embedded PDF > first-page text > filename"
+        }
+      ],
+      "recovered_fields": []
+    },
+    {
+      "file_id": "F05",
+      "original_path": "metadata.csv",
+      "final_path": "_admin/metadata.csv",
+      "library_path": "work/_selfcheck/out/library/_admin/metadata.csv",
+      "exists": true,
+      "sha256": "19481d14a2226b707582965e3d26ca5364ce55dfe11f5065493d3b6bebcff647",
+      "actual_sha256": "19481d14a2226b707582965e3d26ca5364ce55dfe11f5065493d3b6bebcff647",
+      "bytes": 2121,
+      "action": "move",
+      "role_final": "metadata",
+      "category": "metadata",
+      "folder": "_admin",
+      "tags": [],
+      "doc_type": "metadata",
+      "version": "admin",
+      "title": null,
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [],
+      "status": "ok",
+      "duplicate_of": null,
+      "family_id": null,
+      "archive_reason": null,
+      "naming_degraded": [],
+      "reason": "admin/metadata file kept for provenance",
+      "inherited_from_parent": null,
+      "field_conflicts": [],
+      "recovered_fields": []
+    },
+    {
+      "file_id": "F06",
+      "original_path": "old_scan.txt",
+      "final_path": "_quarantine/articles/Brown-1998-Archived-Sleep-Survey-1998.txt",
+      "library_path": "work/_selfcheck/out/library/_quarantine/articles/Brown-1998-Archived-Sleep-Survey-1998.txt",
+      "exists": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "action": "move",
+      "role_final": "quarantined",
+      "category": "journal-article",
+      "folder": "_quarantine/articles",
+      "tags": [
+        "sleep-survey",
+        "archive"
+      ],
+      "doc_type": "journal-article",
+      "version": "published",
+      "title": "Archived Sleep Survey 1998",
+      "authors": [
+        "Brown, C.",
+        "Evans, D."
+      ],
+      "year": 1998,
+      "venue": "Sleep Health Archives",
+      "doi": null,
+      "arxiv_id": null,
+      "aliases": [],
+      "status": "empty",
+      "duplicate_of": null,
+      "family_id": "WF-04",
+      "archive_reason": "empty: zero-byte / no content",
+      "naming_degraded": [],
+      "reason": "unreadable file quarantined with recovered metadata",
+      "inherited_from_parent": null,
+      "field_conflicts": [
+        {
+          "field": "title",
+          "chosen": "Archived Sleep Survey 1998",
+          "chosen_source": "metadata.csv#row8",
+          "other": [
+            {
+              "value": "old scan",
+              "source": "filename:title_hint",
+              "evidence": "old scan"
+            }
+          ],
+          "note": "priority: explicit metadata > embedded PDF > first-page text > filename"
+        }
+      ],
+      "recovered_fields": [
+        "title",
+        "authors",
+        "year",
+        "venue",
+        "doc_type",
+        "version",
+        "keywords",
+        "abstract",
+        "notes"
+      ]
+    },
+    {
+      "file_id": "F07",
+      "original_path": "paper_final_v3.txt",
+      "final_path": "articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+      "library_path": "work/_selfcheck/out/library/articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+      "exists": true,
+      "sha256": "d23f4a3f0f940e21685f0afc2bab1639dec3c756d7e20907d949752746e6497d",
+      "actual_sha256": "d23f4a3f0f940e21685f0afc2bab1639dec3c756d7e20907d949752746e6497d",
+      "bytes": 904,
+      "action": "move",
+      "role_final": "document",
+      "category": "journal-article",
+      "folder": "articles",
+      "tags": [
+        "rhythmic-light",
+        "sleep-onset",
+        "randomized-trial",
+        "circadian"
+      ],
+      "doc_type": "journal-article",
+      "version": "published",
+      "title": "Rhythmic Light and Sleep Onset: A Randomized Crossover Trial",
+      "authors": [
+        "Alice Smith",
+        "Bob Lee",
+        "Carol Ng"
+      ],
+      "year": 2024,
+      "venue": "Journal of Sleep Research",
+      "doi": "10.5555/sleep.2024.001",
+      "arxiv_id": null,
+      "aliases": [
+        "publisher_final",
+        "final_v3",
+        "publisher_final.pdf"
+      ],
+      "status": "ok",
+      "duplicate_of": null,
+      "family_id": "WF-03",
+      "archive_reason": null,
+      "naming_degraded": [],
+      "reason": "classified as journal-article by type; named by template",
+      "inherited_from_parent": null,
+      "field_conflicts": [
+        {
+          "field": "title",
+          "chosen": "Rhythmic Light and Sleep Onset: A Randomized Crossover Trial",
+          "chosen_source": "metadata.csv#row3",
+          "other": [
+            {
+              "value": "Journal of Sleep Research 2024",
+              "source": "text:first_page",
+              "evidence": "Journal of Sleep Research 2024"
+            },
+            {
+              "value": "paper final v3",
+              "source": "filename:title_hint",
+              "evidence": "paper final v3"
+            }
+          ],
+          "note": "priority: explicit metadata > embedded PDF > first-page text > filename"
+        }
+      ],
+      "recovered_fields": []
+    },
+    {
+      "file_id": "F08",
+      "original_path": "smith_2023_duplicate_copy.txt",
+      "final_path": "_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-duplicate.txt",
+      "library_path": "work/_selfcheck/out/library/_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-duplicate.txt",
+      "exists": true,
+      "sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+      "actual_sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+      "bytes": 449,
+      "action": "move",
+      "role_final": "archived_duplicate",
+      "category": "preprint",
+      "folder": "_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study",
+      "tags": [
+        "rhythmic-light",
+        "sleep-onset",
+        "pilot"
+      ],
+      "doc_type": "preprint",
+      "version": "preprint",
+      "title": "Rhythmic Light and Sleep Onset: A Pilot Study",
+      "authors": [
+        "Alice Smith",
+        "Bob Lee"
+      ],
+      "year": 2023,
+      "venue": "bioRxiv",
+      "doi": null,
+      "arxiv_id": "2301.00001",
+      "aliases": [
+        "smith duplicate"
+      ],
+      "status": "ok",
+      "duplicate_of": "F04",
+      "family_id": "WF-03",
+      "archive_reason": "sha256 identical to F04 (F04)",
+      "naming_degraded": [],
+      "reason": "exact duplicate archived (never deleted)",
+      "inherited_from_parent": null,
+      "field_conflicts": [
+        {
+          "field": "title",
+          "chosen": "Rhythmic Light and Sleep Onset: A Pilot Study",
+          "chosen_source": "metadata.csv#row4",
+          "other": [
+            {
+              "value": "smith 2023 duplicate copy",
+              "source": "filename:title_hint",
+              "evidence": "smith 2023 duplicate copy"
+            }
+          ],
+          "note": "priority: explicit metadata > embedded PDF > first-page text > filename"
+        }
+      ],
+      "recovered_fields": []
+    },
+    {
+      "file_id": "F09",
+      "original_path": "supplementary_table_S1.txt",
+      "final_path": "supplements/Smith-2024-Supplementary-Table-S1-Baseline-Characteristics.txt",
+      "library_path": "work/_selfcheck/out/library/supplements/Smith-2024-Supplementary-Table-S1-Baseline-Characteristics.txt",
+      "exists": true,
+      "sha256": "82153279c75d5649b66cd3b99b7c9e04c1bd30597176419e385997786f5e94bc",
+      "actual_sha256": "82153279c75d5649b66cd3b99b7c9e04c1bd30597176419e385997786f5e94bc",
+      "bytes": 261,
+      "action": "move",
+      "role_final": "supplement",
+      "category": "supplement",
+      "folder": "supplements",
+      "tags": [
+        "baseline-characteristic",
+        "supplementary"
+      ],
+      "doc_type": "supplement",
+      "version": "supplement",
+      "title": "Supplementary Table S1: Baseline Characteristics",
+      "authors": [
+        "Alice Smith",
+        "Bob Lee",
+        "Carol Ng"
+      ],
+      "year": 2024,
+      "venue": "Journal of Sleep Research",
+      "doi": "10.5555/sleep.2024.001",
+      "arxiv_id": null,
+      "aliases": [],
+      "status": "ok",
+      "duplicate_of": null,
+      "family_id": null,
+      "archive_reason": null,
+      "naming_degraded": [],
+      "reason": "classified as supplement by type; named by template",
+      "inherited_from_parent": null,
+      "field_conflicts": [
+        {
+          "field": "title",
+          "chosen": "Supplementary Table S1: Baseline Characteristics",
+          "chosen_source": "metadata.csv#row6",
+          "other": [
+            {
+              "value": "supplementary table S1",
+              "source": "filename:title_hint",
+              "evidence": "supplementary table S1"
+            }
+          ],
+          "note": "priority: explicit metadata > embedded PDF > first-page text > filename"
+        }
+      ],
+      "recovered_fields": []
+    }
+  ],
+  "rules": {
+    "naming_template": "{first_author}-{year}-{short_title}",
+    "organize_by": "type",
+    "taxonomy": [
+      "preprint",
+      "supplement"
+    ],
+    "archive_dir": "_archive",
+    "execute": true
+  },
+  "note": "Every record maps original_path -> final_path with sha256; final files live under library/; archives/quarantine are never deletions."
+}

@@ -1,0 +1,109 @@
+{
+  "library_root": "work/_selfcheck/out/library",
+  "input_root": "work/_selfcheck/case",
+  "plan_hash": "1ef5cb97a367f3f61af589de611db44a88d00d914cb71f6836bded25f7389fa3",
+  "created_at": "2026-12-19T01:06:17Z",
+  "operations": [
+    {
+      "seq": 1,
+      "file_id": "F01",
+      "action": "move",
+      "original_path": "Jones2021_memory.txt",
+      "staged_path": "_inprogress/Jones2021_memory.txt",
+      "final_path": "articles/Jones-2021-Evening-Light-Working-Memory-Young-Adults.txt",
+      "sha256": "81df8883a9ff456950ab68282150b29506ae482a87c5c8e7a760b01111da5f68",
+      "reason": "classified as journal-article by type; named by template",
+      "reversible": true
+    },
+    {
+      "seq": 2,
+      "file_id": "F02",
+      "action": "move",
+      "original_path": "Kim2020_blue-light.txt",
+      "staged_path": "_inprogress/Kim2020_blue-light.txt",
+      "final_path": "reviews/Kim-2020-Blue-Light-Filters-Insomnia-Meta-Analysis.txt",
+      "sha256": "dbe2732aa2b1d491234f674695ac4e9b3e6cf854d5386c7e0782cf761c5f8f7e",
+      "reason": "classified as review by type; named by template",
+      "reversible": true
+    },
+    {
+      "seq": 3,
+      "file_id": "F04",
+      "action": "move",
+      "original_path": "Smith2023_preprint.txt",
+      "staged_path": "_inprogress/Smith2023_preprint.txt",
+      "final_path": "_archive/versions/WF-03/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-preprint.txt",
+      "sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+      "reason": "non-canonical version archived; canonical kept",
+      "reversible": true
+    },
+    {
+      "seq": 4,
+      "file_id": "F06",
+      "action": "move",
+      "original_path": "old_scan.txt",
+      "staged_path": "_inprogress/old_scan.txt",
+      "final_path": "_quarantine/articles/Brown-1998-Archived-Sleep-Survey-1998.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "unreadable file quarantined with recovered metadata",
+      "reversible": true
+    },
+    {
+      "seq": 5,
+      "file_id": "F07",
+      "action": "move",
+      "original_path": "paper_final_v3.txt",
+      "staged_path": "_inprogress/paper_final_v3.txt",
+      "final_path": "articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+      "sha256": "d23f4a3f0f940e21685f0afc2bab1639dec3c756d7e20907d949752746e6497d",
+      "reason": "classified as journal-article by type; named by template",
+      "reversible": true
+    },
+    {
+      "seq": 6,
+      "file_id": "F08",
+      "action": "move",
+      "original_path": "smith_2023_duplicate_copy.txt",
+      "staged_path": "_inprogress/smith_2023_duplicate_copy.txt",
+      "final_path": "_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-duplicate.txt",
+      "sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+      "reason": "exact duplicate archived (never deleted)",
+      "reversible": true
+    },
+    {
+      "seq": 7,
+      "file_id": "F09",
+      "action": "move",
+      "original_path": "supplementary_table_S1.txt",
+      "staged_path": "_inprogress/supplementary_table_S1.txt",
+      "final_path": "supplements/Smith-2024-Supplementary-Table-S1-Baseline-Characteristics.txt",
+      "sha256": "82153279c75d5649b66cd3b99b7c9e04c1bd30597176419e385997786f5e94bc",
+      "reason": "classified as supplement by type; named by template",
+      "reversible": true
+    },
+    {
+      "seq": 8,
+      "file_id": "F03",
+      "action": "move",
+      "original_path": "README_versions.md",
+      "staged_path": "_inprogress/README_versions.md",
+      "final_path": "_admin/README-versions.md",
+      "sha256": "d640d03c7cdc367b02eca0067a25461189101ff9c7aeaa9fb47e4eb2f20fa295",
+      "reason": "admin/metadata file kept for provenance",
+      "reversible": true
+    },
+    {
+      "seq": 9,
+      "file_id": "F05",
+      "action": "move",
+      "original_path": "metadata.csv",
+      "staged_path": "_inprogress/metadata.csv",
+      "final_path": "_admin/metadata.csv",
+      "sha256": "19481d14a2226b707582965e3d26ca5364ce55dfe11f5065493d3b6bebcff647",
+      "reason": "admin/metadata file kept for provenance",
+      "reversible": true
+    }
+  ],
+  "n_operations": 9,
+  "rollback": "python3 scripts/rollback.py --library <library_dir> (moves final_path -> original_path in reverse order)"
+}

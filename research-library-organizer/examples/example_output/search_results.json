@@ -1,0 +1,676 @@
+{
+  "n_queries": 8,
+  "queries": [
+    {
+      "query": "Which file is the published version of Smith 2023?",
+      "intent": "version_query",
+      "answer": "Canonical (published) is F07 -> articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt; other versions: F04 (preprint), F08 (preprint); supplements: F09",
+      "matches": [
+        {
+          "file_id": "F07",
+          "final_path": "articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+          "original_path": "paper_final_v3.txt",
+          "title": "Rhythmic Light and Sleep Onset: A Randomized Crossover Trial",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee",
+            "Carol Ng"
+          ],
+          "year": 2024,
+          "venue": "Journal of Sleep Research",
+          "doi": "10.5555/sleep.2024.001",
+          "doc_type": "journal-article",
+          "version": "published",
+          "status": "ok",
+          "tags": [
+            "rhythmic-light",
+            "sleep-onset",
+            "randomized-trial",
+            "circadian"
+          ],
+          "sha256": "d23f4a3f0f940e21685f0afc2bab1639dec3c756d7e20907d949752746e6497d",
+          "role_final": "document",
+          "duplicate_of": null,
+          "family_id": "WF-03",
+          "aliases": [
+            "publisher_final",
+            "final_v3",
+            "publisher_final.pdf"
+          ]
+        },
+        {
+          "file_id": "F04",
+          "final_path": "_archive/versions/WF-03/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-preprint.txt",
+          "original_path": "Smith2023_preprint.txt",
+          "title": "Rhythmic Light and Sleep Onset: A Pilot Study",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee"
+          ],
+          "year": 2023,
+          "venue": "bioRxiv",
+          "doi": null,
+          "doc_type": "preprint",
+          "version": "preprint",
+          "status": "ok",
+          "tags": [
+            "rhythmic-light",
+            "sleep-onset",
+            "pilot"
+          ],
+          "sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+          "role_final": "archived_version",
+          "duplicate_of": null,
+          "family_id": "WF-03",
+          "aliases": [
+            "smith2023preprint",
+            "Smith_2023_pilot",
+            "smith2023preprint -> smith2023_preprint.txt"
+          ]
+        },
+        {
+          "file_id": "F08",
+          "final_path": "_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-duplicate.txt",
+          "original_path": "smith_2023_duplicate_copy.txt",
+          "title": "Rhythmic Light and Sleep Onset: A Pilot Study",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee"
+          ],
+          "year": 2023,
+          "venue": "bioRxiv",
+          "doi": null,
+          "doc_type": "preprint",
+          "version": "preprint",
+          "status": "ok",
+          "tags": [
+            "rhythmic-light",
+            "sleep-onset",
+            "pilot"
+          ],
+          "sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+          "role_final": "archived_duplicate",
+          "duplicate_of": "F04",
+          "family_id": "WF-03",
+          "aliases": [
+            "smith duplicate"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "type": "version_family",
+          "family_id": "WF-03",
+          "canonical": "F07",
+          "members": [
+            {
+              "file_id": "F07",
+              "version": "published",
+              "doc_type": "journal-article",
+              "original_path": "paper_final_v3.txt"
+            },
+            {
+              "file_id": "F04",
+              "version": "preprint",
+              "doc_type": "preprint",
+              "original_path": "Smith2023_preprint.txt"
+            },
+            {
+              "file_id": "F08",
+              "version": "preprint",
+              "doc_type": "preprint",
+              "original_path": "smith_2023_duplicate_copy.txt"
+            }
+          ],
+          "relations": [
+            {
+              "type": "published_version_of",
+              "source_file": "F07",
+              "target_file": "F04",
+              "locator": "README_versions.md#L3"
+            },
+            {
+              "type": "duplicate_of",
+              "source_file": "F08",
+              "target_file": "F04",
+              "locator": "README_versions.md#L5"
+            },
+            {
+              "type": "alias_of",
+              "source_file": "F07",
+              "target_file": "F07",
+              "locator": "README_versions.md#L6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": "Do we have DOI 10.5555/sleep.2020.043?",
+      "intent": "doi_lookup",
+      "answer": "Found 1 file(s) with DOI 10.5555/sleep.2020.043: F02 -> reviews/Kim-2020-Blue-Light-Filters-Insomnia-Meta-Analysis.txt (published)",
+      "matches": [
+        {
+          "file_id": "F02",
+          "final_path": "reviews/Kim-2020-Blue-Light-Filters-Insomnia-Meta-Analysis.txt",
+          "original_path": "Kim2020_blue-light.txt",
+          "title": "Blue Light Filters and Insomnia: A Meta-Analysis",
+          "authors": [
+            "Soo Kim",
+            "Hana Lee"
+          ],
+          "year": 2020,
+          "venue": "Sleep",
+          "doi": "10.5555/sleep.2020.043",
+          "doc_type": "review",
+          "version": "published",
+          "status": "ok",
+          "tags": [
+            "blue-light",
+            "insomnia",
+            "meta-analysis",
+            "filter"
+          ],
+          "sha256": "dbe2732aa2b1d491234f674695ac4e9b3e6cf854d5386c7e0782cf761c5f8f7e",
+          "role_final": "document",
+          "duplicate_of": null,
+          "family_id": "WF-02",
+          "aliases": []
+        }
+      ],
+      "evidence": [
+        {
+          "type": "version_family",
+          "family_id": "WF-02",
+          "canonical": "F02",
+          "members": [
+            {
+              "file_id": "F02",
+              "version": "published",
+              "doc_type": "review",
+              "original_path": "Kim2020_blue-light.txt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": "List all supplements.",
+      "intent": "supplements",
+      "answer": "1 supplement file(s): F09 -> supplements/Smith-2024-Supplementary-Table-S1-Baseline-Characteristics.txt",
+      "matches": [
+        {
+          "file_id": "F09",
+          "final_path": "supplements/Smith-2024-Supplementary-Table-S1-Baseline-Characteristics.txt",
+          "original_path": "supplementary_table_S1.txt",
+          "title": "Supplementary Table S1: Baseline Characteristics",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee",
+            "Carol Ng"
+          ],
+          "year": 2024,
+          "venue": "Journal of Sleep Research",
+          "doi": "10.5555/sleep.2024.001",
+          "doc_type": "supplement",
+          "version": "supplement",
+          "status": "ok",
+          "tags": [
+            "baseline-characteristic",
+            "supplementary"
+          ],
+          "sha256": "82153279c75d5649b66cd3b99b7c9e04c1bd30597176419e385997786f5e94bc",
+          "role_final": "supplement",
+          "duplicate_of": null,
+          "family_id": null,
+          "aliases": []
+        }
+      ],
+      "evidence": [
+        {
+          "type": "supplement_to",
+          "source_file": "F09",
+          "target_file": "F07",
+          "raw": "- supplementary_table_S1.txt is supplementary material for paper_final_v3.txt.",
+          "locator": "README_versions.md#L4",
+          "note": "admin relation"
+        }
+      ]
+    },
+    {
+      "query": "Which files are duplicates?",
+      "intent": "duplicates",
+      "answer": "1 duplicate file(s) archived; 1 duplicate group(s): F04 <- F08 (sha256 match)",
+      "matches": [
+        {
+          "file_id": "F08",
+          "final_path": "_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-duplicate.txt",
+          "original_path": "smith_2023_duplicate_copy.txt",
+          "title": "Rhythmic Light and Sleep Onset: A Pilot Study",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee"
+          ],
+          "year": 2023,
+          "venue": "bioRxiv",
+          "doi": null,
+          "doc_type": "preprint",
+          "version": "preprint",
+          "status": "ok",
+          "tags": [
+            "rhythmic-light",
+            "sleep-onset",
+            "pilot"
+          ],
+          "sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+          "role_final": "archived_duplicate",
+          "duplicate_of": "F04",
+          "family_id": "WF-03",
+          "aliases": [
+            "smith duplicate"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "type": "duplicate_group",
+          "canonical_file_id": "F04",
+          "duplicates": [
+            "F08"
+          ],
+          "match": "sha256",
+          "sha256": "e112bb965475cb19",
+          "evidence": [
+            "Smith2023_preprint.txt",
+            "smith_2023_duplicate_copy.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "query": "Find studies about insomnia.",
+      "intent": "search",
+      "answer": "1 matching file(s): F02 (Blue Light Filters and Insomnia: A Meta-Analysis, 2020, published)",
+      "matches": [
+        {
+          "file_id": "F02",
+          "final_path": "reviews/Kim-2020-Blue-Light-Filters-Insomnia-Meta-Analysis.txt",
+          "original_path": "Kim2020_blue-light.txt",
+          "title": "Blue Light Filters and Insomnia: A Meta-Analysis",
+          "authors": [
+            "Soo Kim",
+            "Hana Lee"
+          ],
+          "year": 2020,
+          "venue": "Sleep",
+          "doi": "10.5555/sleep.2020.043",
+          "doc_type": "review",
+          "version": "published",
+          "status": "ok",
+          "tags": [
+            "blue-light",
+            "insomnia",
+            "meta-analysis",
+            "filter"
+          ],
+          "sha256": "dbe2732aa2b1d491234f674695ac4e9b3e6cf854d5386c7e0782cf761c5f8f7e",
+          "role_final": "document",
+          "duplicate_of": null,
+          "family_id": "WF-02",
+          "aliases": [],
+          "score": 8.0
+        }
+      ],
+      "evidence": [
+        {
+          "type": "lexical_match",
+          "query_terms": [
+            "studies",
+            "insomnia"
+          ],
+          "matches": [
+            {
+              "file_id": "F02",
+              "score": 8.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": "What is the alias publisher_final.pdf?",
+      "intent": "alias_lookup",
+      "answer": "Alias 'publisher_final' resolves to F07 -> articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+      "matches": [
+        {
+          "file_id": "F07",
+          "final_path": "articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+          "original_path": "paper_final_v3.txt",
+          "title": "Rhythmic Light and Sleep Onset: A Randomized Crossover Trial",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee",
+            "Carol Ng"
+          ],
+          "year": 2024,
+          "venue": "Journal of Sleep Research",
+          "doi": "10.5555/sleep.2024.001",
+          "doc_type": "journal-article",
+          "version": "published",
+          "status": "ok",
+          "tags": [
+            "rhythmic-light",
+            "sleep-onset",
+            "randomized-trial",
+            "circadian"
+          ],
+          "sha256": "d23f4a3f0f940e21685f0afc2bab1639dec3c756d7e20907d949752746e6497d",
+          "role_final": "document",
+          "duplicate_of": null,
+          "family_id": "WF-03",
+          "aliases": [
+            "publisher_final",
+            "final_v3",
+            "publisher_final.pdf"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "type": "alias",
+          "alias": "publisher_final",
+          "file_id": "F07"
+        }
+      ]
+    },
+    {
+      "query": "Which files are unreadable or quarantined?",
+      "intent": "recovery_status",
+      "answer": "1 file(s) quarantined/unreadable: F06 (empty, path=_quarantine/articles/Brown-1998-Archived-Sleep-Survey-1998.txt)",
+      "matches": [
+        {
+          "file_id": "F06",
+          "final_path": "_quarantine/articles/Brown-1998-Archived-Sleep-Survey-1998.txt",
+          "original_path": "old_scan.txt",
+          "title": "Archived Sleep Survey 1998",
+          "authors": [
+            "Brown, C.",
+            "Evans, D."
+          ],
+          "year": 1998,
+          "venue": "Sleep Health Archives",
+          "doi": null,
+          "doc_type": "journal-article",
+          "version": "published",
+          "status": "empty",
+          "tags": [
+            "sleep-survey",
+            "archive"
+          ],
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "role_final": "quarantined",
+          "duplicate_of": null,
+          "family_id": "WF-04",
+          "aliases": []
+        }
+      ],
+      "evidence": [
+        {
+          "type": "recovery",
+          "records": [
+            {
+              "file_id": "F06",
+              "status": "empty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": "List all files.",
+      "intent": "list",
+      "answer": "9 files in the library: F01->articles/Jones-2021-Evening-Light-Working-Memory-Young-Adults.txt; F02->reviews/Kim-2020-Blue-Light-Filters-Insomnia-Meta-Analysis.txt; F03->_admin/README-versions.md; F04->_archive/versions/WF-03/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-preprint.txt; F05->_admin/metadata.csv; F06->_quarantine/articles/Brown-1998-Archived-Sleep-Survey-1998.txt; F07->articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt; F08->_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-duplicate.txt; F09->supplements/Smith-2024-Supplementary-Table-S1-Baseline-Characteristics.txt",
+      "matches": [
+        {
+          "file_id": "F01",
+          "final_path": "articles/Jones-2021-Evening-Light-Working-Memory-Young-Adults.txt",
+          "original_path": "Jones2021_memory.txt",
+          "title": "Evening Light and Working Memory in Young Adults",
+          "authors": [
+            "Dana Jones",
+            "Omar Haddad"
+          ],
+          "year": 2021,
+          "venue": "Journal of Sleep",
+          "doi": "10.5555/sleep.2021.017",
+          "doc_type": "journal-article",
+          "version": "published",
+          "status": "ok",
+          "tags": [
+            "evening-light",
+            "working-memory",
+            "young-adult"
+          ],
+          "sha256": "81df8883a9ff456950ab68282150b29506ae482a87c5c8e7a760b01111da5f68",
+          "role_final": "document",
+          "duplicate_of": null,
+          "family_id": "WF-01",
+          "aliases": []
+        },
+        {
+          "file_id": "F02",
+          "final_path": "reviews/Kim-2020-Blue-Light-Filters-Insomnia-Meta-Analysis.txt",
+          "original_path": "Kim2020_blue-light.txt",
+          "title": "Blue Light Filters and Insomnia: A Meta-Analysis",
+          "authors": [
+            "Soo Kim",
+            "Hana Lee"
+          ],
+          "year": 2020,
+          "venue": "Sleep",
+          "doi": "10.5555/sleep.2020.043",
+          "doc_type": "review",
+          "version": "published",
+          "status": "ok",
+          "tags": [
+            "blue-light",
+            "insomnia",
+            "meta-analysis",
+            "filter"
+          ],
+          "sha256": "dbe2732aa2b1d491234f674695ac4e9b3e6cf854d5386c7e0782cf761c5f8f7e",
+          "role_final": "document",
+          "duplicate_of": null,
+          "family_id": "WF-02",
+          "aliases": []
+        },
+        {
+          "file_id": "F03",
+          "final_path": "_admin/README-versions.md",
+          "original_path": "README_versions.md",
+          "title": null,
+          "authors": null,
+          "year": null,
+          "venue": null,
+          "doi": null,
+          "doc_type": "admin_notes",
+          "version": "admin",
+          "status": "ok",
+          "tags": [],
+          "sha256": "d640d03c7cdc367b02eca0067a25461189101ff9c7aeaa9fb47e4eb2f20fa295",
+          "role_final": "admin_notes",
+          "duplicate_of": null,
+          "family_id": null,
+          "aliases": []
+        },
+        {
+          "file_id": "F04",
+          "final_path": "_archive/versions/WF-03/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-preprint.txt",
+          "original_path": "Smith2023_preprint.txt",
+          "title": "Rhythmic Light and Sleep Onset: A Pilot Study",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee"
+          ],
+          "year": 2023,
+          "venue": "bioRxiv",
+          "doi": null,
+          "doc_type": "preprint",
+          "version": "preprint",
+          "status": "ok",
+          "tags": [
+            "rhythmic-light",
+            "sleep-onset",
+            "pilot"
+          ],
+          "sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+          "role_final": "archived_version",
+          "duplicate_of": null,
+          "family_id": "WF-03",
+          "aliases": [
+            "smith2023preprint",
+            "Smith_2023_pilot",
+            "smith2023preprint -> smith2023_preprint.txt"
+          ]
+        },
+        {
+          "file_id": "F05",
+          "final_path": "_admin/metadata.csv",
+          "original_path": "metadata.csv",
+          "title": null,
+          "authors": null,
+          "year": null,
+          "venue": null,
+          "doi": null,
+          "doc_type": "metadata",
+          "version": "admin",
+          "status": "ok",
+          "tags": [],
+          "sha256": "19481d14a2226b707582965e3d26ca5364ce55dfe11f5065493d3b6bebcff647",
+          "role_final": "metadata",
+          "duplicate_of": null,
+          "family_id": null,
+          "aliases": []
+        },
+        {
+          "file_id": "F06",
+          "final_path": "_quarantine/articles/Brown-1998-Archived-Sleep-Survey-1998.txt",
+          "original_path": "old_scan.txt",
+          "title": "Archived Sleep Survey 1998",
+          "authors": [
+            "Brown, C.",
+            "Evans, D."
+          ],
+          "year": 1998,
+          "venue": "Sleep Health Archives",
+          "doi": null,
+          "doc_type": "journal-article",
+          "version": "published",
+          "status": "empty",
+          "tags": [
+            "sleep-survey",
+            "archive"
+          ],
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "role_final": "quarantined",
+          "duplicate_of": null,
+          "family_id": "WF-04",
+          "aliases": []
+        },
+        {
+          "file_id": "F07",
+          "final_path": "articles/Smith-2024-Rhythmic-Light-Sleep-Onset-Randomized-Crossover.txt",
+          "original_path": "paper_final_v3.txt",
+          "title": "Rhythmic Light and Sleep Onset: A Randomized Crossover Trial",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee",
+            "Carol Ng"
+          ],
+          "year": 2024,
+          "venue": "Journal of Sleep Research",
+          "doi": "10.5555/sleep.2024.001",
+          "doc_type": "journal-article",
+          "version": "published",
+          "status": "ok",
+          "tags": [
+            "rhythmic-light",
+            "sleep-onset",
+            "randomized-trial",
+            "circadian"
+          ],
+          "sha256": "d23f4a3f0f940e21685f0afc2bab1639dec3c756d7e20907d949752746e6497d",
+          "role_final": "document",
+          "duplicate_of": null,
+          "family_id": "WF-03",
+          "aliases": [
+            "publisher_final",
+            "final_v3",
+            "publisher_final.pdf"
+          ]
+        },
+        {
+          "file_id": "F08",
+          "final_path": "_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-duplicate.txt",
+          "original_path": "smith_2023_duplicate_copy.txt",
+          "title": "Rhythmic Light and Sleep Onset: A Pilot Study",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee"
+          ],
+          "year": 2023,
+          "venue": "bioRxiv",
+          "doi": null,
+          "doc_type": "preprint",
+          "version": "preprint",
+          "status": "ok",
+          "tags": [
+            "rhythmic-light",
+            "sleep-onset",
+            "pilot"
+          ],
+          "sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68",
+          "role_final": "archived_duplicate",
+          "duplicate_of": "F04",
+          "family_id": "WF-03",
+          "aliases": [
+            "smith duplicate"
+          ]
+        },
+        {
+          "file_id": "F09",
+          "final_path": "supplements/Smith-2024-Supplementary-Table-S1-Baseline-Characteristics.txt",
+          "original_path": "supplementary_table_S1.txt",
+          "title": "Supplementary Table S1: Baseline Characteristics",
+          "authors": [
+            "Alice Smith",
+            "Bob Lee",
+            "Carol Ng"
+          ],
+          "year": 2024,
+          "venue": "Journal of Sleep Research",
+          "doi": "10.5555/sleep.2024.001",
+          "doc_type": "supplement",
+          "version": "supplement",
+          "status": "ok",
+          "tags": [
+            "baseline-characteristic",
+            "supplementary"
+          ],
+          "sha256": "82153279c75d5649b66cd3b99b7c9e04c1bd30597176419e385997786f5e94bc",
+          "role_final": "supplement",
+          "duplicate_of": null,
+          "family_id": null,
+          "aliases": []
+        }
+      ],
+      "evidence": []
+    }
+  ],
+  "index": {
+    "n_records": 9,
+    "n_aliases": 7,
+    "n_relations": 4
+  },
+  "note": "Answers are computed from the final manifest/index only; no network or invented metadata."
+}

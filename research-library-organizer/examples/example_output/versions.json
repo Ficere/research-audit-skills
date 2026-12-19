@@ -1,0 +1,132 @@
+{
+  "n_families": 4,
+  "families": [
+    {
+      "family_id": "WF-01",
+      "work_key": "doi:10.5555/sleep.2021.017",
+      "canonical_file_id": "F01",
+      "title": "Evening Light and Working Memory in Young Adults",
+      "doi": "10.5555/sleep.2021.017",
+      "members": [
+        {
+          "file_id": "F01",
+          "version": "published",
+          "doc_type": "journal-article",
+          "original_path": "Jones2021_memory.txt"
+        }
+      ],
+      "relations": [],
+      "supplements": [],
+      "errata": [],
+      "decision": "keep canonical in its category; archive other versions under _archive/versions/WF-01"
+    },
+    {
+      "family_id": "WF-02",
+      "work_key": "doi:10.5555/sleep.2020.043",
+      "canonical_file_id": "F02",
+      "title": "Blue Light Filters and Insomnia: A Meta-Analysis",
+      "doi": "10.5555/sleep.2020.043",
+      "members": [
+        {
+          "file_id": "F02",
+          "version": "published",
+          "doc_type": "review",
+          "original_path": "Kim2020_blue-light.txt"
+        }
+      ],
+      "relations": [],
+      "supplements": [],
+      "errata": [],
+      "decision": "keep canonical in its category; archive other versions under _archive/versions/WF-02"
+    },
+    {
+      "family_id": "WF-03",
+      "work_key": "doi:10.5555/sleep.2024.001",
+      "canonical_file_id": "F07",
+      "title": "Rhythmic Light and Sleep Onset: A Randomized Crossover Trial",
+      "doi": "10.5555/sleep.2024.001",
+      "members": [
+        {
+          "file_id": "F07",
+          "version": "published",
+          "doc_type": "journal-article",
+          "original_path": "paper_final_v3.txt"
+        },
+        {
+          "file_id": "F04",
+          "version": "preprint",
+          "doc_type": "preprint",
+          "original_path": "Smith2023_preprint.txt"
+        },
+        {
+          "file_id": "F08",
+          "version": "preprint",
+          "doc_type": "preprint",
+          "original_path": "smith_2023_duplicate_copy.txt"
+        }
+      ],
+      "relations": [
+        {
+          "type": "published_version_of",
+          "source_file": "F07",
+          "target_file": "F04",
+          "locator": "README_versions.md#L3"
+        },
+        {
+          "type": "duplicate_of",
+          "source_file": "F08",
+          "target_file": "F04",
+          "locator": "README_versions.md#L5"
+        },
+        {
+          "type": "alias_of",
+          "source_file": "F07",
+          "target_file": "F07",
+          "locator": "README_versions.md#L6"
+        }
+      ],
+      "supplements": [
+        "F09"
+      ],
+      "errata": [],
+      "decision": "keep canonical in its category; archive other versions under _archive/versions/WF-03"
+    },
+    {
+      "family_id": "WF-04",
+      "work_key": "title:archived sleep survey 1998:brown:1998",
+      "canonical_file_id": "F06",
+      "title": "Archived Sleep Survey 1998",
+      "doi": null,
+      "members": [
+        {
+          "file_id": "F06",
+          "version": "published",
+          "doc_type": "journal-article",
+          "original_path": "old_scan.txt"
+        }
+      ],
+      "relations": [],
+      "supplements": [],
+      "errata": [],
+      "decision": "keep canonical in its category; archive other versions under _archive/versions/WF-04"
+    }
+  ],
+  "policy": "canonical priority published > accepted > revised > conference > preprint > thesis; other versions archived under _archive/versions/<family>; supplements/errata stay in their categories with a relation to the parent.",
+  "quarantine": [
+    {
+      "file_id": "F06",
+      "status": "empty",
+      "recovered_fields": [
+        "title",
+        "authors",
+        "year",
+        "venue",
+        "doc_type",
+        "version",
+        "keywords",
+        "abstract",
+        "notes"
+      ]
+    }
+  ]
+}

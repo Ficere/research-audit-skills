@@ -1,0 +1,27 @@
+{
+  "n_groups": 1,
+  "groups": [
+    {
+      "canonical_file_id": "F04",
+      "duplicates": [
+        "F08"
+      ],
+      "match": "sha256",
+      "sha256": "e112bb965475cb19",
+      "evidence": [
+        "Smith2023_preprint.txt",
+        "smith_2023_duplicate_copy.txt"
+      ]
+    }
+  ],
+  "archived": [
+    {
+      "file_id": "F08",
+      "original_path": "smith_2023_duplicate_copy.txt",
+      "final_path": "_archive/duplicates/F04-Rhythmic-Light-and-Sleep-Onset-A-Pilot-Study/Smith-2023-Rhythmic-Light-Sleep-Onset-Pilot-duplicate.txt",
+      "duplicate_of": "F04",
+      "sha256": "e112bb965475cb197e33a1bf0f0426b9eead167a121911250ed2107d8e981d68"
+    }
+  ],
+  "policy": "same sha256 => exact duplicate; canonical kept; others archived under _archive/duplicates/<canonical_file_id>/; never deleted."
+}
