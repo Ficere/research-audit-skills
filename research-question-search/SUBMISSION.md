@@ -99,8 +99,8 @@ python3 "$SKILL/scripts/validate_output.py" --input "$I" --work "$W" --output "$
 
 - **拆解**：问题"GNN pretraining 是否改善 molecular property prediction，机制是什么"→ 5 个子问题
   （core must / mechanism must / comparison must / methods should / counter should），时间窗 2018–2024 提取正确。
-- **术语**：3 个概念共 24 个变体；case 变体 `GNN`/`pre-training` 等 verified=true，规则生成（如复数
-  `graph neural networks` 之外的新增）verified=false；1 个碰撞被记录。
+- **术语**：3 个概念共 24 个变体；case 变体 `GNN`/`pre-training` 等 verified=true，规则生成变体
+  verified=false；无跨概念碰撞（`collisions=[]`）。
 - **查询计划**：3 条 provided 查询（q1 openalex / q2 europepmc / q3 pubmed）原样保留并映射到子问题；
   21 条 planned（Round 1 核心 15 + Round 2 facet 6），总数 24 = 预算上限；q1/q2/q3 命中 3/5/4 条唯一记录，
   precision 0.667/1.0/0.75。
