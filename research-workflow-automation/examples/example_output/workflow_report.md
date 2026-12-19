@@ -38,14 +38,14 @@ Status: **ok**
 
 ## Failures and recovery
 
-- [http] not_found http://127.0.0.1:52424/lib.json — HTTP 404 (recovered=False)
-- [http] not_found http://127.0.0.1:52424/lib/nope.json?_size=50 — HTTP 404 (recovered=False)
-- [http] not_found http://127.0.0.1:52424/lib/nope.csv?_size=max — HTTP 404 (recovered=False)
-- [http] not_found http://127.0.0.1:52424/lib/nope?_size=10 — HTTP 404 (recovered=False)
-- [http] cross_origin_redirect http://127.0.0.1:52424/redir — cross-origin redirect (302) to http://example.invalid/elsewhere (recovered=False)
-- [http] timeout http://127.0.0.1:52424/slow.json — request timed out after 0.4s (recovered=False)
-- [http] permission_denied http://127.0.0.1:52424/forbidden.json — HTTP 403 (recovered=False)
-- [http] not_found http://127.0.0.1:52424/missing.json — HTTP 404 (recovered=False)
+- [http] not_found http://127.0.0.1:52517/lib.json — HTTP 404 (recovered=False)
+- [http] not_found http://127.0.0.1:52517/lib/nope.json?_size=50 — HTTP 404 (recovered=False)
+- [http] not_found http://127.0.0.1:52517/lib/nope.csv?_size=max — HTTP 404 (recovered=False)
+- [http] not_found http://127.0.0.1:52517/lib/nope?_size=10 — HTTP 404 (recovered=False)
+- [http] cross_origin_redirect http://127.0.0.1:52517/redir — cross-origin redirect (302) to http://example.invalid/elsewhere (recovered=False)
+- [http] timeout http://127.0.0.1:52517/slow.json — request timed out after 0.4s (recovered=False)
+- [http] permission_denied http://127.0.0.1:52517/forbidden.json — HTTP 403 (recovered=False)
+- [http] not_found http://127.0.0.1:52517/missing.json — HTTP 404 (recovered=False)
 
 ## Sources
 

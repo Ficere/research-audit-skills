@@ -25,6 +25,18 @@ def main():
         except OSError:
             db = None
     if not db:
+        input_dir = Path(manifest.get("input_dir") or "/input")
+        for h in manifest.get("db_hints") or []:
+            val = str(h.get("value") or "").strip()
+            if not val.lower().endswith((".sqlite", ".sqlite3", ".db")):
+                continue
+            cand = Path(val)
+            if not cand.is_absolute():
+                cand = input_dir / val
+            if cand.exists() and cand.is_file():
+                db = str(cand.resolve())
+                break
+    if not db:
         cands = manifest.get("db_candidates") or []
         if cands:
             db = cands[0].get("abs_path") or cands[0].get("path")

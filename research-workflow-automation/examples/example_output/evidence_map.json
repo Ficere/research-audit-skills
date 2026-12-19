@@ -66,182 +66,182 @@
   "http_requests": [
     {
       "step_id": "http_0001",
-      "url": "http://127.0.0.1:52424/",
+      "url": "http://127.0.0.1:52517/",
       "status": 200,
       "ok": true,
       "bytes": 78,
       "sha256": "9767023fc78a3be3f5ca1e485fdca3488071b6ba4bd9ae7e374ca019278d3914",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "root"
     },
     {
       "step_id": "http_0002",
-      "url": "http://127.0.0.1:52424/lib",
+      "url": "http://127.0.0.1:52517/lib",
       "status": 200,
       "ok": true,
       "bytes": 68,
       "sha256": "33f83b0ccb4316d51ec6317af759efdf6a9905b7b6b11fb7e6ddfba24e41d4a1",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "database page"
     },
     {
       "step_id": "http_0003",
-      "url": "http://127.0.0.1:52424/-/versions.json",
+      "url": "http://127.0.0.1:52517/-/versions.json",
       "status": 200,
       "ok": true,
       "bytes": 53,
       "sha256": "e0b4181c61724a5017a0f882a845bd9416a69309e34a994fa12f22865f9ea757",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "versions"
     },
     {
       "step_id": "http_0004",
-      "url": "http://127.0.0.1:52424/lib.json",
+      "url": "http://127.0.0.1:52517/lib.json",
       "status": 404,
       "ok": false,
       "bytes": 22,
       "sha256": "edc3eb965bbb9f431defb60c6a5610cc050bbb9e8a8765dff9cb380efe2f0aa0",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "database json"
     },
     {
       "step_id": "http_0005",
-      "url": "http://127.0.0.1:52424/lib/items.json?_size=2",
+      "url": "http://127.0.0.1:52517/lib/items.json?_size=2",
       "status": 200,
       "ok": true,
       "bytes": 414,
-      "sha256": "fb7a563776c137ebff0d5bf6d4366578e92033a2ee62df9e44608a300131e0d9",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "sha256": "20a7e00e264dbd54bb24637e468cabe5517260ebb26ccb80d7d49e7cfe825383",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "table json page"
     },
     {
       "step_id": "http_0006",
-      "url": "http://127.0.0.1:52424/lib/items.json?_size=2&_next=2",
+      "url": "http://127.0.0.1:52517/lib/items.json?_size=2&_next=2",
       "status": 200,
       "ok": true,
       "bytes": 400,
-      "sha256": "38e8aef22fc5d990945971491ce180092d7b3ec538727e5f934c2f165a9ac1b3",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "sha256": "e61182e0c98b1766402e8a83e449ac0addeea0652a1d6c8db123536de736d2f7",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "table json page"
     },
     {
       "step_id": "http_0007",
-      "url": "http://127.0.0.1:52424/lib/items.json?_size=2&_next=4",
+      "url": "http://127.0.0.1:52517/lib/items.json?_size=2&_next=4",
       "status": 200,
       "ok": true,
       "bytes": 253,
       "sha256": "296b073461675e2667058a099fad41f0c3b0597d620c912ac902dc8e57bff3a2",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "table json page"
     },
     {
       "step_id": "http_0008",
-      "url": "http://127.0.0.1:52424/lib/items.csv?_size=max",
+      "url": "http://127.0.0.1:52517/lib/items.csv?_size=max",
       "status": 200,
       "ok": true,
       "bytes": 501,
       "sha256": "5885a34004f298bff5ff762c625ec43358851baa35312c71ac3ec95466c4a0a4",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "table csv"
     },
     {
       "step_id": "http_0009",
-      "url": "http://127.0.0.1:52424/lib/items?_size=2",
+      "url": "http://127.0.0.1:52517/lib/items?_size=2",
       "status": 200,
       "ok": true,
       "bytes": 927,
       "sha256": "5be6882797d43735844c837366ccea6e4984f094b27bba49b4ca65bf961d94fe",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "table html"
     },
     {
       "step_id": "http_0010",
-      "url": "http://127.0.0.1:52424/lib/items.json?year__exact=2024&_size=2",
+      "url": "http://127.0.0.1:52517/lib/items.json?year__exact=2024&_size=2",
       "status": 200,
       "ok": true,
       "bytes": 345,
       "sha256": "b8f04c993e7d3138e90cbcc8e82ecabf8fe6084b0fa4e2f301a1aa759ab22fda",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "table json page"
     },
     {
       "step_id": "http_0011",
-      "url": "http://127.0.0.1:52424/lib/nope.json?_size=50",
+      "url": "http://127.0.0.1:52517/lib/nope.json?_size=50",
       "status": 404,
       "ok": false,
       "bytes": 28,
       "sha256": "38d48bb248df87cd5b00ae7567ce5747b6bd0369d021cbe8a9b649fede8fe928",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "table json page"
     },
     {
       "step_id": "http_0012",
-      "url": "http://127.0.0.1:52424/lib/nope.csv?_size=max",
+      "url": "http://127.0.0.1:52517/lib/nope.csv?_size=max",
       "status": 404,
       "ok": false,
       "bytes": 28,
       "sha256": "38d48bb248df87cd5b00ae7567ce5747b6bd0369d021cbe8a9b649fede8fe928",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "table csv"
     },
     {
       "step_id": "http_0013",
-      "url": "http://127.0.0.1:52424/lib/nope?_size=10",
+      "url": "http://127.0.0.1:52517/lib/nope?_size=10",
       "status": 404,
       "ok": false,
       "bytes": 28,
       "sha256": "38d48bb248df87cd5b00ae7567ce5747b6bd0369d021cbe8a9b649fede8fe928",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": "table html"
     },
     {
       "step_id": "http_0014",
-      "url": "http://127.0.0.1:52424/redir",
+      "url": "http://127.0.0.1:52517/redir",
       "status": 302,
       "ok": false,
       "bytes": 0,
       "sha256": "",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": ""
     },
     {
       "step_id": "http_0015",
-      "url": "http://127.0.0.1:52424/slow.json",
+      "url": "http://127.0.0.1:52517/slow.json",
       "status": null,
       "ok": false,
       "bytes": 0,
       "sha256": "",
-      "timestamp": "2026-12-19T03:21:02Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": ""
     },
     {
       "step_id": "http_0016",
-      "url": "http://127.0.0.1:52424/forbidden.json",
+      "url": "http://127.0.0.1:52517/forbidden.json",
       "status": 403,
       "ok": false,
       "bytes": 22,
       "sha256": "387fe73d9abe7e6c32a0eb6113efea98dea609edefe9c3b4c9788fcaaef1603b",
-      "timestamp": "2026-12-19T03:21:03Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": ""
     },
     {
       "step_id": "http_0017",
-      "url": "http://127.0.0.1:52424/missing.json",
+      "url": "http://127.0.0.1:52517/missing.json",
       "status": 404,
       "ok": false,
       "bytes": 22,
       "sha256": "edc3eb965bbb9f431defb60c6a5610cc050bbb9e8a8765dff9cb380efe2f0aa0",
-      "timestamp": "2026-12-19T03:21:03Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": ""
     },
     {
       "step_id": "http_0018",
-      "url": "http://127.0.0.1:52424/badjson.json",
+      "url": "http://127.0.0.1:52517/badjson.json",
       "status": 200,
       "ok": true,
       "bytes": 16,
       "sha256": "5d2f9a2d1fed2742c527f2ebe668b6c98ab1fba3caf8d4148f81716493b1e72d",
-      "timestamp": "2026-12-19T03:21:03Z",
+      "timestamp": "2026-12-19T03:21:54Z",
       "label": ""
     }
   ],
@@ -323,19 +323,19 @@
       "failures": [
         {
           "kind": "not_found",
-          "url": "http://127.0.0.1:52424/lib/nope.json?_size=50",
+          "url": "http://127.0.0.1:52517/lib/nope.json?_size=50",
           "status": 404,
           "error": "HTTP 404"
         },
         {
           "kind": "not_found",
-          "url": "http://127.0.0.1:52424/lib/nope.csv?_size=max",
+          "url": "http://127.0.0.1:52517/lib/nope.csv?_size=max",
           "status": 404,
           "error": "HTTP 404"
         },
         {
           "kind": "not_found",
-          "url": "http://127.0.0.1:52424/lib/nope?_size=10",
+          "url": "http://127.0.0.1:52517/lib/nope?_size=10",
           "status": 404,
           "error": "HTTP 404"
         }
@@ -346,7 +346,7 @@
     }
   },
   "datasette_probe": {
-    "base_url": "http://127.0.0.1:52424",
+    "base_url": "http://127.0.0.1:52517",
     "root_ok": true,
     "root_kind": "ok",
     "root_status": 200,

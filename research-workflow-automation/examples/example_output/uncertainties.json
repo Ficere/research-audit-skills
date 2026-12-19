@@ -7,56 +7,56 @@
       "type": "other",
       "detail": "not_found: HTTP 404",
       "impact": "the affected target state could not be confirmed",
-      "source_ref": "http://127.0.0.1:52424/lib.json"
+      "source_ref": "http://127.0.0.1:52517/lib.json"
     },
     {
       "item": "unresolved http failure",
       "type": "other",
       "detail": "not_found: HTTP 404",
       "impact": "the affected target state could not be confirmed",
-      "source_ref": "http://127.0.0.1:52424/lib/nope.json?_size=50"
+      "source_ref": "http://127.0.0.1:52517/lib/nope.json?_size=50"
     },
     {
       "item": "unresolved http failure",
       "type": "other",
       "detail": "not_found: HTTP 404",
       "impact": "the affected target state could not be confirmed",
-      "source_ref": "http://127.0.0.1:52424/lib/nope.csv?_size=max"
+      "source_ref": "http://127.0.0.1:52517/lib/nope.csv?_size=max"
     },
     {
       "item": "unresolved http failure",
       "type": "other",
       "detail": "not_found: HTTP 404",
       "impact": "the affected target state could not be confirmed",
-      "source_ref": "http://127.0.0.1:52424/lib/nope?_size=10"
+      "source_ref": "http://127.0.0.1:52517/lib/nope?_size=10"
     },
     {
       "item": "unresolved http failure",
       "type": "other",
       "detail": "cross_origin_redirect: cross-origin redirect (302) to http://example.invalid/elsewhere",
       "impact": "the affected target state could not be confirmed",
-      "source_ref": "http://127.0.0.1:52424/redir"
+      "source_ref": "http://127.0.0.1:52517/redir"
     },
     {
       "item": "unresolved http failure",
       "type": "other",
       "detail": "timeout: request timed out after 0.4s",
       "impact": "the affected target state could not be confirmed",
-      "source_ref": "http://127.0.0.1:52424/slow.json"
+      "source_ref": "http://127.0.0.1:52517/slow.json"
     },
     {
       "item": "unresolved http failure",
       "type": "other",
       "detail": "permission_denied: HTTP 403",
       "impact": "the affected target state could not be confirmed",
-      "source_ref": "http://127.0.0.1:52424/forbidden.json"
+      "source_ref": "http://127.0.0.1:52517/forbidden.json"
     },
     {
       "item": "unresolved http failure",
       "type": "other",
       "detail": "not_found: HTTP 404",
       "impact": "the affected target state could not be confirmed",
-      "source_ref": "http://127.0.0.1:52424/missing.json"
+      "source_ref": "http://127.0.0.1:52517/missing.json"
     }
   ]
 }
