@@ -1,0 +1,4 @@
+field,name,description
+include,binary,1 if the abstract meets all inclusion criteria
+exclude,binary,1 if the abstract meets any exclusion criterion
+stage,integer,1=title screening; 2=abstract screening

@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-19T00:48:56Z",
+  "duplicate_groups": [
+    {
+      "sha256": "2fdc498fcc0b504f031df7780a1b1867bf7da113535a315daed577f41b52996d",
+      "files": [
+        "library/screening_protocol_v2.md",
+        "library/old_copy_protocol_v2.md"
+      ],
+      "canonical": "library/screening_protocol_v2.md",
+      "reason": "identical bytes (sha256)"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "generated_at": "2026-12-19T00:48:56Z",
+  "nodes": [
+    {
+      "logical_id": "admin_version_notes",
+      "title": null,
+      "versions": [
+        {
+          "doc_id": "D08",
+          "path": "notes/admin_version_notes.md",
+          "title": "Administrative version notes",
+          "version": "v1",
+          "version_status": "current",
+          "status_source": "metadata",
+          "sha256": "01f518f7bc4e34dbef3459b12dfbab7c31cdd9fc24c70a7a0543e84d78fc7a65",
+          "readable": true,
+          "aliases": [
+            "version notes"
+          ],
+          "duplicate_of": null
+        }
+      ],
+      "current_candidates": [
+        "notes/admin_version_notes.md"
+      ],
+      "current_confirmed": true
+    },
+    {
+      "logical_id": "embargo_summary",
+      "title": "Embargoed summary",
+      "versions": [
+        {
+          "doc_id": "D04",
+          "path": "library/embargo_summary.md",
+          "title": "Embargoed summary",
+          "version": "v1",
+          "version_status": "restricted",
+          "status_source": "metadata",
+          "sha256": "ce0707aadca03dd829292c117ea867cd7c6258f2136e6311efeab69e13c5b07c",
+          "readable": false,
+          "aliases": [
+            "embargo"
+          ],
+          "duplicate_of": null
+        }
+      ],
+      "current_candidates": [],
+      "current_confirmed": false
+    },
+    {
+      "logical_id": "label_schema",
+      "title": "Screening label schema",
+      "versions": [
+        {
+          "doc_id": "D05",
+          "path": "library/label_schema.csv",
+          "title": "Screening label schema",
+          "version": "v1",
+          "version_status": "current",
+          "status_source": "metadata",
+          "sha256": "df3c1c5c5ff67189dd61c94ff3f50f3e981772e0e06c0a3e14128897320202a6",
+          "readable": true,
+          "aliases": [
+            "label schema"
+          ],
+          "duplicate_of": null
+        }
+      ],
+      "current_candidates": [
+        "library/label_schema.csv"
+      ],
+      "current_confirmed": true
+    },
+    {
+      "logical_id": "library_readme",
+      "title": "Screening library README",
+      "versions": [
+        {
+          "doc_id": "D06",
+          "path": "library/README_library.md",
+          "title": "Screening library README",
+          "version": "v1",
+          "version_status": "current",
+          "status_source": "metadata",
+          "sha256": "31fe3674b82e84c9118bd6cd28877ef0b4a3d28412c09559c1eadf797f4cda56",
+          "readable": true,
+          "aliases": [],
+          "duplicate_of": null
+        }
+      ],
+      "current_candidates": [
+        "library/README_library.md"
+      ],
+      "current_confirmed": true
+    },
+    {
+      "logical_id": "screening_protocol",
+      "title": "Screening Protocol v2 (old copy)",
+      "versions": [
+        {
+          "doc_id": "D07",
+          "path": "library/old_copy_protocol_v2.md",
+          "title": "Screening Protocol v2 (old copy)",
+          "version": "v2",
+          "version_status": "current",
+          "status_source": "metadata",
+          "sha256": "2fdc498fcc0b504f031df7780a1b1867bf7da113535a315daed577f41b52996d",
+          "readable": true,
+          "aliases": [],
+          "duplicate_of": "library/screening_protocol_v2.md"
+        },
+        {
+          "doc_id": "D01",
+          "path": "library/screening_protocol_v1.md",
+          "title": "Screening Protocol v1",
+          "version": "v1",
+          "version_status": "superseded",
+          "status_source": "metadata",
+          "sha256": "15d1df21e9c9cbb6c57e318b97efbf3b85d7de9ddbfd81c4ffd74908750837b2",
+          "readable": true,
+          "aliases": [
+            "SOP-old"
+          ],
+          "duplicate_of": null
+        },
+        {
+          "doc_id": "D02",
+          "path": "library/screening_protocol_v2.md",
+          "title": "Screening Protocol v2",
+          "version": "v2",
+          "version_status": "current",
+          "status_source": "metadata",
+          "sha256": "2fdc498fcc0b504f031df7780a1b1867bf7da113535a315daed577f41b52996d",
+          "readable": true,
+          "aliases": [
+            "SOP",
+            "screening SOP"
+          ],
+          "duplicate_of": null
+        },
+        {
+          "doc_id": "D03",
+          "path": "library/screening_protocol_v3_draft.md",
+          "title": "Screening Protocol v3 (draft)",
+          "version": "v3-draft",
+          "version_status": "draft",
+          "status_source": "metadata",
+          "sha256": "26b565acc6794847c806babe5a44dfdd30dbff2fff9913417ce429b46dd2d745",
+          "readable": true,
+          "aliases": [
+            "SOP-draft"
+          ],
+          "duplicate_of": null
+        }
+      ],
+      "current_candidates": [
+        "library/screening_protocol_v2.md"
+      ],
+      "current_confirmed": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "library/screening_protocol_v2.md",
+      "to": "library/screening_protocol_v1.md",
+      "doc_from": null,
+      "doc_to": "D01",
+      "relation": "supersedes",
+      "evidence": "library/screening_protocol_v1.md#metadata"
+    },
+    {
+      "from": "library/screening_protocol_v2.md",
+      "to": "library/screening_protocol_v1.md",
+      "doc_from": "D02",
+      "doc_to": "D01",
+      "relation": "supersedes",
+      "evidence": "library/screening_protocol_v2.md#metadata"
+    }
+  ],
+  "alias_map": {
+    "SOP-1": {
+      "targets": [
+        "screening_protocol_v2.md"
+      ],
+      "doc_ids": [
+        "D02"
+      ]
+    }
+  },
+  "inferred_statuses": []
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "REPLACE-WITH-CASE-ID",
+  "answers": [
+    {
+      "question_id": "Q1",
+      "question": "verbatim question from case.json",
+      "status": "answered",
+      "answer": "",
+      "claims": [
+        {
+          "claim_id": "A1",
+          "text": "",
+          "support": "direct",
+          "citations": [
+            {
+              "doc_id": "D01",
+              "file": "path/to/file.md",
+              "version": "v1",
+              "locator": "path/to/file.md#b0001",
+              "quote": "verbatim substring of the indexed chunk (>=15 chars)",
+              "historical_context": false
+            }
+          ]
+        }
+      ],
+      "version_basis": {"used_doc_ids": ["D01"], "why_current": "", "locator": "path/to/notes.md#L1"},
+      "conflict_notes": "",
+      "missing": [],
+      "looked_for": [],
+      "notes": ""
+    }
+  ],
+  "conflicts": [],
+  "uncertainties": [],
+  "limitations": []
+}

@@ -1,0 +1,184 @@
+{
+  "generated_at": "2026-12-19T00:48:56Z",
+  "input_root": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-80dd5ddc/work/selfcheck/input",
+  "recovered_root": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-80dd5ddc/work/selfcheck/recovered",
+  "operations": [
+    {
+      "op_id": "OP001",
+      "op": "copy_mirror",
+      "target": "library/README_library.md",
+      "detail": "copied to recovered/library/library/README_library.md",
+      "source": "library/README_library.md",
+      "result": "ok",
+      "evidence": "sha256:31fe3674b82e84c9118bd6cd28877ef0b4a3d28412c09559c1eadf797f4cda56"
+    },
+    {
+      "op_id": "OP002",
+      "op": "classify",
+      "target": "library/README_library.md",
+      "detail": "status=current -> recovered/current/library_readme/README_library.md",
+      "source": "library/README_library.md",
+      "result": "ok",
+      "evidence": "metadata"
+    },
+    {
+      "op_id": "OP003",
+      "op": "skip_unreadable",
+      "target": "library/embargo_summary.md",
+      "detail": "metadata declares restricted access (restricted)",
+      "source": "library/embargo_summary.md",
+      "result": "skipped",
+      "evidence": "library_inventory.json#issues"
+    },
+    {
+      "op_id": "OP004",
+      "op": "copy_mirror",
+      "target": "library/label_schema.csv",
+      "detail": "copied to recovered/library/library/label_schema.csv",
+      "source": "library/label_schema.csv",
+      "result": "ok",
+      "evidence": "sha256:df3c1c5c5ff67189dd61c94ff3f50f3e981772e0e06c0a3e14128897320202a6"
+    },
+    {
+      "op_id": "OP005",
+      "op": "classify",
+      "target": "library/label_schema.csv",
+      "detail": "status=current -> recovered/current/label_schema/label_schema.csv",
+      "source": "library/label_schema.csv",
+      "result": "ok",
+      "evidence": "metadata"
+    },
+    {
+      "op_id": "OP006",
+      "op": "copy_mirror",
+      "target": "library/old_copy_protocol_v2.md",
+      "detail": "copied to recovered/library/library/old_copy_protocol_v2.md",
+      "source": "library/old_copy_protocol_v2.md",
+      "result": "ok",
+      "evidence": "sha256:2fdc498fcc0b504f031df7780a1b1867bf7da113535a315daed577f41b52996d"
+    },
+    {
+      "op_id": "OP007",
+      "op": "classify",
+      "target": "library/old_copy_protocol_v2.md",
+      "detail": "status=current -> recovered/duplicates/screening_protocol/old_copy_protocol_v2.md",
+      "source": "library/old_copy_protocol_v2.md",
+      "result": "ok",
+      "evidence": "metadata"
+    },
+    {
+      "op_id": "OP008",
+      "op": "dedupe",
+      "target": "library/old_copy_protocol_v2.md",
+      "detail": "duplicate of library/screening_protocol_v2.md (same sha256); kept canonical copy only in current/superseded buckets",
+      "source": "library/old_copy_protocol_v2.md",
+      "result": "ok",
+      "evidence": "sha256:2fdc498fcc0b504f031df7780a1b1867bf7da113535a315daed577f41b52996d"
+    },
+    {
+      "op_id": "OP009",
+      "op": "copy_mirror",
+      "target": "library/screening_protocol_v1.md",
+      "detail": "copied to recovered/library/library/screening_protocol_v1.md",
+      "source": "library/screening_protocol_v1.md",
+      "result": "ok",
+      "evidence": "sha256:15d1df21e9c9cbb6c57e318b97efbf3b85d7de9ddbfd81c4ffd74908750837b2"
+    },
+    {
+      "op_id": "OP010",
+      "op": "classify",
+      "target": "library/screening_protocol_v1.md",
+      "detail": "status=superseded -> recovered/superseded/screening_protocol/screening_protocol_v1.md",
+      "source": "library/screening_protocol_v1.md",
+      "result": "ok",
+      "evidence": "metadata"
+    },
+    {
+      "op_id": "OP011",
+      "op": "copy_mirror",
+      "target": "library/screening_protocol_v2.md",
+      "detail": "copied to recovered/library/library/screening_protocol_v2.md",
+      "source": "library/screening_protocol_v2.md",
+      "result": "ok",
+      "evidence": "sha256:2fdc498fcc0b504f031df7780a1b1867bf7da113535a315daed577f41b52996d"
+    },
+    {
+      "op_id": "OP012",
+      "op": "classify",
+      "target": "library/screening_protocol_v2.md",
+      "detail": "status=current -> recovered/current/screening_protocol/screening_protocol_v2.md",
+      "source": "library/screening_protocol_v2.md",
+      "result": "ok",
+      "evidence": "metadata"
+    },
+    {
+      "op_id": "OP013",
+      "op": "copy_mirror",
+      "target": "library/screening_protocol_v3_draft.md",
+      "detail": "copied to recovered/library/library/screening_protocol_v3_draft.md",
+      "source": "library/screening_protocol_v3_draft.md",
+      "result": "ok",
+      "evidence": "sha256:26b565acc6794847c806babe5a44dfdd30dbff2fff9913417ce429b46dd2d745"
+    },
+    {
+      "op_id": "OP014",
+      "op": "classify",
+      "target": "library/screening_protocol_v3_draft.md",
+      "detail": "status=draft -> recovered/drafts/screening_protocol/screening_protocol_v3_draft.md",
+      "source": "library/screening_protocol_v3_draft.md",
+      "result": "ok",
+      "evidence": "metadata"
+    },
+    {
+      "op_id": "OP015",
+      "op": "copy_mirror",
+      "target": "notes/admin_version_notes.md",
+      "detail": "copied to recovered/library/notes/admin_version_notes.md",
+      "source": "notes/admin_version_notes.md",
+      "result": "ok",
+      "evidence": "sha256:01f518f7bc4e34dbef3459b12dfbab7c31cdd9fc24c70a7a0543e84d78fc7a65"
+    },
+    {
+      "op_id": "OP016",
+      "op": "alias_resolve",
+      "target": "SOP-1",
+      "detail": "alias -> ['screening_protocol_v2.md'] (doc_ids=['D02'], status=[])",
+      "source": "library_inventory.json#alias_map",
+      "result": "ok",
+      "evidence": "library_inventory.json#alias_map"
+    }
+  ],
+  "summary": {
+    "operations": 16,
+    "by_op": {
+      "alias_resolve": 1,
+      "classify": 6,
+      "copy_mirror": 7,
+      "dedupe": 1,
+      "skip_unreadable": 1
+    },
+    "by_result": {
+      "ok": 15,
+      "skipped": 1
+    },
+    "unreadable": [
+      "library/embargo_summary.md"
+    ],
+    "issues": [
+      {
+        "path": "library/embargo_summary.md",
+        "issue": "unreadable",
+        "reason": "metadata declares restricted access (restricted)"
+      }
+    ],
+    "aliases": 1
+  },
+  "recovered_layout": {
+    "current": "recovered/current/<logical_id>/<file>",
+    "superseded": "recovered/superseded/<logical_id>/<file>",
+    "drafts": "recovered/drafts/<logical_id>/<file>",
+    "archived": "recovered/archived/<logical_id>/<file>",
+    "duplicates": "recovered/duplicates/<logical_id>/<file>",
+    "unclassified": "recovered/unclassified/<logical_id>/<file>"
+  }
+}

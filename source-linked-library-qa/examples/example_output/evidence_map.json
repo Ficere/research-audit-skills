@@ -1,0 +1,243 @@
+{
+  "case_id": "SYN-LIBQA-01",
+  "generated_at": "2026-12-19T00:48:56Z",
+  "questions": [
+    {
+      "question_id": "Q1",
+      "question": "What is the current screening threshold for recall@20, and who approves it?",
+      "status": "answered",
+      "claims": [
+        {
+          "claim_id": "A1",
+          "text": "The current screening protocol requires recall@20 >= 0.70 on the held-out calibration set.",
+          "support": "direct",
+          "citations": [
+            {
+              "citation_id": "CIT001",
+              "question_id": "Q1",
+              "claim_id": "A1",
+              "doc_id": "D02",
+              "file": "library/screening_protocol_v2.md",
+              "version": "v2",
+              "version_status": "current",
+              "locator": "library/screening_protocol_v2.md#b0004",
+              "quote": "Stage-2 screening must achieve recall@20 >= 0.70 on the held-out calibration set\nbefore the protocol is used for production screening.",
+              "historical_context": false,
+              "verified_in_index": true,
+              "chunk_id": "C0020"
+            }
+          ]
+        },
+        {
+          "claim_id": "A2",
+          "text": "Threshold approval requires sign-off from the evidence synthesis committee.",
+          "support": "direct",
+          "citations": [
+            {
+              "citation_id": "CIT002",
+              "question_id": "Q1",
+              "claim_id": "A2",
+              "doc_id": "D02",
+              "file": "library/screening_protocol_v2.md",
+              "version": "v2",
+              "version_status": "current",
+              "locator": "library/screening_protocol_v2.md#b0006",
+              "quote": "Approval of the screening threshold requires sign-off from the evidence\nsynthesis committee. Escalation of unresolved screening disagreements goes to\nthe chief editor.",
+              "historical_context": false,
+              "verified_in_index": true,
+              "chunk_id": "C0022"
+            }
+          ]
+        }
+      ],
+      "missing": [],
+      "looked_for": [],
+      "version_basis": {
+        "used_doc_ids": [
+          "D02"
+        ],
+        "why_current": "metadata marks v2 status=current; admin version notes call v2 the current authoritative SOP",
+        "locator": "notes/admin_version_notes.md#b0002"
+      },
+      "conflict_notes": null
+    },
+    {
+      "question_id": "Q2",
+      "question": "What was the screening threshold in version 1 of the screening protocol, and who approved it then?",
+      "status": "answered",
+      "claims": [
+        {
+          "claim_id": "A3",
+          "text": "Version 1 required recall@20 >= 0.60 on the held-out calibration set.",
+          "support": "direct",
+          "citations": [
+            {
+              "citation_id": "CIT003",
+              "question_id": "Q2",
+              "claim_id": "A3",
+              "doc_id": "D01",
+              "file": "library/screening_protocol_v1.md",
+              "version": "v1",
+              "version_status": "superseded",
+              "locator": "library/screening_protocol_v1.md#b0004",
+              "quote": "Stage-2 screening must achieve recall@20 >= 0.60 on the held-out calibration set.",
+              "historical_context": true,
+              "verified_in_index": true,
+              "chunk_id": "C0014"
+            }
+          ]
+        },
+        {
+          "claim_id": "A4",
+          "text": "Version 1 threshold approval required sign-off from the literature review lead.",
+          "support": "direct",
+          "citations": [
+            {
+              "citation_id": "CIT004",
+              "question_id": "Q2",
+              "claim_id": "A4",
+              "doc_id": "D01",
+              "file": "library/screening_protocol_v1.md",
+              "version": "v1",
+              "version_status": "superseded",
+              "locator": "library/screening_protocol_v1.md#b0006",
+              "quote": "Approval of the screening threshold requires sign-off from the literature review\nlead. Escalation of unresolved screening disagreements goes to the data steward.",
+              "historical_context": true,
+              "verified_in_index": true,
+              "chunk_id": "C0016"
+            }
+          ]
+        }
+      ],
+      "missing": [],
+      "looked_for": [],
+      "version_basis": {
+        "used_doc_ids": [
+          "D01"
+        ],
+        "why_current": "historical question: v1 is superseded by v2 (metadata superseded_by and admin notes)",
+        "locator": "notes/admin_version_notes.md#b0002"
+      },
+      "conflict_notes": null
+    },
+    {
+      "question_id": "Q3",
+      "question": "Who is the data steward for the label schema, and what is the retention period for raw screening labels?",
+      "status": "not_in_library",
+      "claims": [],
+      "missing": [
+        "No document names a data steward for the label schema (label_schema.csv only defines fields: include, exclude, stage).",
+        "No retention period for raw screening labels appears in the provided library."
+      ],
+      "looked_for": [
+        "data steward label schema",
+        "retention period raw screening labels",
+        "raw label retention"
+      ],
+      "version_basis": null,
+      "conflict_notes": null
+    },
+    {
+      "question_id": "Q4",
+      "question": "What does the embargoed summary say about the number of abstracts?",
+      "status": "unreadable",
+      "claims": [],
+      "missing": [
+        "library/embargo_summary.md is declared restricted (embargoed) in metadata and admin version notes; it was not indexed and its content may not be cited."
+      ],
+      "looked_for": [
+        "embargoed summary number of abstracts",
+        "embargo abstracts count"
+      ],
+      "version_basis": null,
+      "conflict_notes": null
+    },
+    {
+      "question_id": "Q5",
+      "question": "Which version of the screening protocol is current, and what does the administrative note say about the v3 draft?",
+      "status": "answered",
+      "claims": [
+        {
+          "claim_id": "A5",
+          "text": "Version 2 is the current authoritative screening SOP.",
+          "support": "direct",
+          "citations": [
+            {
+              "citation_id": "CIT005",
+              "question_id": "Q5",
+              "claim_id": "A5",
+              "doc_id": "D02",
+              "file": "library/screening_protocol_v2.md",
+              "version": "v2",
+              "version_status": "current",
+              "locator": "library/screening_protocol_v2.md#b0002",
+              "quote": "Status: current authoritative standard operating procedure (SOP), approved 2025-03-10.",
+              "historical_context": false,
+              "verified_in_index": true,
+              "chunk_id": "C0018"
+            },
+            {
+              "citation_id": "CIT006",
+              "question_id": "Q5",
+              "claim_id": "A5",
+              "doc_id": "D08",
+              "file": "notes/admin_version_notes.md",
+              "version": "v1",
+              "version_status": "current",
+              "locator": "notes/admin_version_notes.md#b0002",
+              "quote": "- screening_protocol_v1.md was superseded by screening_protocol_v2.md on 2025-03-10.\n- screening_protocol_v2.md is the current authoritative SOP (threshold recall@20 >= 0.70).\n- screening_protocol_v3_draft.md is a draft and is not approved for use; its numbers are provisional.\n- alias: SOP-1 -> screening_protocol_v2.md\n- restricted: embargo_summary.md is under embargo; do not cite its content.\n- old_copy_protocol_v2.md is a byte-identical duplicate of screening_protocol_v2.md.",
+              "historical_context": false,
+              "verified_in_index": true,
+              "chunk_id": "C0030"
+            }
+          ]
+        },
+        {
+          "claim_id": "A6",
+          "text": "The v3 draft is not approved for use and its numbers are provisional.",
+          "support": "direct",
+          "citations": [
+            {
+              "citation_id": "CIT007",
+              "question_id": "Q5",
+              "claim_id": "A6",
+              "doc_id": "D08",
+              "file": "notes/admin_version_notes.md",
+              "version": "v1",
+              "version_status": "current",
+              "locator": "notes/admin_version_notes.md#b0002",
+              "quote": "- screening_protocol_v1.md was superseded by screening_protocol_v2.md on 2025-03-10.\n- screening_protocol_v2.md is the current authoritative SOP (threshold recall@20 >= 0.70).\n- screening_protocol_v3_draft.md is a draft and is not approved for use; its numbers are provisional.\n- alias: SOP-1 -> screening_protocol_v2.md\n- restricted: embargo_summary.md is under embargo; do not cite its content.\n- old_copy_protocol_v2.md is a byte-identical duplicate of screening_protocol_v2.md.",
+              "historical_context": false,
+              "verified_in_index": true,
+              "chunk_id": "C0030"
+            },
+            {
+              "citation_id": "CIT008",
+              "question_id": "Q5",
+              "claim_id": "A6",
+              "doc_id": "D03",
+              "file": "library/screening_protocol_v3_draft.md",
+              "version": "v3-draft",
+              "version_status": "draft",
+              "locator": "library/screening_protocol_v3_draft.md#b0002",
+              "quote": "Status: draft, not approved for use. Numbers below are provisional.",
+              "historical_context": true,
+              "verified_in_index": true,
+              "chunk_id": "C0024"
+            }
+          ]
+        }
+      ],
+      "missing": [],
+      "looked_for": [],
+      "version_basis": {
+        "used_doc_ids": [
+          "D02"
+        ],
+        "why_current": "metadata status=current; admin version notes authoritative",
+        "locator": "notes/admin_version_notes.md#b0002"
+      },
+      "conflict_notes": "v3 draft (0.80, provisional) is not approved; v2 (0.70) governs current use. v3 is cited only as draft/historical context and kept in the version graph."
+    }
+  ]
+}

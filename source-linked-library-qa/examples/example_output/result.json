@@ -1,0 +1,139 @@
+{
+  "case_id": "SYN-LIBQA-01",
+  "status": "partial",
+  "generated_at": "2026-12-19T00:48:56Z",
+  "summary": {
+    "questions": 5,
+    "answered": 5,
+    "by_status": {
+      "answered": 3,
+      "not_in_library": 1,
+      "unreadable": 1
+    },
+    "citations": 8,
+    "documents": 11,
+    "logical_groups": 5,
+    "duplicate_groups": 1,
+    "aliases": 1,
+    "unreadable": [
+      "library/embargo_summary.md"
+    ],
+    "extraction_errors": [],
+    "conflicts": 1,
+    "index_chunks": 30
+  },
+  "contract_fields": {
+    "qa_report": "qa_report.md",
+    "answers": "answers.json",
+    "citations": "citations.json",
+    "inventory": "inventory.json",
+    "version_graph": "version_graph.json",
+    "search_log": "search_log.json",
+    "library_ops": "library_ops.json",
+    "result": "result.json"
+  },
+  "outputs": {
+    "answers.json": {
+      "bytes": 10438,
+      "sha256": "b88681522e92e48006e1249eb185d2e7e4e857c72441a1f96ebaba9460ec5d4f"
+    },
+    "citations.json": {
+      "bytes": 4968,
+      "sha256": "90f08bd4e430c06ccc5ec9b346e9a31c9dd5465debc5842bc7cf1058528ed61a"
+    },
+    "duplicate_report.json": {
+      "bytes": 380,
+      "sha256": "9807a41aba57fbe4886cef3a080dbee55e8bce6040f1da1d508943110fca2e86"
+    },
+    "evidence_map.json": {
+      "bytes": 10073,
+      "sha256": "0acc1ade576c2ac8b4f74f4c81d271d1434ab4e3616196f17823cfc76cba4a9c"
+    },
+    "inventory.json": {
+      "bytes": 7844,
+      "sha256": "dce45fddef0262e4dcdfa20b2d2ee0b89a2a05a48d76a51112cb0db94a4c2fe1"
+    },
+    "library_ops.json": {
+      "bytes": 6536,
+      "sha256": "7a183eaa99337a942c9dfcd93a790f9b6b1ac44611fd69d49e2d4709aac5d361"
+    },
+    "qa_report.md": {
+      "bytes": 17114,
+      "sha256": "39377c893d6f8009dc7537a290d4c86cb6a9756d22ec1058070986734ff1371c"
+    },
+    "search_log.json": {
+      "bytes": 27435,
+      "sha256": "5fb56a97b187f83fe20186504026abb5f8ee4a21d2e70e0711bc30d6647f0300"
+    },
+    "version_graph.json": {
+      "bytes": 5522,
+      "sha256": "040af8894a0fbcd1d755618143b44406c608b5361c2d3faa2d8173665f8fc782"
+    }
+  },
+  "answers": [
+    {
+      "question_id": "Q1",
+      "status": "answered",
+      "answer": "The current (v2) screening protocol requires recall@20 >= 0.70 on the held-out calibration set; threshold approval requires sign-off from the evidence synthesis committee.",
+      "missing": []
+    },
+    {
+      "question_id": "Q2",
+      "status": "answered",
+      "answer": "Version 1 (superseded) required recall@20 >= 0.60 on the held-out calibration set, with approval by the literature review lead.",
+      "missing": []
+    },
+    {
+      "question_id": "Q3",
+      "status": "not_in_library",
+      "answer": "The provided library does not state who the data steward for the label schema is, nor a retention period for raw screening labels.",
+      "missing": [
+        "No document names a data steward for the label schema (label_schema.csv only defines fields: include, exclude, stage).",
+        "No retention period for raw screening labels appears in the provided library."
+      ]
+    },
+    {
+      "question_id": "Q4",
+      "status": "unreadable",
+      "answer": "library/embargo_summary.md is declared restricted/embargoed, so its content cannot be read or cited; the number of abstracts cannot be reported from the provided library.",
+      "missing": [
+        "library/embargo_summary.md is declared restricted (embargoed) in metadata and admin version notes; it was not indexed and its content may not be cited."
+      ]
+    },
+    {
+      "question_id": "Q5",
+      "status": "answered",
+      "answer": "Version 2 is the current authoritative screening SOP; the v3 draft is not approved for use and its numbers are provisional; its 0.80 threshold conflicts with the current 0.70 threshold and is retained only as draft context.",
+      "missing": []
+    }
+  ],
+  "issues": [
+    {
+      "path": "library/embargo_summary.md",
+      "issue": "unreadable_or_restricted",
+      "reason": "metadata declares restricted access (restricted)"
+    }
+  ],
+  "limitations": [
+    "Only the provided synthetic library was indexed; restricted content was excluded from the index.",
+    "Synthetic self-check case; not an organizer case and not a benchmark answer."
+  ],
+  "uncertainties": [
+    "No document states a data steward for the label schema or a retention period for raw screening labels.",
+    "library/embargo_summary.md is restricted; its content (including the number of abstracts) was not read.",
+    "Version status relies on metadata and admin notes; filenames alone are not treated as authoritative."
+  ],
+  "environment": {
+    "python": {
+      "version": "3.14.6",
+      "executable": "/Users/dp/.pixi/envs/python/bin/python3"
+    },
+    "extractors": {
+      "text": true,
+      "docx": "zipfile+xml (stdlib)",
+      "pdf": null,
+      "html": "stdlib regex+unescape"
+    },
+    "captured_at": "2026-12-19T00:48:56Z"
+  }
+}
