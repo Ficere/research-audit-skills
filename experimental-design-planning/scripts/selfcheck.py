@@ -6,7 +6,7 @@ versioned candidate plans, resource/price/booking contracts, finite parameter do
 required validation rules and an explicit effect-size/power requirement.
 
 Runs discovery -> extraction -> draft -> design_input -> design_calc -> design_review ->
-validation -> assembly, then 18 negative mutations (verdict conflict, infeasible
+validation -> assembly, then 22 negative mutations (verdict conflict, infeasible
 recommendation, arithmetic-driven blockers, domain violations, missing controls/custom
 validation/confirmations/safety/decision fields, bad refs, matrix, missing info).
 """
