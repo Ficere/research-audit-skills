@@ -1,0 +1,23 @@
+-- Synthetic Zotero-like library used by selfcheck.py (NOT a real library or case).
+CREATE TABLE collections(id INTEGER PRIMARY KEY, name TEXT UNIQUE NOT NULL, key TEXT);
+CREATE TABLE items(id INTEGER PRIMARY KEY, key TEXT UNIQUE NOT NULL, title TEXT, doi TEXT,
+                   year INTEGER, collection_id INTEGER REFERENCES collections(id));
+CREATE TABLE creators(id INTEGER PRIMARY KEY, item_id INTEGER REFERENCES items(id), name TEXT,
+                      role TEXT);
+CREATE TABLE item_aliases(id INTEGER PRIMARY KEY, item_id INTEGER REFERENCES items(id),
+                          alias TEXT, reason TEXT);
+CREATE TABLE provenance(id INTEGER PRIMARY KEY, item_id INTEGER REFERENCES items(id),
+                        source_file TEXT, sha256 TEXT);
+INSERT INTO collections VALUES (1,'Sleep','C1');
+INSERT INTO collections VALUES (2,'Memory','C2');
+INSERT INTO items VALUES (1,'src-a','Sleep extension and episodic memory: a randomised trial','10.5555/selfcheck.2024.001',2024,1);
+INSERT INTO items VALUES (2,'src-b','Word-pair recall under controlled sleep schedules','10.5555/selfcheck.2023.002',2023,2);
+INSERT INTO items VALUES (3,'dup-b','Word-pair recall under controlled sleep schedules (preprint)','10.5555/selfcheck.2023.002',2023,2);
+INSERT INTO items VALUES (4,'src-c','Earlier sleep and memory study','10.5555/selfcheck.2024.004',2024,1);
+INSERT INTO items VALUES (5,'restore-me','Record deleted during migration then restored','10.5555/selfcheck.2020.005',2020,2);
+INSERT INTO creators VALUES (1,1,'Smith, Jane','author');
+INSERT INTO creators VALUES (2,1,'Lee, Wei','author');
+INSERT INTO creators VALUES (3,2,'Chen, Mei','author');
+INSERT INTO creators VALUES (4,3,'Chen, Mei','author');
+INSERT INTO creators VALUES (5,4,'Registry','contributor');
+INSERT INTO creators VALUES (6,5,'Former, Author','author');

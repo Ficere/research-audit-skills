@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "item": "Short title",
+      "type": "missing_material",
+      "detail": "What is missing, conflicting, partial or needs confirmation",
+      "impact": "What the workflow did about it",
+      "source_ref": "materials/file or http URL or table#row"
+    }
+  ]
+}

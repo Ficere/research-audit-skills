@@ -1,0 +1,13 @@
+{
+  "case_id": "SELF-WRITE-01",
+  "count": 1,
+  "items": [
+    {
+      "item": "Synthetic fact sheet is not a real study",
+      "type": "scope_limit",
+      "detail": "All numbers come from the provided synthetic materials; no external verification was performed",
+      "impact": "Use only as an interface example, not as empirical evidence"
+    }
+  ],
+  "note": "missing material, conflicts and items needing author confirmation are listed explicitly"
+}

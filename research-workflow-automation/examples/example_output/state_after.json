@@ -1,0 +1,366 @@
+{
+  "path": "work/selfcheck_tmp/caseA/input/library.sqlite",
+  "exists": true,
+  "error": null,
+  "sha256": "3521d706c846a23c66d2a5e7416fe0950505c0f5efb37886a276344105f52be0",
+  "size": 32768,
+  "integrity": "ok",
+  "tables": [
+    {
+      "name": "collections",
+      "count": 2,
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "key",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "primary_keys": [
+        "id"
+      ],
+      "foreign_keys": [],
+      "sample": [
+        {
+          "id": 1,
+          "name": "Sleep",
+          "key": "C1"
+        },
+        {
+          "id": 2,
+          "name": "Memory",
+          "key": "C2"
+        }
+      ],
+      "sql": "CREATE TABLE collections(id INTEGER PRIMARY KEY, name TEXT UNIQUE NOT NULL, key TEXT)"
+    },
+    {
+      "name": "creators",
+      "count": 6,
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "item_id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "role",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "primary_keys": [
+        "id"
+      ],
+      "foreign_keys": [
+        {
+          "id": 0,
+          "seq": 0,
+          "table": "items",
+          "from": "item_id",
+          "to": "id",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION",
+          "match": "NONE"
+        }
+      ],
+      "sample": [
+        {
+          "id": 1,
+          "item_id": 1,
+          "name": "Smith, Jane",
+          "role": "author"
+        },
+        {
+          "id": 2,
+          "item_id": 1,
+          "name": "Lee, Wei",
+          "role": "author"
+        },
+        {
+          "id": 3,
+          "item_id": 2,
+          "name": "Chen, Mei",
+          "role": "author"
+        }
+      ],
+      "sql": "CREATE TABLE creators(id INTEGER PRIMARY KEY, item_id INTEGER REFERENCES items(id), name TEXT,\n                      role TEXT)"
+    },
+    {
+      "name": "item_aliases",
+      "count": 1,
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "item_id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "alias",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "reason",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "primary_keys": [
+        "id"
+      ],
+      "foreign_keys": [
+        {
+          "id": 0,
+          "seq": 0,
+          "table": "items",
+          "from": "item_id",
+          "to": "id",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION",
+          "match": "NONE"
+        }
+      ],
+      "sample": [
+        {
+          "id": 1,
+          "item_id": 2,
+          "alias": "dup-b",
+          "reason": "duplicate identity merged during migration"
+        }
+      ],
+      "sql": "CREATE TABLE item_aliases(id INTEGER PRIMARY KEY, item_id INTEGER REFERENCES items(id),\n                          alias TEXT, reason TEXT)"
+    },
+    {
+      "name": "items",
+      "count": 5,
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "key",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "title",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 4,
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 5,
+          "name": "collection_id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "primary_keys": [
+        "id"
+      ],
+      "foreign_keys": [
+        {
+          "id": 0,
+          "seq": 0,
+          "table": "collections",
+          "from": "collection_id",
+          "to": "id",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION",
+          "match": "NONE"
+        }
+      ],
+      "sample": [
+        {
+          "id": 1,
+          "key": "src-a",
+          "title": "Sleep extension and episodic memory: a randomised trial",
+          "doi": "10.5555/selfcheck.2024.001",
+          "year": 2024,
+          "collection_id": 1
+        },
+        {
+          "id": 2,
+          "key": "src-b",
+          "title": "Word-pair recall under controlled sleep schedules",
+          "doi": "10.5555/selfcheck.2023.002",
+          "year": 2023,
+          "collection_id": 2
+        },
+        {
+          "id": 4,
+          "key": "src-c",
+          "title": "Earlier sleep and memory study",
+          "doi": "10.5555/selfcheck.2024.004",
+          "year": 2024,
+          "collection_id": 1
+        }
+      ],
+      "sql": "CREATE TABLE items(id INTEGER PRIMARY KEY, key TEXT UNIQUE NOT NULL, title TEXT, doi TEXT,\n                   year INTEGER, collection_id INTEGER REFERENCES collections(id))"
+    },
+    {
+      "name": "provenance",
+      "count": 0,
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "item_id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "source_file",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "primary_keys": [
+        "id"
+      ],
+      "foreign_keys": [
+        {
+          "id": 0,
+          "seq": 0,
+          "table": "items",
+          "from": "item_id",
+          "to": "id",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION",
+          "match": "NONE"
+        }
+      ],
+      "sample": [],
+      "sql": "CREATE TABLE provenance(id INTEGER PRIMARY KEY, item_id INTEGER REFERENCES items(id),\n                        source_file TEXT, sha256 TEXT)"
+    }
+  ],
+  "views": [],
+  "triggers": [],
+  "indexes": [
+    {
+      "name": "sqlite_autoindex_collections_1",
+      "table": "collections",
+      "sql": ""
+    },
+    {
+      "name": "sqlite_autoindex_items_1",
+      "table": "items",
+      "sql": ""
+    }
+  ],
+  "schema_fingerprint": "c1ed16e2823d7e729bef7cc9e83dfcd47dbd94817a4b82dfa5ee2d312f061013",
+  "candidate_tables": [
+    "collections",
+    "creators",
+    "item_aliases",
+    "items",
+    "provenance"
+  ]
+}

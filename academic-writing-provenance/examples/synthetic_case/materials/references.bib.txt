@@ -1,0 +1,19 @@
+@article{smith2024sleep,
+  author = {Smith, Jane and Lee, Wei},
+  title = {Sleep extension and episodic memory: a randomised trial},
+  journal = {Journal of Synthetic Sleep Research},
+  year = {2024},
+  volume = {12},
+  pages = {101--115},
+  doi = {10.5555/selfcheck.2024.001}
+}
+
+@article{chen2023recall,
+  author = {Chen, Mei and Patel, Arjun},
+  title = {Word-pair recall under controlled sleep schedules},
+  journal = {Synthetic Memory},
+  year = {2023},
+  volume = {8},
+  pages = {44--58},
+  doi = {10.5555/selfcheck.2023.002}
+}

@@ -1,0 +1,41 @@
+{
+  "description": "What this plan achieves and why (target state, sources, merges, restores)",
+  "operations": [
+    {
+      "op": "insert",
+      "table": "items",
+      "conflict_keys": ["key"],
+      "on_conflict": "fail",
+      "values": {"key": "REPLACE-KEY", "title": "Source title", "doi": "10.xxxx/yyyy", "year": 2024}
+    },
+    {
+      "op": "update",
+      "table": "items",
+      "where": {"key": "REPLACE-KEY"},
+      "expected": {"year": 2024},
+      "set": {"title": "Normalised title"},
+      "on_no_match": "fail"
+    },
+    {
+      "op": "merge",
+      "keep": {"table": "items", "where": {"key": "CANONICAL-KEY"}},
+      "drop": {"table": "items", "where": {"key": "DUPLICATE-KEY"}},
+      "refs": [],
+      "alias": {
+        "table": "item_aliases",
+        "values": {"item_id": "{keep.id}", "alias": "{drop.key}", "reason": "duplicate identity merged"}
+      }
+    },
+    {
+      "op": "delete",
+      "table": "items",
+      "where": {"key": "TO-DELETE"},
+      "on_no_match": "skip"
+    },
+    {
+      "op": "restore",
+      "table": "items",
+      "where": {"key": "TO-RESTORE"}
+    }
+  ]
+}

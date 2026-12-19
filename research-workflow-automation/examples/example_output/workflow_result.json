@@ -1,0 +1,191 @@
+{
+  "case_id": "SELF-AUTO-01",
+  "database": {
+    "path": "work/selfcheck_tmp/caseA/input/library.sqlite",
+    "exists": true,
+    "before_sha256": "eef7bc90a692e304c3134d07973aa0ddd31893666f46f03e6d54a36cce73ae55",
+    "after_sha256": "3521d706c846a23c66d2a5e7416fe0950505c0f5efb37886a276344105f52be0",
+    "committed": true,
+    "dry_run": false,
+    "mode": "atomic",
+    "integrity_check": "ok",
+    "foreign_key_violations": [],
+    "tables_after": [
+      {
+        "name": "collections",
+        "count": 2
+      },
+      {
+        "name": "creators",
+        "count": 6
+      },
+      {
+        "name": "item_aliases",
+        "count": 1
+      },
+      {
+        "name": "items",
+        "count": 5
+      },
+      {
+        "name": "provenance",
+        "count": 0
+      }
+    ],
+    "state_diff": [
+      {
+        "table": "item_aliases",
+        "before": 0,
+        "after": 1
+      }
+    ]
+  },
+  "operations": {
+    "summary": {
+      "total": 7,
+      "applied": 6,
+      "skipped": 1,
+      "conflict": 0,
+      "failed": 0,
+      "rolled_back": 0,
+      "noted": 0,
+      "not_run": 0
+    },
+    "mode": "atomic",
+    "committed": true,
+    "dry_run": false,
+    "description": "Collect source C, merge duplicate identity into src-b, restore deleted record"
+  },
+  "http": {
+    "fetches": {
+      "lib.items": {
+        "database": "lib",
+        "table": "items",
+        "filters": {},
+        "rows": 5,
+        "pages": 3,
+        "partial": false,
+        "csv": {
+          "ok": true,
+          "rows": 5,
+          "sha256": "5885a34004f298bff5ff762c625ec43358851baa35312c71ac3ec95466c4a0a4",
+          "bytes": 501,
+          "file": "table.csv"
+        },
+        "html": {
+          "ok": true,
+          "has_table": true,
+          "has_tr": true,
+          "sha256": "5be6882797d43735844c837366ccea6e4984f094b27bba49b4ca65bf961d94fe",
+          "bytes": 927,
+          "file": "page_001.html"
+        },
+        "failures": [],
+        "out": "work/selfcheck_tmp/caseA/work/http/items",
+        "columns": [
+          "id",
+          "key",
+          "title",
+          "doi",
+          "year",
+          "collection_id"
+        ],
+        "records_file": "work/selfcheck_tmp/caseA/work/http/items/records.json"
+      },
+      "lib.items[year__exact=2024]": {
+        "database": "lib",
+        "table": "items",
+        "filters": {
+          "year__exact": "2024"
+        },
+        "rows": 2,
+        "pages": 1,
+        "partial": false,
+        "csv": null,
+        "html": null,
+        "failures": [],
+        "out": "work/selfcheck_tmp/caseA/work/http/items_2024",
+        "columns": [
+          "id",
+          "key",
+          "title",
+          "doi",
+          "year",
+          "collection_id"
+        ],
+        "records_file": "work/selfcheck_tmp/caseA/work/http/items_2024/records.json"
+      },
+      "lib.nope": {
+        "database": "lib",
+        "table": "nope",
+        "filters": {},
+        "rows": 0,
+        "pages": 0,
+        "partial": false,
+        "csv": {
+          "ok": false,
+          "fallback": "csv generated from fetched JSON records",
+          "rows": 0,
+          "file": "table.csv"
+        },
+        "html": {
+          "ok": false,
+          "kind": "not_found"
+        },
+        "failures": [
+          {
+            "kind": "not_found",
+            "url": "http://127.0.0.1:51905/lib/nope.json?_size=50",
+            "status": 404,
+            "error": "HTTP 404"
+          },
+          {
+            "kind": "not_found",
+            "url": "http://127.0.0.1:51905/lib/nope.csv?_size=max",
+            "status": 404,
+            "error": "HTTP 404"
+          },
+          {
+            "kind": "not_found",
+            "url": "http://127.0.0.1:51905/lib/nope?_size=10",
+            "status": 404,
+            "error": "HTTP 404"
+          }
+        ],
+        "out": "work/selfcheck_tmp/caseA/work/http/nope",
+        "columns": [],
+        "records_file": "work/selfcheck_tmp/caseA/work/http/nope/records.json"
+      }
+    },
+    "probe": {
+      "base_url": "http://127.0.0.1:51905",
+      "root_ok": true,
+      "databases": [
+        {
+          "name": "lib",
+          "page_ok": true,
+          "tables": [
+            "items"
+          ],
+          "json_ok": false
+        }
+      ]
+    }
+  },
+  "verification": {
+    "result": "PASS",
+    "passed": 9,
+    "failed": 0,
+    "failed_checks": []
+  },
+  "sources": {
+    "count": 3,
+    "registry_count": 3
+  },
+  "target_state": null,
+  "failures": {
+    "total": 8,
+    "unresolved": 8
+  },
+  "generated_at": "2026-12-19T03:15:16Z"
+}

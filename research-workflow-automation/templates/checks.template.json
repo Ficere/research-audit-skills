@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "id": "sources_present",
+      "description": "the three sources are attached to the target collection exactly once",
+      "query": "SELECT COUNT(DISTINCT doi) FROM items WHERE collection_id = ? AND doi IN (?, ?, ?)",
+      "params": ["1", "10.xxxx/s1", "10.xxxx/s2", "10.xxxx/s3"],
+      "expect": {"min": 3}
+    },
+    {
+      "id": "duplicate_removed",
+      "description": "the duplicate identity row is gone",
+      "query": "SELECT COUNT(*) FROM items WHERE key = ?",
+      "params": ["DUPLICATE-KEY"],
+      "expect": {"equals": 0}
+    },
+    {
+      "id": "alias_recorded",
+      "description": "alias row records the merged identity",
+      "query": "SELECT alias FROM item_aliases WHERE item_id = ?",
+      "params": ["1"],
+      "expect": "DUPLICATE-KEY"
+    },
+    {
+      "id": "no_duplicate_doi",
+      "description": "no DOI is duplicated across remaining rows",
+      "query": "SELECT COUNT(*) FROM (SELECT doi FROM items WHERE doi IS NOT NULL GROUP BY doi HAVING COUNT(*) > 1)",
+      "expect": {"equals": 0}
+    }
+  ]
+}

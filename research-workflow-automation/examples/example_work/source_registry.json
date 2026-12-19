@@ -1,0 +1,79 @@
+{
+  "case_id": "SELF-AUTO-01",
+  "count": 3,
+  "entries": [
+    {
+      "path": "materials/sleep_extension_trial.txt",
+      "name": "sleep_extension_trial.txt",
+      "ext": ".txt",
+      "size": 243,
+      "sha256": "a71565b34e88f5e6a8a202a4e1785b2c4cae5f2a6b6ccb86249c6029f3d091a6",
+      "extraction_route": "text",
+      "text_chars": 243,
+      "text_head": "Sleep extension and episodic memory: a randomised trial Authors: Smith, Jane; Lee, Wei Journal of Synthetic Sleep Research, 2024 doi: 10.5555/selfcheck.2024.001 In a two-arm randomised study, 48 healthy adults (24 per arm) completed 14 days.",
+      "metadata": {
+        "title": "Sleep extension and episodic memory: a randomised trial",
+        "authors": [
+          "Smith",
+          "Jane",
+          "Lee",
+          "Wei"
+        ],
+        "year": "2024",
+        "doi": "10.5555/selfcheck.2024.001",
+        "arxiv": "",
+        "method": "heuristic"
+      },
+      "attribution": "Smith; Jane; Lee; Wei (2024) Sleep extension and episodic memory: a randomised trial doi:10.5555/selfcheck.2024.001",
+      "metadata_is_heuristic": true
+    },
+    {
+      "path": "materials/trial_registry.txt",
+      "name": "trial_registry.txt",
+      "ext": ".txt",
+      "size": 166,
+      "sha256": "e60878276c0f3f5a0aa1d00fce0423b4283e5bce1c7c552462f7d3a5773f2ce0",
+      "extraction_route": "text",
+      "text_chars": 166,
+      "text_head": "Trial registry record for sleep extension Authors: Registry Team 2024 doi: 10.5555/selfcheck.2024.003 Registration record for the sleep extension trial (synthetic).",
+      "metadata": {
+        "title": "Trial registry record for sleep extension",
+        "authors": [
+          "Registry Team"
+        ],
+        "year": "2024",
+        "doi": "10.5555/selfcheck.2024.003",
+        "arxiv": "",
+        "method": "heuristic"
+      },
+      "attribution": "Registry Team (2024) Trial registry record for sleep extension doi:10.5555/selfcheck.2024.003",
+      "metadata_is_heuristic": true
+    },
+    {
+      "path": "materials/word_pair_recall.txt",
+      "name": "word_pair_recall.txt",
+      "ext": ".txt",
+      "size": 202,
+      "sha256": "9939110bd6eeaf7803d60f3a7073d030b86db2ea97be43389f8fcca16e323582",
+      "extraction_route": "text",
+      "text_chars": 202,
+      "text_head": "Word-pair recall under controlled sleep schedules Authors: Chen, Mei; Patel, Arjun Synthetic Memory, 2023 doi: 10.5555/selfcheck.2023.002 Recall of 60 word pairs was measured after the sleep protocol.",
+      "metadata": {
+        "title": "Word-pair recall under controlled sleep schedules",
+        "authors": [
+          "Chen",
+          "Mei",
+          "Patel",
+          "Arjun"
+        ],
+        "year": "2023",
+        "doi": "10.5555/selfcheck.2023.002",
+        "arxiv": "",
+        "method": "heuristic"
+      },
+      "attribution": "Chen; Mei; Patel; Arjun (2023) Word-pair recall under controlled sleep schedules doi:10.5555/selfcheck.2023.002",
+      "metadata_is_heuristic": true
+    }
+  ],
+  "note": "Heuristic attribution from file text; correct entries as needed but keep sha256. Full text stays in the source files."
+}

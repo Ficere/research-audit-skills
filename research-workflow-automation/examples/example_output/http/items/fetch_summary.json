@@ -1,0 +1,65 @@
+{
+  "base_url": "http://127.0.0.1:51905",
+  "database": "lib",
+  "table": "items",
+  "filters": {},
+  "size": 2,
+  "pages": [
+    {
+      "page": 1,
+      "url": "http://127.0.0.1:51905/lib/items.json?_size=2",
+      "status": 200,
+      "rows": 2,
+      "sha256": "579bf87224903acf9cba1ba1daa76692ab333bb2cef281fc38979c932726b2d6",
+      "bytes": 414,
+      "next": true
+    },
+    {
+      "page": 2,
+      "url": "http://127.0.0.1:51905/lib/items.json?_size=2&_next=2",
+      "status": 200,
+      "rows": 2,
+      "sha256": "da469b64915b0e4aedb01b08cf335978e00b7b946391939bf4f54caf7160984a",
+      "bytes": 400,
+      "next": true
+    },
+    {
+      "page": 3,
+      "url": "http://127.0.0.1:51905/lib/items.json?_size=2&_next=4",
+      "status": 200,
+      "rows": 1,
+      "sha256": "296b073461675e2667058a099fad41f0c3b0597d620c912ac902dc8e57bff3a2",
+      "bytes": 253,
+      "next": false
+    }
+  ],
+  "rows": 5,
+  "columns": [
+    "id",
+    "key",
+    "title",
+    "doi",
+    "year",
+    "collection_id"
+  ],
+  "partial": false,
+  "schema_changes": [],
+  "failures": [],
+  "csv": {
+    "ok": true,
+    "rows": 5,
+    "sha256": "5885a34004f298bff5ff762c625ec43358851baa35312c71ac3ec95466c4a0a4",
+    "bytes": 501,
+    "file": "table.csv"
+  },
+  "html": {
+    "ok": true,
+    "has_table": true,
+    "has_tr": true,
+    "sha256": "5be6882797d43735844c837366ccea6e4984f094b27bba49b4ca65bf961d94fe",
+    "bytes": 927,
+    "file": "page_001.html"
+  },
+  "records_file": "work/selfcheck_tmp/caseA/work/http/items/records.json",
+  "http_failures_total": 0
+}

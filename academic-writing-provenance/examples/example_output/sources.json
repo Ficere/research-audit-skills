@@ -1,0 +1,32 @@
+{
+  "case_id": "SELF-WRITE-01",
+  "count": 3,
+  "files": [
+    {
+      "path": "materials/factsheet.md",
+      "kind": "text",
+      "route": "text",
+      "blocks": 3,
+      "sha256": "4dd3c086f74be75f80ba849971d7def28653f1b38f581ae9e53b94feda0fdb39",
+      "size": 678
+    },
+    {
+      "path": "materials/references.bib",
+      "kind": "text",
+      "route": "text",
+      "blocks": 2,
+      "sha256": "a0eace65ea9c81a6f738eef2dbee5f62ef98a492f1e55ee961dd9a7ee34c599d",
+      "size": 533
+    },
+    {
+      "path": "task.md",
+      "kind": "task",
+      "route": "text",
+      "blocks": 1,
+      "sha256": "664abacf5dc3ac354f1eb6d7c878664ac389d17dfa9740af260ec180917762a0",
+      "size": 14
+    }
+  ],
+  "materials_errors": [],
+  "note": "sha256/size describe the input files actually read; extracted blocks are in work/materials.json"
+}

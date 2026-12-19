@@ -1,0 +1,88 @@
+{
+  "database": "lib",
+  "table": "items",
+  "filters": {},
+  "columns": [
+    "id",
+    "key",
+    "title",
+    "doi",
+    "year",
+    "collection_id"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "key": "src-a",
+      "title": "Sleep extension and episodic memory: a randomised trial",
+      "doi": "10.5555/selfcheck.2024.001",
+      "year": 2024,
+      "collection_id": 1
+    },
+    {
+      "id": 2,
+      "key": "src-b",
+      "title": "Word-pair recall under controlled sleep schedules",
+      "doi": "10.5555/selfcheck.2023.002",
+      "year": 2023,
+      "collection_id": 2
+    },
+    {
+      "id": 3,
+      "key": "dup-b",
+      "title": "Word-pair recall under controlled sleep schedules (preprint)",
+      "doi": "10.5555/selfcheck.2023.002",
+      "year": 2023,
+      "collection_id": 2
+    },
+    {
+      "id": 4,
+      "key": "src-c",
+      "title": "Earlier sleep and memory study",
+      "doi": "10.5555/selfcheck.2024.004",
+      "year": 2024,
+      "collection_id": 1
+    },
+    {
+      "id": 5,
+      "key": "restore-me",
+      "title": "Record deleted during migration then restored",
+      "doi": "10.5555/selfcheck.2020.005",
+      "year": 2020,
+      "collection_id": 2
+    }
+  ],
+  "row_count": 5,
+  "pages": [
+    {
+      "page": 1,
+      "url": "http://127.0.0.1:51905/lib/items.json?_size=2",
+      "status": 200,
+      "rows": 2,
+      "sha256": "579bf87224903acf9cba1ba1daa76692ab333bb2cef281fc38979c932726b2d6",
+      "bytes": 414,
+      "next": true
+    },
+    {
+      "page": 2,
+      "url": "http://127.0.0.1:51905/lib/items.json?_size=2&_next=2",
+      "status": 200,
+      "rows": 2,
+      "sha256": "da469b64915b0e4aedb01b08cf335978e00b7b946391939bf4f54caf7160984a",
+      "bytes": 400,
+      "next": true
+    },
+    {
+      "page": 3,
+      "url": "http://127.0.0.1:51905/lib/items.json?_size=2&_next=4",
+      "status": 200,
+      "rows": 1,
+      "sha256": "296b073461675e2667058a099fad41f0c3b0597d620c912ac902dc8e57bff3a2",
+      "bytes": 253,
+      "next": false
+    }
+  ],
+  "partial": false,
+  "schema_changes": [],
+  "failures": []
+}

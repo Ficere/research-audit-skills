@@ -1,0 +1,589 @@
+{
+  "case_id": "SELF-AUTO-01",
+  "sources": [
+    {
+      "path": "materials/sleep_extension_trial.txt",
+      "kind": "text",
+      "sha256": "a71565b34e88f5e6a8a202a4e1785b2c4cae5f2a6b6ccb86249c6029f3d091a6",
+      "size": 243,
+      "attribution": "Smith; Jane; Lee; Wei (2024) Sleep extension and episodic memory: a randomised trial doi:10.5555/selfcheck.2024.001",
+      "metadata": {
+        "title": "Sleep extension and episodic memory: a randomised trial",
+        "authors": [
+          "Smith",
+          "Jane",
+          "Lee",
+          "Wei"
+        ],
+        "year": "2024",
+        "doi": "10.5555/selfcheck.2024.001",
+        "arxiv": "",
+        "method": "heuristic"
+      },
+      "extraction_route": "text"
+    },
+    {
+      "path": "materials/trial_registry.txt",
+      "kind": "text",
+      "sha256": "e60878276c0f3f5a0aa1d00fce0423b4283e5bce1c7c552462f7d3a5773f2ce0",
+      "size": 166,
+      "attribution": "Registry Team (2024) Trial registry record for sleep extension doi:10.5555/selfcheck.2024.003",
+      "metadata": {
+        "title": "Trial registry record for sleep extension",
+        "authors": [
+          "Registry Team"
+        ],
+        "year": "2024",
+        "doi": "10.5555/selfcheck.2024.003",
+        "arxiv": "",
+        "method": "heuristic"
+      },
+      "extraction_route": "text"
+    },
+    {
+      "path": "materials/word_pair_recall.txt",
+      "kind": "text",
+      "sha256": "9939110bd6eeaf7803d60f3a7073d030b86db2ea97be43389f8fcca16e323582",
+      "size": 202,
+      "attribution": "Chen; Mei; Patel; Arjun (2023) Word-pair recall under controlled sleep schedules doi:10.5555/selfcheck.2023.002",
+      "metadata": {
+        "title": "Word-pair recall under controlled sleep schedules",
+        "authors": [
+          "Chen",
+          "Mei",
+          "Patel",
+          "Arjun"
+        ],
+        "year": "2023",
+        "doi": "10.5555/selfcheck.2023.002",
+        "arxiv": "",
+        "method": "heuristic"
+      },
+      "extraction_route": "text"
+    }
+  ],
+  "source_registry_count": 3,
+  "http_requests": [
+    {
+      "step_id": "http_0001",
+      "url": "http://127.0.0.1:51905/",
+      "status": 200,
+      "ok": true,
+      "bytes": 78,
+      "sha256": "9767023fc78a3be3f5ca1e485fdca3488071b6ba4bd9ae7e374ca019278d3914",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "root"
+    },
+    {
+      "step_id": "http_0002",
+      "url": "http://127.0.0.1:51905/lib",
+      "status": 200,
+      "ok": true,
+      "bytes": 68,
+      "sha256": "33f83b0ccb4316d51ec6317af759efdf6a9905b7b6b11fb7e6ddfba24e41d4a1",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "database page"
+    },
+    {
+      "step_id": "http_0003",
+      "url": "http://127.0.0.1:51905/-/versions.json",
+      "status": 200,
+      "ok": true,
+      "bytes": 53,
+      "sha256": "e0b4181c61724a5017a0f882a845bd9416a69309e34a994fa12f22865f9ea757",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "versions"
+    },
+    {
+      "step_id": "http_0004",
+      "url": "http://127.0.0.1:51905/lib.json",
+      "status": 404,
+      "ok": false,
+      "bytes": 22,
+      "sha256": "edc3eb965bbb9f431defb60c6a5610cc050bbb9e8a8765dff9cb380efe2f0aa0",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "database json"
+    },
+    {
+      "step_id": "http_0005",
+      "url": "http://127.0.0.1:51905/lib/items.json?_size=2",
+      "status": 200,
+      "ok": true,
+      "bytes": 414,
+      "sha256": "579bf87224903acf9cba1ba1daa76692ab333bb2cef281fc38979c932726b2d6",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "table json page"
+    },
+    {
+      "step_id": "http_0006",
+      "url": "http://127.0.0.1:51905/lib/items.json?_size=2&_next=2",
+      "status": 200,
+      "ok": true,
+      "bytes": 400,
+      "sha256": "da469b64915b0e4aedb01b08cf335978e00b7b946391939bf4f54caf7160984a",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "table json page"
+    },
+    {
+      "step_id": "http_0007",
+      "url": "http://127.0.0.1:51905/lib/items.json?_size=2&_next=4",
+      "status": 200,
+      "ok": true,
+      "bytes": 253,
+      "sha256": "296b073461675e2667058a099fad41f0c3b0597d620c912ac902dc8e57bff3a2",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "table json page"
+    },
+    {
+      "step_id": "http_0008",
+      "url": "http://127.0.0.1:51905/lib/items.csv?_size=max",
+      "status": 200,
+      "ok": true,
+      "bytes": 501,
+      "sha256": "5885a34004f298bff5ff762c625ec43358851baa35312c71ac3ec95466c4a0a4",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "table csv"
+    },
+    {
+      "step_id": "http_0009",
+      "url": "http://127.0.0.1:51905/lib/items?_size=2",
+      "status": 200,
+      "ok": true,
+      "bytes": 927,
+      "sha256": "5be6882797d43735844c837366ccea6e4984f094b27bba49b4ca65bf961d94fe",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "table html"
+    },
+    {
+      "step_id": "http_0010",
+      "url": "http://127.0.0.1:51905/lib/items.json?year__exact=2024&_size=2",
+      "status": 200,
+      "ok": true,
+      "bytes": 345,
+      "sha256": "b8f04c993e7d3138e90cbcc8e82ecabf8fe6084b0fa4e2f301a1aa759ab22fda",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "table json page"
+    },
+    {
+      "step_id": "http_0011",
+      "url": "http://127.0.0.1:51905/lib/nope.json?_size=50",
+      "status": 404,
+      "ok": false,
+      "bytes": 28,
+      "sha256": "38d48bb248df87cd5b00ae7567ce5747b6bd0369d021cbe8a9b649fede8fe928",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "table json page"
+    },
+    {
+      "step_id": "http_0012",
+      "url": "http://127.0.0.1:51905/lib/nope.csv?_size=max",
+      "status": 404,
+      "ok": false,
+      "bytes": 28,
+      "sha256": "38d48bb248df87cd5b00ae7567ce5747b6bd0369d021cbe8a9b649fede8fe928",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "table csv"
+    },
+    {
+      "step_id": "http_0013",
+      "url": "http://127.0.0.1:51905/lib/nope?_size=10",
+      "status": 404,
+      "ok": false,
+      "bytes": 28,
+      "sha256": "38d48bb248df87cd5b00ae7567ce5747b6bd0369d021cbe8a9b649fede8fe928",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": "table html"
+    },
+    {
+      "step_id": "http_0014",
+      "url": "http://127.0.0.1:51905/redir",
+      "status": 302,
+      "ok": false,
+      "bytes": 0,
+      "sha256": "",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": ""
+    },
+    {
+      "step_id": "http_0015",
+      "url": "http://127.0.0.1:51905/slow.json",
+      "status": null,
+      "ok": false,
+      "bytes": 0,
+      "sha256": "",
+      "timestamp": "2026-12-19T03:15:15Z",
+      "label": ""
+    },
+    {
+      "step_id": "http_0016",
+      "url": "http://127.0.0.1:51905/forbidden.json",
+      "status": 403,
+      "ok": false,
+      "bytes": 22,
+      "sha256": "387fe73d9abe7e6c32a0eb6113efea98dea609edefe9c3b4c9788fcaaef1603b",
+      "timestamp": "2026-12-19T03:15:16Z",
+      "label": ""
+    },
+    {
+      "step_id": "http_0017",
+      "url": "http://127.0.0.1:51905/missing.json",
+      "status": 404,
+      "ok": false,
+      "bytes": 22,
+      "sha256": "edc3eb965bbb9f431defb60c6a5610cc050bbb9e8a8765dff9cb380efe2f0aa0",
+      "timestamp": "2026-12-19T03:15:16Z",
+      "label": ""
+    },
+    {
+      "step_id": "http_0018",
+      "url": "http://127.0.0.1:51905/badjson.json",
+      "status": 200,
+      "ok": true,
+      "bytes": 16,
+      "sha256": "5d2f9a2d1fed2742c527f2ebe668b6c98ab1fba3caf8d4148f81716493b1e72d",
+      "timestamp": "2026-12-19T03:15:16Z",
+      "label": ""
+    }
+  ],
+  "http_fetches": {
+    "lib.items": {
+      "database": "lib",
+      "table": "items",
+      "filters": {},
+      "rows": 5,
+      "pages": 3,
+      "partial": false,
+      "csv": {
+        "ok": true,
+        "rows": 5,
+        "sha256": "5885a34004f298bff5ff762c625ec43358851baa35312c71ac3ec95466c4a0a4",
+        "bytes": 501,
+        "file": "table.csv"
+      },
+      "html": {
+        "ok": true,
+        "has_table": true,
+        "has_tr": true,
+        "sha256": "5be6882797d43735844c837366ccea6e4984f094b27bba49b4ca65bf961d94fe",
+        "bytes": 927,
+        "file": "page_001.html"
+      },
+      "failures": [],
+      "out": "work/selfcheck_tmp/caseA/work/http/items",
+      "columns": [
+        "id",
+        "key",
+        "title",
+        "doi",
+        "year",
+        "collection_id"
+      ],
+      "records_file": "work/selfcheck_tmp/caseA/work/http/items/records.json"
+    },
+    "lib.items[year__exact=2024]": {
+      "database": "lib",
+      "table": "items",
+      "filters": {
+        "year__exact": "2024"
+      },
+      "rows": 2,
+      "pages": 1,
+      "partial": false,
+      "csv": null,
+      "html": null,
+      "failures": [],
+      "out": "work/selfcheck_tmp/caseA/work/http/items_2024",
+      "columns": [
+        "id",
+        "key",
+        "title",
+        "doi",
+        "year",
+        "collection_id"
+      ],
+      "records_file": "work/selfcheck_tmp/caseA/work/http/items_2024/records.json"
+    },
+    "lib.nope": {
+      "database": "lib",
+      "table": "nope",
+      "filters": {},
+      "rows": 0,
+      "pages": 0,
+      "partial": false,
+      "csv": {
+        "ok": false,
+        "fallback": "csv generated from fetched JSON records",
+        "rows": 0,
+        "file": "table.csv"
+      },
+      "html": {
+        "ok": false,
+        "kind": "not_found"
+      },
+      "failures": [
+        {
+          "kind": "not_found",
+          "url": "http://127.0.0.1:51905/lib/nope.json?_size=50",
+          "status": 404,
+          "error": "HTTP 404"
+        },
+        {
+          "kind": "not_found",
+          "url": "http://127.0.0.1:51905/lib/nope.csv?_size=max",
+          "status": 404,
+          "error": "HTTP 404"
+        },
+        {
+          "kind": "not_found",
+          "url": "http://127.0.0.1:51905/lib/nope?_size=10",
+          "status": 404,
+          "error": "HTTP 404"
+        }
+      ],
+      "out": "work/selfcheck_tmp/caseA/work/http/nope",
+      "columns": [],
+      "records_file": "work/selfcheck_tmp/caseA/work/http/nope/records.json"
+    }
+  },
+  "datasette_probe": {
+    "base_url": "http://127.0.0.1:51905",
+    "root_ok": true,
+    "root_kind": "ok",
+    "root_status": 200,
+    "databases": [
+      {
+        "name": "lib",
+        "page_ok": true,
+        "tables": [
+          "items"
+        ],
+        "json_ok": false
+      }
+    ],
+    "versions": {
+      "python": "synthetic",
+      "datasette": "0.0-synthetic"
+    },
+    "failures": []
+  },
+  "sqlite": {
+    "db": "work/selfcheck_tmp/caseA/input/library.sqlite",
+    "before": "eef7bc90a692e304c3134d07973aa0ddd31893666f46f03e6d54a36cce73ae55",
+    "after": "3521d706c846a23c66d2a5e7416fe0950505c0f5efb37886a276344105f52be0",
+    "ops": [
+      {
+        "index": 0,
+        "op": "insert",
+        "table": "items",
+        "status": "applied",
+        "before": [],
+        "after": [
+          {
+            "id": 6,
+            "key": "src-c2",
+            "title": "Trial registry record (migrated)",
+            "doi": "10.5555/selfcheck.2024.003",
+            "year": 2024,
+            "collection_id": 1
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "op": "insert",
+        "table": "items",
+        "status": "skipped_duplicate",
+        "before": [
+          {
+            "id": 6,
+            "key": "src-c2",
+            "title": "Trial registry record (migrated)",
+            "doi": "10.5555/selfcheck.2024.003",
+            "year": 2024,
+            "collection_id": 1
+          }
+        ],
+        "after": [
+          {
+            "id": 6,
+            "key": "src-c2",
+            "title": "Trial registry record (migrated)",
+            "doi": "10.5555/selfcheck.2024.003",
+            "year": 2024,
+            "collection_id": 1
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "op": "update",
+        "table": "items",
+        "status": "applied",
+        "before": [
+          {
+            "id": 1,
+            "key": "src-a",
+            "title": "Sleep extension and episodic memory: a randomised trial",
+            "doi": "10.5555/selfcheck.2024.001",
+            "year": 2024,
+            "collection_id": 1
+          }
+        ],
+        "after": [
+          {
+            "id": 1,
+            "key": "src-a",
+            "title": "Sleep extension and episodic memory: a randomised trial",
+            "doi": "10.5555/selfcheck.2024.001",
+            "year": 2024,
+            "collection_id": 1
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "op": "merge",
+        "table": "items",
+        "status": "merged",
+        "before": [
+          {
+            "id": 2,
+            "key": "src-b",
+            "title": "Word-pair recall under controlled sleep schedules",
+            "doi": "10.5555/selfcheck.2023.002",
+            "year": 2023,
+            "collection_id": 2
+          }
+        ],
+        "after": [
+          {
+            "id": 2,
+            "key": "src-b",
+            "title": "Word-pair recall under controlled sleep schedules",
+            "doi": "10.5555/selfcheck.2023.002",
+            "year": 2023,
+            "collection_id": 2
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "op": "delete",
+        "table": "items",
+        "status": "applied",
+        "before": [
+          {
+            "id": 5,
+            "key": "restore-me",
+            "title": "Record deleted during migration then restored",
+            "doi": "10.5555/selfcheck.2020.005",
+            "year": 2020,
+            "collection_id": 2
+          }
+        ],
+        "after": []
+      },
+      {
+        "index": 5,
+        "op": "restore",
+        "table": "items",
+        "status": "restored",
+        "before": [],
+        "after": [
+          {
+            "id": 5,
+            "key": "restore-me",
+            "title": "Record deleted during migration then restored",
+            "doi": "10.5555/selfcheck.2020.005",
+            "year": 2020,
+            "collection_id": 2
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "op": "exec",
+        "table": null,
+        "status": "applied",
+        "before": [],
+        "after": [
+          {
+            "COUNT(*)": 5
+          }
+        ]
+      }
+    ],
+    "integrity_check": "ok",
+    "foreign_key_violations": []
+  },
+  "verification_queries": [
+    {
+      "id": "integrity_check",
+      "query": null,
+      "params": null,
+      "actual": "ok",
+      "status": "pass"
+    },
+    {
+      "id": "foreign_key_check",
+      "query": null,
+      "params": null,
+      "actual": 0,
+      "status": "pass"
+    },
+    {
+      "id": "new_item_present",
+      "query": "SELECT COUNT(*) FROM items WHERE key=?",
+      "params": [
+        "src-c2"
+      ],
+      "actual": 1,
+      "status": "pass"
+    },
+    {
+      "id": "duplicate_merged",
+      "query": "SELECT COUNT(*) FROM items WHERE key=?",
+      "params": [
+        "dup-b"
+      ],
+      "actual": 0,
+      "status": "pass"
+    },
+    {
+      "id": "alias_recorded",
+      "query": "SELECT alias FROM item_aliases WHERE item_id=2",
+      "params": [],
+      "actual": "dup-b",
+      "status": "pass"
+    },
+    {
+      "id": "creators_repointed",
+      "query": "SELECT COUNT(*) FROM creators WHERE item_id=2",
+      "params": [],
+      "actual": 2,
+      "status": "pass"
+    },
+    {
+      "id": "restored_row",
+      "query": "SELECT COUNT(*) FROM items WHERE key='restore-me' AND year=2020",
+      "params": [],
+      "actual": 1,
+      "status": "pass"
+    },
+    {
+      "id": "no_duplicate_doi",
+      "query": "SELECT COUNT(*) FROM (SELECT doi FROM items WHERE doi IS NOT NULL GROUP BY doi HAVING COUNT(*)>1)",
+      "params": [],
+      "actual": 0,
+      "status": "pass"
+    },
+    {
+      "id": "sources_collected",
+      "query": "SELECT COUNT(DISTINCT doi) FROM items WHERE doi IN ('10.5555/selfcheck.2024.001','10.5555/selfcheck.2023.002','10.5555/selfcheck.2024.003')",
+      "params": [],
+      "actual": 3,
+      "status": "pass"
+    }
+  ],
+  "note": "source file sha256 + extracted attribution; HTTP URLs/page sha256; DB state hashes and operation before/after rows; verification queries"
+}

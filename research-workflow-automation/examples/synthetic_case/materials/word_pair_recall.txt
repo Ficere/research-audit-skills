@@ -1,0 +1,6 @@
+Word-pair recall under controlled sleep schedules
+Authors: Chen, Mei; Patel, Arjun
+Synthetic Memory, 2023
+doi: 10.5555/selfcheck.2023.002
+
+Recall of 60 word pairs was measured after the sleep protocol.

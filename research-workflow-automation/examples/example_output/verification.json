@@ -1,0 +1,131 @@
+{
+  "db": "work/selfcheck_tmp/caseA/input/library.sqlite",
+  "checks": [
+    {
+      "id": "integrity_check",
+      "description": "PRAGMA integrity_check",
+      "status": "pass",
+      "actual": "ok",
+      "error": null
+    },
+    {
+      "id": "foreign_key_check",
+      "description": "PRAGMA foreign_key_check empty",
+      "status": "pass",
+      "actual": 0,
+      "error": null
+    },
+    {
+      "id": "new_item_present",
+      "description": "migrated source C present",
+      "query": "SELECT COUNT(*) FROM items WHERE key=?",
+      "params": [
+        "src-c2"
+      ],
+      "expected": {
+        "equals": 1
+      },
+      "actual": 1,
+      "rows_returned": 1,
+      "status": "pass",
+      "error": null
+    },
+    {
+      "id": "duplicate_merged",
+      "description": "duplicate identity removed",
+      "query": "SELECT COUNT(*) FROM items WHERE key=?",
+      "params": [
+        "dup-b"
+      ],
+      "expected": {
+        "equals": 0
+      },
+      "actual": 0,
+      "rows_returned": 1,
+      "status": "pass",
+      "error": null
+    },
+    {
+      "id": "alias_recorded",
+      "description": "alias recorded for the kept identity",
+      "query": "SELECT alias FROM item_aliases WHERE item_id=2",
+      "params": [],
+      "expected": "dup-b",
+      "actual": "dup-b",
+      "rows_returned": 1,
+      "status": "pass",
+      "error": null
+    },
+    {
+      "id": "creators_repointed",
+      "description": "creators repointed to kept item",
+      "query": "SELECT COUNT(*) FROM creators WHERE item_id=2",
+      "params": [],
+      "expected": {
+        "equals": 2
+      },
+      "actual": 2,
+      "rows_returned": 1,
+      "status": "pass",
+      "error": null
+    },
+    {
+      "id": "restored_row",
+      "description": "deleted row restored from backup",
+      "query": "SELECT COUNT(*) FROM items WHERE key='restore-me' AND year=2020",
+      "params": [],
+      "expected": {
+        "equals": 1
+      },
+      "actual": 1,
+      "rows_returned": 1,
+      "status": "pass",
+      "error": null
+    },
+    {
+      "id": "no_duplicate_doi",
+      "description": "no duplicate DOI remains",
+      "query": "SELECT COUNT(*) FROM (SELECT doi FROM items WHERE doi IS NOT NULL GROUP BY doi HAVING COUNT(*)>1)",
+      "params": [],
+      "expected": {
+        "equals": 0
+      },
+      "actual": 0,
+      "rows_returned": 1,
+      "status": "pass",
+      "error": null
+    },
+    {
+      "id": "sources_collected",
+      "description": "all three sources have a row",
+      "query": "SELECT COUNT(DISTINCT doi) FROM items WHERE doi IN ('10.5555/selfcheck.2024.001','10.5555/selfcheck.2023.002','10.5555/selfcheck.2024.003')",
+      "params": [],
+      "expected": {
+        "min": 3
+      },
+      "actual": 3,
+      "rows_returned": 1,
+      "status": "pass",
+      "error": null
+    }
+  ],
+  "passed": 9,
+  "failed": 0,
+  "result": "PASS",
+  "integrity": "ok",
+  "foreign_key_violations": [],
+  "state_diff": [
+    {
+      "table": "item_aliases",
+      "before": 0,
+      "after": 1,
+      "delta": 1
+    }
+  ],
+  "custom_checks_provided": true,
+  "checks_file": "work/selfcheck_tmp/caseA/work/checks.json",
+  "db_sha256": "3521d706c846a23c66d2a5e7416fe0950505c0f5efb37886a276344105f52be0",
+  "schema_fingerprint_before": "c1ed16e2823d7e729bef7cc9e83dfcd47dbd94817a4b82dfa5ee2d312f061013",
+  "schema_fingerprint_after": "c1ed16e2823d7e729bef7cc9e83dfcd47dbd94817a4b82dfa5ee2d312f061013",
+  "schema_changed": false
+}

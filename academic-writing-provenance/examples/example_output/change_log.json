@@ -1,0 +1,19 @@
+{
+  "case_id": "SELF-WRITE-01",
+  "count": 2,
+  "items": [
+    {
+      "kind": "source_decision",
+      "after": "The intervention group recalled 42.3 word pairs (SD 6.1) versus 31.8 word pairs (SD 5.7) in the control group",
+      "reason": "Report the primary outcome numbers from the fact sheet without rounding",
+      "locator": "materials/factsheet.md#b0011"
+    },
+    {
+      "kind": "source_decision",
+      "after": "[1] Smith, J., & Lee, W. (2024).",
+      "reason": "Formatted reference entry from materials/references.bib",
+      "locator": "materials/references.bib.txt"
+    }
+  ],
+  "note": "before/after are verbatim; locator points to source block or deliverable section"
+}

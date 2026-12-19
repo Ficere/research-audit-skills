@@ -1,0 +1,28 @@
+{
+  "case_id": "SELF-WRITE-01",
+  "task_type": "draft",
+  "language": "en",
+  "genre": "research article Background section",
+  "audience": "memory researchers",
+  "deliverable_file": "deliverable.md",
+  "constraints": {
+    "min_words": 120,
+    "max_words": 280,
+    "required_sections": [
+      "Background",
+      "References"
+    ],
+    "required_format": "markdown",
+    "require_citations": true,
+    "require_change_log": true,
+    "require_uncertainties": false
+  },
+  "terminology": [
+    {
+      "preferred": "word pairs",
+      "avoid": [
+        "word-pairs"
+      ]
+    }
+  ]
+}

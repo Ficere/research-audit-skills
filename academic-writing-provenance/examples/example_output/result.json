@@ -1,0 +1,49 @@
+{
+  "case_id": "SELF-WRITE-01",
+  "status": "ok",
+  "output_contract": [
+    "case_id",
+    "status",
+    "deliverable",
+    "evidence_map",
+    "change_log",
+    "uncertainties"
+  ],
+  "deliverable": "deliverable.md",
+  "evidence_map": "evidence_map.json",
+  "change_log": "change_log.json",
+  "uncertainties": "uncertainties.json",
+  "summary": "ok | words=174 | evidence=30 | changes=2 | uncertainties=1 | verify=PASS",
+  "verification": {
+    "result": "PASS",
+    "errors": 0,
+    "warnings": 1,
+    "file": "verification.json"
+  },
+  "artifacts": {
+    "deliverable": "deliverable.md",
+    "evidence_map": "evidence_map.json",
+    "change_log": "change_log.json",
+    "uncertainties": "uncertainties.json",
+    "sources": "sources.json",
+    "references": "references.json"
+  },
+  "files": [
+    "change_log.json",
+    "deliverable.md",
+    "evidence_map.json",
+    "references.json",
+    "sources.json",
+    "uncertainties.json",
+    "verification.json"
+  ],
+  "limitations": [],
+  "run": {
+    "skill": "academic-writing-provenance",
+    "version": "1.0.0",
+    "generated_at": "2026-12-19T03:19:19Z",
+    "python": "3.14.6",
+    "stdlib_only": true,
+    "agent_contract_files": []
+  }
+}

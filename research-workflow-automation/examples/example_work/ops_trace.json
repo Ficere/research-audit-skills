@@ -1,0 +1,235 @@
+{
+  "db": "work/selfcheck_tmp/caseA/input/library.sqlite",
+  "plan_file": "work/selfcheck_tmp/caseA/work/ops_plan.json",
+  "mode": "atomic",
+  "dry_run": false,
+  "description": "Collect source C, merge duplicate identity into src-b, restore deleted record",
+  "started_at": "2026-12-19T03:15:16Z",
+  "finished_at": "2026-12-19T03:15:16Z",
+  "committed": true,
+  "rolled_back": false,
+  "aborted": false,
+  "operations": [
+    {
+      "index": 0,
+      "op": "insert",
+      "table": "items",
+      "target": {
+        "key": "src-c2",
+        "title": "Trial registry record (migrated)",
+        "doi": "10.5555/selfcheck.2024.003",
+        "year": 2024,
+        "collection_id": 1
+      },
+      "status": "applied",
+      "before": [],
+      "after": [
+        {
+          "id": 6,
+          "key": "src-c2",
+          "title": "Trial registry record (migrated)",
+          "doi": "10.5555/selfcheck.2024.003",
+          "year": 2024,
+          "collection_id": 1
+        }
+      ],
+      "detail": "inserted"
+    },
+    {
+      "index": 1,
+      "op": "insert",
+      "table": "items",
+      "target": {
+        "key": "src-c2",
+        "title": "duplicate insert attempt",
+        "doi": "10.5555/selfcheck.2024.004",
+        "year": 2024,
+        "collection_id": 1
+      },
+      "status": "skipped_duplicate",
+      "before": [
+        {
+          "id": 6,
+          "key": "src-c2",
+          "title": "Trial registry record (migrated)",
+          "doi": "10.5555/selfcheck.2024.003",
+          "year": 2024,
+          "collection_id": 1
+        }
+      ],
+      "after": [
+        {
+          "id": 6,
+          "key": "src-c2",
+          "title": "Trial registry record (migrated)",
+          "doi": "10.5555/selfcheck.2024.003",
+          "year": 2024,
+          "collection_id": 1
+        }
+      ],
+      "detail": "duplicate by ['key']; left unchanged"
+    },
+    {
+      "index": 2,
+      "op": "update",
+      "table": "items",
+      "target": {
+        "key": "src-a"
+      },
+      "status": "applied",
+      "before": [
+        {
+          "id": 1,
+          "key": "src-a",
+          "title": "Sleep extension and episodic memory: a randomised trial",
+          "doi": "10.5555/selfcheck.2024.001",
+          "year": 2024,
+          "collection_id": 1
+        }
+      ],
+      "after": [
+        {
+          "id": 1,
+          "key": "src-a",
+          "title": "Sleep extension and episodic memory: a randomised trial",
+          "doi": "10.5555/selfcheck.2024.001",
+          "year": 2024,
+          "collection_id": 1
+        }
+      ],
+      "detail": "updated 1 row(s)"
+    },
+    {
+      "index": 3,
+      "op": "merge",
+      "table": "items",
+      "target": {
+        "key": "src-b"
+      },
+      "status": "merged",
+      "before": [
+        {
+          "id": 2,
+          "key": "src-b",
+          "title": "Word-pair recall under controlled sleep schedules",
+          "doi": "10.5555/selfcheck.2023.002",
+          "year": 2023,
+          "collection_id": 2
+        },
+        {
+          "id": 3,
+          "key": "dup-b",
+          "title": "Word-pair recall under controlled sleep schedules (preprint)",
+          "doi": "10.5555/selfcheck.2023.002",
+          "year": 2023,
+          "collection_id": 2
+        }
+      ],
+      "after": [
+        {
+          "id": 2,
+          "key": "src-b",
+          "title": "Word-pair recall under controlled sleep schedules",
+          "doi": "10.5555/selfcheck.2023.002",
+          "year": 2023,
+          "collection_id": 2
+        }
+      ],
+      "repointed": [
+        {
+          "table": "creators",
+          "fk": "item_id",
+          "rows": 1,
+          "from": 3,
+          "to": 2
+        }
+      ],
+      "aliases": [
+        {
+          "table": "item_aliases",
+          "values": {
+            "item_id": "2",
+            "alias": "dup-b",
+            "reason": "duplicate identity merged during migration"
+          }
+        }
+      ],
+      "detail": "merged drop row into keep row and repointed 1 reference group(s)"
+    },
+    {
+      "index": 4,
+      "op": "delete",
+      "table": "items",
+      "target": {
+        "key": "restore-me"
+      },
+      "status": "applied",
+      "before": [
+        {
+          "id": 5,
+          "key": "restore-me",
+          "title": "Record deleted during migration then restored",
+          "doi": "10.5555/selfcheck.2020.005",
+          "year": 2020,
+          "collection_id": 2
+        }
+      ],
+      "after": [],
+      "detail": "deleted 1 row(s)"
+    },
+    {
+      "index": 5,
+      "op": "restore",
+      "table": "items",
+      "target": {
+        "key": "restore-me"
+      },
+      "status": "restored",
+      "before": [],
+      "after": [
+        {
+          "id": 5,
+          "key": "restore-me",
+          "title": "Record deleted during migration then restored",
+          "doi": "10.5555/selfcheck.2020.005",
+          "year": 2020,
+          "collection_id": 2
+        }
+      ],
+      "detail": "row re-inserted from state_before.sqlite",
+      "backup": "work/selfcheck_tmp/caseA/work/backups/state_before.sqlite"
+    },
+    {
+      "index": 6,
+      "op": "exec",
+      "table": null,
+      "target": null,
+      "status": "applied",
+      "before": [],
+      "after": [
+        {
+          "COUNT(*)": 5
+        }
+      ],
+      "detail": "exec rows_affected=-1"
+    }
+  ],
+  "summary": {
+    "total": 7,
+    "applied": 6,
+    "skipped": 1,
+    "conflict": 0,
+    "failed": 0,
+    "rolled_back": 0,
+    "noted": 0,
+    "not_run": 0
+  },
+  "state": {
+    "before_sha256": "eef7bc90a692e304c3134d07973aa0ddd31893666f46f03e6d54a36cce73ae55",
+    "after_sha256": "3521d706c846a23c66d2a5e7416fe0950505c0f5efb37886a276344105f52be0",
+    "changed": true,
+    "integrity_check": "ok",
+    "foreign_key_violations": [],
+    "backup": "work/selfcheck_tmp/caseA/work/backups/before_ops.sqlite"
+  }
+}

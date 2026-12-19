@@ -1,0 +1,6 @@
+Trial registry record for sleep extension
+Authors: Registry Team
+2024
+doi: 10.5555/selfcheck.2024.003
+
+Registration record for the sleep extension trial (synthetic).

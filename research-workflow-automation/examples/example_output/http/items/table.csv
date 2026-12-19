@@ -1,0 +1,6 @@
+id,key,title,doi,year,collection_id
+1,src-a,Sleep extension and episodic memory: a randomised trial,10.5555/selfcheck.2024.001,2024,1
+2,src-b,Word-pair recall under controlled sleep schedules,10.5555/selfcheck.2023.002,2023,2
+3,dup-b,Word-pair recall under controlled sleep schedules (preprint),10.5555/selfcheck.2023.002,2023,2
+4,src-c,Earlier sleep and memory study,10.5555/selfcheck.2024.004,2024,1
+5,restore-me,Record deleted during migration then restored,10.5555/selfcheck.2020.005,2020,2

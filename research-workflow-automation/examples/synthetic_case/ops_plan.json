@@ -1,0 +1,90 @@
+{
+  "description": "Collect source C, merge duplicate identity into src-b, restore deleted record",
+  "operations": [
+    {
+      "op": "insert",
+      "table": "items",
+      "conflict_keys": [
+        "key"
+      ],
+      "values": {
+        "key": "src-c2",
+        "title": "Trial registry record (migrated)",
+        "doi": "10.5555/selfcheck.2024.003",
+        "year": 2024,
+        "collection_id": 1
+      },
+      "on_conflict": "fail"
+    },
+    {
+      "op": "insert",
+      "table": "items",
+      "conflict_keys": [
+        "key"
+      ],
+      "on_conflict": "ignore",
+      "values": {
+        "key": "src-c2",
+        "title": "duplicate insert attempt",
+        "doi": "10.5555/selfcheck.2024.004",
+        "year": 2024,
+        "collection_id": 1
+      }
+    },
+    {
+      "op": "update",
+      "table": "items",
+      "where": {
+        "key": "src-a"
+      },
+      "expected": {
+        "year": 2024
+      },
+      "set": {
+        "title": "Sleep extension and episodic memory: a randomised trial"
+      }
+    },
+    {
+      "op": "merge",
+      "keep": {
+        "table": "items",
+        "where": {
+          "key": "src-b"
+        }
+      },
+      "drop": {
+        "table": "items",
+        "where": {
+          "key": "dup-b"
+        }
+      },
+      "alias": {
+        "table": "item_aliases",
+        "values": {
+          "item_id": "{keep.id}",
+          "alias": "{drop.key}",
+          "reason": "duplicate identity merged during migration"
+        }
+      }
+    },
+    {
+      "op": "delete",
+      "table": "items",
+      "where": {
+        "key": "restore-me"
+      }
+    },
+    {
+      "op": "restore",
+      "table": "items",
+      "where": {
+        "key": "restore-me"
+      }
+    },
+    {
+      "op": "exec",
+      "sql": "SELECT COUNT(*) FROM items",
+      "params": []
+    }
+  ]
+}

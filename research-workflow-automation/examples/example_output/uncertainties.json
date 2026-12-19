@@ -1,0 +1,62 @@
+{
+  "case_id": "SELF-AUTO-01",
+  "count": 8,
+  "items": [
+    {
+      "item": "unresolved http failure",
+      "type": "other",
+      "detail": "not_found: HTTP 404",
+      "impact": "the affected target state could not be confirmed",
+      "source_ref": "http://127.0.0.1:51905/lib.json"
+    },
+    {
+      "item": "unresolved http failure",
+      "type": "other",
+      "detail": "not_found: HTTP 404",
+      "impact": "the affected target state could not be confirmed",
+      "source_ref": "http://127.0.0.1:51905/lib/nope.json?_size=50"
+    },
+    {
+      "item": "unresolved http failure",
+      "type": "other",
+      "detail": "not_found: HTTP 404",
+      "impact": "the affected target state could not be confirmed",
+      "source_ref": "http://127.0.0.1:51905/lib/nope.csv?_size=max"
+    },
+    {
+      "item": "unresolved http failure",
+      "type": "other",
+      "detail": "not_found: HTTP 404",
+      "impact": "the affected target state could not be confirmed",
+      "source_ref": "http://127.0.0.1:51905/lib/nope?_size=10"
+    },
+    {
+      "item": "unresolved http failure",
+      "type": "other",
+      "detail": "cross_origin_redirect: cross-origin redirect (302) to http://example.invalid/elsewhere",
+      "impact": "the affected target state could not be confirmed",
+      "source_ref": "http://127.0.0.1:51905/redir"
+    },
+    {
+      "item": "unresolved http failure",
+      "type": "other",
+      "detail": "timeout: request timed out after 0.4s",
+      "impact": "the affected target state could not be confirmed",
+      "source_ref": "http://127.0.0.1:51905/slow.json"
+    },
+    {
+      "item": "unresolved http failure",
+      "type": "other",
+      "detail": "permission_denied: HTTP 403",
+      "impact": "the affected target state could not be confirmed",
+      "source_ref": "http://127.0.0.1:51905/forbidden.json"
+    },
+    {
+      "item": "unresolved http failure",
+      "type": "other",
+      "detail": "not_found: HTTP 404",
+      "impact": "the affected target state could not be confirmed",
+      "source_ref": "http://127.0.0.1:51905/missing.json"
+    }
+  ]
+}

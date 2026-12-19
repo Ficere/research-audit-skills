@@ -1,0 +1,12 @@
+{
+  "case_id": "REPLACE-WITH-CASE-ID",
+  "goal": "Describe the target state: which sources are collected, which identity is canonical, what is restored, which HTTP views are required.",
+  "db": "/input/REPLACE.sqlite",
+  "services": [{"base_url": "http://127.0.0.1:8001", "database": "lib", "tables": ["items"]}],
+  "sources": [{"path": "materials/source1.pdf", "sha256": "REPLACE", "action": "insert into items + provenance"}],
+  "target_collection": {"table": "collections", "where": {"key": "C1"}},
+  "operations_summary": ["insert 3 sources", "merge duplicate identity", "restore deleted row"],
+  "verification_checks": ["work/checks.json"],
+  "rollback": "atomic transaction; backup work/backups/state_before.sqlite",
+  "db_output_name": "library_after.sqlite"
+}

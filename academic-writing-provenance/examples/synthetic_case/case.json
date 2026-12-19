@@ -1,0 +1,12 @@
+{
+  "case_id": "SELF-WRITE-01",
+  "task_instruction": "Using only the supplied fact sheet and references, draft a short Background section (120-260 words, Markdown) reporting the study design and primary outcome, with numbered citations. Do not introduce any number that is not in the materials.",
+  "output_contract": ["case_id", "status", "deliverable", "evidence_map", "change_log", "uncertainties"],
+  "audience": "researchers in sleep and memory",
+  "genre": "research article Background section",
+  "source": {
+    "title": "Synthetic example: sleep extension and recall (NOT a real study)",
+    "doi": null,
+    "note": "Synthetic interface example only; not a formal case or an answer."
+  }
+}

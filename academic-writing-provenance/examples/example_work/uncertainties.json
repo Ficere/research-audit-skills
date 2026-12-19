@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "item": "Synthetic fact sheet is not a real study",
+      "type": "scope_limit",
+      "detail": "All numbers come from the provided synthetic materials; no external verification was performed",
+      "impact": "Use only as an interface example, not as empirical evidence"
+    }
+  ]
+}

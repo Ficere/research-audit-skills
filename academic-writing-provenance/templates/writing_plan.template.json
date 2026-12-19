@@ -1,0 +1,24 @@
+{
+  "case_id": "REPLACE-WITH-CASE-ID",
+  "task_type": "draft",
+  "language": "en",
+  "genre": "research article section",
+  "audience": "researchers in the field",
+  "deliverable_file": "deliverable.md",
+  "constraints": {
+    "min_words": 0,
+    "max_words": 0,
+    "required_sections": [],
+    "must_include": [],
+    "must_avoid": [],
+    "required_format": "markdown",
+    "require_citations": true,
+    "require_change_log": true,
+    "require_uncertainties": false,
+    "allow_new_numbers": []
+  },
+  "terminology": [],
+  "sources_of_truth": [],
+  "derivations": [],
+  "notes": "Describe task type, citation style and assumptions here."
+}

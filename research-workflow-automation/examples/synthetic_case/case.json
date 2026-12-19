@@ -1,0 +1,7 @@
+{
+  "case_id": "SELF-AUTO-01",
+  "task_instruction": "Collect the three published sources into the SQLite library, migrate the duplicate identity, restore the deleted record, and fetch the library table from Datasette with pagination/filter/CSV/HTML.",
+  "output_contract": ["case_id", "status", "workflow_result", "operation_trace", "failure_recovery", "evidence_map", "uncertainties", "verification", "database"],
+  "database_path": "/input/library.sqlite",
+  "note": "Synthetic interface example only; base_url is assigned by selfcheck.py when the local server starts."
+}

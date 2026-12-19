@@ -1,0 +1,2 @@
+{"phase": "decision", "action": "choose canonical identity", "target": "items(key=src-b)", "ok": true, "status": "noted", "details": {"reason": "same DOI as dup-b; more complete title and creators", "evidence": "http records + sqlite select"}}
+{"phase": "manual_recovery", "action": "describe any manual step", "target": "backup path", "ok": true, "status": "noted", "details": {"note": "prefer structured ops; record manual recovery here"}}

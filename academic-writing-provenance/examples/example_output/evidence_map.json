@@ -1,0 +1,327 @@
+{
+  "case_id": "SELF-WRITE-01",
+  "count": 30,
+  "auto_count": 25,
+  "agent_count": 1,
+  "items": [
+    {
+      "kind": "claim",
+      "claim": "Recall of 60 word pairs was measured at the end of the study.",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Primary outcome: recall of 60 word pairs after 14 days."
+    },
+    {
+      "kind": "number",
+      "claim": "In a two-arm randomised study, 48 healthy adults",
+      "number": "48",
+      "value": "48",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Design: two-arm randomised study, 48 healthy adults (24 per arm), 14 days.\nIntervention: nightly sleep extension to 7.5 h; control: habitual sleep 5.2 h.\nPrimary outcome: recall of 60 word pairs after 14 days.",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "(24 per arm) completed 14 days of either nightly sleep extension to 7.5 h or habitual sleep of",
+      "number": "24",
+      "value": "24",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Design: two-arm randomised study, 48 healthy adults (24 per arm), 14 days.\nIntervention: nightly sleep extension to 7.5 h; control: habitual sleep 5.2 h.\nPrimary outcome: recall of 60 word pairs after 14 days.",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "(24 per arm) completed 14 days of either nightly sleep extension to 7.5 h or habitual sleep of",
+      "number": "14",
+      "value": "14",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Design: two-arm randomised study, 48 healthy adults (24 per arm), 14 days.\nIntervention: nightly sleep extension to 7.5 h; control: habitual sleep 5.2 h.\nPrimary outcome: recall of 60 word pairs after 14 days.",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "(24 per arm) completed 14 days of either nightly sleep extension to 7.5 h or habitual sleep of",
+      "number": "7.5",
+      "value": "7.5",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Design: two-arm randomised study, 48 healthy adults (24 per arm), 14 days.\nIntervention: nightly sleep extension to 7.5 h; control: habitual sleep 5.2 h.\nPrimary outcome: recall of 60 word pairs after 14 days.\nIntervention recall: 42.3 word pairs (SD 6.",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "5.2 h.",
+      "number": "5.2",
+      "value": "5.2",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Design: two-arm randomised study, 48 healthy adults (24 per arm), 14 days.\nIntervention: nightly sleep extension to 7.5 h; control: habitual sleep 5.2 h.\nPrimary outcome: recall of 60 word pairs after 14 days.\nIntervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "Recall of 60 word pairs was measured at the end of the study.",
+      "number": "60",
+      "value": "60",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Design: two-arm randomised study, 48 healthy adults (24 per arm), 14 days.\nIntervention: nightly sleep extension to 7.5 h; control: habitual sleep 5.2 h.\nPrimary outcome: recall of 60 word pairs after 14 days.\nIntervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "recalled 42.3 word pairs (SD 6.1) versus 31.8 word pairs (SD 5.7) in the control group, a",
+      "number": "42.3",
+      "value": "42.3",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Intervention: nightly sleep extension to 7.5 h; control: habitual sleep 5.2 h.\nPrimary outcome: recall of 60 word pairs after 14 days.\nIntervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "recalled 42.3 word pairs (SD 6.1) versus 31.8 word pairs (SD 5.7) in the control group, a",
+      "number": "6.1",
+      "value": "6.1",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "5 h; control: habitual sleep 5.2 h.\nPrimary outcome: recall of 60 word pairs after 14 days.\nIntervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "recalled 42.3 word pairs (SD 6.1) versus 31.8 word pairs (SD 5.7) in the control group, a",
+      "number": "31.8",
+      "value": "31.8",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "5 h; control: habitual sleep 5.2 h.\nPrimary outcome: recall of 60 word pairs after 14 days.\nIntervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "recalled 42.3 word pairs (SD 6.1) versus 31.8 word pairs (SD 5.7) in the control group, a",
+      "number": "5.7",
+      "value": "5.7",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Primary outcome: recall of 60 word pairs after 14 days.\nIntervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "difference of 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).",
+      "number": "10.5",
+      "value": "10.5",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Primary outcome: recall of 60 word pairs after 14 days.\nIntervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.\nRegistration: ISRCTN00000000 (synthetic identifier).",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "difference of 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).",
+      "number": "95",
+      "value": "95",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Primary outcome: recall of 60 word pairs after 14 days.\nIntervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.\nRegistration: ISRCTN00000000 (synthetic identifier).",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "difference of 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).",
+      "number": "7.2",
+      "value": "7.2",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Primary outcome: recall of 60 word pairs after 14 days.\nIntervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.\nRegistration: ISRCTN00000000 (synthetic identifier).",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "difference of 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).",
+      "number": "13.8",
+      "value": "13.8",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Intervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.\nRegistration: ISRCTN00000000 (synthetic identifier).",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "difference of 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).",
+      "number": "0.003",
+      "value": "0.003",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "Intervention recall: 42.3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.\nRegistration: ISRCTN00000000 (synthetic identifier).",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "Adherence was high: 91% of",
+      "number": "91",
+      "value": "91",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "3 word pairs (SD 6.1); control: 31.8 word pairs (SD 5.7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.\nRegistration: ISRCTN00000000 (synthetic identifier).",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "intervention nights reached at least 7 h.",
+      "number": "7",
+      "value": "7",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0011",
+      "quote": "7).\nDifference: 10.5 word pairs (95% CI 7.2 to 13.8; p = 0.003).\nAdherence: 91% of intervention nights reached at least 7 h.\nRegistration: ISRCTN00000000 (synthetic identifier).",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "(2024).",
+      "number": "2024",
+      "value": "2024",
+      "source_file": "materials/references.bib",
+      "block_id": "b0013",
+      "quote": "title = {Sleep extension and episodic memory: a randomised trial},\n  journal = {Journal of Synthetic Sleep Research},\n  year = {2024},\n  volume = {12},\n  pages = {101--115},\n  doi = {10.5555/selfcheck.2024.001}\n}",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "Journal of Synthetic Sleep Research, 12, 101-115.",
+      "number": "12",
+      "value": "12",
+      "source_file": "materials/references.bib",
+      "block_id": "b0013",
+      "quote": "title = {Sleep extension and episodic memory: a randomised trial},\n  journal = {Journal of Synthetic Sleep Research},\n  year = {2024},\n  volume = {12},\n  pages = {101--115},\n  doi = {10.5555/selfcheck.2024.001}\n}",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "Journal of Synthetic Sleep Research, 12, 101-115.",
+      "number": "101",
+      "value": "101",
+      "source_file": "materials/references.bib",
+      "block_id": "b0013",
+      "quote": "title = {Sleep extension and episodic memory: a randomised trial},\n  journal = {Journal of Synthetic Sleep Research},\n  year = {2024},\n  volume = {12},\n  pages = {101--115},\n  doi = {10.5555/selfcheck.2024.001}\n}",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "Journal of Synthetic Sleep Research, 12, 101-115.",
+      "number": "115",
+      "value": "115",
+      "source_file": "materials/references.bib",
+      "block_id": "b0013",
+      "quote": "title = {Sleep extension and episodic memory: a randomised trial},\n  journal = {Journal of Synthetic Sleep Research},\n  year = {2024},\n  volume = {12},\n  pages = {101--115},\n  doi = {10.5555/selfcheck.2024.001}\n}",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "(2023).",
+      "number": "2023",
+      "value": "2023",
+      "source_file": "materials/references.bib",
+      "block_id": "b0014",
+      "quote": "author = {Chen, Mei and Patel, Arjun},\n  title = {Word-pair recall under controlled sleep schedules},\n  journal = {Synthetic Memory},\n  year = {2023},\n  volume = {8},\n  pages = {44--58},\n  doi = {10.5555/selfcheck.2023.002}\n}",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "Synthetic Memory, 8, 44-58.",
+      "number": "8",
+      "value": "8",
+      "source_file": "materials/references.bib",
+      "block_id": "b0014",
+      "quote": "title = {Word-pair recall under controlled sleep schedules},\n  journal = {Synthetic Memory},\n  year = {2023},\n  volume = {8},\n  pages = {44--58},\n  doi = {10.5555/selfcheck.2023.002}\n}",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "Synthetic Memory, 8, 44-58.",
+      "number": "44",
+      "value": "44",
+      "source_file": "materials/references.bib",
+      "block_id": "b0014",
+      "quote": "title = {Word-pair recall under controlled sleep schedules},\n  journal = {Synthetic Memory},\n  year = {2023},\n  volume = {8},\n  pages = {44--58},\n  doi = {10.5555/selfcheck.2023.002}\n}",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "number",
+      "claim": "Synthetic Memory, 8, 44-58.",
+      "number": "58",
+      "value": "58",
+      "source_file": "materials/references.bib",
+      "block_id": "b0014",
+      "quote": "title = {Word-pair recall under controlled sleep schedules},\n  journal = {Synthetic Memory},\n  year = {2023},\n  volume = {8},\n  pages = {44--58},\n  doi = {10.5555/selfcheck.2023.002}\n}",
+      "matched": "exact-value",
+      "derivation": null
+    },
+    {
+      "kind": "citation",
+      "claim": "https://doi.org/10.5555/selfcheck.2023.002",
+      "identifier": "10.5555/selfcheck.2023.002",
+      "source_file": "",
+      "block_id": "",
+      "quote": "",
+      "matched": "reference-entry"
+    },
+    {
+      "kind": "citation",
+      "claim": "https://doi.org/10.5555/selfcheck.2024.001",
+      "identifier": "10.5555/selfcheck.2024.001",
+      "source_file": "",
+      "block_id": "",
+      "quote": "",
+      "matched": "reference-entry"
+    },
+    {
+      "kind": "reference_entry",
+      "claim": "Smith, J., & Lee, W. (2024). Sleep extension and episodic memory: a randomised trial. Journal of Synthetic Sleep Research, 12, 101-115. https://doi.org/10.5555/",
+      "reference_number": 1,
+      "source_file": "",
+      "block_id": "",
+      "quote": "",
+      "matched": "deliverable-reference"
+    },
+    {
+      "kind": "reference_entry",
+      "claim": "Chen, M., & Patel, A. (2023). Word-pair recall under controlled sleep schedules. Synthetic Memory, 8, 44-58. https://doi.org/10.5555/selfcheck.2023.002",
+      "reference_number": 2,
+      "source_file": "",
+      "block_id": "",
+      "quote": "",
+      "matched": "deliverable-reference"
+    }
+  ],
+  "schema": "evidence item = {claim, source_file, block_id, quote, kind, [number], [identifier]}"
+}

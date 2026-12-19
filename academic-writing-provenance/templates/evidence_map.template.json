@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "kind": "claim",
+      "claim": "Exact sentence or span from deliverable.md",
+      "source_file": "materials/factsheet.md",
+      "block_id": "b0001",
+      "quote": "Exact span copied from that source block",
+      "strength": "direct",
+      "note": "optional"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "id": "new_item_present",
+      "query": "SELECT COUNT(*) FROM items WHERE key=?",
+      "params": [
+        "src-c2"
+      ],
+      "expect": {
+        "equals": 1
+      },
+      "description": "migrated source C present"
+    },
+    {
+      "id": "duplicate_merged",
+      "query": "SELECT COUNT(*) FROM items WHERE key=?",
+      "params": [
+        "dup-b"
+      ],
+      "expect": {
+        "equals": 0
+      },
+      "description": "duplicate identity removed"
+    },
+    {
+      "id": "alias_recorded",
+      "query": "SELECT alias FROM item_aliases WHERE item_id=2",
+      "expect": "dup-b",
+      "description": "alias recorded for the kept identity"
+    },
+    {
+      "id": "creators_repointed",
+      "query": "SELECT COUNT(*) FROM creators WHERE item_id=2",
+      "expect": {
+        "equals": 2
+      },
+      "description": "creators repointed to kept item"
+    },
+    {
+      "id": "restored_row",
+      "query": "SELECT COUNT(*) FROM items WHERE key='restore-me' AND year=2020",
+      "expect": {
+        "equals": 1
+      },
+      "description": "deleted row restored from backup"
+    },
+    {
+      "id": "no_duplicate_doi",
+      "query": "SELECT COUNT(*) FROM (SELECT doi FROM items WHERE doi IS NOT NULL GROUP BY doi HAVING COUNT(*)>1)",
+      "expect": {
+        "equals": 0
+      },
+      "description": "no duplicate DOI remains"
+    },
+    {
+      "id": "sources_collected",
+      "query": "SELECT COUNT(DISTINCT doi) FROM items WHERE doi IN ('10.5555/selfcheck.2024.001','10.5555/selfcheck.2023.002','10.5555/selfcheck.2024.003')",
+      "expect": {
+        "min": 3
+      },
+      "description": "all three sources have a row"
+    }
+  ]
+}

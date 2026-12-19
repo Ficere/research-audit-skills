@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "item": "Short title of the uncertainty",
+      "type": "needs_author_confirmation",
+      "detail": "What is missing, conflicting or uncertain, and why",
+      "source_ref": "materials/file.md#b0001",
+      "impact": "What the deliverable does about it"
+    }
+  ]
+}

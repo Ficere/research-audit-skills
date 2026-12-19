@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "kind": "replace",
+      "before": "Exact text from the draft",
+      "after": "Exact replacement text in the deliverable",
+      "reason": "Why this change was made",
+      "locator": "materials/draft.md#b0001"
+    }
+  ]
+}

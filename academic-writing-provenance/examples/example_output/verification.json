@@ -1,0 +1,119 @@
+{
+  "result": "PASS",
+  "errors": [],
+  "warnings": [
+    {
+      "check": "reference_entries_grounded",
+      "detail": "2 reference entries not found verbatim in materials (check formatting): ['Smith, J., & Lee, W. (2024). Sleep extension and episodic me', 'Chen, M., & Patel, A. (2023). Word-pair recall under control']"
+    }
+  ],
+  "checks": [
+    {
+      "id": "deliverable_exists",
+      "status": "pass",
+      "detail": "work/selfcheck_tmp/caseA/work/deliverable.md (972 chars, 174 words)"
+    },
+    {
+      "id": "word_count",
+      "status": "pass",
+      "detail": "174 words (min=120, max=280)"
+    },
+    {
+      "id": "required_sections",
+      "status": "pass",
+      "detail": "all 2 required sections present"
+    },
+    {
+      "id": "must_include",
+      "status": "pass",
+      "detail": "must_include: 0 items honoured"
+    },
+    {
+      "id": "must_avoid",
+      "status": "pass",
+      "detail": "must_avoid: 0 items honoured"
+    },
+    {
+      "id": "no_placeholders",
+      "status": "pass",
+      "detail": "no placeholder markers"
+    },
+    {
+      "id": "numbers_traceable",
+      "status": "pass",
+      "detail": "all deliverable numbers traceable (or declared derivation)"
+    },
+    {
+      "id": "citations_present",
+      "status": "pass",
+      "detail": "citation markers: numeric=2 author-year=0 doi=2"
+    },
+    {
+      "id": "numeric_citations_resolve",
+      "status": "pass",
+      "detail": "2 numbered citation markers resolve"
+    },
+    {
+      "id": "doi_citations_resolve",
+      "status": "pass",
+      "detail": "2 doi identifiers resolve"
+    },
+    {
+      "id": "author_year_resolve",
+      "status": "pass",
+      "detail": "author-year citations matched or none present"
+    },
+    {
+      "id": "reference_entries_grounded",
+      "status": "warn",
+      "detail": "2 reference entries not found verbatim in materials (check formatting): ['Smith, J., & Lee, W. (2024). Sleep extension and episodic me', 'Chen, M., & Patel, A. (2023). Word-pair recall under control']"
+    },
+    {
+      "id": "evidence_items",
+      "status": "pass",
+      "detail": "1 agent items + 29 auto items valid"
+    },
+    {
+      "id": "evidence_nonempty",
+      "status": "pass",
+      "detail": "30 evidence items"
+    },
+    {
+      "id": "evidence_number_coverage",
+      "status": "pass",
+      "detail": "all deliverable numbers covered by evidence/derivations"
+    },
+    {
+      "id": "change_log",
+      "status": "pass",
+      "detail": "2 change entries valid"
+    },
+    {
+      "id": "uncertainties",
+      "status": "pass",
+      "detail": "1 uncertainty entries"
+    },
+    {
+      "id": "terminology",
+      "status": "pass",
+      "detail": "1 terminology preferences checked"
+    },
+    {
+      "id": "format",
+      "status": "pass",
+      "detail": "required_format=markdown"
+    }
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "checks": 19,
+    "words": 174,
+    "evidence_items": 30,
+    "change_entries": 2,
+    "uncertainty_entries": 1,
+    "edit_mode": false,
+    "task_type": "draft"
+  },
+  "deliverable_path": "work/selfcheck_tmp/caseA/work/deliverable.md"
+}

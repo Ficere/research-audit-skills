@@ -1,0 +1,35 @@
+{
+  "case_id": "SELF-WRITE-01",
+  "references": [
+    {
+      "key": "smith2024sleep",
+      "type": "article",
+      "title": "Sleep extension and episodic memory: a randomised trial",
+      "author": "Smith, Jane and Lee, Wei",
+      "first_author": "Smith, Jane",
+      "year": "2024",
+      "doi": "10.5555/selfcheck.2024.001",
+      "journal": "Journal of Synthetic Sleep Research"
+    },
+    {
+      "key": "chen2023recall",
+      "type": "article",
+      "title": "Word-pair recall under controlled sleep schedules",
+      "author": "Chen, Mei and Patel, Arjun",
+      "first_author": "Chen, Mei",
+      "year": "2023",
+      "doi": "10.5555/selfcheck.2023.002",
+      "journal": "Synthetic Memory"
+    }
+  ],
+  "deliverable_reference_entries": [
+    {
+      "number": 1,
+      "text": "Smith, J., & Lee, W. (2024). Sleep extension and episodic memory: a randomised trial. Journal of Synthetic Sleep Research, 12, 101-115. https://doi.org/10.5555/selfcheck.2024.001"
+    },
+    {
+      "number": 2,
+      "text": "Chen, M., & Patel, A. (2023). Word-pair recall under controlled sleep schedules. Synthetic Memory, 8, 44-58. https://doi.org/10.5555/selfcheck.2023.002"
+    }
+  ]
+}
