@@ -1,0 +1,41 @@
+{
+  "case_id": "CASE-ID",
+  "matrix": {
+    "plans": {
+      "P1": {
+        "objective": "…", "hypothesis": "…", "variables": "…", "controls": "…",
+        "steps_readout": "…", "parameters": "…", "resources_time_cost": "…",
+        "risks_exceptions": "…", "evidence": "…"
+      }
+    }
+  },
+  "selection": {
+    "recommended_plan": "P1",
+    "status": "selected",
+    "rationale": "Why this plan, with numbers from calculations.json, its conditions, and why the others lose.",
+    "why_not_others": {"P2": "Blocked by ... / lower score ..."},
+    "binding_constraints": ["deadline_exceeded"],
+    "tie_breaker_used": "only if the top two are within 0.02",
+    "sensitivity_statement": "Which metric weight / scenario changes the ranking, and who would win then.",
+    "confidence": "medium",
+    "override_reason": null,
+    "evidence": []
+  },
+  "numbers_cited": [
+    {"label": "recommended total cost", "plan_id": "P1", "field": "cost.total", "value": 0, "unit": "CNY"},
+    {"label": "recommended total days", "plan_id": "P1", "field": "timeline.total_days", "value": 0, "unit": "days"},
+    {"label": "recommended score", "plan_id": "P1", "field": "score", "value": 0, "unit": ""}
+  ],
+  "evidence_quotes": [
+    {"plan_id": "P1", "source_ref": "materials/your_material.md#b0001", "quote": "verbatim fragment from that block"}
+  ],
+  "risks": [
+    {"plan_id": "P1", "id": "R1", "description": "…", "likelihood": "medium", "impact": "high",
+     "trigger": "…", "mitigation": "…", "fallback": "…", "escalation": "…"}
+  ],
+  "confirmations": [
+    {"item": "IRB approval", "why": "status pending; lead time counted", "who": "PI / IRB office", "source_ref": "case.json#candidate_plans[0].ethics"}
+  ],
+  "unknowns": ["what is not specified or not verifiable"],
+  "limitations": ["planning contracts are prospective, not real bookings/quotes/approvals", "other limits"]
+}

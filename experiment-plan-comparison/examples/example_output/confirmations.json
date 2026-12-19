@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-19T07:58:58+08:00",
+  "case_id": "SELF-CMP-01",
+  "items": [
+    {
+      "item": "IRB approval for stored serum samples (P2)",
+      "why": "case.json ethics status is pending; the 12-day lead is counted in the timeline but approval is not yet granted",
+      "who": "PI / IRB office",
+      "source_ref": "case.json#candidate_plans[1].ethics"
+    },
+    {
+      "item": "External booking of the shared automated analyzer (E2)",
+      "why": "status external with a 4-day wait; book two slots in writing",
+      "who": "lab manager / core facility scheduler",
+      "source_ref": "case.json#resources.E2"
+    },
+    {
+      "item": "Reagent lead time of 3 days",
+      "why": "line-item lead_days=3 from the organizer prospective price contract; confirm with procurement",
+      "who": "procurement",
+      "source_ref": "case.json#candidate_plans[1].line_items[0]"
+    }
+  ],
+  "auto_pending_items": [
+    {
+      "plan_id": "P2",
+      "item": "equipment E2 (external)",
+      "why": "availability/lead time not confirmed by the lab",
+      "who": "lab manager"
+    },
+    {
+      "plan_id": "P2",
+      "item": "ethics/safety approval",
+      "why": "status=pending; not an approval",
+      "who": "PI / IRB"
+    },
+    {
+      "plan_id": "P3",
+      "item": "equipment E3 booking",
+      "why": "booking wait 2.0 d",
+      "who": "facility scheduler"
+    }
+  ],
+  "note": "Nothing here is an approval or a real vendor quote; all must be confirmed by the named humans."
+}

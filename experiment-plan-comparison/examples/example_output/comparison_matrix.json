@@ -1,0 +1,390 @@
+{
+  "generated_at": "2026-12-19T07:58:58+08:00",
+  "case_id": "SELF-CMP-01",
+  "research_question": "Which analytical strategy can quantify the candidate serum biomarker in 80 stored samples with acceptable sensitivity, within a 12000 CNY budget and a 30-day window?",
+  "objective": "Select one of three candidate plans (P1 ELISA kits, P2 automated analyzer, P3 LC-MS/MS) for measuring the serum biomarker, balancing analytical sensitivity, hands-on time and cost per sample under budget/deadline/parameter/equipment/ethics constraints.",
+  "fields": [
+    {
+      "id": "objective",
+      "label": "目标与可检验问题"
+    },
+    {
+      "id": "hypothesis",
+      "label": "假设"
+    },
+    {
+      "id": "variables",
+      "label": "变量"
+    },
+    {
+      "id": "controls",
+      "label": "对照"
+    },
+    {
+      "id": "steps_readout",
+      "label": "步骤与判读标准"
+    },
+    {
+      "id": "parameters",
+      "label": "参数与范围"
+    },
+    {
+      "id": "resources_time_cost",
+      "label": "资源、时间与成本"
+    },
+    {
+      "id": "risks_exceptions",
+      "label": "风险与异常"
+    },
+    {
+      "id": "evidence",
+      "label": "证据与来源"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "M1",
+      "name": "analytical sensitivity (% spike recovery)",
+      "direction": "max",
+      "unit": "%",
+      "weight": 0.35,
+      "source_ref": "materials/preliminary_data.md#b0002",
+      "note": "",
+      "weight_normalized": 0.35
+    },
+    {
+      "id": "M2",
+      "name": "hands-on time (h)",
+      "direction": "min",
+      "unit": "h",
+      "weight": 0.4,
+      "source_ref": "case.json#candidate_plans",
+      "note": "",
+      "weight_normalized": 0.4
+    },
+    {
+      "id": "M3",
+      "name": "cost per sample (CNY)",
+      "direction": "min",
+      "unit": "CNY",
+      "weight": 0.25,
+      "source_ref": "case.json#candidate_plans",
+      "note": "",
+      "weight_normalized": 0.25
+    }
+  ],
+  "weights_source": "input",
+  "contracts": {
+    "budget": {
+      "amount": 12000,
+      "currency": "CNY"
+    },
+    "deadline": {
+      "max_days": 30,
+      "start_date": "2027-01-04",
+      "end_date": "2027-02-03"
+    },
+    "resources": {
+      "E1": {
+        "label": "plate reader",
+        "status": "available",
+        "wait_days": 0
+      },
+      "E2": {
+        "label": "automated biochemistry analyzer (shared core)",
+        "status": "external",
+        "wait_days": 4
+      },
+      "E3": {
+        "label": "LC-MS/MS system",
+        "status": "available",
+        "wait_days": 2
+      }
+    },
+    "parameter_domains": {
+      "incubation_temp_C": {
+        "min": 20,
+        "max": 40
+      },
+      "sample_volume_uL": {
+        "min": 10,
+        "max": 200
+      },
+      "dilution_factor": {
+        "allowed": [
+          2,
+          5,
+          10
+        ]
+      }
+    },
+    "required_validation": [
+      {
+        "id": "V1",
+        "type": "range",
+        "parameter": "sample_volume_uL",
+        "min": 10,
+        "max": 200,
+        "source_ref": "case.json#parameter_domains.sample_volume_uL"
+      },
+      {
+        "id": "V2",
+        "type": "allowed",
+        "parameter": "dilution_factor",
+        "allowed": [
+          2,
+          5,
+          10
+        ],
+        "source_ref": "case.json#parameter_domains.dilution_factor"
+      }
+    ],
+    "risk_gate": {
+      "high_without_fallback_blocks": true
+    },
+    "currency": "CNY"
+  },
+  "plans": [
+    {
+      "plan_id": "P1",
+      "version": "v1",
+      "name": "In-house ELISA kit workflow",
+      "source_ref": "case.json#candidate_plans[0]",
+      "cells": {
+        "objective": {
+          "text": "Quantify the serum biomarker in 80 stored samples with a two-lot in-house ELISA on the existing plate reader.",
+          "status": "stated"
+        },
+        "hypothesis": {
+          "text": "A two-lot ELISA workflow reaches at least 90% spike recovery in 80 stored serum samples.",
+          "status": "stated"
+        },
+        "variables": {
+          "text": "Analyte concentration (independent); kit lot and operator (controlled).",
+          "status": "stated"
+        },
+        "controls": {
+          "text": "Spiked matrix blank, two kit lots, standard curve on every plate.",
+          "status": "stated"
+        },
+        "steps_readout": {
+          "text": "Thaw/aliquot, plate, incubate 37 C 2 h, wash/develop, read A450, 4PL fit; readout spike recovery and inter-plate CV <= 15%.",
+          "status": "stated"
+        },
+        "parameters": {
+          "text": "incubation_temp_C=37 (domain 20-40), sample_volume_uL=50 (10-200), dilution_factor=2 (allowed 2/5/10); V1 and V2 pass.",
+          "status": "stated"
+        },
+        "resources_time_cost": {
+          "text": "Cost 10400 CNY (10400 <= 12000); total 20 d = 6 d critical path + 14 d kit lead + 0 wait + 0 ethics; 20 <= 30 d. Plate reader E1 available.",
+          "status": "stated"
+        },
+        "risks_exceptions": {
+          "text": "R1 medium-likelihood/high-impact kit-lot drift has mitigation but no fallback -> condition; P1 is conditionally feasible.",
+          "status": "stated"
+        },
+        "evidence": {
+          "text": "Pilot: 92% spike recovery at 50 uL (preliminary_data.md b0002); plan source case.json#candidate_plans[0].",
+          "status": "stated"
+        }
+      },
+      "computed": {
+        "cost_total": 10400.0,
+        "cost_source": "line_items",
+        "budget_ok": true,
+        "total_days": 20.0,
+        "deadline_ok": true,
+        "risk_score": 6.0,
+        "high_risks_without_fallback": [
+          "R1"
+        ],
+        "score": 0.5,
+        "score_coverage": 1.0,
+        "rank": 2,
+        "verdict": "conditionally_feasible",
+        "blockers": [],
+        "conditions": [
+          "high_risk_without_fallback: R1 has mitigation but no fallback"
+        ],
+        "ethics": {
+          "required": "IRB",
+          "status": "approved",
+          "lead_days": 0.0,
+          "result": "approved"
+        },
+        "equipment": [
+          {
+            "id": "E1",
+            "required": true,
+            "status": "available",
+            "wait_days": 0.0,
+            "label": "plate reader"
+          }
+        ]
+      }
+    },
+    {
+      "plan_id": "P2",
+      "version": "v2",
+      "name": "Automated biochemistry analyzer (shared core booking)",
+      "source_ref": "case.json#candidate_plans[1]",
+      "cells": {
+        "objective": {
+          "text": "Quantify the serum biomarker in 80 stored samples on the shared automated analyzer, minimizing hands-on time and cost per sample.",
+          "status": "stated"
+        },
+        "hypothesis": {
+          "text": "The analyzer reaches at least 85% spike recovery with hands-on time below 8 h.",
+          "status": "stated"
+        },
+        "variables": {
+          "text": "Analyte concentration (independent); analyzer booking day and operator (controlled).",
+          "status": "stated"
+        },
+        "controls": {
+          "text": "Vendor calibrators, two QC levels per run, blank carried through the workflow.",
+          "status": "stated"
+        },
+        "steps_readout": {
+          "text": "Aliquot, load samples/calibrators, run reagent protocol, review QC/recoveries; readout spike recovery and QC bias (accept 85-115%).",
+          "status": "stated"
+        },
+        "parameters": {
+          "text": "incubation_temp_C=30 (20-40), sample_volume_uL=100 (10-200), dilution_factor=5 (allowed 2/5/10); V1 and V2 pass.",
+          "status": "stated"
+        },
+        "resources_time_cost": {
+          "text": "Cost 6600 CNY (<= 12000); total 23 d = 4 d critical path + 3 d reagent lead + 4 d analyzer wait + 12 d IRB lead; 23 <= 30 d. Analyzer E2 is external with 4 d wait; IRB pending 12 d.",
+          "status": "stated"
+        },
+        "risks_exceptions": {
+          "text": "R2 high impact has full mitigation/fallback (manual ELISA on E1)/escalation; R3 low. P2 is conditionally feasible pending IRB and analyzer booking.",
+          "status": "stated"
+        },
+        "evidence": {
+          "text": "Pilot: 88% recovery and 6 h hands-on time (preliminary_data.md b0003); plan source case.json#candidate_plans[1].",
+          "status": "stated"
+        }
+      },
+      "computed": {
+        "cost_total": 6600.0,
+        "cost_source": "line_items",
+        "budget_ok": true,
+        "total_days": 23.0,
+        "deadline_ok": true,
+        "risk_score": 7.0,
+        "high_risks_without_fallback": [],
+        "score": 0.65,
+        "score_coverage": 1.0,
+        "rank": 1,
+        "verdict": "conditionally_feasible",
+        "blockers": [],
+        "conditions": [
+          "equipment_external: E2 requires external/purchase lead time 4 d",
+          "ethics_pending: approval needed, lead time 12 d"
+        ],
+        "ethics": {
+          "required": "IRB",
+          "status": "pending",
+          "lead_days": 12.0,
+          "result": "pending"
+        },
+        "equipment": [
+          {
+            "id": "E2",
+            "required": true,
+            "status": "external",
+            "wait_days": 4.0,
+            "label": "automated biochemistry analyzer (shared core)"
+          }
+        ]
+      }
+    },
+    {
+      "plan_id": "P3",
+      "version": "v3",
+      "name": "LC-MS/MS absolute quantification",
+      "source_ref": "case.json#candidate_plans[2]",
+      "cells": {
+        "objective": {
+          "text": "Quantify the serum biomarker by LC-MS/MS with stable-isotope internal standards for maximum sensitivity.",
+          "status": "stated"
+        },
+        "hypothesis": {
+          "text": "LC-MS/MS reaches at least 94% spike recovery with a 9-day instrument workflow.",
+          "status": "stated"
+        },
+        "variables": {
+          "text": "Analyte concentration (independent); internal standard concentration and LC gradient (controlled).",
+          "status": "stated"
+        },
+        "controls": {
+          "text": "Stable-isotope internal standard, matrix-matched calibration, blank and carry-over check.",
+          "status": "stated"
+        },
+        "steps_readout": {
+          "text": "Digest/clean-up, add internal standard, run LC-MS/MS, integrate transitions; readout spike recovery and internal-standard CV <= 10%.",
+          "status": "stated"
+        },
+        "parameters": {
+          "text": "incubation_temp_C=60 is outside domain [20, 40] -> blocker; sample_volume_uL=50 and dilution_factor=2 pass V1/V2.",
+          "status": "stated"
+        },
+        "resources_time_cost": {
+          "text": "Cost 10400 CNY (<= 12000) but total 32 d = 9 d critical path + 21 d standard lead + 2 d LC-MS wait > 30 d -> blocker; LC-MS system E3 available.",
+          "status": "stated"
+        },
+        "risks_exceptions": {
+          "text": "R4 medium/medium has mitigation and fallback; however P3 is infeasible because of two hard blockers (parameter domain, deadline).",
+          "status": "stated"
+        },
+        "evidence": {
+          "text": "Pilot: 95% recovery but 21 d to source standards (preliminary_data.md b0004); plan source case.json#candidate_plans[2].",
+          "status": "stated"
+        }
+      },
+      "computed": {
+        "cost_total": 10400.0,
+        "cost_source": "line_items",
+        "budget_ok": true,
+        "total_days": 32.0,
+        "deadline_ok": false,
+        "risk_score": 4.0,
+        "high_risks_without_fallback": [],
+        "score": 0.35,
+        "score_coverage": 1.0,
+        "rank": null,
+        "verdict": "infeasible",
+        "blockers": [
+          "parameter_out_of_domain: incubation_temp_C=60 outside [20.0, 40.0]",
+          "deadline_exceeded: total 32 d > limit 30 d"
+        ],
+        "conditions": [
+          "equipment_wait: E3 booking wait 2 d"
+        ],
+        "ethics": {
+          "required": "IRB",
+          "status": "approved",
+          "lead_days": 0.0,
+          "result": "approved"
+        },
+        "equipment": [
+          {
+            "id": "E3",
+            "required": true,
+            "status": "available",
+            "wait_days": 2.0,
+            "label": "LC-MS/MS system"
+          }
+        ]
+      }
+    }
+  ],
+  "completeness": {
+    "plans": 3,
+    "fields": 9,
+    "cells_filled": 27,
+    "cells_total": 27,
+    "ratio": 1.0
+  }
+}

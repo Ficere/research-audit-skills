@@ -1,0 +1,191 @@
+{
+  "generated_at": "2026-12-19T07:58:58+08:00",
+  "case_id": "SELF-CMP-01",
+  "selected": true,
+  "plan_id": "P2",
+  "version": "v2",
+  "name": "Automated biochemistry analyzer (shared core booking)",
+  "fields": {
+    "objective": "Quantify the serum biomarker on the shared automated analyzer with vendor reagents.",
+    "hypothesis": "The automated analyzer reaches at least 85% spike recovery with hands-on time below 8 h.",
+    "variables": [
+      "analyte concentration (independent)",
+      "analyzer booking day (controlled)",
+      "operator (controlled)"
+    ],
+    "controls": [
+      "vendor calibrators",
+      "two QC levels per run",
+      "blank carried through the full workflow"
+    ],
+    "steps": [
+      "Aliquot samples",
+      "Load samples and calibrators on the analyzer",
+      "Run the reagent protocol",
+      "Review QC and recoveries"
+    ],
+    "readout": "Spike recovery % and QC level bias; acceptance recovery 85-115%.",
+    "parameters": {
+      "incubation_temp_C": 30,
+      "sample_volume_uL": 100,
+      "dilution_factor": 5
+    },
+    "resources": [
+      "E2 (required=True)"
+    ],
+    "risks": [
+      {
+        "id": "R2",
+        "description": "Analyzer downtime on the booked day",
+        "likelihood": "medium",
+        "impact": "high",
+        "trigger": "Scheduled maintenance or analyzer fault on the booked day",
+        "mitigation": "book two analyzer slots and run daily QC",
+        "fallback": "manual ELISA on the plate reader (E1)",
+        "escalation": "lab manager and PI"
+      },
+      {
+        "id": "R3",
+        "description": "Repeated freeze-thaw of serum aliquots",
+        "likelihood": "low",
+        "impact": "low",
+        "trigger": "More than one freeze-thaw cycle for an aliquot",
+        "mitigation": "aliquot once before storage",
+        "fallback": "exclude affected aliquots",
+        "escalation": "study coordinator"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "Pilot spike recovery 88% with 6 h hands-on time",
+        "source_ref": "materials/preliminary_data.md#b0002",
+        "quote": "The automated analyzer recovered 88% of spiked analyte with 6 h of hands-on time in the pilot."
+      }
+    ]
+  },
+  "parameters": {
+    "incubation_temp_C": 30,
+    "sample_volume_uL": 100,
+    "dilution_factor": 5
+  },
+  "metrics": {
+    "M1": 88.0,
+    "M2": 6.0,
+    "M3": 60.0
+  },
+  "cost": {
+    "total": 6600.0,
+    "source": "line_items",
+    "line_items": [
+      {
+        "item": "analyzer reagent kit",
+        "qty": 4.0,
+        "unit_price": 1200.0,
+        "lead_days": 3.0
+      },
+      {
+        "item": "analyzer consumables",
+        "qty": 2.0,
+        "unit_price": 300.0,
+        "lead_days": 2.0
+      },
+      {
+        "item": "core facility service (2 runs)",
+        "qty": 2.0,
+        "unit_price": 600.0,
+        "lead_days": 0.0
+      }
+    ],
+    "material_lead_days": 3.0
+  },
+  "timeline": {
+    "steps_days": 4.0,
+    "material_lead_days": 3.0,
+    "equipment_wait_days": 4.0,
+    "ethics_lead_days": 12.0,
+    "total_days": 23.0,
+    "limit_days": 30.0,
+    "formula": "critical_path(steps_timing) + max(material lead_days) + max(required equipment wait_days) + ethics lead_days if approval pending",
+    "ok": true,
+    "margin_days": 7.0
+  },
+  "equipment": [
+    {
+      "id": "E2",
+      "required": true,
+      "status": "external",
+      "wait_days": 4.0,
+      "label": "automated biochemistry analyzer (shared core)"
+    }
+  ],
+  "ethics": {
+    "required": "IRB",
+    "status": "pending",
+    "lead_days": 12.0,
+    "result": "pending"
+  },
+  "validations": [
+    {
+      "id": "V1",
+      "type": "range",
+      "target": "sample_volume_uL",
+      "value": 100,
+      "status": "pass",
+      "ok": true,
+      "source_ref": "case.json#parameter_domains.sample_volume_uL",
+      "limit": {
+        "min": 10.0,
+        "max": 200.0
+      }
+    },
+    {
+      "id": "V2",
+      "type": "allowed",
+      "target": "dilution_factor",
+      "value": 5,
+      "status": "pass",
+      "ok": true,
+      "source_ref": "case.json#parameter_domains.dilution_factor",
+      "limit": [
+        2,
+        5,
+        10
+      ]
+    }
+  ],
+  "risk": {
+    "risk_score": 7.0,
+    "high_without_fallback": [],
+    "items": [
+      {
+        "id": "R2",
+        "description": "Analyzer downtime on the booked day",
+        "likelihood": "medium",
+        "impact": "high",
+        "score": 6,
+        "trigger": "Scheduled maintenance or analyzer fault on the booked day",
+        "mitigation": "book two analyzer slots and run daily QC",
+        "fallback": "manual ELISA on the plate reader (E1)",
+        "escalation": "lab manager and PI"
+      },
+      {
+        "id": "R3",
+        "description": "Repeated freeze-thaw of serum aliquots",
+        "likelihood": "low",
+        "impact": "low",
+        "score": 1,
+        "trigger": "More than one freeze-thaw cycle for an aliquot",
+        "mitigation": "aliquot once before storage",
+        "fallback": "exclude affected aliquots",
+        "escalation": "study coordinator"
+      }
+    ]
+  },
+  "conditions_to_close": [
+    "equipment_external: E2 requires external/purchase lead time 4 d",
+    "ethics_pending: approval needed, lead time 12 d"
+  ],
+  "blockers": [],
+  "source_ref": "case.json#candidate_plans[1]",
+  "note": "Recommended plan profile. Conditions must be closed and confirmations resolved before execution; not an execution approval."
+}

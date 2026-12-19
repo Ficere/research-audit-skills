@@ -1,0 +1,795 @@
+{
+  "generated_at": "2026-12-19T07:58:58+08:00",
+  "case_id": "SELF-CMP-01",
+  "research_question": "Which analytical strategy can quantify the candidate serum biomarker in 80 stored samples with acceptable sensitivity, within a 12000 CNY budget and a 30-day window?",
+  "objective": "Select one of three candidate plans (P1 ELISA kits, P2 automated analyzer, P3 LC-MS/MS) for measuring the serum biomarker, balancing analytical sensitivity, hands-on time and cost per sample under budget/deadline/parameter/equipment/ethics constraints.",
+  "metrics": [
+    {
+      "id": "M1",
+      "name": "analytical sensitivity (% spike recovery)",
+      "direction": "max",
+      "unit": "%",
+      "weight": 0.35,
+      "source_ref": "materials/preliminary_data.md#b0002",
+      "note": "",
+      "weight_normalized": 0.35
+    },
+    {
+      "id": "M2",
+      "name": "hands-on time (h)",
+      "direction": "min",
+      "unit": "h",
+      "weight": 0.4,
+      "source_ref": "case.json#candidate_plans",
+      "note": "",
+      "weight_normalized": 0.4
+    },
+    {
+      "id": "M3",
+      "name": "cost per sample (CNY)",
+      "direction": "min",
+      "unit": "CNY",
+      "weight": 0.25,
+      "source_ref": "case.json#candidate_plans",
+      "note": "",
+      "weight_normalized": 0.25
+    }
+  ],
+  "weights_source": "input",
+  "contracts": {
+    "budget": {
+      "amount": 12000,
+      "currency": "CNY"
+    },
+    "deadline": {
+      "max_days": 30,
+      "start_date": "2027-01-04",
+      "end_date": "2027-02-03"
+    },
+    "resources": {
+      "E1": {
+        "label": "plate reader",
+        "status": "available",
+        "wait_days": 0
+      },
+      "E2": {
+        "label": "automated biochemistry analyzer (shared core)",
+        "status": "external",
+        "wait_days": 4
+      },
+      "E3": {
+        "label": "LC-MS/MS system",
+        "status": "available",
+        "wait_days": 2
+      }
+    },
+    "parameter_domains": {
+      "incubation_temp_C": {
+        "min": 20,
+        "max": 40
+      },
+      "sample_volume_uL": {
+        "min": 10,
+        "max": 200
+      },
+      "dilution_factor": {
+        "allowed": [
+          2,
+          5,
+          10
+        ]
+      }
+    },
+    "required_validation": [
+      {
+        "id": "V1",
+        "type": "range",
+        "parameter": "sample_volume_uL",
+        "min": 10,
+        "max": 200,
+        "source_ref": "case.json#parameter_domains.sample_volume_uL"
+      },
+      {
+        "id": "V2",
+        "type": "allowed",
+        "parameter": "dilution_factor",
+        "allowed": [
+          2,
+          5,
+          10
+        ],
+        "source_ref": "case.json#parameter_domains.dilution_factor"
+      }
+    ],
+    "risk_gate": {
+      "high_without_fallback_blocks": true
+    },
+    "currency": "CNY"
+  },
+  "assumptions": [
+    "Critical path = longest dependency chain in steps_timing; total days = critical path + max material lead time + max required equipment wait + ethics lead time while approval is pending.",
+    "Cost totals are sum(qty x unit_price) from the organizer prospective price contract; no overhead or labour rate is added because none was supplied.",
+    "Metrics (M1-M3) are the organizer-provided evaluation criteria and weights; weights are not re-tuned."
+  ],
+  "plans": [
+    {
+      "plan_id": "P1",
+      "version": "v1",
+      "name": "In-house ELISA kit workflow",
+      "source_ref": "case.json#candidate_plans[0]",
+      "currency": "CNY",
+      "cost": {
+        "total": 10400.0,
+        "source": "line_items",
+        "line_items": [
+          {
+            "item": "ELISA kit (two lots)",
+            "qty": 2.0,
+            "unit_price": 5000.0,
+            "lead_days": 14.0
+          },
+          {
+            "item": "96-well plates",
+            "qty": 5.0,
+            "unit_price": 80.0,
+            "lead_days": 2.0
+          }
+        ],
+        "material_lead_days": 14.0
+      },
+      "budget_check": {
+        "amount": 12000.0,
+        "currency": "CNY",
+        "total": 10400.0,
+        "ok": true,
+        "margin": 1600.0
+      },
+      "timeline": {
+        "steps_days": 6.0,
+        "material_lead_days": 14.0,
+        "equipment_wait_days": 0.0,
+        "ethics_lead_days": 0.0,
+        "total_days": 20.0,
+        "limit_days": 30.0,
+        "formula": "critical_path(steps_timing) + max(material lead_days) + max(required equipment wait_days) + ethics lead_days if approval pending",
+        "ok": true,
+        "margin_days": 10.0
+      },
+      "equipment": [
+        {
+          "id": "E1",
+          "required": true,
+          "status": "available",
+          "wait_days": 0.0,
+          "label": "plate reader"
+        }
+      ],
+      "ethics": {
+        "required": "IRB",
+        "status": "approved",
+        "lead_days": 0.0,
+        "result": "approved"
+      },
+      "parameter_checks": [
+        {
+          "parameter": "incubation_temp_C",
+          "value": 37,
+          "domain": {
+            "min": 20,
+            "max": 40
+          },
+          "ok": true
+        },
+        {
+          "parameter": "sample_volume_uL",
+          "value": 50,
+          "domain": {
+            "min": 10,
+            "max": 200
+          },
+          "ok": true
+        },
+        {
+          "parameter": "dilution_factor",
+          "value": 2,
+          "domain": {
+            "allowed": [
+              2,
+              5,
+              10
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "validations": [
+        {
+          "id": "V1",
+          "type": "range",
+          "target": "sample_volume_uL",
+          "value": 50,
+          "status": "pass",
+          "ok": true,
+          "source_ref": "case.json#parameter_domains.sample_volume_uL",
+          "limit": {
+            "min": 10.0,
+            "max": 200.0
+          }
+        },
+        {
+          "id": "V2",
+          "type": "allowed",
+          "target": "dilution_factor",
+          "value": 2,
+          "status": "pass",
+          "ok": true,
+          "source_ref": "case.json#parameter_domains.dilution_factor",
+          "limit": [
+            2,
+            5,
+            10
+          ]
+        }
+      ],
+      "risk": {
+        "risk_score": 6.0,
+        "high_without_fallback": [
+          "R1"
+        ],
+        "items": [
+          {
+            "id": "R1",
+            "description": "ELISA kit lot drift between the two lots",
+            "likelihood": "medium",
+            "impact": "high",
+            "score": 6,
+            "trigger": "QC drift above 15% CV between plates",
+            "mitigation": "run two kit lots and a shared standard curve",
+            "fallback": "",
+            "escalation": "lab manager"
+          }
+        ]
+      },
+      "metrics": {
+        "M1": 92.0,
+        "M2": 18.0,
+        "M3": 80.0
+      },
+      "blockers": [],
+      "conditions": [
+        "high_risk_without_fallback: R1 has mitigation but no fallback"
+      ],
+      "unknowns": [],
+      "verdict": "conditionally_feasible",
+      "score": 0.5,
+      "score_coverage": 1.0,
+      "metrics_missing": [],
+      "metric_scores": {
+        "M1": {
+          "raw": 92.0,
+          "normalized": 0.5714
+        },
+        "M2": {
+          "raw": 18.0,
+          "normalized": 0.3333
+        },
+        "M3": {
+          "raw": 80.0,
+          "normalized": 0.6667
+        }
+      },
+      "dominated_by": [],
+      "rank": 2,
+      "near_tie": false
+    },
+    {
+      "plan_id": "P2",
+      "version": "v2",
+      "name": "Automated biochemistry analyzer (shared core booking)",
+      "source_ref": "case.json#candidate_plans[1]",
+      "currency": "CNY",
+      "cost": {
+        "total": 6600.0,
+        "source": "line_items",
+        "line_items": [
+          {
+            "item": "analyzer reagent kit",
+            "qty": 4.0,
+            "unit_price": 1200.0,
+            "lead_days": 3.0
+          },
+          {
+            "item": "analyzer consumables",
+            "qty": 2.0,
+            "unit_price": 300.0,
+            "lead_days": 2.0
+          },
+          {
+            "item": "core facility service (2 runs)",
+            "qty": 2.0,
+            "unit_price": 600.0,
+            "lead_days": 0.0
+          }
+        ],
+        "material_lead_days": 3.0
+      },
+      "budget_check": {
+        "amount": 12000.0,
+        "currency": "CNY",
+        "total": 6600.0,
+        "ok": true,
+        "margin": 5400.0
+      },
+      "timeline": {
+        "steps_days": 4.0,
+        "material_lead_days": 3.0,
+        "equipment_wait_days": 4.0,
+        "ethics_lead_days": 12.0,
+        "total_days": 23.0,
+        "limit_days": 30.0,
+        "formula": "critical_path(steps_timing) + max(material lead_days) + max(required equipment wait_days) + ethics lead_days if approval pending",
+        "ok": true,
+        "margin_days": 7.0
+      },
+      "equipment": [
+        {
+          "id": "E2",
+          "required": true,
+          "status": "external",
+          "wait_days": 4.0,
+          "label": "automated biochemistry analyzer (shared core)"
+        }
+      ],
+      "ethics": {
+        "required": "IRB",
+        "status": "pending",
+        "lead_days": 12.0,
+        "result": "pending"
+      },
+      "parameter_checks": [
+        {
+          "parameter": "incubation_temp_C",
+          "value": 30,
+          "domain": {
+            "min": 20,
+            "max": 40
+          },
+          "ok": true
+        },
+        {
+          "parameter": "sample_volume_uL",
+          "value": 100,
+          "domain": {
+            "min": 10,
+            "max": 200
+          },
+          "ok": true
+        },
+        {
+          "parameter": "dilution_factor",
+          "value": 5,
+          "domain": {
+            "allowed": [
+              2,
+              5,
+              10
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "validations": [
+        {
+          "id": "V1",
+          "type": "range",
+          "target": "sample_volume_uL",
+          "value": 100,
+          "status": "pass",
+          "ok": true,
+          "source_ref": "case.json#parameter_domains.sample_volume_uL",
+          "limit": {
+            "min": 10.0,
+            "max": 200.0
+          }
+        },
+        {
+          "id": "V2",
+          "type": "allowed",
+          "target": "dilution_factor",
+          "value": 5,
+          "status": "pass",
+          "ok": true,
+          "source_ref": "case.json#parameter_domains.dilution_factor",
+          "limit": [
+            2,
+            5,
+            10
+          ]
+        }
+      ],
+      "risk": {
+        "risk_score": 7.0,
+        "high_without_fallback": [],
+        "items": [
+          {
+            "id": "R2",
+            "description": "Analyzer downtime on the booked day",
+            "likelihood": "medium",
+            "impact": "high",
+            "score": 6,
+            "trigger": "Scheduled maintenance or analyzer fault on the booked day",
+            "mitigation": "book two analyzer slots and run daily QC",
+            "fallback": "manual ELISA on the plate reader (E1)",
+            "escalation": "lab manager and PI"
+          },
+          {
+            "id": "R3",
+            "description": "Repeated freeze-thaw of serum aliquots",
+            "likelihood": "low",
+            "impact": "low",
+            "score": 1,
+            "trigger": "More than one freeze-thaw cycle for an aliquot",
+            "mitigation": "aliquot once before storage",
+            "fallback": "exclude affected aliquots",
+            "escalation": "study coordinator"
+          }
+        ]
+      },
+      "metrics": {
+        "M1": 88.0,
+        "M2": 6.0,
+        "M3": 60.0
+      },
+      "blockers": [],
+      "conditions": [
+        "equipment_external: E2 requires external/purchase lead time 4 d",
+        "ethics_pending: approval needed, lead time 12 d"
+      ],
+      "unknowns": [],
+      "verdict": "conditionally_feasible",
+      "score": 0.65,
+      "score_coverage": 1.0,
+      "metrics_missing": [],
+      "metric_scores": {
+        "M1": {
+          "raw": 88.0,
+          "normalized": 0.0
+        },
+        "M2": {
+          "raw": 6.0,
+          "normalized": 1.0
+        },
+        "M3": {
+          "raw": 60.0,
+          "normalized": 1.0
+        }
+      },
+      "dominated_by": [],
+      "rank": 1,
+      "near_tie": false
+    },
+    {
+      "plan_id": "P3",
+      "version": "v3",
+      "name": "LC-MS/MS absolute quantification",
+      "source_ref": "case.json#candidate_plans[2]",
+      "currency": "CNY",
+      "cost": {
+        "total": 10400.0,
+        "source": "line_items",
+        "line_items": [
+          {
+            "item": "stable-isotope standards",
+            "qty": 1.0,
+            "unit_price": 8000.0,
+            "lead_days": 21.0
+          },
+          {
+            "item": "LC columns",
+            "qty": 2.0,
+            "unit_price": 1200.0,
+            "lead_days": 7.0
+          }
+        ],
+        "material_lead_days": 21.0
+      },
+      "budget_check": {
+        "amount": 12000.0,
+        "currency": "CNY",
+        "total": 10400.0,
+        "ok": true,
+        "margin": 1600.0
+      },
+      "timeline": {
+        "steps_days": 9.0,
+        "material_lead_days": 21.0,
+        "equipment_wait_days": 2.0,
+        "ethics_lead_days": 0.0,
+        "total_days": 32.0,
+        "limit_days": 30.0,
+        "formula": "critical_path(steps_timing) + max(material lead_days) + max(required equipment wait_days) + ethics lead_days if approval pending",
+        "ok": false,
+        "margin_days": -2.0
+      },
+      "equipment": [
+        {
+          "id": "E3",
+          "required": true,
+          "status": "available",
+          "wait_days": 2.0,
+          "label": "LC-MS/MS system"
+        }
+      ],
+      "ethics": {
+        "required": "IRB",
+        "status": "approved",
+        "lead_days": 0.0,
+        "result": "approved"
+      },
+      "parameter_checks": [
+        {
+          "parameter": "incubation_temp_C",
+          "value": 60,
+          "domain": {
+            "min": 20,
+            "max": 40
+          },
+          "ok": false
+        },
+        {
+          "parameter": "sample_volume_uL",
+          "value": 50,
+          "domain": {
+            "min": 10,
+            "max": 200
+          },
+          "ok": true
+        },
+        {
+          "parameter": "dilution_factor",
+          "value": 2,
+          "domain": {
+            "allowed": [
+              2,
+              5,
+              10
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "validations": [
+        {
+          "id": "V1",
+          "type": "range",
+          "target": "sample_volume_uL",
+          "value": 50,
+          "status": "pass",
+          "ok": true,
+          "source_ref": "case.json#parameter_domains.sample_volume_uL",
+          "limit": {
+            "min": 10.0,
+            "max": 200.0
+          }
+        },
+        {
+          "id": "V2",
+          "type": "allowed",
+          "target": "dilution_factor",
+          "value": 2,
+          "status": "pass",
+          "ok": true,
+          "source_ref": "case.json#parameter_domains.dilution_factor",
+          "limit": [
+            2,
+            5,
+            10
+          ]
+        }
+      ],
+      "risk": {
+        "risk_score": 4.0,
+        "high_without_fallback": [],
+        "items": [
+          {
+            "id": "R4",
+            "description": "Ion suppression in matrix",
+            "likelihood": "medium",
+            "impact": "medium",
+            "score": 4,
+            "trigger": "Internal-standard CV above 10%",
+            "mitigation": "matrix-matched calibration",
+            "fallback": "re-extract with cleanup",
+            "escalation": "core facility lead"
+          }
+        ]
+      },
+      "metrics": {
+        "M1": 95.0,
+        "M2": 24.0,
+        "M3": 120.0
+      },
+      "blockers": [
+        "parameter_out_of_domain: incubation_temp_C=60 outside [20.0, 40.0]",
+        "deadline_exceeded: total 32 d > limit 30 d"
+      ],
+      "conditions": [
+        "equipment_wait: E3 booking wait 2 d"
+      ],
+      "unknowns": [],
+      "verdict": "infeasible",
+      "score": 0.35,
+      "score_coverage": 1.0,
+      "metrics_missing": [],
+      "metric_scores": {
+        "M1": {
+          "raw": 95.0,
+          "normalized": 1.0
+        },
+        "M2": {
+          "raw": 24.0,
+          "normalized": 0.0
+        },
+        "M3": {
+          "raw": 120.0,
+          "normalized": 0.0
+        }
+      },
+      "dominated_by": [],
+      "rank": null
+    }
+  ],
+  "ranking": [
+    "P2",
+    "P1"
+  ],
+  "selection": {
+    "status": "selected",
+    "recommended_plan": "P2",
+    "ranked": [
+      "P2",
+      "P1"
+    ],
+    "binding_constraints": [
+      "deadline_exceeded",
+      "parameter_out_of_domain"
+    ],
+    "recommended_conditions": [
+      "equipment_external: E2 requires external/purchase lead time 4 d",
+      "ethics_pending: approval needed, lead time 12 d"
+    ],
+    "near_tie": false,
+    "why_not_others": {
+      "P1": {
+        "reason": "lower weighted score (0.5 vs 0.65)",
+        "score_gap": 0.15,
+        "dominated_by": []
+      },
+      "P3": {
+        "reason": "blocked by hard constraints",
+        "blockers": [
+          "parameter_out_of_domain: incubation_temp_C=60 outside [20.0, 40.0]",
+          "deadline_exceeded: total 32 d > limit 30 d"
+        ],
+        "conditions": [
+          "equipment_wait: E3 booking wait 2 d"
+        ]
+      }
+    },
+    "confidence": "medium"
+  },
+  "sensitivity": {
+    "scenarios": [
+      {
+        "scenario": "equal_weights",
+        "weights": {
+          "M1": 0.3333,
+          "M2": 0.3333,
+          "M3": 0.3333
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      },
+      {
+        "scenario": "weight_x2:M1",
+        "weights": {
+          "M1": 0.5,
+          "M2": 0.25,
+          "M3": 0.25
+        },
+        "top": "P1",
+        "changes_recommendation": true
+      },
+      {
+        "scenario": "weight_x0.5:M1",
+        "weights": {
+          "M1": 0.2,
+          "M2": 0.4,
+          "M3": 0.4
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      },
+      {
+        "scenario": "weight_x2:M2",
+        "weights": {
+          "M1": 0.25,
+          "M2": 0.5,
+          "M3": 0.25
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      },
+      {
+        "scenario": "weight_x0.5:M2",
+        "weights": {
+          "M1": 0.4,
+          "M2": 0.2,
+          "M3": 0.4
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      },
+      {
+        "scenario": "weight_x2:M3",
+        "weights": {
+          "M1": 0.25,
+          "M2": 0.25,
+          "M3": 0.5
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      },
+      {
+        "scenario": "weight_x0.5:M3",
+        "weights": {
+          "M1": 0.4,
+          "M2": 0.4,
+          "M3": 0.2
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      }
+    ],
+    "metric_winners": {
+      "M1": "P3",
+      "M2": "P2",
+      "M3": "P2"
+    },
+    "tradeoffs": [
+      {
+        "pair": [
+          "P1",
+          "P2"
+        ],
+        "a_better_metrics": [
+          "M1"
+        ],
+        "b_better_metrics": [
+          "M2",
+          "M3"
+        ],
+        "incomparable_metrics": [],
+        "note": "metrics cross: neither plan dominates on these metrics"
+      }
+    ],
+    "base_top": "P2",
+    "changes_on_other_weights": [
+      "weight_x2:M1"
+    ]
+  },
+  "binding_constraints": [
+    "deadline_exceeded",
+    "parameter_out_of_domain"
+  ],
+  "closure": {
+    "plans_in": 3,
+    "plans_evaluated": 3,
+    "verdicts": {
+      "P1": "conditionally_feasible",
+      "P2": "conditionally_feasible",
+      "P3": "infeasible"
+    },
+    "all_plans_judged": true
+  }
+}

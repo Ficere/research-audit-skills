@@ -1,0 +1,10 @@
+{
+  "research_question": "only if the input does not state one",
+  "limitations": ["additional honest limits"],
+  "uncertainties": ["criteria weights were not supplied; equal weights assumed and sensitivity reported"],
+  "missing_info": ["missing cost or duration inputs"],
+  "change_records": [
+    {"change": "analysis corrected from original material", "what": "…", "reason": "…"}
+  ],
+  "source_notes": "PDF/DOCX extraction route, page-to-block notes, or other provenance remarks"
+}

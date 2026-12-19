@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-19T07:58:58+08:00",
+  "case_id": "SELF-CMP-01",
+  "recommended_plan": "P2",
+  "risk_policy": "high risk needs trigger/mitigation/fallback/escalation; high risk without mitigation or fallback blocks the plan",
+  "review_risks": [
+    {
+      "plan_id": "P2",
+      "id": "R2",
+      "description": "Analyzer downtime on the booked day",
+      "likelihood": "medium",
+      "impact": "high",
+      "trigger": "Scheduled maintenance or analyzer fault on the booked day",
+      "mitigation": "book two analyzer slots and run daily QC",
+      "fallback": "manual ELISA on the plate reader (E1)",
+      "escalation": "lab manager and PI"
+    },
+    {
+      "plan_id": "P2",
+      "id": "R3",
+      "description": "Repeated freeze-thaw of serum aliquots",
+      "likelihood": "low",
+      "impact": "low",
+      "trigger": "More than one freeze-thaw cycle for an aliquot",
+      "mitigation": "aliquot once before storage",
+      "fallback": "exclude affected aliquots",
+      "escalation": "study coordinator"
+    },
+    {
+      "plan_id": "P1",
+      "id": "R1",
+      "description": "ELISA kit lot drift between the two lots",
+      "likelihood": "medium",
+      "impact": "high",
+      "trigger": "QC drift above 15% CV between plates",
+      "mitigation": "run two kit lots and a shared standard curve",
+      "fallback": "switch to the analyzer plan P2 if the deadline allows",
+      "escalation": "lab manager"
+    },
+    {
+      "plan_id": "P3",
+      "id": "R4",
+      "description": "Ion suppression in matrix",
+      "likelihood": "medium",
+      "impact": "medium",
+      "trigger": "Internal-standard CV above 10%",
+      "mitigation": "matrix-matched calibration",
+      "fallback": "re-extract with cleanup",
+      "escalation": "core facility lead"
+    }
+  ],
+  "computed_risks": {
+    "P1": {
+      "risk_score": 6.0,
+      "high_without_fallback": [
+        "R1"
+      ],
+      "items": [
+        {
+          "id": "R1",
+          "description": "ELISA kit lot drift between the two lots",
+          "likelihood": "medium",
+          "impact": "high",
+          "score": 6,
+          "trigger": "QC drift above 15% CV between plates",
+          "mitigation": "run two kit lots and a shared standard curve",
+          "fallback": "",
+          "escalation": "lab manager"
+        }
+      ]
+    },
+    "P2": {
+      "risk_score": 7.0,
+      "high_without_fallback": [],
+      "items": [
+        {
+          "id": "R2",
+          "description": "Analyzer downtime on the booked day",
+          "likelihood": "medium",
+          "impact": "high",
+          "score": 6,
+          "trigger": "Scheduled maintenance or analyzer fault on the booked day",
+          "mitigation": "book two analyzer slots and run daily QC",
+          "fallback": "manual ELISA on the plate reader (E1)",
+          "escalation": "lab manager and PI"
+        },
+        {
+          "id": "R3",
+          "description": "Repeated freeze-thaw of serum aliquots",
+          "likelihood": "low",
+          "impact": "low",
+          "score": 1,
+          "trigger": "More than one freeze-thaw cycle for an aliquot",
+          "mitigation": "aliquot once before storage",
+          "fallback": "exclude affected aliquots",
+          "escalation": "study coordinator"
+        }
+      ]
+    },
+    "P3": {
+      "risk_score": 4.0,
+      "high_without_fallback": [],
+      "items": [
+        {
+          "id": "R4",
+          "description": "Ion suppression in matrix",
+          "likelihood": "medium",
+          "impact": "medium",
+          "score": 4,
+          "trigger": "Internal-standard CV above 10%",
+          "mitigation": "matrix-matched calibration",
+          "fallback": "re-extract with cleanup",
+          "escalation": "core facility lead"
+        }
+      ]
+    }
+  },
+  "risk_gate": {
+    "high_without_fallback_blocks": true
+  }
+}

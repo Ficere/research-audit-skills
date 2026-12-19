@@ -1,0 +1,149 @@
+{
+  "generated_at": "2026-12-19T07:58:58+08:00",
+  "case_id": "SELF-CMP-01",
+  "status": "selected",
+  "recommended_plan": "P2",
+  "ranked_plans": [
+    "P2",
+    "P1"
+  ],
+  "ranking": [
+    "P2",
+    "P1"
+  ],
+  "scores": {
+    "P1": 0.5,
+    "P2": 0.65,
+    "P3": 0.35
+  },
+  "verdicts": {
+    "P1": "conditionally_feasible",
+    "P2": "conditionally_feasible",
+    "P3": "infeasible"
+  },
+  "rationale": "P2 is the only plan that combines the lowest hands-on time (6 h) and lowest cost per sample (60 CNY) with a total cost of 6600 CNY and a 23-day timeline inside the 12000 CNY and 30-day limits, and it is the top-ranked weighted score (0.65 vs 0.50 for P1). It is conditionally feasible: close the IRB approval (12 d lead already counted) and the external analyzer booking (4 d wait already counted). P1 is feasible only with a similar condition and scores lower; P3 is blocked by an out-of-domain parameter and a 32-day timeline.",
+  "why_not_others": {
+    "P1": "Conditionally feasible but lower weighted score (0.50 vs 0.65); dominated on hands-on time (18 h vs 6 h) and cost per sample (80 vs 60 CNY), and its high risk R1 lacks a fallback.",
+    "P3": "Blocked by parameter_out_of_domain (incubation_temp_C=60 outside [20, 40]) and deadline_exceeded (32 d > 30 d); no feasible execution path without changing the protocol or contracts."
+  },
+  "binding_constraints": [
+    "deadline_exceeded",
+    "parameter_out_of_domain"
+  ],
+  "recommended_conditions": [
+    "equipment_external: E2 requires external/purchase lead time 4 d",
+    "ethics_pending: approval needed, lead time 12 d"
+  ],
+  "recommended_blockers": [],
+  "tie_breaker_used": "not needed: score gap 0.15 > 0.02 near-tie tolerance",
+  "sensitivity_statement": "Under equal weights or any single-weight scenario except weight_x2:M1, P2 stays first. If the analytical sensitivity weight M1 is doubled (scenario weight_x2:M1, M1 0.50/M2 0.25/M3 0.25), P1 overtakes P2 (0.536 vs 0.500). The recommendation therefore depends on the current weighting; lowering M1's relative weight or raising M2/M3 keeps P2.",
+  "confidence": "medium",
+  "near_tie": false,
+  "override_reason": null,
+  "weights_source": "input",
+  "sensitivity": {
+    "scenarios": [
+      {
+        "scenario": "equal_weights",
+        "weights": {
+          "M1": 0.3333,
+          "M2": 0.3333,
+          "M3": 0.3333
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      },
+      {
+        "scenario": "weight_x2:M1",
+        "weights": {
+          "M1": 0.5,
+          "M2": 0.25,
+          "M3": 0.25
+        },
+        "top": "P1",
+        "changes_recommendation": true
+      },
+      {
+        "scenario": "weight_x0.5:M1",
+        "weights": {
+          "M1": 0.2,
+          "M2": 0.4,
+          "M3": 0.4
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      },
+      {
+        "scenario": "weight_x2:M2",
+        "weights": {
+          "M1": 0.25,
+          "M2": 0.5,
+          "M3": 0.25
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      },
+      {
+        "scenario": "weight_x0.5:M2",
+        "weights": {
+          "M1": 0.4,
+          "M2": 0.2,
+          "M3": 0.4
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      },
+      {
+        "scenario": "weight_x2:M3",
+        "weights": {
+          "M1": 0.25,
+          "M2": 0.25,
+          "M3": 0.5
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      },
+      {
+        "scenario": "weight_x0.5:M3",
+        "weights": {
+          "M1": 0.4,
+          "M2": 0.4,
+          "M3": 0.2
+        },
+        "top": "P2",
+        "changes_recommendation": false
+      }
+    ],
+    "metric_winners": {
+      "M1": "P3",
+      "M2": "P2",
+      "M3": "P2"
+    },
+    "tradeoffs": [
+      {
+        "pair": [
+          "P1",
+          "P2"
+        ],
+        "a_better_metrics": [
+          "M1"
+        ],
+        "b_better_metrics": [
+          "M2",
+          "M3"
+        ],
+        "incomparable_metrics": [],
+        "note": "metrics cross: neither plan dominates on these metrics"
+      }
+    ],
+    "base_top": "P2",
+    "changes_on_other_weights": [
+      "weight_x2:M1"
+    ]
+  },
+  "assumptions": [
+    "Critical path = longest dependency chain in steps_timing; total days = critical path + max material lead time + max required equipment wait + ethics lead time while approval is pending.",
+    "Cost totals are sum(qty x unit_price) from the organizer prospective price contract; no overhead or labour rate is added because none was supplied.",
+    "Metrics (M1-M3) are the organizer-provided evaluation criteria and weights; weights are not re-tuned."
+  ]
+}

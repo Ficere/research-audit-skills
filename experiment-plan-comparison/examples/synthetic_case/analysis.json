@@ -1,0 +1,439 @@
+{
+  "case_id": "SELF-CMP-01",
+  "research_question": "Which analytical strategy can quantify the candidate serum biomarker in 80 stored samples with acceptable sensitivity, within a 12000 CNY budget and a 30-day window?",
+  "objective": "Select one of three candidate plans (P1 ELISA kits, P2 automated analyzer, P3 LC-MS/MS) for measuring the serum biomarker, balancing analytical sensitivity, hands-on time and cost per sample under budget/deadline/parameter/equipment/ethics constraints.",
+  "evaluation_metrics": [
+    {
+      "id": "M1",
+      "name": "analytical sensitivity (% spike recovery)",
+      "direction": "max",
+      "unit": "%",
+      "weight": 0.35,
+      "source_ref": "materials/preliminary_data.md#b0002"
+    },
+    {
+      "id": "M2",
+      "name": "hands-on time (h)",
+      "direction": "min",
+      "unit": "h",
+      "weight": 0.4,
+      "source_ref": "case.json#candidate_plans"
+    },
+    {
+      "id": "M3",
+      "name": "cost per sample (CNY)",
+      "direction": "min",
+      "unit": "CNY",
+      "weight": 0.25,
+      "source_ref": "case.json#candidate_plans"
+    }
+  ],
+  "budget": {
+    "amount": 12000,
+    "currency": "CNY"
+  },
+  "deadline": {
+    "max_days": 30,
+    "start_date": "2027-01-04",
+    "end_date": "2027-02-03"
+  },
+  "resources": {
+    "E1": {
+      "label": "plate reader",
+      "status": "available",
+      "wait_days": 0
+    },
+    "E2": {
+      "label": "automated biochemistry analyzer (shared core)",
+      "status": "external",
+      "wait_days": 4
+    },
+    "E3": {
+      "label": "LC-MS/MS system",
+      "status": "available",
+      "wait_days": 2
+    }
+  },
+  "parameter_domains": {
+    "incubation_temp_C": {
+      "min": 20,
+      "max": 40
+    },
+    "sample_volume_uL": {
+      "min": 10,
+      "max": 200
+    },
+    "dilution_factor": {
+      "allowed": [
+        2,
+        5,
+        10
+      ]
+    }
+  },
+  "required_validation": [
+    {
+      "id": "V1",
+      "type": "range",
+      "parameter": "sample_volume_uL",
+      "min": 10,
+      "max": 200,
+      "source_ref": "case.json#parameter_domains.sample_volume_uL"
+    },
+    {
+      "id": "V2",
+      "type": "allowed",
+      "parameter": "dilution_factor",
+      "allowed": [
+        2,
+        5,
+        10
+      ],
+      "source_ref": "case.json#parameter_domains.dilution_factor"
+    }
+  ],
+  "risk_gate": {
+    "high_without_fallback_blocks": true
+  },
+  "currency": "CNY",
+  "candidate_plans": [
+    {
+      "plan_id": "P1",
+      "version": "v1",
+      "name": "In-house ELISA kit workflow",
+      "source_ref": "case.json#candidate_plans[0]",
+      "fields": {
+        "objective": "Quantify the serum biomarker with two commercial ELISA kit lots on the existing plate reader.",
+        "hypothesis": "A two-lot ELISA workflow reaches at least 90% spike recovery in 80 stored serum samples.",
+        "variables": [
+          "analyte concentration (independent)",
+          "kit lot (controlled)",
+          "operator (controlled)"
+        ],
+        "controls": [
+          "spiked matrix blank",
+          "two kit lots",
+          "standard curve per plate"
+        ],
+        "steps": [
+          "Thaw and aliquot samples",
+          "Add standards and samples to plate",
+          "Incubate 37 C for 2 h",
+          "Wash and develop",
+          "Read absorbance at 450 nm",
+          "Fit four-parameter curve"
+        ],
+        "readout": "Spike recovery % and inter-plate CV; acceptance CV <= 15%.",
+        "parameters": {
+          "incubation_temp_C": 37,
+          "sample_volume_uL": 50,
+          "dilution_factor": 2
+        },
+        "resources": [
+          "E1 (required=True)"
+        ],
+        "risks": [
+          {
+            "id": "R1",
+            "description": "ELISA kit lot drift between the two lots",
+            "likelihood": "medium",
+            "impact": "high",
+            "trigger": "QC drift above 15% CV between plates",
+            "mitigation": "run two kit lots and a shared standard curve",
+            "fallback": "",
+            "escalation": "lab manager"
+          }
+        ],
+        "evidence": [
+          {
+            "claim": "Pilot spike recovery 92% at 50 uL",
+            "source_ref": "materials/preliminary_data.md#b0002",
+            "quote": "In the 12-sample pilot the ELISA workflow recovered 92% of spiked analyte at 50 uL."
+          }
+        ]
+      },
+      "metrics": {
+        "M1": 92,
+        "M2": 18,
+        "M3": 80
+      },
+      "line_items": [
+        {
+          "item": "ELISA kit (two lots)",
+          "qty": 2,
+          "unit_price": 5000,
+          "lead_days": 14
+        },
+        {
+          "item": "96-well plates",
+          "qty": 5,
+          "unit_price": 80,
+          "lead_days": 2
+        }
+      ],
+      "steps_timing": [
+        {
+          "id": "S1",
+          "days": 2,
+          "depends_on": []
+        },
+        {
+          "id": "S2",
+          "days": 3,
+          "depends_on": [
+            "S1"
+          ]
+        },
+        {
+          "id": "S3",
+          "days": 1,
+          "depends_on": [
+            "S2"
+          ]
+        }
+      ],
+      "equipment": [
+        {
+          "id": "E1",
+          "required": true
+        }
+      ],
+      "ethics": {
+        "required": "IRB",
+        "status": "approved",
+        "lead_days": 0
+      }
+    },
+    {
+      "plan_id": "P2",
+      "version": "v2",
+      "name": "Automated biochemistry analyzer (shared core booking)",
+      "source_ref": "case.json#candidate_plans[1]",
+      "fields": {
+        "objective": "Quantify the serum biomarker on the shared automated analyzer with vendor reagents.",
+        "hypothesis": "The automated analyzer reaches at least 85% spike recovery with hands-on time below 8 h.",
+        "variables": [
+          "analyte concentration (independent)",
+          "analyzer booking day (controlled)",
+          "operator (controlled)"
+        ],
+        "controls": [
+          "vendor calibrators",
+          "two QC levels per run",
+          "blank carried through the full workflow"
+        ],
+        "steps": [
+          "Aliquot samples",
+          "Load samples and calibrators on the analyzer",
+          "Run the reagent protocol",
+          "Review QC and recoveries"
+        ],
+        "readout": "Spike recovery % and QC level bias; acceptance recovery 85-115%.",
+        "parameters": {
+          "incubation_temp_C": 30,
+          "sample_volume_uL": 100,
+          "dilution_factor": 5
+        },
+        "resources": [
+          "E2 (required=True)"
+        ],
+        "risks": [
+          {
+            "id": "R2",
+            "description": "Analyzer downtime on the booked day",
+            "likelihood": "medium",
+            "impact": "high",
+            "trigger": "Scheduled maintenance or analyzer fault on the booked day",
+            "mitigation": "book two analyzer slots and run daily QC",
+            "fallback": "manual ELISA on the plate reader (E1)",
+            "escalation": "lab manager and PI"
+          },
+          {
+            "id": "R3",
+            "description": "Repeated freeze-thaw of serum aliquots",
+            "likelihood": "low",
+            "impact": "low",
+            "trigger": "More than one freeze-thaw cycle for an aliquot",
+            "mitigation": "aliquot once before storage",
+            "fallback": "exclude affected aliquots",
+            "escalation": "study coordinator"
+          }
+        ],
+        "evidence": [
+          {
+            "claim": "Pilot spike recovery 88% with 6 h hands-on time",
+            "source_ref": "materials/preliminary_data.md#b0002",
+            "quote": "The automated analyzer recovered 88% of spiked analyte with 6 h of hands-on time in the pilot."
+          }
+        ]
+      },
+      "metrics": {
+        "M1": 88,
+        "M2": 6,
+        "M3": 60
+      },
+      "line_items": [
+        {
+          "item": "analyzer reagent kit",
+          "qty": 4,
+          "unit_price": 1200,
+          "lead_days": 3
+        },
+        {
+          "item": "analyzer consumables",
+          "qty": 2,
+          "unit_price": 300,
+          "lead_days": 2
+        },
+        {
+          "item": "core facility service (2 runs)",
+          "qty": 2,
+          "unit_price": 600,
+          "lead_days": 0
+        }
+      ],
+      "steps_timing": [
+        {
+          "id": "S1",
+          "days": 1,
+          "depends_on": []
+        },
+        {
+          "id": "S2",
+          "days": 2,
+          "depends_on": [
+            "S1"
+          ]
+        },
+        {
+          "id": "S3",
+          "days": 1,
+          "depends_on": [
+            "S2"
+          ]
+        }
+      ],
+      "equipment": [
+        {
+          "id": "E2",
+          "required": true
+        }
+      ],
+      "ethics": {
+        "required": "IRB",
+        "status": "pending",
+        "lead_days": 12
+      }
+    },
+    {
+      "plan_id": "P3",
+      "version": "v3",
+      "name": "LC-MS/MS absolute quantification",
+      "source_ref": "case.json#candidate_plans[2]",
+      "fields": {
+        "objective": "Quantify the serum biomarker by LC-MS/MS with stable-isotope internal standards.",
+        "hypothesis": "LC-MS/MS reaches at least 94% spike recovery with a 9-day instrument workflow.",
+        "variables": [
+          "analyte concentration (independent)",
+          "internal standard concentration (controlled)",
+          "LC gradient (controlled)"
+        ],
+        "controls": [
+          "stable-isotope internal standard",
+          "matrix-matched calibration curve",
+          "blank and carry-over check"
+        ],
+        "steps": [
+          "Digest and clean up samples",
+          "Add internal standard",
+          "Run LC-MS/MS",
+          "Integrate transitions and quantify"
+        ],
+        "readout": "Spike recovery % and internal-standard CV; acceptance CV <= 10%.",
+        "parameters": {
+          "incubation_temp_C": 60,
+          "sample_volume_uL": 50,
+          "dilution_factor": 2
+        },
+        "resources": [
+          "E3 (required=True)"
+        ],
+        "risks": [
+          {
+            "id": "R4",
+            "description": "Ion suppression in matrix",
+            "likelihood": "medium",
+            "impact": "medium",
+            "trigger": "Internal-standard CV above 10%",
+            "mitigation": "matrix-matched calibration",
+            "fallback": "re-extract with cleanup",
+            "escalation": "core facility lead"
+          }
+        ],
+        "evidence": [
+          {
+            "claim": "Pilot LC-MS/MS recovery 95%; 21-day standard lead time",
+            "source_ref": "materials/preliminary_data.md#b0003",
+            "quote": "LC-MS/MS achieved 95% recovery but required 21 days to source the internal standards."
+          }
+        ]
+      },
+      "metrics": {
+        "M1": 95,
+        "M2": 24,
+        "M3": 120
+      },
+      "line_items": [
+        {
+          "item": "stable-isotope standards",
+          "qty": 1,
+          "unit_price": 8000,
+          "lead_days": 21
+        },
+        {
+          "item": "LC columns",
+          "qty": 2,
+          "unit_price": 1200,
+          "lead_days": 7
+        }
+      ],
+      "steps_timing": [
+        {
+          "id": "S1",
+          "days": 2,
+          "depends_on": []
+        },
+        {
+          "id": "S2",
+          "days": 5,
+          "depends_on": [
+            "S1"
+          ]
+        },
+        {
+          "id": "S3",
+          "days": 2,
+          "depends_on": [
+            "S2"
+          ]
+        }
+      ],
+      "equipment": [
+        {
+          "id": "E3",
+          "required": true
+        }
+      ],
+      "ethics": {
+        "required": "IRB",
+        "status": "approved",
+        "lead_days": 0
+      }
+    }
+  ],
+  "assumptions": [
+    "Critical path = longest dependency chain in steps_timing; total days = critical path + max material lead time + max required equipment wait + ethics lead time while approval is pending.",
+    "Cost totals are sum(qty x unit_price) from the organizer prospective price contract; no overhead or labour rate is added because none was supplied.",
+    "Metrics (M1-M3) are the organizer-provided evaluation criteria and weights; weights are not re-tuned."
+  ]
+}

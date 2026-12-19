@@ -1,0 +1,120 @@
+{
+  "case_id": "SELF-CMP-01",
+  "status": "ok",
+  "generated_at": "2026-12-19T07:58:58+08:00",
+  "task": "Compare candidate experimental plans on a common matrix (objective, hypothesis, variables, controls, steps/readout, parameters, resources/time/cost, risks, evidence), evaluate hard constraints with real arithmetic, rank by weighted score, test weight sensitivity, and justify one selection.",
+  "research_question": "Which analytical strategy can quantify the candidate serum biomarker in 80 stored samples with acceptable sensitivity, within a 12000 CNY budget and a 30-day window?",
+  "objective": "Select one of three candidate plans (P1 ELISA kits, P2 automated analyzer, P3 LC-MS/MS) for measuring the serum biomarker, balancing analytical sensitivity, hands-on time and cost per sample under budget/deadline/parameter/equipment/ethics constraints.",
+  "recommended_plan": "P2",
+  "selection_status": "selected",
+  "ranking": [
+    "P2",
+    "P1"
+  ],
+  "verdicts": {
+    "P1": "conditionally_feasible",
+    "P2": "conditionally_feasible",
+    "P3": "infeasible"
+  },
+  "scores": {
+    "P1": 0.5,
+    "P2": 0.65,
+    "P3": 0.35
+  },
+  "costs": {
+    "P1": 10400.0,
+    "P2": 6600.0,
+    "P3": 10400.0
+  },
+  "total_days": {
+    "P1": 20.0,
+    "P2": 23.0,
+    "P3": 32.0
+  },
+  "binding_constraints": [
+    "deadline_exceeded",
+    "parameter_out_of_domain"
+  ],
+  "confidence": "medium",
+  "outputs": {
+    "comparison_matrix.json": "comparison_matrix.json",
+    "selection.json": "selection.json",
+    "plan.json": "plan.json",
+    "risks.json": "risks.json",
+    "confirmations.json": "confirmations.json",
+    "calculations.json": "calculations.json",
+    "evidence.json": "evidence.json",
+    "comparison_report.md": "comparison_report.md",
+    "validation.json": "validation.json"
+  },
+  "sources": {
+    "case_path": "case.json",
+    "case_sha256": "4eccc5f0685b8a9e55b6c0b9378768f9819063829ce7736e2cc8f569f02e2bcf",
+    "plan_source_refs": {
+      "P1": "case.json#candidate_plans[0]",
+      "P2": "case.json#candidate_plans[1]",
+      "P3": "case.json#candidate_plans[2]"
+    },
+    "material_files": [
+      "materials/preliminary_data.md",
+      "task.md"
+    ],
+    "evidence_file": "evidence.json"
+  },
+  "uncertainties": [
+    "Recommended plan P2 is conditionally feasible with 2 condition(s) to close.",
+    "Selection confidence is medium.",
+    "Organizer resource/price/booking contracts are prospective planning inputs, not confirmed lab availability, real vendor quotes or safety approvals.",
+    "IRB approval timing is taken from the supplied 12-day lead, not measured."
+  ],
+  "missing_info": [],
+  "limitations": [
+    "Synthetic self-check demo; not an official case and not a real lab decision.",
+    "Only the supplied 30-day/12000 CNY window is evaluated; other deadlines or budgets would change the ranking and are covered only through the weight sensitivity analysis.",
+    "Analytical performance (M1) comes from the supplied preliminary data; no new experiments were run.",
+    "No actual ethics, safety or vendor confirmation is represented as granted.",
+    "Planning scenario: organizer prospective resource/price/booking contracts are not actual lab availability, vendor quotes or safety approvals; no measured future response is claimed."
+  ],
+  "change_records": [
+    {
+      "change": "weights_recorded",
+      "source": "input",
+      "weights": {
+        "M1": 0.35,
+        "M2": 0.4,
+        "M3": 0.25
+      }
+    },
+    {
+      "change": "constraint_results",
+      "verdicts": {
+        "P1": "conditionally_feasible",
+        "P2": "conditionally_feasible",
+        "P3": "infeasible"
+      }
+    },
+    {
+      "change": "selection",
+      "recommended": "P2",
+      "override_reason": null
+    }
+  ],
+  "stage_status": {
+    "discover": "ok",
+    "extract": "ok",
+    "calc": true,
+    "validate": true,
+    "assemble": true
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "run": {
+    "work_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-7be76e91/work/_selfcheck/work",
+    "output_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-7be76e91/work/_selfcheck/out",
+    "generated_at": "2026-12-19T07:58:58+08:00",
+    "tool": "skill:plan-comparison"
+  }
+}

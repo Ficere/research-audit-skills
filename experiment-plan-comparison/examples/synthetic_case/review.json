@@ -1,0 +1,223 @@
+{
+  "case_id": "SELF-CMP-01",
+  "matrix": {
+    "plans": {
+      "P1": {
+        "objective": "Quantify the serum biomarker in 80 stored samples with a two-lot in-house ELISA on the existing plate reader.",
+        "hypothesis": "A two-lot ELISA workflow reaches at least 90% spike recovery in 80 stored serum samples.",
+        "variables": "Analyte concentration (independent); kit lot and operator (controlled).",
+        "controls": "Spiked matrix blank, two kit lots, standard curve on every plate.",
+        "steps_readout": "Thaw/aliquot, plate, incubate 37 C 2 h, wash/develop, read A450, 4PL fit; readout spike recovery and inter-plate CV <= 15%.",
+        "parameters": "incubation_temp_C=37 (domain 20-40), sample_volume_uL=50 (10-200), dilution_factor=2 (allowed 2/5/10); V1 and V2 pass.",
+        "resources_time_cost": "Cost 10400 CNY (10400 <= 12000); total 20 d = 6 d critical path + 14 d kit lead + 0 wait + 0 ethics; 20 <= 30 d. Plate reader E1 available.",
+        "risks_exceptions": "R1 medium-likelihood/high-impact kit-lot drift has mitigation but no fallback -> condition; P1 is conditionally feasible.",
+        "evidence": "Pilot: 92% spike recovery at 50 uL (preliminary_data.md b0002); plan source case.json#candidate_plans[0]."
+      },
+      "P2": {
+        "objective": "Quantify the serum biomarker in 80 stored samples on the shared automated analyzer, minimizing hands-on time and cost per sample.",
+        "hypothesis": "The analyzer reaches at least 85% spike recovery with hands-on time below 8 h.",
+        "variables": "Analyte concentration (independent); analyzer booking day and operator (controlled).",
+        "controls": "Vendor calibrators, two QC levels per run, blank carried through the workflow.",
+        "steps_readout": "Aliquot, load samples/calibrators, run reagent protocol, review QC/recoveries; readout spike recovery and QC bias (accept 85-115%).",
+        "parameters": "incubation_temp_C=30 (20-40), sample_volume_uL=100 (10-200), dilution_factor=5 (allowed 2/5/10); V1 and V2 pass.",
+        "resources_time_cost": "Cost 6600 CNY (<= 12000); total 23 d = 4 d critical path + 3 d reagent lead + 4 d analyzer wait + 12 d IRB lead; 23 <= 30 d. Analyzer E2 is external with 4 d wait; IRB pending 12 d.",
+        "risks_exceptions": "R2 high impact has full mitigation/fallback (manual ELISA on E1)/escalation; R3 low. P2 is conditionally feasible pending IRB and analyzer booking.",
+        "evidence": "Pilot: 88% recovery and 6 h hands-on time (preliminary_data.md b0003); plan source case.json#candidate_plans[1]."
+      },
+      "P3": {
+        "objective": "Quantify the serum biomarker by LC-MS/MS with stable-isotope internal standards for maximum sensitivity.",
+        "hypothesis": "LC-MS/MS reaches at least 94% spike recovery with a 9-day instrument workflow.",
+        "variables": "Analyte concentration (independent); internal standard concentration and LC gradient (controlled).",
+        "controls": "Stable-isotope internal standard, matrix-matched calibration, blank and carry-over check.",
+        "steps_readout": "Digest/clean-up, add internal standard, run LC-MS/MS, integrate transitions; readout spike recovery and internal-standard CV <= 10%.",
+        "parameters": "incubation_temp_C=60 is outside domain [20, 40] -> blocker; sample_volume_uL=50 and dilution_factor=2 pass V1/V2.",
+        "resources_time_cost": "Cost 10400 CNY (<= 12000) but total 32 d = 9 d critical path + 21 d standard lead + 2 d LC-MS wait > 30 d -> blocker; LC-MS system E3 available.",
+        "risks_exceptions": "R4 medium/medium has mitigation and fallback; however P3 is infeasible because of two hard blockers (parameter domain, deadline).",
+        "evidence": "Pilot: 95% recovery but 21 d to source standards (preliminary_data.md b0004); plan source case.json#candidate_plans[2]."
+      }
+    }
+  },
+  "selection": {
+    "recommended_plan": "P2",
+    "status": "selected",
+    "rationale": "P2 is the only plan that combines the lowest hands-on time (6 h) and lowest cost per sample (60 CNY) with a total cost of 6600 CNY and a 23-day timeline inside the 12000 CNY and 30-day limits, and it is the top-ranked weighted score (0.65 vs 0.50 for P1). It is conditionally feasible: close the IRB approval (12 d lead already counted) and the external analyzer booking (4 d wait already counted). P1 is feasible only with a similar condition and scores lower; P3 is blocked by an out-of-domain parameter and a 32-day timeline.",
+    "why_not_others": {
+      "P1": "Conditionally feasible but lower weighted score (0.50 vs 0.65); dominated on hands-on time (18 h vs 6 h) and cost per sample (80 vs 60 CNY), and its high risk R1 lacks a fallback.",
+      "P3": "Blocked by parameter_out_of_domain (incubation_temp_C=60 outside [20, 40]) and deadline_exceeded (32 d > 30 d); no feasible execution path without changing the protocol or contracts."
+    },
+    "binding_constraints": [
+      "deadline_exceeded",
+      "parameter_out_of_domain"
+    ],
+    "tie_breaker_used": "not needed: score gap 0.15 > 0.02 near-tie tolerance",
+    "sensitivity_statement": "Under equal weights or any single-weight scenario except weight_x2:M1, P2 stays first. If the analytical sensitivity weight M1 is doubled (scenario weight_x2:M1, M1 0.50/M2 0.25/M3 0.25), P1 overtakes P2 (0.536 vs 0.500). The recommendation therefore depends on the current weighting; lowering M1's relative weight or raising M2/M3 keeps P2.",
+    "confidence": "medium",
+    "override_reason": null,
+    "evidence": []
+  },
+  "numbers_cited": [
+    {
+      "label": "P2 total cost",
+      "plan_id": "P2",
+      "field": "cost.total",
+      "value": 6600,
+      "unit": "CNY"
+    },
+    {
+      "label": "P2 total days",
+      "plan_id": "P2",
+      "field": "timeline.total_days",
+      "value": 23,
+      "unit": "days"
+    },
+    {
+      "label": "P2 weighted score",
+      "plan_id": "P2",
+      "field": "score",
+      "value": 0.65,
+      "unit": ""
+    },
+    {
+      "label": "P2 risk score",
+      "plan_id": "P2",
+      "field": "risk.risk_score",
+      "value": 7,
+      "unit": ""
+    },
+    {
+      "label": "P1 total cost",
+      "plan_id": "P1",
+      "field": "cost.total",
+      "value": 10400,
+      "unit": "CNY"
+    },
+    {
+      "label": "P1 total days",
+      "plan_id": "P1",
+      "field": "timeline.total_days",
+      "value": 20,
+      "unit": "days"
+    },
+    {
+      "label": "P1 weighted score",
+      "plan_id": "P1",
+      "field": "score",
+      "value": 0.5,
+      "unit": ""
+    },
+    {
+      "label": "P3 total cost",
+      "plan_id": "P3",
+      "field": "cost.total",
+      "value": 10400,
+      "unit": "CNY"
+    },
+    {
+      "label": "P3 total days",
+      "plan_id": "P3",
+      "field": "timeline.total_days",
+      "value": 32,
+      "unit": "days"
+    },
+    {
+      "label": "P3 weighted score",
+      "plan_id": "P3",
+      "field": "score",
+      "value": 0.35,
+      "unit": ""
+    }
+  ],
+  "evidence_quotes": [
+    {
+      "plan_id": "P1",
+      "source_ref": "materials/preliminary_data.md#b0002",
+      "quote": "In the 12-sample pilot the ELISA workflow recovered 92% of spiked analyte at 50 uL."
+    },
+    {
+      "plan_id": "P2",
+      "source_ref": "materials/preliminary_data.md#b0003",
+      "quote": "The automated analyzer recovered 88% of spiked analyte with 6 h of hands-on time in the pilot."
+    },
+    {
+      "plan_id": "P3",
+      "source_ref": "materials/preliminary_data.md#b0004",
+      "quote": "LC-MS/MS achieved 95% recovery but required 21 days to source the internal standards."
+    }
+  ],
+  "risks": [
+    {
+      "plan_id": "P2",
+      "id": "R2",
+      "description": "Analyzer downtime on the booked day",
+      "likelihood": "medium",
+      "impact": "high",
+      "trigger": "Scheduled maintenance or analyzer fault on the booked day",
+      "mitigation": "book two analyzer slots and run daily QC",
+      "fallback": "manual ELISA on the plate reader (E1)",
+      "escalation": "lab manager and PI"
+    },
+    {
+      "plan_id": "P2",
+      "id": "R3",
+      "description": "Repeated freeze-thaw of serum aliquots",
+      "likelihood": "low",
+      "impact": "low",
+      "trigger": "More than one freeze-thaw cycle for an aliquot",
+      "mitigation": "aliquot once before storage",
+      "fallback": "exclude affected aliquots",
+      "escalation": "study coordinator"
+    },
+    {
+      "plan_id": "P1",
+      "id": "R1",
+      "description": "ELISA kit lot drift between the two lots",
+      "likelihood": "medium",
+      "impact": "high",
+      "trigger": "QC drift above 15% CV between plates",
+      "mitigation": "run two kit lots and a shared standard curve",
+      "fallback": "switch to the analyzer plan P2 if the deadline allows",
+      "escalation": "lab manager"
+    },
+    {
+      "plan_id": "P3",
+      "id": "R4",
+      "description": "Ion suppression in matrix",
+      "likelihood": "medium",
+      "impact": "medium",
+      "trigger": "Internal-standard CV above 10%",
+      "mitigation": "matrix-matched calibration",
+      "fallback": "re-extract with cleanup",
+      "escalation": "core facility lead"
+    }
+  ],
+  "confirmations": [
+    {
+      "item": "IRB approval for stored serum samples (P2)",
+      "why": "case.json ethics status is pending; the 12-day lead is counted in the timeline but approval is not yet granted",
+      "who": "PI / IRB office",
+      "source_ref": "case.json#candidate_plans[1].ethics"
+    },
+    {
+      "item": "External booking of the shared automated analyzer (E2)",
+      "why": "status external with a 4-day wait; book two slots in writing",
+      "who": "lab manager / core facility scheduler",
+      "source_ref": "case.json#resources.E2"
+    },
+    {
+      "item": "Reagent lead time of 3 days",
+      "why": "line-item lead_days=3 from the organizer prospective price contract; confirm with procurement",
+      "who": "procurement",
+      "source_ref": "case.json#candidate_plans[1].line_items[0]"
+    }
+  ],
+  "unknowns": [
+    "Organizer resource/price/booking contracts are prospective planning inputs, not confirmed lab availability, real vendor quotes or safety approvals.",
+    "IRB approval timing is taken from the supplied 12-day lead, not measured."
+  ],
+  "limitations": [
+    "Synthetic self-check demo; not an official case and not a real lab decision.",
+    "Only the supplied 30-day/12000 CNY window is evaluated; other deadlines or budgets would change the ranking and are covered only through the weight sensitivity analysis.",
+    "Analytical performance (M1) comes from the supplied preliminary data; no new experiments were run.",
+    "No actual ethics, safety or vendor confirmation is represented as granted."
+  ]
+}

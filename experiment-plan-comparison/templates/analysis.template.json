@@ -1,0 +1,45 @@
+{
+  "case_id": "CASE-ID",
+  "research_question": "state the question exactly as given in the input",
+  "objective": "state the comparison objective",
+  "currency": "CNY",
+  "evaluation_metrics": [
+    {"id": "M1", "name": "metric name from input", "direction": "max", "unit": "%", "weight": 0.4, "source_ref": "case.json#...", "note": ""}
+  ],
+  "budget": {"amount": 10000, "currency": "CNY"},
+  "deadline": {"max_days": 30},
+  "resources": {
+    "E1": {"label": "equipment label", "status": "available", "wait_days": 0}
+  },
+  "parameter_domains": {
+    "incubation_temp_C": {"min": 20, "max": 40},
+    "dilution_factor": {"allowed": [2, 5, 10]}
+  },
+  "required_validation": [
+    {"id": "V1", "type": "range", "parameter": "sample_volume_uL", "min": 10, "max": 200, "source_ref": "case.json#..."}
+  ],
+  "risk_gate": {"high_without_fallback_blocks": true},
+  "candidate_plans": [
+    {
+      "plan_id": "P1", "version": "v1", "name": "plan name", "source_ref": "case.json#candidate_plans[0]",
+      "fields": {
+        "objective": "what this plan tries to establish", "hypothesis": "falsifiable hypothesis with threshold",
+        "variables": ["independent", "controlled"], "controls": ["control 1"],
+        "steps": ["step 1", "step 2"], "readout": "readout + acceptance threshold",
+        "parameters": {"incubation_temp_C": 37, "sample_volume_uL": 50, "dilution_factor": 2},
+        "resources": ["E1 required"],
+        "risks": [
+          {"id": "R1", "description": "risk", "likelihood": "medium", "impact": "high",
+           "trigger": "trigger condition", "mitigation": "mitigation", "fallback": "fallback", "escalation": "who to escalate to"}
+        ],
+        "evidence": [{"claim": "claim", "source_ref": "materials/file.md#b0001", "quote": "verbatim quote"}]
+      },
+      "metrics": {"M1": 90},
+      "line_items": [{"item": "reagent kit", "qty": 2, "unit_price": 1000, "lead_days": 7}],
+      "steps_timing": [{"id": "S1", "days": 2, "depends_on": []}, {"id": "S2", "days": 3, "depends_on": ["S1"]}],
+      "equipment": [{"id": "E1", "required": true}],
+      "ethics": {"required": "IRB", "status": "approved", "lead_days": 0}
+    }
+  ],
+  "assumptions": ["how cost/time were calculated; missing weights; anything the input did not specify"]
+}
