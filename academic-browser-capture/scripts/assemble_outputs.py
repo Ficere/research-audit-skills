@@ -3,7 +3,7 @@
 
 Writes: citation.json, citations.json, references.json, locators.json, evidence.json,
 operation_log.json, permissions.json, capture_report.md, run_notes.json, result.json
-(plus library.ris / library.bib when present). result.json carries case_id and every
+(plus library_ris.txt / library_bib.txt when present). result.json carries case_id and every
 output_contract field. Honest status only (ok | partial | failed mapped to the
 contract's allowed enum when it declares one).
 """
@@ -13,6 +13,8 @@ import argparse
 import json
 import shutil
 import sys
+
+sys.dont_write_bytecode = True
 import time
 from pathlib import Path
 
@@ -30,8 +32,8 @@ DELIVERABLES = {
     "permissions.json": "最小站点权限、申请时机、跨域 iframe/登录墙/付费墙等阻塞与降级",
     "capture_report.md": "人类可读报告：主引文表、参考文献、定位结果、失败与处置、限制",
     "run_notes.json": "运行状态、警告、不确定项、限制、恢复路径",
-    "library.ris": "可导入文献库的 RIS（主论文 + 去重后的参考文献）",
-    "library.bib": "可导入文献库的 BibTeX（主论文 + 去重后的参考文献）",
+    "library_ris.txt": "可导入文献库的 RIS（主论文 + 去重后的参考文献）",
+    "library_bib.txt": "可导入文献库的 BibTeX（主论文 + 去重后的参考文献）",
 }
 
 CONTRACT_HINTS = [
@@ -308,7 +310,7 @@ def main():
 
     # ---------------- copy / derive artifacts
     files = []
-    for name in ("citation.json", "citations.json", "references.json", "locators.json", "library.ris", "library.bib"):
+    for name in ("citation.json", "citations.json", "references.json", "locators.json", "library_ris.txt", "library_bib.txt"):
         src = work / name
         if src.is_file():
             shutil.copyfile(src, out / name)

@@ -21,6 +21,8 @@ import hashlib
 import json
 import re
 import sys
+
+sys.dont_write_bytecode = True
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path

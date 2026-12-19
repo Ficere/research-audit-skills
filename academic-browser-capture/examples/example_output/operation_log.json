@@ -7,21 +7,21 @@
       "action": "environment_probe",
       "status": "done",
       "detail": "python 3.14.6; browser usable=False; tools={'pdftotext': False, 'pdfinfo': False, 'node': True, 'npm': True, 'npx': True, 'chromium': False, 'curl': True}",
-      "timestamp": "2026-12-19T00:46:37Z"
+      "timestamp": "2026-12-19T00:50:04Z"
     },
     {
       "step": 2,
       "action": "discover_input",
       "status": "done",
       "detail": "case_id=SELF-BROWSER-01 files=2 contract_keys=['case_id', 'status', 'citation', 'references', 'locators', 'operations', 'permissions', 'evidence', 'uncertainties']",
-      "timestamp": "2026-12-19T00:46:37Z"
+      "timestamp": "2026-12-19T00:50:04Z"
     },
     {
       "step": 3,
       "action": "capture_page",
       "status": "done",
       "detail": "route=source_snapshot url=work/_selfcheck/case/publisher.html status=None html_sha256=fa34fa43ed4abab0 frames=0",
-      "timestamp": "2026-12-19T00:46:37Z",
+      "timestamp": "2026-12-19T00:50:04Z",
       "route": "source_snapshot",
       "url": "work/_selfcheck/case/publisher.html",
       "browser": null,
@@ -34,7 +34,7 @@
       "action": "parse_page",
       "status": "done",
       "detail": "page=P1 label=publisher sha256=fa34fa43ed4abab0 main_tag=article blocks=25 refs=5 figures=['Figure 2'] tables=['Table 1'] forms=0 signals=['ok']",
-      "timestamp": "2026-12-19T00:46:37Z",
+      "timestamp": "2026-12-19T00:50:04Z",
       "page_id": "P1",
       "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1)",
       "sha256": "fa34fa43ed4abab0f1220238a7c2ac5e6e2f41211f0d5c00a2ce03767bc21ee6"
@@ -44,7 +44,7 @@
       "action": "extract_citation",
       "status": "done",
       "detail": "primary title='Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial' doi='10.5555/jsyn.2024.001' article_pages=1",
-      "timestamp": "2026-12-19T00:46:37Z",
+      "timestamp": "2026-12-19T00:50:04Z",
       "excluded_candidates": []
     },
     {
@@ -52,7 +52,7 @@
       "action": "collect_references",
       "status": "done",
       "detail": "raw=5 deduped=4 duplicates_merged=1",
-      "timestamp": "2026-12-19T00:46:37Z",
+      "timestamp": "2026-12-19T00:50:04Z",
       "source_pages": [
         "P1"
       ]
@@ -62,7 +62,7 @@
       "action": "locate_target",
       "status": "done",
       "detail": "target='Figure 2' kind=figure -> matched anchor=P1:b0012@0-116 score=100",
-      "timestamp": "2026-12-19T00:46:37Z",
+      "timestamp": "2026-12-19T00:50:04Z",
       "target": "Figure 2",
       "anchor": "P1:b0012@0-116"
     },
@@ -71,7 +71,7 @@
       "action": "locate_target",
       "status": "done",
       "detail": "target='Table 1' kind=table -> matched anchor=P1:b0016@0-68 score=100",
-      "timestamp": "2026-12-19T00:46:37Z",
+      "timestamp": "2026-12-19T00:50:04Z",
       "target": "Table 1",
       "anchor": "P1:b0016@0-68"
     },
@@ -80,7 +80,7 @@
       "action": "locate_target",
       "status": "done",
       "detail": "target='Methods' kind=section -> matched anchor=P1:b0009@0-10 score=99",
-      "timestamp": "2026-12-19T00:46:37Z",
+      "timestamp": "2026-12-19T00:50:04Z",
       "target": "Methods",
       "anchor": "P1:b0009@0-10"
     },
@@ -89,7 +89,7 @@
       "action": "locate_target",
       "status": "done",
       "detail": "target='The response rate was 82.4%' kind=text -> matched anchor=P1:b0014@51-78 score=92",
-      "timestamp": "2026-12-19T00:46:37Z",
+      "timestamp": "2026-12-19T00:50:04Z",
       "target": "The response rate was 82.4%",
       "anchor": "P1:b0014@51-78"
     },
@@ -98,7 +98,7 @@
       "action": "locate_target",
       "status": "not_found",
       "detail": "target='Figure 9' kind=figure -> not_found",
-      "timestamp": "2026-12-19T00:46:37Z",
+      "timestamp": "2026-12-19T00:50:04Z",
       "target": "Figure 9",
       "anchor": null
     },
@@ -107,20 +107,20 @@
       "action": "verify_evidence",
       "status": "PASS",
       "detail": "passed=27 violations=0 warnings=0",
-      "timestamp": "2026-12-19T00:46:37Z"
+      "timestamp": "2026-12-19T00:50:04Z"
     },
     {
       "step": 13,
       "action": "assemble_outputs",
       "status": "done",
       "detail": "wrote citation/references/locators/evidence/operation_log/permissions/report/result",
-      "timestamp": "2026-12-19T00:46:37Z"
+      "timestamp": "2026-12-19T00:50:04Z"
     },
     {
       "action": "user_confirmed",
       "status": "done",
       "detail": "synthetic self-check: confirmed capture route is source_snapshot",
-      "timestamp": "2026-12-19T00:46:37Z",
+      "timestamp": "2026-12-19T00:50:03Z",
       "source": "agent_recorded",
       "refs": {},
       "step": 14

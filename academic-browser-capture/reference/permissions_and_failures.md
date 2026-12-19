@@ -62,4 +62,4 @@ case 里声明的权限（若超出最小集，说明哪些非必需）。
   - 元数据相同 → 视为重复下载；合并 provenance，不重复写入；
   - 元数据不同（标题/作者/期刊冲突）→ 保留旧记录 + 新记录，写 `conflict_with` / `title_conflict`，
     不静默覆盖；由用户决定。
-- 导入导出用 `library.ris` / `library.bib`（文本，可 diff、可回滚）；原始 `raw` 始终保留。
+- 导入导出用 `library_ris.txt` / `library_bib.txt`（文本，可 diff、可回滚）；原始 `raw` 始终保留。

@@ -6,7 +6,7 @@ Inputs:  <work>/pages.json, <work>/sources.json (optional PDF fallback), <input>
 Outputs: <work>/citation.json      primary paper record (field -> value + evidence)
          <work>/citations.json     all article-like records (batch collection)
          <work>/references.json    deduped reference entries with provenance
-         <work>/library.ris        library-ready RIS for primary + references
+         <work>/library_ris.txt        library-ready RIS for primary + references
          <work>/citation_extract.log
 """
 from __future__ import annotations
@@ -16,6 +16,8 @@ import hashlib
 import json
 import re
 import sys
+
+sys.dont_write_bytecode = True
 from pathlib import Path
 
 from srclib import jdump, jload, norm_quote, norm_ws
@@ -770,14 +772,14 @@ def main():
         ris.append(ris_for(primary))
     for e in deduped:
         ris.append(ris_for(e))
-    (work / "library.ris").write_text("\n\n".join(ris).strip() + "\n", encoding="utf-8")
+    (work / "library_ris.txt").write_text("\n\n".join(ris).strip() + "\n", encoding="utf-8")
     bib = [bib_for(r) for r in records] + [bib_for(e) for e in deduped]
-    (work / "library.bib").write_text("\n".join(bib).strip() + "\n", encoding="utf-8")
+    (work / "library_bib.txt").write_text("\n".join(bib).strip() + "\n", encoding="utf-8")
     (work / "citation_extract.log").write_text("\n".join(logs) + "\n", encoding="utf-8")
     print("CITATIONS", len(records), "REFS raw", len(all_refs), "deduped", len(deduped), "merged", len(merged))
     for line in logs:
         print(" ", line)
-    print("WROTE", work / "citation.json", work / "references.json", work / "library.ris")
+    print("WROTE", work / "citation.json", work / "references.json", work / "library_ris.txt")
 
 
 if __name__ == "__main__":

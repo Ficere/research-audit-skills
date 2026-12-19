@@ -56,7 +56,7 @@ Step 0–8 可复制命令、输出字段、异常表、限制）。
   上下文指纹（prefix/sha1）。同文本的 HTML 与 PDF 副本自动合并避免伪 ambiguous；缺失目标诚实
   `not_found` 并列出可用标题。
 - **引用收集**：`raw` 原文 + 尽力解析字段（`parse_confidence`）+ 来源定位；DOI 优先、标题+年份
-  兜底去重；重复不删除，写入 `duplicates_merged` 与 `duplicate_sources`；导出 `library.ris`/`library.bib`。
+  兜底去重；重复不删除，写入 `duplicates_merged` 与 `duplicate_sources`；导出 `library_ris.txt`/`library_bib.txt`。
 - **过程与权限**：`operation_log.json` 记录捕获路由（快照/实时分开）、页面 `sha256`/URL、步骤、
   状态变化；`permissions.json` 明确最小权限、申请时机、可选 host 权限、跨域 iframe 限制与访问信号；
   `make_mv3.py` 生成最小权限 MV3 扩展，写入冲突保留双方。

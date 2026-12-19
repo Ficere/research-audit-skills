@@ -60,7 +60,7 @@ Related articles 侧栏、导航/页脚/指标区不是当前论文**；每个�
 | 预算 | 64 次模型请求、900 秒、每次 16384 token；先出可交付结果再迭代 |
 | 资源限制 | 文本资源 ≤50 文件、单文件 ≤500KB、总计 ≤2MB、无符号链接；脚本仅 Python 3 标准库；PDF 优先 `pdftotext`/`pypdf`/`fitz`/`pdfplumber`，缺失时内置回退；DOCX 用 zip+XML |
 | 实时浏览器 | 运行时提供 browser-automation 工具时用它打开页面；脚本 `browser_capture.py` 在装有 Python Playwright 时可直接捕获 Chromium 页面；两条路径都要把 HTML 存到 `$W/pages/` 并记录路由 |
-| 输出 | `result.json`、`citation.json`、`citations.json`、`references.json`、`locators.json`、`evidence.json`、`operation_log.json`、`permissions.json`、`capture_report.md`、`run_notes.json`、`library.ris`、`library.bib`（可选 `extension/`） |
+| 输出 | `result.json`、`citation.json`、`citations.json`、`references.json`、`locators.json`、`evidence.json`、`operation_log.json`、`permissions.json`、`capture_report.md`、`run_notes.json`、`library_ris.txt`、`library_bib.txt`（可选 `extension/`） |
 | 状态 | `ok`（已捕获并产出引文/定位/引用，证据门禁通过）｜`partial`（页面/材料缺失或部分目标未命中、门禁有警告）｜`failed`（无可读页面/文档，未编造引文）。若 `output_contract.status` 声明枚举（如 `answered|partial|insufficient_evidence|input_error`），自动映射到该枚举 |
 
 ## 工作流（按顺序执行，命令可直接复制）
@@ -139,7 +139,7 @@ python3 "$SKILL/scripts/page_parser.py" --input "$I" --work "$W"
 python3 "$SKILL/scripts/extract_citation.py" --input "$I" --work "$W"
 ```
 
-读 `$W/citation.json`、`$W/references.json`、`$W/library.ris`，核对：
+读 `$W/citation.json`、`$W/references.json`、`$W/library_ris.txt`，核对：
 
 - `title.value` 是否为当前论文（不是侧栏/参考文献里的标题）；`title_checks.excluded_candidates`
   是否记录了被排除的候选；`authors` 是否完整（多个 `citation_author` 聚合）；

@@ -17,6 +17,8 @@ import argparse
 import json
 import shutil
 import sys
+
+sys.dont_write_bytecode = True
 import time
 import urllib.parse
 from pathlib import Path

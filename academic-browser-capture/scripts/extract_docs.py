@@ -21,6 +21,8 @@ import re
 import shutil
 import subprocess
 import sys
+
+sys.dont_write_bytecode = True
 import zipfile
 import zlib
 from html import unescape

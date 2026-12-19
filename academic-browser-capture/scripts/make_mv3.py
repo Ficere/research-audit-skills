@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Materialize the optional Manifest V3 extension template into <work>/extension.
+"""Materialize the optional Manifest V3 extension template (templates/mv3/extension.template.json)
+into <work>/extension.
 
 Only needed when the case/workflow explicitly requires a browser extension
 (MV3) rather than a one-shot capture. The extension requests activeTab +
@@ -15,6 +16,8 @@ import json
 import shutil
 import subprocess
 import sys
+
+sys.dont_write_bytecode = True
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -27,18 +30,19 @@ def main():
     ap.add_argument("--work", default="/app/work")
     ap.add_argument("--out", default="extension")
     a = ap.parse_args()
-    tpl = Path(a.skill) / "templates" / "mv3"
+    tpl = Path(a.skill) / "templates" / "mv3" / "extension.template.json"
     work = Path(a.work)
     dst = work / a.out
     if dst.exists():
         shutil.rmtree(dst)
     dst.mkdir(parents=True, exist_ok=True)
+    spec = json.loads(tpl.read_text(encoding="utf-8"))
     files = []
-    for src in sorted(tpl.iterdir()):
-        if src.is_file():
-            shutil.copyfile(src, dst / src.name)
-            files.append({"name": src.name, "bytes": (dst / src.name).stat().st_size,
-                          "sha256": sha256_file(dst / src.name)[:16]})
+    for name, content in sorted(spec.get("files", {}).items()):
+        target = dst / name
+        target.write_text(content, encoding="utf-8")
+        files.append({"name": name, "bytes": target.stat().st_size,
+                      "sha256": sha256_file(target)[:16]})
     problems = []
     manifest = json.loads((dst / "manifest.json").read_text(encoding="utf-8"))
     if manifest.get("manifest_version") != 3:
