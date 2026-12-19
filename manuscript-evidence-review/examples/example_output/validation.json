@@ -1,0 +1,95 @@
+{
+  "case_id": "SELF-MSR-01",
+  "gate": "PASS",
+  "checks": [
+    {
+      "check": "case_id_present",
+      "ok": true,
+      "detail": "SELF-MSR-01"
+    },
+    {
+      "check": "all_contract_fields_present",
+      "ok": true,
+      "detail": {
+        "required": [
+          "review_report",
+          "findings",
+          "evidence",
+          "revisions",
+          "coverage",
+          "needs_review",
+          "result_status",
+          "summary"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "check": "review_hard_gates_pass",
+      "ok": true,
+      "detail": {
+        "n_errors": 0,
+        "errors": []
+      }
+    },
+    {
+      "check": "every_finding_verified",
+      "ok": true,
+      "detail": {
+        "n_findings": 8,
+        "unverified": []
+      }
+    },
+    {
+      "check": "status_consistent",
+      "ok": true,
+      "detail": {
+        "declared": "issues_found",
+        "expected": "issues_found"
+      }
+    },
+    {
+      "check": "needs_review_have_questions",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "report_exists",
+      "ok": true,
+      "detail": "auto_generated_from_artifacts"
+    },
+    {
+      "check": "coverage_matches_findings",
+      "ok": true,
+      "detail": "all finding facets present in coverage"
+    },
+    {
+      "check": "all_parts_present",
+      "ok": true,
+      "detail": "evidence/revisions/facet_status/review/auto_checks"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "result_sha256": "894e3dd17af57e510d6c86aed7087f43513d84bc06958a2917a8eb944d18c685",
+  "required_contract_fields": [
+    "review_report",
+    "findings",
+    "evidence",
+    "revisions",
+    "coverage",
+    "needs_review",
+    "result_status",
+    "summary"
+  ],
+  "auto_filled_fields": [
+    "coverage",
+    "evidence",
+    "findings",
+    "needs_review",
+    "result_status",
+    "review_report",
+    "revisions",
+    "summary"
+  ]
+}

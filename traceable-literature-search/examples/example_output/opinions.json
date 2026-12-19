@@ -1,0 +1,42 @@
+[
+  {
+    "opinion_id": "O1",
+    "target": "10.1000/a1",
+    "target_ref": {
+      "doi": "10.1000/a1"
+    },
+    "claim": "include: directly tests curing age",
+    "source": "reviewer-1",
+    "confidence": null,
+    "input_fixture": true,
+    "raw": {
+      "opinion_id": "O1",
+      "target": {
+        "doi": "10.1000/a1"
+      },
+      "claim": "include: directly tests curing age",
+      "source": "reviewer-1",
+      "is_fixture": true
+    }
+  },
+  {
+    "opinion_id": "O2",
+    "target": "10.1000/a1",
+    "target_ref": {
+      "doi": "10.1000/a1"
+    },
+    "claim": "exclude: population mismatch",
+    "source": "reviewer-2",
+    "confidence": null,
+    "input_fixture": true,
+    "raw": {
+      "opinion_id": "O2",
+      "target": {
+        "doi": "10.1000/a1"
+      },
+      "claim": "exclude: population mismatch",
+      "source": "reviewer-2",
+      "is_fixture": true
+    }
+  }
+]

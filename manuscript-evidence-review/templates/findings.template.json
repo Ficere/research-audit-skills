@@ -1,0 +1,26 @@
+{
+  "findings": [
+    {
+      "finding_id": "F001",
+      "facet": "<facet name from facets.json>",
+      "type": "fact_error | citation_mismatch | statistics_issue | method_gap | insufficient_evidence | logical_gap | norm_issue | suggestion | needs_review",
+      "severity": "critical | major | minor | info",
+      "location": {"block_id": "B0001", "quote": "<verbatim text from the block, >=6 chars>"},
+      "issue": "<what is wrong / insufficient / non-compliant, with exact numbers if any>",
+      "evidence": "<why it is a real issue: other blocks, reference entries, internal contradiction>",
+      "related_blocks": ["B0004"],
+      "suggested_revision": "<executable change: which sentence, what to add/replace>",
+      "confidence": 0.9
+    },
+    {
+      "finding_id": "F002",
+      "facet": "<facet>",
+      "type": "needs_review",
+      "severity": "info",
+      "location": {"block_id": "B0002", "quote": "<verbatim text>"},
+      "issue": "<what cannot be confirmed from the text>",
+      "evidence": "<what the text does and does not establish>",
+      "question": "<the question a human/author must answer>"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "manuscript_sha256": "64f5a1352ff81febdc6534af5203fb730e8908e9a56a5352e3600af663e1394b",
+  "n_blocks": 7,
+  "n_signals": 13,
+  "counts_by_kind": {
+    "abstract_number_not_in_body": 1,
+    "abstract_sample_size_not_in_body": 1,
+    "p_value_without_test": 1,
+    "p_value_without_test_statistic": 1,
+    "p_value_without_uncertainty": 1,
+    "citation_marker_without_reference": 1,
+    "citation_marker_author_year_mismatch": 1,
+    "figure_or_table_ref_without_caption": 1,
+    "missing_disclosure": 4,
+    "allocation_blinding_not_reported": 1
+  },
+  "numbers": {
+    "percentages": {
+      "18": 1,
+      "25": 1
+    },
+    "sample_sizes": [
+      "110",
+      "120"
+    ],
+    "p_values": [
+      "p = 0.04",
+      "p = 0.04"
+    ],
+    "confidence_intervals": [],
+    "citation_markers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "reference_ids": [
+      "1",
+      "2"
+    ],
+    "figure_table_mentions": [
+      "Figure 1"
+    ],
+    "figure_table_captions": []
+  },
+  "signals": [
+    {
+      "signal_id": "S001",
+      "kind": "abstract_number_not_in_body",
+      "severity_hint": "major",
+      "blocks": [
+        "B0001"
+      ],
+      "quote": "120 plants, compound Z increased shoot biomass by 25% compared with controls (p = 0.04). These results",
+      "value": "25",
+      "detail": "Abstract value 25% does not appear anywhere in the body (body percentages: ['18']); check whether the abstract reports a different calculation.",
+      "suggested_finding_type": "statistics_issue",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S002",
+      "kind": "abstract_sample_size_not_in_body",
+      "severity_hint": "major",
+      "blocks": [
+        "B0001"
+      ],
+      "quote": "lerance in wheat. In a greenhouse experiment with n = 120 plants, compound Z increased shoot biomass by 25%",
+      "value": "120",
+      "detail": "Abstract sample size 'n = 120' does not appear in the body (body n values: ['110']).",
+      "suggested_finding_type": "statistics_issue",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S003",
+      "kind": "p_value_without_test",
+      "severity_hint": "major",
+      "blocks": [
+        "B0001",
+        "B0004"
+      ],
+      "quote": "p = 0.04",
+      "value": "p = 0.04",
+      "detail": "p-values are reported but no statistical test is named anywhere in the manuscript.",
+      "suggested_finding_type": "statistics_issue",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S004",
+      "kind": "p_value_without_test_statistic",
+      "severity_hint": "minor",
+      "blocks": [
+        "B0001",
+        "B0004"
+      ],
+      "quote": "p = 0.04",
+      "value": "p = 0.04",
+      "detail": "p-values are reported but no test statistic/df (e.g. t =, F =, χ2 =) is reported.",
+      "suggested_finding_type": "statistics_issue",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S005",
+      "kind": "p_value_without_uncertainty",
+      "severity_hint": "minor",
+      "blocks": [
+        "B0001",
+        "B0004"
+      ],
+      "quote": "p = 0.04",
+      "value": "p = 0.04",
+      "detail": "p-values are reported without a confidence interval or effect-size measure.",
+      "suggested_finding_type": "statistics_issue",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S006",
+      "kind": "citation_marker_without_reference",
+      "severity_hint": "major",
+      "blocks": [
+        "B0005"
+      ],
+      "quote": "[3]",
+      "value": "3",
+      "detail": "Citation marker [3] is used but no reference entry [3] exists.",
+      "suggested_finding_type": "citation_mismatch",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S007",
+      "kind": "citation_marker_author_year_mismatch",
+      "severity_hint": "major",
+      "blocks": [
+        "B0002"
+      ],
+      "quote": "op yields. Previous work has shown that compound Z can affect root growth [1]. Smith et al. (2019) reported that compound Z doubles yield under field conditions [2]. However, the mecha",
+      "value": "[2]",
+      "detail": "Text cites Smith (2019) together with marker [2], but reference [2] is: Jones B. (2020). Drought responses in cereals. Agricultural Research.",
+      "suggested_finding_type": "citation_mismatch",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S008",
+      "kind": "figure_or_table_ref_without_caption",
+      "severity_hint": "minor",
+      "blocks": [
+        "B0004"
+      ],
+      "quote": "Figure 1",
+      "value": null,
+      "detail": "Figure 1 is referenced but no caption line 'Figure 1.' was found.",
+      "suggested_finding_type": "norm_issue",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S009",
+      "kind": "missing_disclosure",
+      "severity_hint": "minor",
+      "blocks": [],
+      "quote": "data_availability",
+      "value": "data_availability",
+      "detail": "No 'data_availability' statement/heading was found in the manuscript text.",
+      "suggested_finding_type": "norm_issue",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S010",
+      "kind": "missing_disclosure",
+      "severity_hint": "minor",
+      "blocks": [],
+      "quote": "funding",
+      "value": "funding",
+      "detail": "No 'funding' statement/heading was found in the manuscript text.",
+      "suggested_finding_type": "norm_issue",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S011",
+      "kind": "missing_disclosure",
+      "severity_hint": "minor",
+      "blocks": [],
+      "quote": "competing_interests",
+      "value": "competing_interests",
+      "detail": "No 'competing_interests' statement/heading was found in the manuscript text.",
+      "suggested_finding_type": "norm_issue",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S012",
+      "kind": "missing_disclosure",
+      "severity_hint": "minor",
+      "blocks": [],
+      "quote": "ethics_consent",
+      "value": "ethics_consent",
+      "detail": "No 'ethics_consent' statement/heading was found in the manuscript text.",
+      "suggested_finding_type": "norm_issue",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    },
+    {
+      "signal_id": "S013",
+      "kind": "allocation_blinding_not_reported",
+      "severity_hint": "major",
+      "blocks": [],
+      "quote": "randomization/blinding keywords absent",
+      "value": null,
+      "detail": "The text describes groups/assignment but never mentions randomization, allocation concealment or blinding.",
+      "suggested_finding_type": "method_gap",
+      "note": "auto signal only: verify the text and the case requirements before creating a finding"
+    }
+  ],
+  "note": "Signals are deterministic heuristic prompts for the reviewer, NOT findings. Every finding still needs a block-anchored verbatim quote, a facet, a type, a severity, evidence and an executable revision (see reference/review_rules.md)."
+}

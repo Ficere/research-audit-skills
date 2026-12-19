@@ -1,0 +1,9 @@
+{
+  "<contract_field_1>": {"note": "value or reference to stats step / table file", "step": "clean1"},
+  "<contract_field_2>": {"step": "desc1", "table": "tables/desc1.csv"},
+  "findings": [
+    {"claim": "<conclusion>", "evidence": ["<step_id>", "tables/<step>.csv"], "numbers": {}, "boundary": "<scope/uncertainty>"}
+  ],
+  "uncertainty": ["<missing values / method choices / not done>"],
+  "status": "complete"
+}

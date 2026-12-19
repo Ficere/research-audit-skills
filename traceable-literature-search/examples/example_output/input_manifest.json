@@ -1,0 +1,64 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "case_id": "SELF-LIT-01",
+  "case_json": "work/selfcheck/input/case.json",
+  "input_dir": "work/selfcheck/input",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 4432,
+      "sha256": "b4284d1ae939f556bdea1c1f4a0863ee3faf5d2801d499a39fef5807103d3434",
+      "kind": "json"
+    },
+    {
+      "path": "extra_export.json",
+      "bytes": 218,
+      "sha256": "993eb59dc0337dbc8b88d25f066c6791e87a211f0ef98057240934101422c252",
+      "kind": "json"
+    },
+    {
+      "path": "paper_g7.txt",
+      "bytes": 1646,
+      "sha256": "84a4e99ae651ea632a4c1cbfd5a7746217daa6097e1b1230c78a7b06fa423032",
+      "kind": "document"
+    },
+    {
+      "path": "task.md",
+      "bytes": 151,
+      "sha256": "81b143ba6a33305cbbe091eaf5e08b23b2fdd821d00ce1a3a7a7ee61728dbe03",
+      "kind": "document"
+    }
+  ],
+  "output_contract_raw": [
+    "research_questions",
+    "search_plan",
+    "screening",
+    "ranking",
+    "conflicts",
+    "omissions",
+    "report",
+    "status"
+  ],
+  "contract_fields": [
+    "research_questions",
+    "search_plan",
+    "screening",
+    "ranking",
+    "conflicts",
+    "omissions",
+    "report",
+    "status"
+  ],
+  "task_md_chars": 151,
+  "hints": {
+    "mentions_sql": false,
+    "mentions_clean": false,
+    "mentions_stats": false,
+    "mentions_plot": false,
+    "output_contract_present": true
+  },
+  "note": "output_contract is authoritative: every listed field must appear in result.json."
+}

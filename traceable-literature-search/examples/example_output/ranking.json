@@ -1,0 +1,154 @@
+{
+  "formula": "score = facet_coverage*w1 + evidence_strength*w2 + metadata_completeness*w3 + + design_match*w4 + recency*w5 (weights from criteria.json or defaults)",
+  "weights": {
+    "facet_coverage": 0.4,
+    "evidence_strength": 0.25,
+    "metadata_completeness": 0.15,
+    "design_match": 0.1,
+    "recency": 0.1
+  },
+  "year_min": 2015,
+  "preferred_designs": [
+    "experiment",
+    "trial",
+    "cohort"
+  ],
+  "included": [
+    {
+      "cluster_id": "C007",
+      "title": "Curing age and concrete strength: a systematic experiment",
+      "year": 2021,
+      "doi": "10.1000/g7",
+      "venue": "Materials",
+      "databases": [
+        "PubMed",
+        "provided_paper"
+      ],
+      "facets_matched": [
+        "population",
+        "exposure",
+        "outcome"
+      ],
+      "evidence_strength": "strong",
+      "evidence": [
+        {
+          "quote": "curing age strongly increased concrete compressive strength",
+          "locator": "fulltext"
+        }
+      ],
+      "score": 0.9,
+      "components": {
+        "facet_coverage": 0.75,
+        "evidence_strength": 1.0,
+        "metadata_completeness": 1.0,
+        "design_match": 1.0,
+        "recency": 1.0
+      },
+      "needs_human_arbitration": false,
+      "confidence": 0.9,
+      "rank": 1
+    },
+    {
+      "cluster_id": "C001",
+      "title": "Compressive strength of concrete with curing age",
+      "year": 2020,
+      "doi": "10.1000/a1",
+      "venue": "Materials",
+      "databases": [
+        "OpenAlex",
+        "PubMed"
+      ],
+      "facets_matched": [
+        "population",
+        "exposure",
+        "outcome"
+      ],
+      "evidence_strength": "medium",
+      "evidence": [
+        {
+          "quote": "strength increases with curing age in all mixtures",
+          "locator": "abstract"
+        }
+      ],
+      "score": 0.8,
+      "components": {
+        "facet_coverage": 0.75,
+        "evidence_strength": 0.6,
+        "metadata_completeness": 1.0,
+        "design_match": 1.0,
+        "recency": 1.0
+      },
+      "needs_human_arbitration": true,
+      "confidence": 0.8,
+      "rank": 2
+    },
+    {
+      "cluster_id": "C002",
+      "title": "Effect of admixture X on concrete compressive strength",
+      "year": 2019,
+      "doi": "10.1000/b2",
+      "venue": "Cement and Concrete Research",
+      "databases": [
+        "OpenAlex"
+      ],
+      "facets_matched": [
+        "population",
+        "intervention",
+        "outcome"
+      ],
+      "evidence_strength": "medium",
+      "evidence": [
+        {
+          "quote": "compressive strength improved by 15% at 28 days",
+          "locator": "abstract"
+        }
+      ],
+      "score": 0.8,
+      "components": {
+        "facet_coverage": 0.75,
+        "evidence_strength": 0.6,
+        "metadata_completeness": 1.0,
+        "design_match": 1.0,
+        "recency": 1.0
+      },
+      "needs_human_arbitration": false,
+      "confidence": 0.75,
+      "rank": 3
+    }
+  ],
+  "maybe": [
+    {
+      "cluster_id": "C003",
+      "title": "Mechanical properties of concrete with admixture X",
+      "year": 2022,
+      "doi": "10.1000/c3",
+      "venue": "Construction and Building Materials",
+      "databases": [
+        "OpenAlex"
+      ],
+      "facets_matched": [
+        "population",
+        "intervention"
+      ],
+      "evidence_strength": "medium",
+      "evidence": [
+        {
+          "quote": "We evaluate admixture X dosage levels",
+          "locator": "abstract"
+        }
+      ],
+      "score": 0.7,
+      "components": {
+        "facet_coverage": 0.5,
+        "evidence_strength": 0.6,
+        "metadata_completeness": 1.0,
+        "design_match": 1.0,
+        "recency": 1.0
+      },
+      "needs_human_arbitration": false,
+      "confidence": 0.5,
+      "rank": 1
+    }
+  ],
+  "note": "Ranking is transparent and reproducible; it ranks included records only. Conflicts flagged needs_human_arbitration are not resolved here."
+}

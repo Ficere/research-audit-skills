@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="760" height="460" fill="#ffffff"/>
+<text x="78" y="26" font-size="16" font-weight="bold" fill="#1a1a1a">Response vs dose</text>
+<line x1="78" y1="344.48" x2="736" y2="344.48" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="348.48" font-size="11" text-anchor="end" fill="#444">10</text>
+<line x1="78" y1="292.45" x2="736" y2="292.45" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="296.45" font-size="11" text-anchor="end" fill="#444">20</text>
+<line x1="78" y1="240.41" x2="736" y2="240.41" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="244.41" font-size="11" text-anchor="end" fill="#444">30</text>
+<line x1="78" y1="188.37" x2="736" y2="188.37" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="192.37" font-size="11" text-anchor="end" fill="#444">40</text>
+<line x1="78" y1="136.33" x2="736" y2="136.33" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="140.33" font-size="11" text-anchor="end" fill="#444">50</text>
+<line x1="78" y1="84.29" x2="736" y2="84.29" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="88.29" font-size="11" text-anchor="end" fill="#444">60</text>
+<line x1="87.28" y1="64" x2="87.28" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="87.28" y="414" font-size="11" text-anchor="middle" fill="#444">0</text>
+<line x1="190.42" y1="64" x2="190.42" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="190.42" y="414" font-size="11" text-anchor="middle" fill="#444">5</text>
+<line x1="293.55" y1="64" x2="293.55" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="293.55" y="414" font-size="11" text-anchor="middle" fill="#444">10</text>
+<line x1="396.69" y1="64" x2="396.69" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="396.69" y="414" font-size="11" text-anchor="middle" fill="#444">15</text>
+<line x1="499.82" y1="64" x2="499.82" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="499.82" y="414" font-size="11" text-anchor="middle" fill="#444">20</text>
+<line x1="602.96" y1="64" x2="602.96" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="602.96" y="414" font-size="11" text-anchor="middle" fill="#444">25</text>
+<line x1="706.09" y1="64" x2="706.09" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="706.09" y="414" font-size="11" text-anchor="middle" fill="#444">30</text>
+<line x1="78" y1="396" x2="736" y2="396" stroke="#333" stroke-width="1.2"/>
+<line x1="78" y1="64" x2="78" y2="396" stroke="#333" stroke-width="1.2"/>
+<text x="407.0" y="442" font-size="12" text-anchor="middle" fill="#222">x</text>
+<text x="18" y="230.0" font-size="12" text-anchor="middle" fill="#222" transform="rotate(-90 18 230.0)">y</text>
+<circle cx="107.91" cy="380.91" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="128.54" cy="370.50" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="149.16" cy="360.09" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="169.79" cy="349.69" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="190.42" cy="339.28" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="211.04" cy="328.87" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="231.67" cy="318.46" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="252.30" cy="308.06" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="272.92" cy="297.65" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="293.55" cy="287.24" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="314.18" cy="276.83" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="334.81" cy="266.43" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="355.43" cy="256.02" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="376.06" cy="245.61" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="396.69" cy="235.20" r="3.2" fill="#1f77b4" fill-opacity="0.72"/>
+<circle cx="417.31" cy="224.80" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="437.94" cy="214.39" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="458.57" cy="203.98" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="479.19" cy="193.57" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="499.82" cy="183.17" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="520.45" cy="172.76" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="541.08" cy="162.35" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="561.70" cy="151.94" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="582.33" cy="141.54" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="602.96" cy="131.13" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="623.58" cy="120.72" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="644.21" cy="110.31" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="664.84" cy="99.91" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="685.46" cy="89.50" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<circle cx="706.09" cy="79.09" r="3.2" fill="#d62728" fill-opacity="0.72"/>
+<rect x="86" y="35" width="10" height="10" fill="#1f77b4"/>
+<text x="100" y="44" font-size="10" fill="#333">A</text>
+<rect x="114.2" y="35" width="10" height="10" fill="#d62728"/>
+<text x="128.2" y="44" font-size="10" fill="#333">B</text>
+<text x="736" y="456" font-size="9" text-anchor="end" fill="#777">n = 30; grouped by site; source: measurements.csv (sha256:5555f0c9fb15); generated deterministically (stdlib SVG)</text>
+</svg>

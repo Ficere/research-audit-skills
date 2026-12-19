@@ -1,0 +1,943 @@
+{
+  "case_id": "SELF-LIT-01",
+  "status": "complete",
+  "research_questions": [
+    {
+      "question_id": "Q1",
+      "text": "Does concrete compressive strength increase with curing age, and does admixture X improve it?",
+      "source": "$.research_questions"
+    }
+  ],
+  "search_plan": {
+    "research_questions": [
+      {
+        "question_id": "Q1",
+        "text": "Does concrete compressive strength increase with curing age, and does admixture X improve it?"
+      }
+    ],
+    "criteria": {
+      "question_id": "Q1",
+      "facets": {
+        "population": {
+          "description": "concrete specimens",
+          "terms": [
+            "concrete"
+          ]
+        },
+        "exposure": {
+          "description": "curing age",
+          "terms": [
+            "curing age",
+            "curing",
+            "age"
+          ]
+        },
+        "intervention": {
+          "description": "admixture X",
+          "terms": [
+            "admixture x",
+            "admixture"
+          ]
+        },
+        "outcome": {
+          "description": "compressive strength",
+          "terms": [
+            "compressive strength",
+            "strength"
+          ]
+        }
+      },
+      "year_min": 2015,
+      "preferred_designs": [
+        "experiment",
+        "trial",
+        "cohort"
+      ],
+      "weights": {
+        "facet_coverage": 0.4,
+        "evidence_strength": 0.25,
+        "metadata_completeness": 0.15,
+        "design_match": 0.1,
+        "recency": 0.1
+      },
+      "inclusion_criteria": [
+        "concrete specimens",
+        "curing age or admixture X",
+        "compressive strength outcome"
+      ],
+      "exclusion_criteria": [
+        "not an experiment",
+        "no abstract/metadata"
+      ]
+    },
+    "criteria_source": "work/criteria.json",
+    "executed_queries": [
+      {
+        "query_id": "S1",
+        "query": "concrete compressive strength curing age",
+        "database": "OpenAlex",
+        "filters": null,
+        "date_run": "2026-01-10",
+        "n_results_reported": 4,
+        "notes": "",
+        "source": "$.queries",
+        "n_results_observed": 4
+      },
+      {
+        "query_id": "S2",
+        "query": "admixture X concrete strength",
+        "database": "Crossref",
+        "filters": null,
+        "date_run": "2026-01-10",
+        "n_results_reported": 0,
+        "notes": "",
+        "source": "$.queries"
+      },
+      {
+        "query_id": "S3",
+        "query": "concrete admixture compressive strength",
+        "database": "PubMed",
+        "filters": null,
+        "date_run": "2026-01-10",
+        "n_results_reported": 4,
+        "notes": "",
+        "source": "$.queries",
+        "n_results_observed": 4
+      },
+      {
+        "query_id": "S4",
+        "query": "concrete strength record",
+        "database": "SemanticScholar",
+        "derived_from_records": true,
+        "n_results_observed": 1,
+        "source": "derived_from_export_container"
+      }
+    ],
+    "proposed_queries_not_executed": [],
+    "databases_queried": [
+      "Crossref",
+      "OpenAlex",
+      "PubMed",
+      "SemanticScholar"
+    ],
+    "scope": "finite supplied snapshot; no live database; no global recall claim"
+  },
+  "screening": {
+    "skill": {
+      "name": "analysis-evidence-ledger",
+      "version": "1.0.0"
+    },
+    "criteria_source": "work/criteria.json",
+    "facets": {
+      "population": {
+        "description": "concrete specimens",
+        "terms": [
+          "concrete"
+        ]
+      },
+      "exposure": {
+        "description": "curing age",
+        "terms": [
+          "curing age",
+          "curing",
+          "age"
+        ]
+      },
+      "intervention": {
+        "description": "admixture X",
+        "terms": [
+          "admixture x",
+          "admixture"
+        ]
+      },
+      "outcome": {
+        "description": "compressive strength",
+        "terms": [
+          "compressive strength",
+          "strength"
+        ]
+      }
+    },
+    "weights": {
+      "facet_coverage": 0.4,
+      "evidence_strength": 0.25,
+      "metadata_completeness": 0.15,
+      "design_match": 0.1,
+      "recency": 0.1
+    },
+    "decisions": [
+      {
+        "cluster_id": "C001",
+        "decision": "include",
+        "reason_codes": [],
+        "facets_matched": [
+          "population",
+          "exposure",
+          "outcome"
+        ],
+        "evidence": [
+          {
+            "quote": "strength increases with curing age in all mixtures",
+            "locator": "abstract",
+            "verified": true,
+            "check": "exact_substring_after_whitespace_normalization"
+          }
+        ],
+        "confidence": 0.8,
+        "notes": "duplicate exports merged; year/venue conflict remains for human review",
+        "design": "experiment",
+        "evidence_strength_agent": null,
+        "evidence_strength": "medium"
+      },
+      {
+        "cluster_id": "C002",
+        "decision": "include",
+        "reason_codes": [],
+        "facets_matched": [
+          "population",
+          "intervention",
+          "outcome"
+        ],
+        "evidence": [
+          {
+            "quote": "compressive strength improved by 15% at 28 days",
+            "locator": "abstract",
+            "verified": true,
+            "check": "exact_substring_after_whitespace_normalization"
+          }
+        ],
+        "confidence": 0.75,
+        "notes": "randomized trial of admixture X",
+        "design": "trial",
+        "evidence_strength_agent": null,
+        "evidence_strength": "medium"
+      },
+      {
+        "cluster_id": "C003",
+        "decision": "maybe",
+        "reason_codes": [],
+        "facets_matched": [
+          "population",
+          "intervention"
+        ],
+        "evidence": [
+          {
+            "quote": "We evaluate admixture X dosage levels",
+            "locator": "abstract",
+            "verified": true,
+            "check": "exact_substring_after_whitespace_normalization"
+          }
+        ],
+        "confidence": 0.5,
+        "notes": "outcome reporting unclear from abstract",
+        "design": "experiment",
+        "evidence_strength_agent": null,
+        "evidence_strength": "medium"
+      },
+      {
+        "cluster_id": "C004",
+        "decision": "exclude",
+        "reason_codes": [
+          "opinion_or_nonresearch"
+        ],
+        "facets_matched": [],
+        "evidence": [],
+        "confidence": null,
+        "notes": "review, not an experiment",
+        "design": null,
+        "evidence_strength_agent": null,
+        "evidence_strength": "n/a"
+      },
+      {
+        "cluster_id": "C005",
+        "decision": "exclude",
+        "reason_codes": [
+          "wrong_study_design"
+        ],
+        "facets_matched": [],
+        "evidence": [],
+        "confidence": null,
+        "notes": "dataset, no new experiment",
+        "design": null,
+        "evidence_strength_agent": null,
+        "evidence_strength": "n/a"
+      },
+      {
+        "cluster_id": "C006",
+        "decision": "exclude",
+        "reason_codes": [
+          "opinion_or_nonresearch"
+        ],
+        "facets_matched": [],
+        "evidence": [],
+        "confidence": null,
+        "notes": "separate cluster: same title, different first author (not merged)",
+        "design": null,
+        "evidence_strength_agent": null,
+        "evidence_strength": "n/a"
+      },
+      {
+        "cluster_id": "C007",
+        "decision": "include",
+        "reason_codes": [],
+        "facets_matched": [
+          "population",
+          "exposure",
+          "outcome"
+        ],
+        "evidence": [
+          {
+            "quote": "curing age strongly increased concrete compressive strength",
+            "locator": "fulltext",
+            "verified": true,
+            "check": "exact_substring_after_whitespace_normalization"
+          }
+        ],
+        "confidence": 0.9,
+        "notes": "full text supplied and merged by DOI",
+        "design": "experiment",
+        "evidence_strength_agent": null,
+        "evidence_strength": "strong"
+      },
+      {
+        "cluster_id": "C008",
+        "decision": "exclude",
+        "reason_codes": [
+          "insufficient_metadata"
+        ],
+        "facets_matched": [],
+        "evidence": [],
+        "confidence": null,
+        "notes": "title/year only",
+        "design": null,
+        "evidence_strength_agent": null,
+        "evidence_strength": "n/a"
+      }
+    ],
+    "coverage": {
+      "n_clusters": 8,
+      "n_screened": 8,
+      "n_include": 3,
+      "n_maybe": 1,
+      "n_exclude": 4,
+      "all_records_screened": true
+    },
+    "validation": {
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    "allowed_reason_codes": [
+      "out_of_scope",
+      "wrong_population",
+      "wrong_intervention_or_method",
+      "wrong_outcome",
+      "wrong_study_design",
+      "opinion_or_nonresearch",
+      "insufficient_metadata",
+      "no_access",
+      "duplicate_version",
+      "off_topic",
+      "other"
+    ]
+  },
+  "ranking": {
+    "formula": "score = facet_coverage*w1 + evidence_strength*w2 + metadata_completeness*w3 + + design_match*w4 + recency*w5 (weights from criteria.json or defaults)",
+    "weights": {
+      "facet_coverage": 0.4,
+      "evidence_strength": 0.25,
+      "metadata_completeness": 0.15,
+      "design_match": 0.1,
+      "recency": 0.1
+    },
+    "year_min": 2015,
+    "preferred_designs": [
+      "experiment",
+      "trial",
+      "cohort"
+    ],
+    "included": [
+      {
+        "cluster_id": "C007",
+        "title": "Curing age and concrete strength: a systematic experiment",
+        "year": 2021,
+        "doi": "10.1000/g7",
+        "venue": "Materials",
+        "databases": [
+          "PubMed",
+          "provided_paper"
+        ],
+        "facets_matched": [
+          "population",
+          "exposure",
+          "outcome"
+        ],
+        "evidence_strength": "strong",
+        "evidence": [
+          {
+            "quote": "curing age strongly increased concrete compressive strength",
+            "locator": "fulltext"
+          }
+        ],
+        "score": 0.9,
+        "components": {
+          "facet_coverage": 0.75,
+          "evidence_strength": 1.0,
+          "metadata_completeness": 1.0,
+          "design_match": 1.0,
+          "recency": 1.0
+        },
+        "needs_human_arbitration": false,
+        "confidence": 0.9,
+        "rank": 1
+      },
+      {
+        "cluster_id": "C001",
+        "title": "Compressive strength of concrete with curing age",
+        "year": 2020,
+        "doi": "10.1000/a1",
+        "venue": "Materials",
+        "databases": [
+          "OpenAlex",
+          "PubMed"
+        ],
+        "facets_matched": [
+          "population",
+          "exposure",
+          "outcome"
+        ],
+        "evidence_strength": "medium",
+        "evidence": [
+          {
+            "quote": "strength increases with curing age in all mixtures",
+            "locator": "abstract"
+          }
+        ],
+        "score": 0.8,
+        "components": {
+          "facet_coverage": 0.75,
+          "evidence_strength": 0.6,
+          "metadata_completeness": 1.0,
+          "design_match": 1.0,
+          "recency": 1.0
+        },
+        "needs_human_arbitration": true,
+        "confidence": 0.8,
+        "rank": 2
+      },
+      {
+        "cluster_id": "C002",
+        "title": "Effect of admixture X on concrete compressive strength",
+        "year": 2019,
+        "doi": "10.1000/b2",
+        "venue": "Cement and Concrete Research",
+        "databases": [
+          "OpenAlex"
+        ],
+        "facets_matched": [
+          "population",
+          "intervention",
+          "outcome"
+        ],
+        "evidence_strength": "medium",
+        "evidence": [
+          {
+            "quote": "compressive strength improved by 15% at 28 days",
+            "locator": "abstract"
+          }
+        ],
+        "score": 0.8,
+        "components": {
+          "facet_coverage": 0.75,
+          "evidence_strength": 0.6,
+          "metadata_completeness": 1.0,
+          "design_match": 1.0,
+          "recency": 1.0
+        },
+        "needs_human_arbitration": false,
+        "confidence": 0.75,
+        "rank": 3
+      }
+    ],
+    "maybe": [
+      {
+        "cluster_id": "C003",
+        "title": "Mechanical properties of concrete with admixture X",
+        "year": 2022,
+        "doi": "10.1000/c3",
+        "venue": "Construction and Building Materials",
+        "databases": [
+          "OpenAlex"
+        ],
+        "facets_matched": [
+          "population",
+          "intervention"
+        ],
+        "evidence_strength": "medium",
+        "evidence": [
+          {
+            "quote": "We evaluate admixture X dosage levels",
+            "locator": "abstract"
+          }
+        ],
+        "score": 0.7,
+        "components": {
+          "facet_coverage": 0.5,
+          "evidence_strength": 0.6,
+          "metadata_completeness": 1.0,
+          "design_match": 1.0,
+          "recency": 1.0
+        },
+        "needs_human_arbitration": false,
+        "confidence": 0.5,
+        "rank": 1
+      }
+    ],
+    "note": "Ranking is transparent and reproducible; it ranks included records only. Conflicts flagged needs_human_arbitration are not resolved here."
+  },
+  "conflicts": {
+    "n_conflicts": 4,
+    "conflicts": [
+      {
+        "conflict_id": "K001",
+        "type": "field_conflict",
+        "cluster_id": "C001",
+        "title": "Compressive strength of concrete with curing age",
+        "details": [
+          {
+            "field": "year",
+            "values": [
+              {
+                "value": "2020",
+                "record_ids": [
+                  "R001"
+                ],
+                "sources": [
+                  "case.json"
+                ]
+              },
+              {
+                "value": "2021",
+                "record_ids": [
+                  "R005"
+                ],
+                "sources": [
+                  "case.json"
+                ]
+              }
+            ]
+          },
+          {
+            "field": "venue",
+            "values": [
+              {
+                "value": "Materials",
+                "record_ids": [
+                  "R001"
+                ],
+                "sources": [
+                  "case.json"
+                ]
+              },
+              {
+                "value": "Materials Letters",
+                "record_ids": [
+                  "R005"
+                ],
+                "sources": [
+                  "case.json"
+                ]
+              }
+            ]
+          }
+        ],
+        "status": "unresolved",
+        "needs_human_arbitration": true,
+        "handling": "All conflicting values and their sources are kept; no value was chosen as truth."
+      },
+      {
+        "conflict_id": "K002",
+        "type": "title_collision_not_merged",
+        "cluster_id": "C004",
+        "title": "A review of sustainable concrete materials",
+        "details": [
+          {
+            "title": "a review of sustainable concrete materials",
+            "record_ids": [
+              "R004",
+              "R007"
+            ],
+            "first_authors": [
+              "k",
+              "q"
+            ],
+            "years": [
+              2018,
+              2019
+            ],
+            "reason": "same_title_different_first_author"
+          }
+        ],
+        "title_collisions": [
+          {
+            "title": "a review of sustainable concrete materials",
+            "record_ids": [
+              "R004",
+              "R007"
+            ],
+            "first_authors": [
+              "k",
+              "q"
+            ],
+            "years": [
+              2018,
+              2019
+            ],
+            "reason": "same_title_different_first_author"
+          }
+        ],
+        "status": "unresolved",
+        "needs_human_arbitration": true,
+        "handling": "Same normalized title with different first authors was NOT merged."
+      },
+      {
+        "conflict_id": "K003",
+        "type": "title_collision_not_merged",
+        "cluster_id": "C006",
+        "title": "A review of sustainable concrete materials",
+        "details": [
+          {
+            "title": "a review of sustainable concrete materials",
+            "record_ids": [
+              "R004",
+              "R007"
+            ],
+            "first_authors": [
+              "k",
+              "q"
+            ],
+            "years": [
+              2018,
+              2019
+            ],
+            "reason": "same_title_different_first_author"
+          }
+        ],
+        "title_collisions": [
+          {
+            "title": "a review of sustainable concrete materials",
+            "record_ids": [
+              "R004",
+              "R007"
+            ],
+            "first_authors": [
+              "k",
+              "q"
+            ],
+            "years": [
+              2018,
+              2019
+            ],
+            "reason": "same_title_different_first_author"
+          }
+        ],
+        "status": "unresolved",
+        "needs_human_arbitration": true,
+        "handling": "Same normalized title with different first authors was NOT merged."
+      },
+      {
+        "conflict_id": "K004",
+        "type": "conflicting_supplied_opinions",
+        "cluster_id": "C001",
+        "title": "Compressive strength of concrete with curing age",
+        "opinions": [
+          {
+            "opinion_id": "O1",
+            "claim": "include: directly tests curing age",
+            "source": "reviewer-1",
+            "confidence": null,
+            "input_fixture": true
+          },
+          {
+            "opinion_id": "O2",
+            "claim": "exclude: population mismatch",
+            "source": "reviewer-2",
+            "confidence": null,
+            "input_fixture": true
+          }
+        ],
+        "n_opinions": 2,
+        "n_distinct_claims": 2,
+        "input_fixture": true,
+        "label": "input_fixture_not_ground_truth",
+        "status": "unresolved",
+        "needs_human_arbitration": true,
+        "handling": "Supplied opinions are recorded, not resolved and not used as screening truth; human review required."
+      }
+    ]
+  },
+  "omissions": {
+    "scope_limits": [
+      "Finite supplied snapshot only: no live database query, no global recall claim, no fabricated human review.",
+      "Screening decisions are based on the supplied text (title/abstract/full-text where provided); they are not a systematic-review quality appraisal.",
+      "Conflicting supplied opinions and duplicate-export fixtures are recorded as unresolved input fixtures, never treated as ground truth.",
+      "Databases with queries but no supplied records: Crossref"
+    ],
+    "zero_hit_queries": [
+      {
+        "query_id": "S2",
+        "query": "admixture X concrete strength",
+        "database": "Crossref",
+        "n_results_observed": null,
+        "n_results_reported": 0,
+        "next_action": "broaden synonyms / remove restrictive filters / try another database"
+      }
+    ],
+    "databases_queried": [
+      "Crossref",
+      "OpenAlex",
+      "PubMed",
+      "SemanticScholar"
+    ],
+    "databases_with_records": [
+      "OpenAlex",
+      "PubMed",
+      "SemanticScholar",
+      "provided_paper"
+    ],
+    "databases_without_records": [
+      "Crossref"
+    ],
+    "metadata_gaps": {
+      "counts_missing_raw_records": {
+        "title": 0,
+        "authors": 2,
+        "year": 1,
+        "venue": 2,
+        "doi": 1,
+        "abstract": 2,
+        "fulltext": 9
+      },
+      "note": "counts are per raw export record before dedupe"
+    },
+    "included_without_fulltext": [
+      "C001",
+      "C002",
+      "C003"
+    ],
+    "excluded_for_metadata_or_access_or_opinion": [
+      {
+        "cluster_id": "C004",
+        "reason_codes": [
+          "opinion_or_nonresearch"
+        ]
+      },
+      {
+        "cluster_id": "C006",
+        "reason_codes": [
+          "opinion_or_nonresearch"
+        ]
+      },
+      {
+        "cluster_id": "C008",
+        "reason_codes": [
+          "insufficient_metadata"
+        ]
+      }
+    ],
+    "clusters_needing_human_arbitration": [
+      "C001",
+      "C004",
+      "C006"
+    ],
+    "unresolved_conflicts": [
+      "K001",
+      "K002",
+      "K003",
+      "K004"
+    ],
+    "facets_without_included_records": [],
+    "next_round_queries": [],
+    "not_claimed": [
+      "live database access",
+      "global recall",
+      "fabricated human review",
+      "resolution of conflicting opinions"
+    ]
+  },
+  "report": "report.md",
+  "screening_summary": {
+    "coverage": {
+      "n_clusters": 8,
+      "n_screened": 8,
+      "n_include": 3,
+      "n_maybe": 1,
+      "n_exclude": 4,
+      "all_records_screened": true
+    },
+    "validation": {
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    }
+  },
+  "ranking_summary": {
+    "n_included": 3,
+    "included": [
+      {
+        "rank": 1,
+        "cluster_id": "C007",
+        "title": "Curing age and concrete strength: a systematic experiment",
+        "score": 0.9,
+        "facets_matched": [
+          "population",
+          "exposure",
+          "outcome"
+        ],
+        "evidence_strength": "strong"
+      },
+      {
+        "rank": 2,
+        "cluster_id": "C001",
+        "title": "Compressive strength of concrete with curing age",
+        "score": 0.8,
+        "facets_matched": [
+          "population",
+          "exposure",
+          "outcome"
+        ],
+        "evidence_strength": "medium"
+      },
+      {
+        "rank": 3,
+        "cluster_id": "C002",
+        "title": "Effect of admixture X on concrete compressive strength",
+        "score": 0.8,
+        "facets_matched": [
+          "population",
+          "intervention",
+          "outcome"
+        ],
+        "evidence_strength": "medium"
+      }
+    ],
+    "n_maybe": 1
+  },
+  "conflicts_summary": {
+    "n_conflicts": 4,
+    "n_unresolved": 4,
+    "n_input_fixture": 1,
+    "conflict_ids": [
+      "K001",
+      "K002",
+      "K003",
+      "K004"
+    ]
+  },
+  "omissions_summary": {
+    "scope_limits": [
+      "Finite supplied snapshot only: no live database query, no global recall claim, no fabricated human review.",
+      "Screening decisions are based on the supplied text (title/abstract/full-text where provided); they are not a systematic-review quality appraisal.",
+      "Conflicting supplied opinions and duplicate-export fixtures are recorded as unresolved input fixtures, never treated as ground truth.",
+      "Databases with queries but no supplied records: Crossref"
+    ],
+    "zero_hit_queries": [
+      {
+        "query_id": "S2",
+        "query": "admixture X concrete strength",
+        "database": "Crossref",
+        "n_results_observed": null,
+        "n_results_reported": 0,
+        "next_action": "broaden synonyms / remove restrictive filters / try another database"
+      }
+    ],
+    "databases_without_records": [
+      "Crossref"
+    ],
+    "facets_without_included_records": [],
+    "unresolved_conflicts": [
+      "K001",
+      "K002",
+      "K003",
+      "K004"
+    ],
+    "not_claimed": [
+      "live database access",
+      "global recall",
+      "fabricated human review",
+      "resolution of conflicting opinions"
+    ]
+  },
+  "evidence_log": {
+    "file": "evidence_log.json",
+    "n_entries": 5
+  },
+  "sources": [
+    {
+      "path": "case.json",
+      "sha256": "b4284d1ae939f556bdea1c1f4a0863ee3faf5d2801d499a39fef5807103d3434",
+      "bytes": 4432
+    },
+    {
+      "path": "extra_export.json",
+      "sha256": "993eb59dc0337dbc8b88d25f066c6791e87a211f0ef98057240934101422c252",
+      "bytes": 218
+    },
+    {
+      "path": "paper_g7.txt",
+      "sha256": "84a4e99ae651ea632a4c1cbfd5a7746217daa6097e1b1230c78a7b06fa423032",
+      "bytes": 1646
+    },
+    {
+      "path": "task.md",
+      "sha256": "81b143ba6a33305cbbe091eaf5e08b23b2fdd821d00ce1a3a7a7ee61728dbe03",
+      "bytes": 151
+    }
+  ],
+  "uncertainty": [
+    "Finite supplied snapshot only: no live database query, no global recall claim, no fabricated human review.",
+    "Screening decisions are based on the supplied text (title/abstract/full-text where provided); they are not a systematic-review quality appraisal.",
+    "Conflicting supplied opinions and duplicate-export fixtures are recorded as unresolved input fixtures, never treated as ground truth.",
+    "metadata gaps: {'title': 0, 'authors': 2, 'year': 1, 'venue': 2, 'doi': 1, 'abstract': 2, 'fulltext': 9}"
+  ],
+  "change_records": [
+    {
+      "stage": "dedupe",
+      "merged_records": 2,
+      "rules": [
+        "merge on shared DOI/PMID/arXiv identifier",
+        "merge on normalized title + same year",
+        "merge on normalized title + same first author + |year diff| <= 1",
+        "same title + different first author is kept separate and flagged for human arbitration",
+        "conflicting fields inside a cluster are recorded, never silently resolved"
+      ]
+    },
+    {
+      "stage": "screening",
+      "decisions": {
+        "n_clusters": 8,
+        "n_screened": 8,
+        "n_include": 3,
+        "n_maybe": 1,
+        "n_exclude": 4,
+        "all_records_screened": true
+      }
+    }
+  ],
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "auto_filled_fields": [
+    "conflicts",
+    "omissions",
+    "ranking",
+    "report",
+    "research_questions",
+    "screening",
+    "search_plan",
+    "status"
+  ],
+  "missing_contract_fields": [],
+  "scope_statement": "Finite supplied snapshot; no live database; no global recall; no fabricated human review; conflicts unresolved."
+}

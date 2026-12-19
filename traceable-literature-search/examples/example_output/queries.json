@@ -1,0 +1,42 @@
+[
+  {
+    "query_id": "S1",
+    "query": "concrete compressive strength curing age",
+    "database": "OpenAlex",
+    "filters": null,
+    "date_run": "2026-01-10",
+    "n_results_reported": 4,
+    "notes": "",
+    "source": "$.queries",
+    "n_results_observed": 4
+  },
+  {
+    "query_id": "S2",
+    "query": "admixture X concrete strength",
+    "database": "Crossref",
+    "filters": null,
+    "date_run": "2026-01-10",
+    "n_results_reported": 0,
+    "notes": "",
+    "source": "$.queries"
+  },
+  {
+    "query_id": "S3",
+    "query": "concrete admixture compressive strength",
+    "database": "PubMed",
+    "filters": null,
+    "date_run": "2026-01-10",
+    "n_results_reported": 4,
+    "notes": "",
+    "source": "$.queries",
+    "n_results_observed": 4
+  },
+  {
+    "query_id": "S4",
+    "query": "concrete strength record",
+    "database": "SemanticScholar",
+    "derived_from_records": true,
+    "n_results_observed": 1,
+    "source": "derived_from_export_container"
+  }
+]

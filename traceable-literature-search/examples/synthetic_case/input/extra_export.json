@@ -1,0 +1,11 @@
+{
+  "database": "SemanticScholar",
+  "query": "concrete strength record",
+  "results": [
+    {
+      "title": "Unclear record about concrete",
+      "year": 2017,
+      "note": "metadata incomplete fixture"
+    }
+  ]
+}

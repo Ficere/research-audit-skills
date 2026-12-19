@@ -1,0 +1,53 @@
+{
+  "case_id": "SELF-DA-01",
+  "checks": [
+    {
+      "check": "datasets_loaded",
+      "ok": true,
+      "detail": [
+        "lab.measurements_raw",
+        "measurements"
+      ]
+    },
+    {
+      "check": "all_steps_ok",
+      "ok": true,
+      "detail": "10/10 steps ok"
+    },
+    {
+      "check": "row_accounting:measurements",
+      "ok": true,
+      "detail": {
+        "loaded": 38,
+        "final": 30
+      }
+    },
+    {
+      "check": "row_accounting:lab.measurements_raw",
+      "ok": true,
+      "detail": {
+        "loaded": 6,
+        "final": 6
+      }
+    },
+    {
+      "check": "non_empty_outputs",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "svg_wellformed",
+      "ok": true,
+      "detail": {
+        "n_svg": 4,
+        "bad": []
+      }
+    },
+    {
+      "check": "no_nan_in_json",
+      "ok": true,
+      "detail": "all non-finite floats are serialized as null"
+    }
+  ],
+  "all_ok": true
+}

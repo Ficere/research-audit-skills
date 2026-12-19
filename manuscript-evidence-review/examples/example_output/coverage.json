@@ -1,0 +1,30 @@
+{
+  "numeric_consistency": {
+    "checked": true,
+    "notes": "Compared abstract numbers with Methods/Results: 25% vs 18% and n=120 vs n=110."
+  },
+  "citation_support": {
+    "checked": true,
+    "notes": "Compared numeric markers and author-year cites with the reference list."
+  },
+  "statistics_reporting": {
+    "checked": true,
+    "notes": "Checked test name, statistic/df, effect size, CI and p-value reporting."
+  },
+  "methodology": {
+    "checked": true,
+    "notes": "Checked design, randomization, blinding and sample size reporting."
+  },
+  "logical_consistency": {
+    "checked": true,
+    "notes": "Checked claim strength vs greenhouse design and limitations."
+  },
+  "reporting_norms": {
+    "checked": true,
+    "notes": "Checked data availability, funding, competing interests and ethics/consent."
+  },
+  "data_integrity": {
+    "checked": true,
+    "notes": "Checked duplicate sentences and count consistency; no duplicate sentences found."
+  }
+}

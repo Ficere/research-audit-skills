@@ -1,0 +1,18 @@
+Curing age and concrete strength: a systematic experiment
+
+DOI: 10.1000/g7
+
+Abstract
+Curing age strongly increases concrete compressive strength in a systematic experiment.
+
+1 Introduction
+Concrete compressive strength is a key property of concrete mixtures. Many studies examine curing age and admixture X but differ in mixture design and reporting. This experiment measures compressive strength at curing ages of 7, 28, 60 and 90 days under a fixed protocol, with 40 concrete specimens and three replicate batches per condition.
+
+2 Methods
+Specimens were cured at 20 degrees Celsius and 95 percent relative humidity. Compressive strength was measured on a hydraulic press with a 0.5 MPa resolution. The primary outcome is mean compressive strength in MPa; uncertainty is reported as a 95 percent confidence interval over the replicate batches. Dosage of admixture X was fixed at the vendor recommended level for the admixture arm and zero for the control arm.
+
+3 Results
+In the full experiment, curing age strongly increased concrete compressive strength: mean strength rose from 18 MPa at 7 days to 41 MPa at 90 days, while admixture X added a smaller but consistent gain at every curing age. Effect sizes and batch-level variability are reported in the supplementary tables.
+
+4 Discussion
+The results support the hypothesis that curing age is the dominant factor for the studied mixtures and that admixture X provides an additional modest improvement. Limitations: a single laboratory, one cement type, and only one admixture X dosage were tested. No claim about generalization to other admixtures or field conditions is made in this report.

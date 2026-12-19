@@ -1,0 +1,58 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "case_id": "SELF-MSR-01",
+  "case_json": "work/selfcheck/input/case.json",
+  "input_dir": "work/selfcheck/input",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2088,
+      "sha256": "0f3b3fa970a0189d4f0eaf202ac458c2b4bbad78c5cdfb71e9a4a13e1b2a3cfa",
+      "kind": "json"
+    },
+    {
+      "path": "manuscript.md",
+      "bytes": 1487,
+      "sha256": "64f5a1352ff81febdc6534af5203fb730e8908e9a56a5352e3600af663e1394b",
+      "kind": "document"
+    },
+    {
+      "path": "task.md",
+      "bytes": 248,
+      "sha256": "449fba0ddce546305a178fa2402d7667bc7236c519b854ee323acf8f0e58aa66",
+      "kind": "document"
+    }
+  ],
+  "output_contract_raw": [
+    "review_report",
+    "findings",
+    "evidence",
+    "revisions",
+    "coverage",
+    "needs_review",
+    "result_status",
+    "summary"
+  ],
+  "contract_fields": [
+    "review_report",
+    "findings",
+    "evidence",
+    "revisions",
+    "coverage",
+    "needs_review",
+    "result_status",
+    "summary"
+  ],
+  "task_md_chars": 248,
+  "hints": {
+    "mentions_sql": false,
+    "mentions_clean": false,
+    "mentions_stats": false,
+    "mentions_plot": false,
+    "output_contract_present": true
+  },
+  "note": "output_contract is authoritative: every listed field must appear in result.json."
+}

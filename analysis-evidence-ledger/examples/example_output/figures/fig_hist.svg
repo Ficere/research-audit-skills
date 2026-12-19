@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="760" height="460" fill="#ffffff"/>
+<text x="78" y="26" font-size="16" font-weight="bold" fill="#1a1a1a">Response distribution</text>
+<line x1="78" y1="396.00" x2="736" y2="396.00" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="400.00" font-size="11" text-anchor="end" fill="#444">0</text>
+<line x1="78" y1="334.52" x2="736" y2="334.52" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="338.52" font-size="11" text-anchor="end" fill="#444">1</text>
+<line x1="78" y1="273.04" x2="736" y2="273.04" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="277.04" font-size="11" text-anchor="end" fill="#444">2</text>
+<line x1="78" y1="211.56" x2="736" y2="211.56" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="215.56" font-size="11" text-anchor="end" fill="#444">3</text>
+<line x1="78" y1="150.07" x2="736" y2="150.07" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="154.07" font-size="11" text-anchor="end" fill="#444">4</text>
+<line x1="78" y1="88.59" x2="736" y2="88.59" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70" y="92.59" font-size="11" text-anchor="end" fill="#444">5</text>
+<line x1="157.41" y1="64" x2="157.41" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="157.41" y="414" font-size="11" text-anchor="middle" fill="#444">10</text>
+<line x1="270.86" y1="64" x2="270.86" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="270.86" y="414" font-size="11" text-anchor="middle" fill="#444">20</text>
+<line x1="384.31" y1="64" x2="384.31" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="384.31" y="414" font-size="11" text-anchor="middle" fill="#444">30</text>
+<line x1="497.76" y1="64" x2="497.76" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="497.76" y="414" font-size="11" text-anchor="middle" fill="#444">40</text>
+<line x1="611.21" y1="64" x2="611.21" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="611.21" y="414" font-size="11" text-anchor="middle" fill="#444">50</text>
+<line x1="724.66" y1="64" x2="724.66" y2="396" stroke="#f0f0f0" stroke-width="1"/>
+<text x="724.66" y="414" font-size="11" text-anchor="middle" fill="#444">60</text>
+<line x1="78" y1="396" x2="736" y2="396" stroke="#333" stroke-width="1.2"/>
+<line x1="78" y1="64" x2="78" y2="396" stroke="#333" stroke-width="1.2"/>
+<text x="407.0" y="442" font-size="12" text-anchor="middle" fill="#222">y (units)</text>
+<text x="18" y="230.0" font-size="12" text-anchor="middle" fill="#222" transform="rotate(-90 18 230.0)">specimens</text>
+<rect x="78.00" y="88.59" width="109.67" height="307.41" fill="#1f77b4" fill-opacity="0.72" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="187.67" y="88.59" width="109.67" height="307.41" fill="#1f77b4" fill-opacity="0.72" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="297.33" y="88.59" width="109.67" height="307.41" fill="#1f77b4" fill-opacity="0.72" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="407.00" y="88.59" width="109.67" height="307.41" fill="#1f77b4" fill-opacity="0.72" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="516.67" y="88.59" width="109.67" height="307.41" fill="#1f77b4" fill-opacity="0.72" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="626.33" y="88.59" width="109.67" height="307.41" fill="#1f77b4" fill-opacity="0.72" stroke="#ffffff" stroke-width="0.8"/>
+<text x="736" y="456" font-size="9" text-anchor="end" fill="#777">n = 30; bins = 6; bin width = 9.66667; source: measurements.csv (sha256:5555f0c9fb15); generated deterministically (stdlib SVG)</text>
+</svg>

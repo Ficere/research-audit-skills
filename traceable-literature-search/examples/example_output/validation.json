@@ -1,0 +1,100 @@
+{
+  "case_id": "SELF-LIT-01",
+  "gate": "PASS",
+  "checks": [
+    {
+      "check": "case_id_present",
+      "ok": true,
+      "detail": "SELF-LIT-01"
+    },
+    {
+      "check": "all_contract_fields_present",
+      "ok": true,
+      "detail": {
+        "required": [
+          "research_questions",
+          "search_plan",
+          "screening",
+          "ranking",
+          "conflicts",
+          "omissions",
+          "report",
+          "status"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "check": "screening_decisions_valid",
+      "ok": true,
+      "detail": {
+        "n_errors": 0,
+        "errors": []
+      }
+    },
+    {
+      "check": "all_raw_records_accounted",
+      "ok": true,
+      "detail": {
+        "n_raw": 10,
+        "n_mapped": 10,
+        "unmapped": []
+      }
+    },
+    {
+      "check": "all_records_screened",
+      "ok": true,
+      "detail": {
+        "n_clusters": 8,
+        "n_screened": 8,
+        "n_include": 3,
+        "n_maybe": 1,
+        "n_exclude": 4,
+        "all_records_screened": true
+      }
+    },
+    {
+      "check": "conflicts_unresolved",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "report_exists",
+      "ok": true,
+      "detail": "auto_generated_from_artifacts"
+    },
+    {
+      "check": "scope_statement_present",
+      "ok": true,
+      "detail": "finite snapshot note"
+    },
+    {
+      "check": "no_orphan_opinions_ignored",
+      "ok": true,
+      "detail": "every supplied opinion appears in conflicts.json"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "result_sha256": "9cd77e4c5fa2a407787fefa46f32e7462a6fd45afe4aeb7e6264add330aa1b5d",
+  "required_contract_fields": [
+    "research_questions",
+    "search_plan",
+    "screening",
+    "ranking",
+    "conflicts",
+    "omissions",
+    "report",
+    "status"
+  ],
+  "auto_filled_fields": [
+    "conflicts",
+    "omissions",
+    "ranking",
+    "report",
+    "research_questions",
+    "screening",
+    "search_plan",
+    "status"
+  ]
+}

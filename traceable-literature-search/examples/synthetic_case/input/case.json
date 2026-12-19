@@ -1,0 +1,145 @@
+{
+  "case_id": "SELF-LIT-01",
+  "output_contract": [
+    "research_questions",
+    "search_plan",
+    "screening",
+    "ranking",
+    "conflicts",
+    "omissions",
+    "report",
+    "status"
+  ],
+  "research_questions": [
+    {
+      "question_id": "Q1",
+      "text": "Does concrete compressive strength increase with curing age, and does admixture X improve it?"
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "S1",
+      "database": "OpenAlex",
+      "query": "concrete compressive strength curing age",
+      "n_results": 4,
+      "date_run": "2026-01-10"
+    },
+    {
+      "query_id": "S2",
+      "database": "Crossref",
+      "query": "admixture X concrete strength",
+      "n_results": 0,
+      "date_run": "2026-01-10"
+    },
+    {
+      "query_id": "S3",
+      "database": "PubMed",
+      "query": "concrete admixture compressive strength",
+      "n_results": 4,
+      "date_run": "2026-01-10"
+    }
+  ],
+  "exports": [
+    {
+      "database": "OpenAlex",
+      "query": "concrete compressive strength curing age",
+      "results": [
+        {
+          "title": "Compressive strength of concrete with curing age",
+          "abstract": "We test concrete compressive strength across curing ages 7, 28 and 90 days and find that strength increases with curing age in all mixtures.",
+          "doi": "10.1000/a1",
+          "year": 2020,
+          "authors": "Smith J",
+          "venue": "Materials"
+        },
+        {
+          "title": "Effect of admixture X on concrete compressive strength",
+          "abstract": "A randomized trial of admixture X in 40 mixtures; compressive strength improved by 15% at 28 days.",
+          "doi": "10.1000/b2",
+          "year": 2019,
+          "authors": "Doe A",
+          "venue": "Cement and Concrete Research"
+        },
+        {
+          "title": "Mechanical properties of concrete with admixture X",
+          "abstract": "We evaluate admixture X dosage levels and report workability and strength outcomes.",
+          "doi": "10.1000/c3",
+          "year": 2022,
+          "authors": "Doe A",
+          "venue": "Construction and Building Materials"
+        },
+        {
+          "title": "A review of sustainable concrete materials",
+          "abstract": "A review of sustainable concrete materials and admixtures, not an experiment.",
+          "doi": "10.1000/d4",
+          "year": 2018,
+          "authors": "Lee K",
+          "venue": "Sustainability"
+        }
+      ]
+    },
+    {
+      "database": "Crossref",
+      "query": "admixture X concrete strength",
+      "results": []
+    },
+    {
+      "database": "PubMed",
+      "query": "concrete admixture compressive strength",
+      "results": [
+        {
+          "title": "Compressive strength of concrete with curing age",
+          "abstract": "We test concrete compressive strength across curing ages 7, 28 and 90 days and find that strength increases with curing age in all mixtures.",
+          "doi": "10.1000/a1",
+          "year": 2021,
+          "authors": "Smith J",
+          "venue": "Materials Letters"
+        },
+        {
+          "title": "Concrete strength dataset from 2015",
+          "abstract": "A dataset of concrete strength measurements without a new experiment.",
+          "doi": "10.1000/e5",
+          "year": 2015,
+          "authors": "Kim S",
+          "venue": "Data in Brief"
+        },
+        {
+          "title": "A review of sustainable concrete materials",
+          "abstract": "An opinion piece on sustainable concrete materials, not an experiment.",
+          "doi": "10.1000/f6",
+          "year": 2019,
+          "authors": "Lee Q",
+          "venue": "Sustainability"
+        },
+        {
+          "title": "Curing age and concrete strength: a systematic experiment",
+          "abstract": "Curing age strongly increases concrete compressive strength in a systematic experiment.",
+          "doi": "10.1000/g7",
+          "year": 2021,
+          "authors": "Smith J",
+          "venue": "Materials"
+        }
+      ]
+    }
+  ],
+  "conflicting_opinions": [
+    {
+      "opinion_id": "O1",
+      "target": {
+        "doi": "10.1000/a1"
+      },
+      "claim": "include: directly tests curing age",
+      "source": "reviewer-1",
+      "is_fixture": true
+    },
+    {
+      "opinion_id": "O2",
+      "target": {
+        "doi": "10.1000/a1"
+      },
+      "claim": "exclude: population mismatch",
+      "source": "reviewer-2",
+      "is_fixture": true
+    }
+  ]
+}

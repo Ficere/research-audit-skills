@@ -1,0 +1,20 @@
+{
+  "case_id": "<from case.json>",
+  "datasets": {
+    "<table_name>": {"path": "<relative path under /input>", "format": "csv|tsv|json|sqlite", "table": "<sqlite table if format=sqlite>"}
+  },
+  "steps": [
+    {"id": "clean1", "type": "clean", "dataset": "<table_name>",
+     "description": "why these rules are applied",
+     "rules": [{"op": "drop_duplicates"},
+               {"op": "drop_missing", "columns": ["col_a"]},
+               {"op": "filter", "column": "status", "cmp": "ne", "value": "<value>"}]},
+    {"id": "desc1", "type": "describe", "dataset": "<table_name>", "columns": ["col_a", "col_b"], "groupby": "<optional grouping column>"},
+    {"id": "corr1", "type": "correlation", "dataset": "<table_name>", "columns": ["col_a", "col_b"], "method": "pearson"},
+    {"id": "cmp1", "type": "compare", "dataset": "<table_name>", "value": "col_b", "by": "group", "method": "welch_t"},
+    {"id": "reg1", "type": "regression", "dataset": "<table_name>", "y": "col_b", "x": ["col_a"]},
+    {"id": "sql1", "type": "sql", "db": "<relative path to .sqlite>", "query": "SELECT ...", "params": []},
+    {"id": "fig1", "type": "plot", "dataset": "<table_name>", "kind": "hist", "x": "col_b",
+     "title": "<title>", "xlabel": "<col_b (unit)>", "ylabel": "count", "bins": 10}
+  ]
+}

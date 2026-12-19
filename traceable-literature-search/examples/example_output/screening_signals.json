@@ -1,0 +1,228 @@
+{
+  "criteria_source": "work/criteria.json",
+  "facets": {
+    "population": {
+      "description": "concrete specimens",
+      "terms": [
+        "concrete"
+      ]
+    },
+    "exposure": {
+      "description": "curing age",
+      "terms": [
+        "curing age",
+        "curing",
+        "age"
+      ]
+    },
+    "intervention": {
+      "description": "admixture X",
+      "terms": [
+        "admixture x",
+        "admixture"
+      ]
+    },
+    "outcome": {
+      "description": "compressive strength",
+      "terms": [
+        "compressive strength",
+        "strength"
+      ]
+    }
+  },
+  "note": "signals are lexical term-hit counts; they are assistance only and never determine decisions",
+  "signals": {
+    "C001": {
+      "population": {
+        "n_hits": 1,
+        "matched_terms": [
+          "concrete"
+        ]
+      },
+      "exposure": {
+        "n_hits": 3,
+        "matched_terms": [
+          "age",
+          "curing",
+          "curing age"
+        ]
+      },
+      "intervention": {
+        "n_hits": 0,
+        "matched_terms": []
+      },
+      "outcome": {
+        "n_hits": 2,
+        "matched_terms": [
+          "compressive strength",
+          "strength"
+        ]
+      }
+    },
+    "C002": {
+      "population": {
+        "n_hits": 1,
+        "matched_terms": [
+          "concrete"
+        ]
+      },
+      "exposure": {
+        "n_hits": 0,
+        "matched_terms": []
+      },
+      "intervention": {
+        "n_hits": 2,
+        "matched_terms": [
+          "admixture",
+          "admixture x"
+        ]
+      },
+      "outcome": {
+        "n_hits": 2,
+        "matched_terms": [
+          "compressive strength",
+          "strength"
+        ]
+      }
+    },
+    "C003": {
+      "population": {
+        "n_hits": 1,
+        "matched_terms": [
+          "concrete"
+        ]
+      },
+      "exposure": {
+        "n_hits": 0,
+        "matched_terms": []
+      },
+      "intervention": {
+        "n_hits": 2,
+        "matched_terms": [
+          "admixture",
+          "admixture x"
+        ]
+      },
+      "outcome": {
+        "n_hits": 1,
+        "matched_terms": [
+          "strength"
+        ]
+      }
+    },
+    "C004": {
+      "population": {
+        "n_hits": 1,
+        "matched_terms": [
+          "concrete"
+        ]
+      },
+      "exposure": {
+        "n_hits": 0,
+        "matched_terms": []
+      },
+      "intervention": {
+        "n_hits": 1,
+        "matched_terms": [
+          "admixture"
+        ]
+      },
+      "outcome": {
+        "n_hits": 0,
+        "matched_terms": []
+      }
+    },
+    "C005": {
+      "population": {
+        "n_hits": 1,
+        "matched_terms": [
+          "concrete"
+        ]
+      },
+      "exposure": {
+        "n_hits": 0,
+        "matched_terms": []
+      },
+      "intervention": {
+        "n_hits": 0,
+        "matched_terms": []
+      },
+      "outcome": {
+        "n_hits": 1,
+        "matched_terms": [
+          "strength"
+        ]
+      }
+    },
+    "C006": {
+      "population": {
+        "n_hits": 1,
+        "matched_terms": [
+          "concrete"
+        ]
+      },
+      "exposure": {
+        "n_hits": 0,
+        "matched_terms": []
+      },
+      "intervention": {
+        "n_hits": 0,
+        "matched_terms": []
+      },
+      "outcome": {
+        "n_hits": 0,
+        "matched_terms": []
+      }
+    },
+    "C007": {
+      "population": {
+        "n_hits": 1,
+        "matched_terms": [
+          "concrete"
+        ]
+      },
+      "exposure": {
+        "n_hits": 3,
+        "matched_terms": [
+          "age",
+          "curing",
+          "curing age"
+        ]
+      },
+      "intervention": {
+        "n_hits": 2,
+        "matched_terms": [
+          "admixture",
+          "admixture x"
+        ]
+      },
+      "outcome": {
+        "n_hits": 2,
+        "matched_terms": [
+          "compressive strength",
+          "strength"
+        ]
+      }
+    },
+    "C008": {
+      "population": {
+        "n_hits": 1,
+        "matched_terms": [
+          "concrete"
+        ]
+      },
+      "exposure": {
+        "n_hits": 0,
+        "matched_terms": []
+      },
+      "intervention": {
+        "n_hits": 0,
+        "matched_terms": []
+      },
+      "outcome": {
+        "n_hits": 0,
+        "matched_terms": []
+      }
+    }
+  }
+}

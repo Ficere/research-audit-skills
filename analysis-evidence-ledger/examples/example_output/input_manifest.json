@@ -1,0 +1,76 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "case_id": "SELF-DA-01",
+  "case_json": "work/selfcheck/input/case.json",
+  "input_dir": "work/selfcheck/input",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 220,
+      "sha256": "b909deeb63a88588165c4a95d783d2e601b888574773d953039da9a9d76b0fa2",
+      "kind": "json"
+    },
+    {
+      "path": "data_dictionary.md",
+      "bytes": 244,
+      "sha256": "9490878607e22155535eafc999409ace1ce8cf8135d7e8bd9c96ce3b63a483d5",
+      "kind": "document"
+    },
+    {
+      "path": "lab.sqlite",
+      "bytes": 8192,
+      "sha256": "0fffc10fbbc81b8910740a5ca30e3665ccab2dab7b4da21f0c1baa38a12111fa",
+      "kind": "sqlite"
+    },
+    {
+      "path": "measurements.csv",
+      "bytes": 592,
+      "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+      "kind": "table"
+    },
+    {
+      "path": "schema.sql",
+      "bytes": 174,
+      "sha256": "9d62b54e8939fcf66675d2c47342406fea83f845a45500ddaacce7fb3b5020c6",
+      "kind": "sql"
+    },
+    {
+      "path": "task.md",
+      "bytes": 161,
+      "sha256": "6e5a19728d5d2c720fc9a712ad026ac7c91add6ccd12b271ea4dd9b8b255c72d",
+      "kind": "document"
+    }
+  ],
+  "output_contract_raw": [
+    "cleaning_summary",
+    "descriptive_statistics",
+    "correlation",
+    "group_comparison",
+    "regression",
+    "sql_result",
+    "figures",
+    "findings"
+  ],
+  "contract_fields": [
+    "cleaning_summary",
+    "descriptive_statistics",
+    "correlation",
+    "group_comparison",
+    "regression",
+    "sql_result",
+    "figures",
+    "findings"
+  ],
+  "task_md_chars": 161,
+  "hints": {
+    "mentions_sql": true,
+    "mentions_clean": true,
+    "mentions_stats": false,
+    "mentions_plot": true,
+    "output_contract_present": true
+  },
+  "note": "output_contract is authoritative: every listed field must appear in result.json."
+}

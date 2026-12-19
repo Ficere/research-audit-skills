@@ -1,0 +1,360 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "case_id": "SELF-MSR-01",
+  "manuscript": {
+    "source_file": "manuscript.md",
+    "sha256": "64f5a1352ff81febdc6534af5203fb730e8908e9a56a5352e3600af663e1394b",
+    "title": "Effects of compound Z on plant growth under drought",
+    "n_chars": 1487,
+    "n_blocks": 7
+  },
+  "facets": [
+    {
+      "facet": "numeric_consistency",
+      "description": "Numbers agree across abstract, text, tables and figures.",
+      "checklist": [
+        "abstract vs methods/results",
+        "text vs tables/figures"
+      ]
+    },
+    {
+      "facet": "citation_support",
+      "description": "Citation markers resolve to references and cited sources support claims.",
+      "checklist": [
+        "markers vs reference list",
+        "author/year match"
+      ]
+    },
+    {
+      "facet": "statistics_reporting",
+      "description": "Tests, n, effect sizes, uncertainty and p-values are reported correctly.",
+      "checklist": [
+        "test named",
+        "test statistic/df",
+        "effect size/CI"
+      ]
+    },
+    {
+      "facet": "methodology",
+      "description": "Design, randomization, blinding, sample size and controls are described.",
+      "checklist": [
+        "randomization/blinding",
+        "sample size"
+      ]
+    },
+    {
+      "facet": "logical_consistency",
+      "description": "Claims follow from evidence and limitations are stated honestly.",
+      "checklist": [
+        "claim strength vs design",
+        "limitations"
+      ]
+    },
+    {
+      "facet": "reporting_norms",
+      "description": "Required disclosures are present (data availability, funding, competing interests, ethics).",
+      "checklist": [
+        "data availability",
+        "funding",
+        "competing interests",
+        "ethics/consent"
+      ]
+    },
+    {
+      "facet": "data_integrity",
+      "description": "No duplicated text or fabricated/internally inconsistent data.",
+      "checklist": [
+        "duplicate sentences",
+        "counts add up"
+      ]
+    }
+  ],
+  "facets_source": "case.json#review_facets",
+  "coverage": {
+    "numeric_consistency": {
+      "status": "issues",
+      "checked": true,
+      "notes": "Compared abstract numbers with Methods/Results: 25% vs 18% and n=120 vs n=110.",
+      "findings": [
+        "F001",
+        "F002"
+      ],
+      "n_findings": 2
+    },
+    "citation_support": {
+      "status": "issues",
+      "checked": true,
+      "notes": "Compared numeric markers and author-year cites with the reference list.",
+      "findings": [
+        "F003",
+        "F004"
+      ],
+      "n_findings": 2
+    },
+    "statistics_reporting": {
+      "status": "issues",
+      "checked": true,
+      "notes": "Checked test name, statistic/df, effect size, CI and p-value reporting.",
+      "findings": [
+        "F005"
+      ],
+      "n_findings": 1
+    },
+    "methodology": {
+      "status": "issues",
+      "checked": true,
+      "notes": "Checked design, randomization, blinding and sample size reporting.",
+      "findings": [
+        "F006"
+      ],
+      "n_findings": 1
+    },
+    "logical_consistency": {
+      "status": "needs_review",
+      "checked": true,
+      "notes": "Checked claim strength vs greenhouse design and limitations.",
+      "findings": [
+        "F008"
+      ],
+      "n_findings": 1
+    },
+    "reporting_norms": {
+      "status": "issues",
+      "checked": true,
+      "notes": "Checked data availability, funding, competing interests and ethics/consent.",
+      "findings": [
+        "F007"
+      ],
+      "n_findings": 1
+    },
+    "data_integrity": {
+      "status": "pass",
+      "checked": true,
+      "notes": "Checked duplicate sentences and count consistency; no duplicate sentences found.",
+      "findings": [],
+      "n_findings": 0
+    }
+  },
+  "findings": [
+    {
+      "finding_id": "F001",
+      "facet": "numeric_consistency",
+      "type": "statistics_issue",
+      "severity": "major",
+      "location": {
+        "block_id": "B0001",
+        "quote": "compound Z increased shoot biomass by 25% compared with controls",
+        "char_start": 188,
+        "char_end": 252,
+        "block_start": 68,
+        "block_end": 353,
+        "section": "Abstract"
+      },
+      "issue": "Abstract reports a 25% biomass increase, but the Results section reports 18% for the same comparison.",
+      "evidence": "Results state 'compound Z increased shoot biomass by 18% compared with controls'; the abstract's 25% is not found anywhere in the body.",
+      "suggested_revision": "Align the abstract with the Results (18%), or correct the Results and explain the recalculation in the Methods.",
+      "question": null,
+      "related_blocks": [],
+      "confidence": 0.95,
+      "verified": true
+    },
+    {
+      "finding_id": "F002",
+      "facet": "numeric_consistency",
+      "type": "statistics_issue",
+      "severity": "major",
+      "location": {
+        "block_id": "B0001",
+        "quote": "n = 120 plants",
+        "char_start": 172,
+        "char_end": 186,
+        "block_start": 68,
+        "block_end": 353,
+        "section": "Abstract"
+      },
+      "issue": "Abstract reports n = 120 plants while Methods and Results report n = 110.",
+      "evidence": "Methods say 'We grew 110 wheat plants' and Results say 'Across n = 110 plants'; 120 does not appear in the body.",
+      "suggested_revision": "Use the actual analysed sample size (110) consistently in the abstract, or explain the 10 excluded plants with a flow statement.",
+      "question": null,
+      "related_blocks": [],
+      "confidence": 0.9,
+      "verified": true
+    },
+    {
+      "finding_id": "F003",
+      "facet": "citation_support",
+      "type": "citation_mismatch",
+      "severity": "major",
+      "location": {
+        "block_id": "B0002",
+        "quote": "Smith et al. (2019) reported that compound Z doubles yield under field conditions [2]",
+        "char_start": 469,
+        "char_end": 554,
+        "block_start": 372,
+        "block_end": 595,
+        "section": "Introduction"
+      },
+      "issue": "The sentence attributes a field-yield claim to Smith et al. (2019) but the marker [2] points to Jones (2020), a different paper.",
+      "evidence": "Reference [2] is 'Jones B. (2020). Drought responses in cereals'; Smith et al. (2019) is reference [1], which is about root growth.",
+      "suggested_revision": "Cite the Smith et al. (2019) reference ([1]) if it truly reports field yield, or reword the claim to match Jones (2020).",
+      "question": null,
+      "related_blocks": [],
+      "confidence": 0.9,
+      "verified": true
+    },
+    {
+      "finding_id": "F004",
+      "facet": "citation_support",
+      "type": "citation_mismatch",
+      "severity": "major",
+      "location": {
+        "block_id": "B0005",
+        "quote": "A recent meta-analysis [3] also supports this.",
+        "char_start": 1140,
+        "char_end": 1186,
+        "block_start": 1018,
+        "block_end": 1303,
+        "section": "Discussion"
+      },
+      "issue": "Citation marker [3] has no corresponding entry in the reference list.",
+      "evidence": "The reference list contains only [1] and [2].",
+      "suggested_revision": "Add the full meta-analysis reference as [3] or remove the unsupported sentence.",
+      "question": null,
+      "related_blocks": [],
+      "confidence": 0.98,
+      "verified": true
+    },
+    {
+      "finding_id": "F005",
+      "facet": "statistics_reporting",
+      "type": "statistics_issue",
+      "severity": "major",
+      "location": {
+        "block_id": "B0001",
+        "quote": "p = 0.04",
+        "char_start": 254,
+        "char_end": 262,
+        "block_start": 68,
+        "block_end": 353,
+        "section": "Abstract"
+      },
+      "issue": "A p-value is reported without naming the statistical test, its statistic/df, or an effect size/confidence interval.",
+      "evidence": "The text contains 'p = 0.04' but no test name (t-test, ANOVA, etc.), no test statistic and no confidence interval.",
+      "suggested_revision": "State the test used, the test statistic and df, the effect size with 95% CI, and how the 18%/25% difference was estimated.",
+      "question": null,
+      "related_blocks": [],
+      "confidence": 0.85,
+      "verified": true
+    },
+    {
+      "finding_id": "F006",
+      "facet": "methodology",
+      "type": "method_gap",
+      "severity": "major",
+      "location": {
+        "block_id": "B0003",
+        "quote": "We grew 110 wheat plants in a greenhouse and assigned them to control or compound Z treatment.",
+        "char_start": 609,
+        "char_end": 703,
+        "block_start": 609,
+        "block_end": 781,
+        "section": "Methods"
+      },
+      "issue": "Assignment to treatment groups is described without randomization, allocation concealment or blinding, so allocation bias cannot be ruled out.",
+      "evidence": "The Methods mention assignment to control or compound Z treatment but never mention randomization or blinding.",
+      "suggested_revision": "Report how plants were randomized to groups, whether outcome assessment was blinded, and any allocation concealment; if not done, state this as a limitation.",
+      "question": null,
+      "related_blocks": [],
+      "confidence": 0.8,
+      "verified": true
+    },
+    {
+      "finding_id": "F007",
+      "facet": "reporting_norms",
+      "type": "norm_issue",
+      "severity": "minor",
+      "location": {
+        "block_id": "B0005",
+        "quote": "The study has limitations, including a single cultivar and one greenhouse.",
+        "char_start": 1187,
+        "char_end": 1261,
+        "block_start": 1018,
+        "block_end": 1303,
+        "section": "Discussion"
+      },
+      "issue": "Required disclosure statements are missing: data availability, funding, competing interests and ethics/consent.",
+      "evidence": "No data-availability, funding, competing-interests or ethics/consent statement appears anywhere in the manuscript.",
+      "suggested_revision": "Add data availability, funding, competing interests and ethics/consent statements (or explicit 'not applicable' statements).",
+      "question": null,
+      "related_blocks": [],
+      "confidence": 0.85,
+      "verified": true
+    },
+    {
+      "finding_id": "F008",
+      "facet": "logical_consistency",
+      "type": "needs_review",
+      "severity": "info",
+      "location": {
+        "block_id": "B0001",
+        "quote": "These results suggest compound Z is a promising treatment for drought-prone agriculture.",
+        "char_start": 265,
+        "char_end": 353,
+        "block_start": 68,
+        "block_end": 353,
+        "section": "Abstract"
+      },
+      "issue": "The abstract conclusion generalizes from a single greenhouse experiment to drought-prone agriculture; field relevance is not established by the supplied text.",
+      "evidence": "The manuscript reports one greenhouse trial in one cultivar and mentions future field work, but no field data are supplied.",
+      "suggested_revision": "Consider qualifying the conclusion as preliminary greenhouse evidence.",
+      "question": "Does the case's review requirements treat this greenhouse-only result as sufficient support for the 'promising treatment' claim, or should it be qualified?",
+      "related_blocks": [],
+      "confidence": 0.5,
+      "verified": true
+    }
+  ],
+  "summary": {
+    "n_findings": 8,
+    "by_severity": {
+      "critical": 0,
+      "major": 6,
+      "minor": 1,
+      "info": 1
+    },
+    "by_type": {
+      "citation_mismatch": 2,
+      "statistics_issue": 3,
+      "method_gap": 1,
+      "norm_issue": 1,
+      "needs_review": 1
+    },
+    "by_facet": {
+      "numeric_consistency": 2,
+      "citation_support": 2,
+      "statistics_reporting": 1,
+      "methodology": 1,
+      "logical_consistency": 1,
+      "reporting_norms": 1,
+      "data_integrity": 0
+    },
+    "n_needs_review": 1,
+    "n_unchecked_facets": 0,
+    "n_facets_pass": 1,
+    "n_facets_issues": 5,
+    "n_facets_needs_review": 1,
+    "n_facets_not_checked": 0
+  },
+  "result_status": "issues_found",
+  "needs_review": [
+    "F008"
+  ],
+  "unchecked_facets": [],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  }
+}

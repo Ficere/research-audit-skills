@@ -1,0 +1,270 @@
+{
+  "case_id": "SELF-DA-01",
+  "status": "complete",
+  "cleaning_summary": {
+    "rows_loaded": 38,
+    "rows_final": 30,
+    "rules": [
+      {
+        "op": "drop_duplicates",
+        "params": {},
+        "rows_removed": 3
+      },
+      {
+        "op": "drop_missing",
+        "params": {
+          "columns": [
+            "x",
+            "y"
+          ]
+        },
+        "columns_checked": [
+          "x",
+          "y"
+        ],
+        "rows_removed": 4
+      },
+      {
+        "op": "filter",
+        "params": {
+          "column": "note",
+          "cmp": "ne",
+          "value": "excluded"
+        },
+        "column": "note",
+        "predicate": "ne",
+        "value": "excluded",
+        "rows_removed": 1
+      }
+    ]
+  },
+  "descriptive_statistics": {
+    "n": 30,
+    "mean_y": 32.0,
+    "sd_y": 17.60681686165901
+  },
+  "correlation": {
+    "pearson_r": 1.0,
+    "n": 30
+  },
+  "group_comparison": {
+    "diff_A_minus_B": -30.0,
+    "p_two_sided": 6e-10,
+    "method": "welch_t"
+  },
+  "regression": {
+    "intercept": 1.0,
+    "slope": 2.0,
+    "r2": 1.0
+  },
+  "sql_result": {
+    "group_counts": {
+      "A": 3,
+      "B": 2,
+      "C": 1
+    }
+  },
+  "figures": [
+    "figures/fig_hist.svg",
+    "figures/fig_scatter.svg",
+    "figures/fig_box.svg",
+    "figures/fig_bar.svg"
+  ],
+  "findings": [
+    "y increases linearly with x (slope 2, r=1); site B has higher y than site A"
+  ],
+  "artifacts": [
+    {
+      "path": "analysis_log.json",
+      "bytes": 11372,
+      "sha256": "2dee4ae0c4943afdc280de2e5ac4ae01d94361643c75bafe539e04edb0dcb33b"
+    },
+    {
+      "path": "case_input.json",
+      "bytes": 221,
+      "sha256": "70ef1f7dea269c9914f82335c8e9298beebd1ce04f7fe5dcd034d81b8d3ffab1"
+    },
+    {
+      "path": "checks.json",
+      "bytes": 944,
+      "sha256": "77aaddb6b9cf6b1f2c1d9b05fe3fb37bfd84e4f4ac0ec93c6a92a46bdec2002a"
+    },
+    {
+      "path": "clean/measurements.csv",
+      "bytes": 626,
+      "sha256": "fc16bcdf720bfb6013d954f15cd00835c969b6682068756411d5992b752616a6"
+    },
+    {
+      "path": "figures/fig_bar.svg",
+      "bytes": 3081,
+      "sha256": "b54feeb97d852eecee10abd39b7c09819ea61ad573dda4c1152ca60946feed4b"
+    },
+    {
+      "path": "figures/fig_box.svg",
+      "bytes": 3916,
+      "sha256": "36ad4034d27498e28ec819997f15119a522aadf5f02e95f48fecaa76b60956cf"
+    },
+    {
+      "path": "figures/fig_hist.svg",
+      "bytes": 3614,
+      "sha256": "b94cbcded56379949cc199c3e3a07b304f231fa2bcb248cb9626adbacdbd62c2"
+    },
+    {
+      "path": "figures/fig_scatter.svg",
+      "bytes": 5507,
+      "sha256": "6f6ef6e9b5e47de4f87c88f4ce74fead7c2feb3ee9315b9c23cad76e8d47859c"
+    },
+    {
+      "path": "input_manifest.json",
+      "bytes": 1901,
+      "sha256": "0f0013af006940b9d189f05bd70e337a5ecb88b4dfda490b75d6956c96d72200"
+    },
+    {
+      "path": "stats.json",
+      "bytes": 12362,
+      "sha256": "deab0e739e94739762d004451fb1d0e8047e553a7248ddaac797ce52f8ec22e8"
+    },
+    {
+      "path": "tables/cmp1.csv",
+      "bytes": 143,
+      "sha256": "488cf43bcab0fe9b0e025bc4b5b2d33d83b0a794910ca235a23516784bb65f9d"
+    },
+    {
+      "path": "tables/cmp1.json",
+      "bytes": 952,
+      "sha256": "e7e098a0bb5899116bdd63cbed24e0670457ae98286d01434a784cb9638d8311"
+    },
+    {
+      "path": "tables/corr1.csv",
+      "bytes": 190,
+      "sha256": "8721e023d93b138d1bf34b06f03f9fcde1b2d3b91ea767930d4e265797f45f45"
+    },
+    {
+      "path": "tables/corr1.json",
+      "bytes": 736,
+      "sha256": "e4ec47873d2969592197ead1411130dc07867164c84ab86d778ea35205c9844d"
+    },
+    {
+      "path": "tables/desc1.csv",
+      "bytes": 299,
+      "sha256": "2504c26428ff47f066bb3dcb5f7bdd9a0d69f99da9fad1269c91d17dfafb048b"
+    },
+    {
+      "path": "tables/desc1.json",
+      "bytes": 2287,
+      "sha256": "16be33d5611b105275980a393b92d69b230eeabb8ad8dd198b0fd8b19ea8a53a"
+    },
+    {
+      "path": "tables/reg1.csv",
+      "bytes": 62,
+      "sha256": "f247d31b8f8fe73dcde79ee0c4d37d8ef4cb011c486d251011f8797a2969b5c4"
+    },
+    {
+      "path": "tables/reg1.json",
+      "bytes": 1011,
+      "sha256": "775f04e420380ed0c4188e61e7c3ed55d50e39c8d97b85f5a10ef7e63c26697f"
+    },
+    {
+      "path": "tables/sql1.csv",
+      "bytes": 43,
+      "sha256": "5332e2ea9983af64b93c17c709442f394b0ddb1439fc315d1dbae27e5d6bec97"
+    },
+    {
+      "path": "tables/sql1.json",
+      "bytes": 434,
+      "sha256": "9e05a274b01b559d184b4460edddded9406fc814d777cc55cb31b68981efc56e"
+    }
+  ],
+  "sources": [
+    {
+      "path": "case.json",
+      "sha256": "b909deeb63a88588165c4a95d783d2e601b888574773d953039da9a9d76b0fa2",
+      "bytes": 220,
+      "kind": "json"
+    },
+    {
+      "path": "data_dictionary.md",
+      "sha256": "9490878607e22155535eafc999409ace1ce8cf8135d7e8bd9c96ce3b63a483d5",
+      "bytes": 244,
+      "kind": "document"
+    },
+    {
+      "path": "lab.sqlite",
+      "sha256": "0fffc10fbbc81b8910740a5ca30e3665ccab2dab7b4da21f0c1baa38a12111fa",
+      "bytes": 8192,
+      "kind": "sqlite"
+    },
+    {
+      "path": "measurements.csv",
+      "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+      "bytes": 592,
+      "kind": "table"
+    },
+    {
+      "path": "schema.sql",
+      "sha256": "9d62b54e8939fcf66675d2c47342406fea83f845a45500ddaacce7fb3b5020c6",
+      "bytes": 174,
+      "kind": "sql"
+    },
+    {
+      "path": "task.md",
+      "sha256": "6e5a19728d5d2c720fc9a712ad026ac7c91add6ccd12b271ea4dd9b8b255c72d",
+      "bytes": 161,
+      "kind": "document"
+    }
+  ],
+  "uncertainty": [],
+  "change_records": [
+    {
+      "step": "clean1",
+      "op": "drop_duplicates",
+      "params": {
+        "params": {},
+        "rows_removed": 3
+      },
+      "rows_before": 38,
+      "rows_after": 30
+    },
+    {
+      "step": "clean1",
+      "op": "drop_missing",
+      "params": {
+        "params": {
+          "columns": [
+            "x",
+            "y"
+          ]
+        },
+        "columns_checked": [
+          "x",
+          "y"
+        ],
+        "rows_removed": 4
+      },
+      "rows_before": 38,
+      "rows_after": 30
+    },
+    {
+      "step": "clean1",
+      "op": "filter",
+      "params": {
+        "params": {
+          "column": "note",
+          "cmp": "ne",
+          "value": "excluded"
+        },
+        "column": "note",
+        "predicate": "ne",
+        "value": "excluded",
+        "rows_removed": 1
+      },
+      "rows_before": 38,
+      "rows_after": 30
+    }
+  ],
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "missing_contract_fields": []
+}

@@ -1,0 +1,16 @@
+{
+  "C001": {
+    "decision": "include",
+    "facets_matched": ["population", "outcome"],
+    "design": "experiment",
+    "confidence": 0.8,
+    "evidence": [{"quote": "<verbatim text from title/abstract/fulltext, >=12 chars>", "locator": "abstract"}],
+    "reason_codes": [],
+    "notes": "<why this decision, boundaries>"
+  },
+  "C002": {
+    "decision": "exclude",
+    "reason_codes": ["wrong_study_design"],
+    "notes": "<why excluded>"
+  }
+}

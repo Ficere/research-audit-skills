@@ -1,0 +1,13 @@
+{
+  "case_id": "SELF-DA-01",
+  "output_contract": [
+    "cleaning_summary",
+    "descriptive_statistics",
+    "correlation",
+    "group_comparison",
+    "regression",
+    "sql_result",
+    "figures",
+    "findings"
+  ]
+}

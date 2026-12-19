@@ -1,0 +1,66 @@
+{
+  "case_id": "SELF-MSR-01",
+  "result_status": "issues_found",
+  "facets": {
+    "numeric_consistency": {
+      "status": "issues",
+      "checked": true,
+      "notes": "Compared abstract numbers with Methods/Results: 25% vs 18% and n=120 vs n=110.",
+      "findings": [
+        "F001",
+        "F002"
+      ]
+    },
+    "citation_support": {
+      "status": "issues",
+      "checked": true,
+      "notes": "Compared numeric markers and author-year cites with the reference list.",
+      "findings": [
+        "F003",
+        "F004"
+      ]
+    },
+    "statistics_reporting": {
+      "status": "issues",
+      "checked": true,
+      "notes": "Checked test name, statistic/df, effect size, CI and p-value reporting.",
+      "findings": [
+        "F005"
+      ]
+    },
+    "methodology": {
+      "status": "issues",
+      "checked": true,
+      "notes": "Checked design, randomization, blinding and sample size reporting.",
+      "findings": [
+        "F006"
+      ]
+    },
+    "logical_consistency": {
+      "status": "needs_review",
+      "checked": true,
+      "notes": "Checked claim strength vs greenhouse design and limitations.",
+      "findings": [
+        "F008"
+      ]
+    },
+    "reporting_norms": {
+      "status": "issues",
+      "checked": true,
+      "notes": "Checked data availability, funding, competing interests and ethics/consent.",
+      "findings": [
+        "F007"
+      ]
+    },
+    "data_integrity": {
+      "status": "pass",
+      "checked": true,
+      "notes": "Checked duplicate sentences and count consistency; no duplicate sentences found.",
+      "findings": []
+    }
+  },
+  "unchecked": [],
+  "needs_review": [
+    "F008"
+  ]
+}

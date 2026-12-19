@@ -1,0 +1,185 @@
+{
+  "case_id": "SELF-LIT-01",
+  "n_conflicts": 4,
+  "n_unresolved": 4,
+  "n_input_fixture_conflicts": 1,
+  "note": "Nothing is resolved automatically; every conflict is kept for human review.",
+  "conflicts": [
+    {
+      "conflict_id": "K001",
+      "type": "field_conflict",
+      "cluster_id": "C001",
+      "title": "Compressive strength of concrete with curing age",
+      "details": [
+        {
+          "field": "year",
+          "values": [
+            {
+              "value": "2020",
+              "record_ids": [
+                "R001"
+              ],
+              "sources": [
+                "case.json"
+              ]
+            },
+            {
+              "value": "2021",
+              "record_ids": [
+                "R005"
+              ],
+              "sources": [
+                "case.json"
+              ]
+            }
+          ]
+        },
+        {
+          "field": "venue",
+          "values": [
+            {
+              "value": "Materials",
+              "record_ids": [
+                "R001"
+              ],
+              "sources": [
+                "case.json"
+              ]
+            },
+            {
+              "value": "Materials Letters",
+              "record_ids": [
+                "R005"
+              ],
+              "sources": [
+                "case.json"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "unresolved",
+      "needs_human_arbitration": true,
+      "handling": "All conflicting values and their sources are kept; no value was chosen as truth."
+    },
+    {
+      "conflict_id": "K002",
+      "type": "title_collision_not_merged",
+      "cluster_id": "C004",
+      "title": "A review of sustainable concrete materials",
+      "details": [
+        {
+          "title": "a review of sustainable concrete materials",
+          "record_ids": [
+            "R004",
+            "R007"
+          ],
+          "first_authors": [
+            "k",
+            "q"
+          ],
+          "years": [
+            2018,
+            2019
+          ],
+          "reason": "same_title_different_first_author"
+        }
+      ],
+      "title_collisions": [
+        {
+          "title": "a review of sustainable concrete materials",
+          "record_ids": [
+            "R004",
+            "R007"
+          ],
+          "first_authors": [
+            "k",
+            "q"
+          ],
+          "years": [
+            2018,
+            2019
+          ],
+          "reason": "same_title_different_first_author"
+        }
+      ],
+      "status": "unresolved",
+      "needs_human_arbitration": true,
+      "handling": "Same normalized title with different first authors was NOT merged."
+    },
+    {
+      "conflict_id": "K003",
+      "type": "title_collision_not_merged",
+      "cluster_id": "C006",
+      "title": "A review of sustainable concrete materials",
+      "details": [
+        {
+          "title": "a review of sustainable concrete materials",
+          "record_ids": [
+            "R004",
+            "R007"
+          ],
+          "first_authors": [
+            "k",
+            "q"
+          ],
+          "years": [
+            2018,
+            2019
+          ],
+          "reason": "same_title_different_first_author"
+        }
+      ],
+      "title_collisions": [
+        {
+          "title": "a review of sustainable concrete materials",
+          "record_ids": [
+            "R004",
+            "R007"
+          ],
+          "first_authors": [
+            "k",
+            "q"
+          ],
+          "years": [
+            2018,
+            2019
+          ],
+          "reason": "same_title_different_first_author"
+        }
+      ],
+      "status": "unresolved",
+      "needs_human_arbitration": true,
+      "handling": "Same normalized title with different first authors was NOT merged."
+    },
+    {
+      "conflict_id": "K004",
+      "type": "conflicting_supplied_opinions",
+      "cluster_id": "C001",
+      "title": "Compressive strength of concrete with curing age",
+      "opinions": [
+        {
+          "opinion_id": "O1",
+          "claim": "include: directly tests curing age",
+          "source": "reviewer-1",
+          "confidence": null,
+          "input_fixture": true
+        },
+        {
+          "opinion_id": "O2",
+          "claim": "exclude: population mismatch",
+          "source": "reviewer-2",
+          "confidence": null,
+          "input_fixture": true
+        }
+      ],
+      "n_opinions": 2,
+      "n_distinct_claims": 2,
+      "input_fixture": true,
+      "label": "input_fixture_not_ground_truth",
+      "status": "unresolved",
+      "needs_human_arbitration": true,
+      "handling": "Supplied opinions are recorded, not resolved and not used as screening truth; human review required."
+    }
+  ]
+}

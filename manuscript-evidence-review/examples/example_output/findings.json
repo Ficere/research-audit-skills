@@ -1,0 +1,117 @@
+{
+  "findings": [
+    {
+      "finding_id": "F001",
+      "facet": "numeric_consistency",
+      "type": "statistics_issue",
+      "severity": "major",
+      "confidence": 0.95,
+      "location": {
+        "block_id": "B0001",
+        "quote": "compound Z increased shoot biomass by 25% compared with controls"
+      },
+      "issue": "Abstract reports a 25% biomass increase, but the Results section reports 18% for the same comparison.",
+      "evidence": "Results state 'compound Z increased shoot biomass by 18% compared with controls'; the abstract's 25% is not found anywhere in the body.",
+      "suggested_revision": "Align the abstract with the Results (18%), or correct the Results and explain the recalculation in the Methods."
+    },
+    {
+      "finding_id": "F002",
+      "facet": "numeric_consistency",
+      "type": "statistics_issue",
+      "severity": "major",
+      "confidence": 0.9,
+      "location": {
+        "block_id": "B0001",
+        "quote": "n = 120 plants"
+      },
+      "issue": "Abstract reports n = 120 plants while Methods and Results report n = 110.",
+      "evidence": "Methods say 'We grew 110 wheat plants' and Results say 'Across n = 110 plants'; 120 does not appear in the body.",
+      "suggested_revision": "Use the actual analysed sample size (110) consistently in the abstract, or explain the 10 excluded plants with a flow statement."
+    },
+    {
+      "finding_id": "F003",
+      "facet": "citation_support",
+      "type": "citation_mismatch",
+      "severity": "major",
+      "confidence": 0.9,
+      "location": {
+        "block_id": "B0002",
+        "quote": "Smith et al. (2019) reported that compound Z doubles yield under field conditions [2]"
+      },
+      "issue": "The sentence attributes a field-yield claim to Smith et al. (2019) but the marker [2] points to Jones (2020), a different paper.",
+      "evidence": "Reference [2] is 'Jones B. (2020). Drought responses in cereals'; Smith et al. (2019) is reference [1], which is about root growth.",
+      "suggested_revision": "Cite the Smith et al. (2019) reference ([1]) if it truly reports field yield, or reword the claim to match Jones (2020)."
+    },
+    {
+      "finding_id": "F004",
+      "facet": "citation_support",
+      "type": "citation_mismatch",
+      "severity": "major",
+      "confidence": 0.98,
+      "location": {
+        "block_id": "B0005",
+        "quote": "A recent meta-analysis [3] also supports this."
+      },
+      "issue": "Citation marker [3] has no corresponding entry in the reference list.",
+      "evidence": "The reference list contains only [1] and [2].",
+      "suggested_revision": "Add the full meta-analysis reference as [3] or remove the unsupported sentence."
+    },
+    {
+      "finding_id": "F005",
+      "facet": "statistics_reporting",
+      "type": "statistics_issue",
+      "severity": "major",
+      "confidence": 0.85,
+      "location": {
+        "block_id": "B0001",
+        "quote": "p = 0.04"
+      },
+      "issue": "A p-value is reported without naming the statistical test, its statistic/df, or an effect size/confidence interval.",
+      "evidence": "The text contains 'p = 0.04' but no test name (t-test, ANOVA, etc.), no test statistic and no confidence interval.",
+      "suggested_revision": "State the test used, the test statistic and df, the effect size with 95% CI, and how the 18%/25% difference was estimated."
+    },
+    {
+      "finding_id": "F006",
+      "facet": "methodology",
+      "type": "method_gap",
+      "severity": "major",
+      "confidence": 0.8,
+      "location": {
+        "block_id": "B0003",
+        "quote": "We grew 110 wheat plants in a greenhouse and assigned them to control or compound Z treatment."
+      },
+      "issue": "Assignment to treatment groups is described without randomization, allocation concealment or blinding, so allocation bias cannot be ruled out.",
+      "evidence": "The Methods mention assignment to control or compound Z treatment but never mention randomization or blinding.",
+      "suggested_revision": "Report how plants were randomized to groups, whether outcome assessment was blinded, and any allocation concealment; if not done, state this as a limitation."
+    },
+    {
+      "finding_id": "F007",
+      "facet": "reporting_norms",
+      "type": "norm_issue",
+      "severity": "minor",
+      "confidence": 0.85,
+      "location": {
+        "block_id": "B0005",
+        "quote": "The study has limitations, including a single cultivar and one greenhouse."
+      },
+      "issue": "Required disclosure statements are missing: data availability, funding, competing interests and ethics/consent.",
+      "evidence": "No data-availability, funding, competing-interests or ethics/consent statement appears anywhere in the manuscript.",
+      "suggested_revision": "Add data availability, funding, competing interests and ethics/consent statements (or explicit 'not applicable' statements)."
+    },
+    {
+      "finding_id": "F008",
+      "facet": "logical_consistency",
+      "type": "needs_review",
+      "severity": "info",
+      "confidence": 0.5,
+      "location": {
+        "block_id": "B0001",
+        "quote": "These results suggest compound Z is a promising treatment for drought-prone agriculture."
+      },
+      "issue": "The abstract conclusion generalizes from a single greenhouse experiment to drought-prone agriculture; field relevance is not established by the supplied text.",
+      "evidence": "The manuscript reports one greenhouse trial in one cultivar and mentions future field work, but no field data are supplied.",
+      "question": "Does the case's review requirements treat this greenhouse-only result as sufficient support for the 'promising treatment' claim, or should it be qualified?",
+      "suggested_revision": "Consider qualifying the conclusion as preliminary greenhouse evidence."
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "plan": "work/selfcheck/work/analysis_plan.json",
+  "steps": [
+    {
+      "id": "clean1",
+      "type": "clean",
+      "description": "drop exact duplicates, drop rows missing x or y, drop the fixture-excluded row",
+      "dataset": "measurements",
+      "params": {
+        "rules": [
+          {
+            "op": "drop_duplicates"
+          },
+          {
+            "op": "drop_missing",
+            "columns": [
+              "x",
+              "y"
+            ]
+          },
+          {
+            "op": "filter",
+            "column": "note",
+            "cmp": "ne",
+            "value": "excluded"
+          }
+        ]
+      },
+      "inputs": {
+        "dataset": "measurements",
+        "source": {
+          "path": "measurements.csv",
+          "format": "csv",
+          "table": null,
+          "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+          "dataset": "measurements"
+        },
+        "rows_loaded": 38,
+        "rows_at_step_start": 38
+      },
+      "rows_before": 38,
+      "rows_after": 30,
+      "rules": [
+        {
+          "op": "drop_duplicates",
+          "params": {},
+          "rows_removed": 3
+        },
+        {
+          "op": "drop_missing",
+          "params": {
+            "columns": [
+              "x",
+              "y"
+            ]
+          },
+          "columns_checked": [
+            "x",
+            "y"
+          ],
+          "rows_removed": 4
+        },
+        {
+          "op": "filter",
+          "params": {
+            "column": "note",
+            "cmp": "ne",
+            "value": "excluded"
+          },
+          "column": "note",
+          "predicate": "ne",
+          "value": "excluded",
+          "rows_removed": 1
+        }
+      ],
+      "files": [
+        "clean/measurements.csv"
+      ],
+      "columns_before": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "columns_after": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "status": "ok",
+      "files_written": [
+        "clean/measurements.csv"
+      ]
+    },
+    {
+      "id": "desc1",
+      "type": "describe",
+      "description": "",
+      "dataset": "measurements",
+      "params": {
+        "columns": [
+          "x",
+          "y"
+        ],
+        "groupby": "site"
+      },
+      "inputs": {
+        "dataset": "measurements",
+        "source": {
+          "path": "measurements.csv",
+          "format": "csv",
+          "table": null,
+          "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+          "dataset": "measurements"
+        },
+        "rows_loaded": 38,
+        "rows_at_step_start": 30
+      },
+      "files": [
+        "tables/desc1.csv",
+        "tables/desc1.json"
+      ],
+      "rows_before": 30,
+      "rows_after": 30,
+      "columns_before": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "columns_after": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "status": "ok",
+      "files_written": [
+        "tables/desc1.csv",
+        "tables/desc1.json"
+      ]
+    },
+    {
+      "id": "corr1",
+      "type": "correlation",
+      "description": "",
+      "dataset": "measurements",
+      "params": {
+        "columns": [
+          "x",
+          "y"
+        ],
+        "method": "pearson"
+      },
+      "inputs": {
+        "dataset": "measurements",
+        "source": {
+          "path": "measurements.csv",
+          "format": "csv",
+          "table": null,
+          "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+          "dataset": "measurements"
+        },
+        "rows_loaded": 38,
+        "rows_at_step_start": 30
+      },
+      "files": [
+        "tables/corr1.csv",
+        "tables/corr1.json"
+      ],
+      "rows_before": 30,
+      "rows_after": 30,
+      "columns_before": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "columns_after": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "status": "ok",
+      "files_written": [
+        "tables/corr1.csv",
+        "tables/corr1.json"
+      ]
+    },
+    {
+      "id": "cmp1",
+      "type": "compare",
+      "description": "",
+      "dataset": "measurements",
+      "params": {
+        "value": "y",
+        "by": "site",
+        "method": "welch_t"
+      },
+      "inputs": {
+        "dataset": "measurements",
+        "source": {
+          "path": "measurements.csv",
+          "format": "csv",
+          "table": null,
+          "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+          "dataset": "measurements"
+        },
+        "rows_loaded": 38,
+        "rows_at_step_start": 30
+      },
+      "files": [
+        "tables/cmp1.csv",
+        "tables/cmp1.json"
+      ],
+      "rows_before": 30,
+      "rows_after": 30,
+      "columns_before": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "columns_after": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "status": "ok",
+      "files_written": [
+        "tables/cmp1.csv",
+        "tables/cmp1.json"
+      ]
+    },
+    {
+      "id": "reg1",
+      "type": "regression",
+      "description": "",
+      "dataset": "measurements",
+      "params": {
+        "y": "y",
+        "x": [
+          "x"
+        ]
+      },
+      "inputs": {
+        "dataset": "measurements",
+        "source": {
+          "path": "measurements.csv",
+          "format": "csv",
+          "table": null,
+          "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+          "dataset": "measurements"
+        },
+        "rows_loaded": 38,
+        "rows_at_step_start": 30
+      },
+      "files": [
+        "tables/reg1.csv",
+        "tables/reg1.json"
+      ],
+      "rows_before": 30,
+      "rows_after": 30,
+      "columns_before": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "columns_after": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "status": "ok",
+      "files_written": [
+        "tables/reg1.csv",
+        "tables/reg1.json"
+      ]
+    },
+    {
+      "id": "sql1",
+      "type": "sql",
+      "description": "",
+      "dataset": null,
+      "params": {
+        "db": "lab.sqlite",
+        "query": "SELECT site, COUNT(*) AS n, AVG(y) AS mean_y FROM measurements_raw GROUP BY site ORDER BY site"
+      },
+      "files": [
+        "tables/sql1.csv",
+        "tables/sql1.json"
+      ],
+      "sql": {
+        "db": "lab.sqlite",
+        "db_sha256": "0fffc10fbbc81b8910740a5ca30e3665ccab2dab7b4da21f0c1baa38a12111fa",
+        "query": "SELECT site, COUNT(*) AS n, AVG(y) AS mean_y FROM measurements_raw GROUP BY site ORDER BY site",
+        "params": [],
+        "n_rows": 3,
+        "truncated": false
+      },
+      "rows_before": 3,
+      "rows_after": 3,
+      "inputs": {
+        "db": "lab.sqlite"
+      },
+      "status": "ok",
+      "files_written": [
+        "tables/sql1.csv",
+        "tables/sql1.json"
+      ]
+    },
+    {
+      "id": "fig_hist",
+      "type": "plot",
+      "description": "",
+      "dataset": "measurements",
+      "params": {
+        "kind": "hist",
+        "x": "y",
+        "title": "Response distribution",
+        "xlabel": "y (units)",
+        "ylabel": "specimens"
+      },
+      "inputs": {
+        "dataset": "measurements",
+        "source": {
+          "path": "measurements.csv",
+          "format": "csv",
+          "table": null,
+          "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+          "dataset": "measurements"
+        },
+        "rows_loaded": 38,
+        "rows_at_step_start": 30
+      },
+      "files": [
+        "figures/fig_hist.svg"
+      ],
+      "rows_before": 30,
+      "rows_after": 30,
+      "columns_before": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "columns_after": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "status": "ok",
+      "files_written": [
+        "figures/fig_hist.svg"
+      ]
+    },
+    {
+      "id": "fig_scatter",
+      "type": "plot",
+      "description": "",
+      "dataset": "measurements",
+      "params": {
+        "kind": "scatter",
+        "x": "x",
+        "y": "y",
+        "groupby": "site",
+        "title": "Response vs dose"
+      },
+      "inputs": {
+        "dataset": "measurements",
+        "source": {
+          "path": "measurements.csv",
+          "format": "csv",
+          "table": null,
+          "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+          "dataset": "measurements"
+        },
+        "rows_loaded": 38,
+        "rows_at_step_start": 30
+      },
+      "files": [
+        "figures/fig_scatter.svg"
+      ],
+      "rows_before": 30,
+      "rows_after": 30,
+      "columns_before": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "columns_after": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "status": "ok",
+      "files_written": [
+        "figures/fig_scatter.svg"
+      ]
+    },
+    {
+      "id": "fig_box",
+      "type": "plot",
+      "description": "",
+      "dataset": "measurements",
+      "params": {
+        "kind": "box",
+        "y": "y",
+        "by": "site",
+        "title": "Response by site"
+      },
+      "inputs": {
+        "dataset": "measurements",
+        "source": {
+          "path": "measurements.csv",
+          "format": "csv",
+          "table": null,
+          "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+          "dataset": "measurements"
+        },
+        "rows_loaded": 38,
+        "rows_at_step_start": 30
+      },
+      "files": [
+        "figures/fig_box.svg"
+      ],
+      "rows_before": 30,
+      "rows_after": 30,
+      "columns_before": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "columns_after": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "status": "ok",
+      "files_written": [
+        "figures/fig_box.svg"
+      ]
+    },
+    {
+      "id": "fig_bar",
+      "type": "plot",
+      "description": "",
+      "dataset": "measurements",
+      "params": {
+        "kind": "bar",
+        "x": "site",
+        "title": "Specimens per site"
+      },
+      "inputs": {
+        "dataset": "measurements",
+        "source": {
+          "path": "measurements.csv",
+          "format": "csv",
+          "table": null,
+          "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+          "dataset": "measurements"
+        },
+        "rows_loaded": 38,
+        "rows_at_step_start": 30
+      },
+      "files": [
+        "figures/fig_bar.svg"
+      ],
+      "rows_before": 30,
+      "rows_after": 30,
+      "columns_before": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "columns_after": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "status": "ok",
+      "files_written": [
+        "figures/fig_bar.svg"
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,90 @@
+{
+  "case_id": "SELF-LIT-01",
+  "scope_limits": [
+    "Finite supplied snapshot only: no live database query, no global recall claim, no fabricated human review.",
+    "Screening decisions are based on the supplied text (title/abstract/full-text where provided); they are not a systematic-review quality appraisal.",
+    "Conflicting supplied opinions and duplicate-export fixtures are recorded as unresolved input fixtures, never treated as ground truth.",
+    "Databases with queries but no supplied records: Crossref"
+  ],
+  "zero_hit_queries": [
+    {
+      "query_id": "S2",
+      "query": "admixture X concrete strength",
+      "database": "Crossref",
+      "n_results_observed": null,
+      "n_results_reported": 0,
+      "next_action": "broaden synonyms / remove restrictive filters / try another database"
+    }
+  ],
+  "databases_queried": [
+    "Crossref",
+    "OpenAlex",
+    "PubMed",
+    "SemanticScholar"
+  ],
+  "databases_with_records": [
+    "OpenAlex",
+    "PubMed",
+    "SemanticScholar",
+    "provided_paper"
+  ],
+  "databases_without_records": [
+    "Crossref"
+  ],
+  "metadata_gaps": {
+    "counts_missing_raw_records": {
+      "title": 0,
+      "authors": 2,
+      "year": 1,
+      "venue": 2,
+      "doi": 1,
+      "abstract": 2,
+      "fulltext": 9
+    },
+    "note": "counts are per raw export record before dedupe"
+  },
+  "included_without_fulltext": [
+    "C001",
+    "C002",
+    "C003"
+  ],
+  "excluded_for_metadata_or_access_or_opinion": [
+    {
+      "cluster_id": "C004",
+      "reason_codes": [
+        "opinion_or_nonresearch"
+      ]
+    },
+    {
+      "cluster_id": "C006",
+      "reason_codes": [
+        "opinion_or_nonresearch"
+      ]
+    },
+    {
+      "cluster_id": "C008",
+      "reason_codes": [
+        "insufficient_metadata"
+      ]
+    }
+  ],
+  "clusters_needing_human_arbitration": [
+    "C001",
+    "C004",
+    "C006"
+  ],
+  "unresolved_conflicts": [
+    "K001",
+    "K002",
+    "K003",
+    "K004"
+  ],
+  "facets_without_included_records": [],
+  "next_round_queries": [],
+  "not_claimed": [
+    "live database access",
+    "global recall",
+    "fabricated human review",
+    "resolution of conflicting opinions"
+  ]
+}

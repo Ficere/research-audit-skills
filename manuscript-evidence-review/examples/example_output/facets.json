@@ -1,0 +1,95 @@
+{
+  "source": "case.json#review_facets",
+  "facets": [
+    {
+      "facet": "numeric_consistency",
+      "description": "Numbers agree across abstract, text, tables and figures.",
+      "checklist": [
+        "abstract vs methods/results",
+        "text vs tables/figures"
+      ]
+    },
+    {
+      "facet": "citation_support",
+      "description": "Citation markers resolve to references and cited sources support claims.",
+      "checklist": [
+        "markers vs reference list",
+        "author/year match"
+      ]
+    },
+    {
+      "facet": "statistics_reporting",
+      "description": "Tests, n, effect sizes, uncertainty and p-values are reported correctly.",
+      "checklist": [
+        "test named",
+        "test statistic/df",
+        "effect size/CI"
+      ]
+    },
+    {
+      "facet": "methodology",
+      "description": "Design, randomization, blinding, sample size and controls are described.",
+      "checklist": [
+        "randomization/blinding",
+        "sample size"
+      ]
+    },
+    {
+      "facet": "logical_consistency",
+      "description": "Claims follow from evidence and limitations are stated honestly.",
+      "checklist": [
+        "claim strength vs design",
+        "limitations"
+      ]
+    },
+    {
+      "facet": "reporting_norms",
+      "description": "Required disclosures are present (data availability, funding, competing interests, ethics).",
+      "checklist": [
+        "data availability",
+        "funding",
+        "competing interests",
+        "ethics/consent"
+      ]
+    },
+    {
+      "facet": "data_integrity",
+      "description": "No duplicated text or fabricated/internally inconsistent data.",
+      "checklist": [
+        "duplicate sentences",
+        "counts add up"
+      ]
+    }
+  ],
+  "requirements": {
+    "required_finding_fields": [
+      "facet",
+      "type",
+      "severity",
+      "location",
+      "issue",
+      "evidence",
+      "suggested_revision"
+    ],
+    "output_contract": [
+      "review_report",
+      "findings",
+      "evidence",
+      "revisions",
+      "coverage",
+      "needs_review",
+      "result_status",
+      "summary"
+    ],
+    "contract_fields": [
+      "review_report",
+      "findings",
+      "evidence",
+      "revisions",
+      "coverage",
+      "needs_review",
+      "result_status",
+      "summary"
+    ]
+  }
+}

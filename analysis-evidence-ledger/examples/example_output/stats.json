@@ -1,0 +1,531 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "case_id": "SELF-DA-01",
+  "generated_from": "work/selfcheck/work/analysis_plan.json",
+  "datasets": {
+    "measurements": {
+      "source": {
+        "path": "measurements.csv",
+        "format": "csv",
+        "table": null,
+        "sha256": "5555f0c9fb1566b7115dfaab81c539ef004e840334d34801c658ab3df5bfa73d",
+        "dataset": "measurements"
+      },
+      "rows_loaded": 38,
+      "columns": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ],
+      "dtypes": {
+        "id": "numeric",
+        "site": "text",
+        "x": "numeric",
+        "y": "numeric",
+        "note": "text"
+      },
+      "rows_final": 30,
+      "columns_final": [
+        "id",
+        "site",
+        "x",
+        "y",
+        "note"
+      ]
+    },
+    "lab.measurements_raw": {
+      "source": {
+        "path": "lab.sqlite",
+        "format": "sqlite",
+        "table": "measurements_raw",
+        "sha256": "0fffc10fbbc81b8910740a5ca30e3665ccab2dab7b4da21f0c1baa38a12111fa",
+        "dataset": "lab.measurements_raw"
+      },
+      "rows_loaded": 6,
+      "columns": [
+        "id",
+        "site",
+        "x",
+        "y"
+      ],
+      "dtypes": {
+        "id": "numeric",
+        "site": "text",
+        "x": "numeric",
+        "y": "numeric"
+      },
+      "rows_final": 6,
+      "columns_final": [
+        "id",
+        "site",
+        "x",
+        "y"
+      ]
+    }
+  },
+  "steps": {
+    "clean1": {
+      "type": "clean",
+      "description": "drop exact duplicates, drop rows missing x or y, drop the fixture-excluded row",
+      "dataset": "measurements",
+      "result": {
+        "rows_loaded": 38,
+        "rows_before": 38,
+        "rows_after": 30,
+        "rows_removed": 8,
+        "rules": [
+          {
+            "op": "drop_duplicates",
+            "params": {},
+            "rows_removed": 3
+          },
+          {
+            "op": "drop_missing",
+            "params": {
+              "columns": [
+                "x",
+                "y"
+              ]
+            },
+            "columns_checked": [
+              "x",
+              "y"
+            ],
+            "rows_removed": 4
+          },
+          {
+            "op": "filter",
+            "params": {
+              "column": "note",
+              "cmp": "ne",
+              "value": "excluded"
+            },
+            "column": "note",
+            "predicate": "ne",
+            "value": "excluded",
+            "rows_removed": 1
+          }
+        ]
+      }
+    },
+    "desc1": {
+      "type": "describe",
+      "description": "",
+      "dataset": "measurements",
+      "result": {
+        "n_rows": 30,
+        "columns": [
+          "x",
+          "y"
+        ],
+        "missing_requested_columns": [],
+        "stats": {
+          "x": {
+            "n_total": 30,
+            "n_missing": 0,
+            "n_non_missing": 30,
+            "n_unique": 30,
+            "n": 30,
+            "mean": 15.5,
+            "sd": 8.8034084308,
+            "min": 1.0,
+            "q1": 8.25,
+            "median": 15.5,
+            "q3": 22.75,
+            "max": 30.0,
+            "type": "numeric"
+          },
+          "y": {
+            "n_total": 30,
+            "n_missing": 0,
+            "n_non_missing": 30,
+            "n_unique": 30,
+            "n": 30,
+            "mean": 32.0,
+            "sd": 17.6068168617,
+            "min": 3.0,
+            "q1": 17.5,
+            "median": 32.0,
+            "q3": 46.5,
+            "max": 61.0,
+            "type": "numeric"
+          }
+        },
+        "groupby": [
+          "site"
+        ],
+        "groups": {
+          "A": {
+            "n_rows": 15,
+            "stats": {
+              "x": {
+                "n_total": 15,
+                "n_missing": 0,
+                "n_non_missing": 15,
+                "n_unique": 15,
+                "n": 15,
+                "mean": 8.0,
+                "sd": 4.472135955,
+                "min": 1.0,
+                "q1": 4.5,
+                "median": 8.0,
+                "q3": 11.5,
+                "max": 15.0,
+                "type": "numeric"
+              },
+              "y": {
+                "n_total": 15,
+                "n_missing": 0,
+                "n_non_missing": 15,
+                "n_unique": 15,
+                "n": 15,
+                "mean": 17.0,
+                "sd": 8.94427191,
+                "min": 3.0,
+                "q1": 10.0,
+                "median": 17.0,
+                "q3": 24.0,
+                "max": 31.0,
+                "type": "numeric"
+              }
+            }
+          },
+          "B": {
+            "n_rows": 15,
+            "stats": {
+              "x": {
+                "n_total": 15,
+                "n_missing": 0,
+                "n_non_missing": 15,
+                "n_unique": 15,
+                "n": 15,
+                "mean": 23.0,
+                "sd": 4.472135955,
+                "min": 16.0,
+                "q1": 19.5,
+                "median": 23.0,
+                "q3": 26.5,
+                "max": 30.0,
+                "type": "numeric"
+              },
+              "y": {
+                "n_total": 15,
+                "n_missing": 0,
+                "n_non_missing": 15,
+                "n_unique": 15,
+                "n": 15,
+                "mean": 47.0,
+                "sd": 8.94427191,
+                "min": 33.0,
+                "q1": 40.0,
+                "median": 47.0,
+                "q3": 54.0,
+                "max": 61.0,
+                "type": "numeric"
+              }
+            }
+          }
+        }
+      }
+    },
+    "corr1": {
+      "type": "correlation",
+      "description": "",
+      "dataset": "measurements",
+      "result": {
+        "method": "pearson",
+        "columns": [
+          "x",
+          "y"
+        ],
+        "matrix": {
+          "x": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "y": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "pairs": [
+          {
+            "x": "x",
+            "y": "x",
+            "n": 30,
+            "method": "pearson",
+            "r": 1.0,
+            "p_two_sided": 0.0,
+            "note": "perfect linear association (|r|=1)"
+          },
+          {
+            "x": "x",
+            "y": "y",
+            "n": 30,
+            "method": "pearson",
+            "r": 1.0,
+            "p_two_sided": 0.0,
+            "note": "perfect linear association (|r|=1)"
+          },
+          {
+            "x": "y",
+            "y": "y",
+            "n": 30,
+            "method": "pearson",
+            "r": 1.0,
+            "p_two_sided": 0.0,
+            "note": "perfect linear association (|r|=1)"
+          }
+        ]
+      }
+    },
+    "cmp1": {
+      "type": "compare",
+      "description": "",
+      "dataset": "measurements",
+      "result": {
+        "value": "y",
+        "by": "site",
+        "method": "welch_t",
+        "group_stats": {
+          "A": {
+            "n": 15,
+            "mean": 17.0,
+            "sd": 8.94427191,
+            "min": 3.0,
+            "q1": 10.0,
+            "median": 17.0,
+            "q3": 24.0,
+            "max": 31.0
+          },
+          "B": {
+            "n": 15,
+            "mean": 47.0,
+            "sd": 8.94427191,
+            "min": 33.0,
+            "q1": 40.0,
+            "median": 47.0,
+            "q3": 54.0,
+            "max": 61.0
+          }
+        },
+        "dropped_missing": 0,
+        "test": {
+          "groups": [
+            "A",
+            "B"
+          ],
+          "n": [
+            15,
+            15
+          ],
+          "mean": [
+            17.0,
+            47.0
+          ],
+          "sd": [
+            8.94427191,
+            8.94427191
+          ],
+          "diff": -30.0,
+          "statistic": -9.1855865354,
+          "statistic_name": "t",
+          "df": 28.0,
+          "se": 3.2659863237,
+          "p_two_sided": 6e-10,
+          "ci95_diff": [
+            -36.6900697105,
+            -23.3099302895
+          ],
+          "cohens_d": -3.3541019662
+        }
+      }
+    },
+    "reg1": {
+      "type": "regression",
+      "description": "",
+      "dataset": "measurements",
+      "result": {
+        "y": "y",
+        "x": [
+          "x"
+        ],
+        "intercept": true,
+        "n": 30,
+        "dropped_incomplete": 0,
+        "coefficients": [
+          {
+            "name": "intercept",
+            "coef": 1.0,
+            "se": 0.0,
+            "t": null,
+            "p_two_sided": null
+          },
+          {
+            "name": "x",
+            "coef": 2.0,
+            "se": 0.0,
+            "t": null,
+            "p_two_sided": null
+          }
+        ],
+        "r2": 1.0,
+        "adj_r2": 1.0,
+        "rss": 0.0,
+        "tss": 8990.0,
+        "df_residual": 28,
+        "rmse": 0.0,
+        "residual_summary": {
+          "n": 30,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 0.0
+        },
+        "residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "note": "OLS with complete-case rows; standard errors use (X'X)^-1 * RSS/df. Perfect fit: F statistic is infinite."
+      }
+    },
+    "sql1": {
+      "type": "sql",
+      "description": "",
+      "dataset": null,
+      "result": {
+        "db": "lab.sqlite",
+        "db_sha256": "0fffc10fbbc81b8910740a5ca30e3665ccab2dab7b4da21f0c1baa38a12111fa",
+        "query": "SELECT site, COUNT(*) AS n, AVG(y) AS mean_y FROM measurements_raw GROUP BY site ORDER BY site",
+        "params": [],
+        "columns": [
+          "site",
+          "n",
+          "mean_y"
+        ],
+        "n_rows": 3,
+        "truncated": false,
+        "rows": [
+          {
+            "site": "A",
+            "n": 3,
+            "mean_y": 7.0
+          },
+          {
+            "site": "B",
+            "n": 2,
+            "mean_y": 8.0
+          },
+          {
+            "site": "C",
+            "n": 1,
+            "mean_y": 11.0
+          }
+        ],
+        "note": "read-only connection (mode=ro); query executed verbatim"
+      }
+    },
+    "fig_hist": {
+      "type": "plot",
+      "description": "",
+      "dataset": "measurements",
+      "result": {
+        "kind": "hist",
+        "title": "Response distribution",
+        "x": "y",
+        "y": null,
+        "groupby": null,
+        "n_rows": 30,
+        "file": "figures/fig_hist.svg",
+        "svg_bytes": 3614,
+        "note": "SVG is text and deterministic; numbers come from the same loaded dataset."
+      }
+    },
+    "fig_scatter": {
+      "type": "plot",
+      "description": "",
+      "dataset": "measurements",
+      "result": {
+        "kind": "scatter",
+        "title": "Response vs dose",
+        "x": "x",
+        "y": "y",
+        "groupby": "site",
+        "n_rows": 30,
+        "file": "figures/fig_scatter.svg",
+        "svg_bytes": 5507,
+        "note": "SVG is text and deterministic; numbers come from the same loaded dataset."
+      }
+    },
+    "fig_box": {
+      "type": "plot",
+      "description": "",
+      "dataset": "measurements",
+      "result": {
+        "kind": "box",
+        "title": "Response by site",
+        "x": null,
+        "y": "y",
+        "groupby": "site",
+        "n_rows": 30,
+        "file": "figures/fig_box.svg",
+        "svg_bytes": 3916,
+        "note": "SVG is text and deterministic; numbers come from the same loaded dataset."
+      }
+    },
+    "fig_bar": {
+      "type": "plot",
+      "description": "",
+      "dataset": "measurements",
+      "result": {
+        "kind": "bar",
+        "title": "Specimens per site",
+        "x": "site",
+        "y": null,
+        "groupby": null,
+        "n_rows": 30,
+        "file": "figures/fig_bar.svg",
+        "svg_bytes": 3081,
+        "note": "SVG is text and deterministic; numbers come from the same loaded dataset."
+      }
+    }
+  },
+  "errors": [],
+  "status": "complete"
+}

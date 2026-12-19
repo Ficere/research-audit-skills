@@ -1,0 +1,177 @@
+{
+  "case_id": "SELF-MSR-01",
+  "manuscript": {
+    "source_file": "manuscript.md",
+    "sha256": "64f5a1352ff81febdc6534af5203fb730e8908e9a56a5352e3600af663e1394b",
+    "title": "Effects of compound Z on plant growth under drought",
+    "n_chars": 1487,
+    "n_blocks": 7,
+    "n_sections": 7,
+    "n_references": 2,
+    "text_method": "plain_text"
+  },
+  "n_evidence": 8,
+  "all_verified": true,
+  "evidence": [
+    {
+      "finding_id": "F001",
+      "facet": "numeric_consistency",
+      "type": "statistics_issue",
+      "severity": "major",
+      "block_id": "B0001",
+      "section": "Abstract",
+      "quote": "compound Z increased shoot biomass by 25% compared with controls",
+      "char_start": 188,
+      "char_end": 252,
+      "block_range": [
+        68,
+        353
+      ],
+      "issue": "Abstract reports a 25% biomass increase, but the Results section reports 18% for the same comparison.",
+      "evidence": "Results state 'compound Z increased shoot biomass by 18% compared with controls'; the abstract's 25% is not found anywhere in the body.",
+      "suggested_revision": "Align the abstract with the Results (18%), or correct the Results and explain the recalculation in the Methods.",
+      "question": null,
+      "verified": true
+    },
+    {
+      "finding_id": "F002",
+      "facet": "numeric_consistency",
+      "type": "statistics_issue",
+      "severity": "major",
+      "block_id": "B0001",
+      "section": "Abstract",
+      "quote": "n = 120 plants",
+      "char_start": 172,
+      "char_end": 186,
+      "block_range": [
+        68,
+        353
+      ],
+      "issue": "Abstract reports n = 120 plants while Methods and Results report n = 110.",
+      "evidence": "Methods say 'We grew 110 wheat plants' and Results say 'Across n = 110 plants'; 120 does not appear in the body.",
+      "suggested_revision": "Use the actual analysed sample size (110) consistently in the abstract, or explain the 10 excluded plants with a flow statement.",
+      "question": null,
+      "verified": true
+    },
+    {
+      "finding_id": "F003",
+      "facet": "citation_support",
+      "type": "citation_mismatch",
+      "severity": "major",
+      "block_id": "B0002",
+      "section": "Introduction",
+      "quote": "Smith et al. (2019) reported that compound Z doubles yield under field conditions [2]",
+      "char_start": 469,
+      "char_end": 554,
+      "block_range": [
+        372,
+        595
+      ],
+      "issue": "The sentence attributes a field-yield claim to Smith et al. (2019) but the marker [2] points to Jones (2020), a different paper.",
+      "evidence": "Reference [2] is 'Jones B. (2020). Drought responses in cereals'; Smith et al. (2019) is reference [1], which is about root growth.",
+      "suggested_revision": "Cite the Smith et al. (2019) reference ([1]) if it truly reports field yield, or reword the claim to match Jones (2020).",
+      "question": null,
+      "verified": true
+    },
+    {
+      "finding_id": "F004",
+      "facet": "citation_support",
+      "type": "citation_mismatch",
+      "severity": "major",
+      "block_id": "B0005",
+      "section": "Discussion",
+      "quote": "A recent meta-analysis [3] also supports this.",
+      "char_start": 1140,
+      "char_end": 1186,
+      "block_range": [
+        1018,
+        1303
+      ],
+      "issue": "Citation marker [3] has no corresponding entry in the reference list.",
+      "evidence": "The reference list contains only [1] and [2].",
+      "suggested_revision": "Add the full meta-analysis reference as [3] or remove the unsupported sentence.",
+      "question": null,
+      "verified": true
+    },
+    {
+      "finding_id": "F005",
+      "facet": "statistics_reporting",
+      "type": "statistics_issue",
+      "severity": "major",
+      "block_id": "B0001",
+      "section": "Abstract",
+      "quote": "p = 0.04",
+      "char_start": 254,
+      "char_end": 262,
+      "block_range": [
+        68,
+        353
+      ],
+      "issue": "A p-value is reported without naming the statistical test, its statistic/df, or an effect size/confidence interval.",
+      "evidence": "The text contains 'p = 0.04' but no test name (t-test, ANOVA, etc.), no test statistic and no confidence interval.",
+      "suggested_revision": "State the test used, the test statistic and df, the effect size with 95% CI, and how the 18%/25% difference was estimated.",
+      "question": null,
+      "verified": true
+    },
+    {
+      "finding_id": "F006",
+      "facet": "methodology",
+      "type": "method_gap",
+      "severity": "major",
+      "block_id": "B0003",
+      "section": "Methods",
+      "quote": "We grew 110 wheat plants in a greenhouse and assigned them to control or compound Z treatment.",
+      "char_start": 609,
+      "char_end": 703,
+      "block_range": [
+        609,
+        781
+      ],
+      "issue": "Assignment to treatment groups is described without randomization, allocation concealment or blinding, so allocation bias cannot be ruled out.",
+      "evidence": "The Methods mention assignment to control or compound Z treatment but never mention randomization or blinding.",
+      "suggested_revision": "Report how plants were randomized to groups, whether outcome assessment was blinded, and any allocation concealment; if not done, state this as a limitation.",
+      "question": null,
+      "verified": true
+    },
+    {
+      "finding_id": "F007",
+      "facet": "reporting_norms",
+      "type": "norm_issue",
+      "severity": "minor",
+      "block_id": "B0005",
+      "section": "Discussion",
+      "quote": "The study has limitations, including a single cultivar and one greenhouse.",
+      "char_start": 1187,
+      "char_end": 1261,
+      "block_range": [
+        1018,
+        1303
+      ],
+      "issue": "Required disclosure statements are missing: data availability, funding, competing interests and ethics/consent.",
+      "evidence": "No data-availability, funding, competing-interests or ethics/consent statement appears anywhere in the manuscript.",
+      "suggested_revision": "Add data availability, funding, competing interests and ethics/consent statements (or explicit 'not applicable' statements).",
+      "question": null,
+      "verified": true
+    },
+    {
+      "finding_id": "F008",
+      "facet": "logical_consistency",
+      "type": "needs_review",
+      "severity": "info",
+      "block_id": "B0001",
+      "section": "Abstract",
+      "quote": "These results suggest compound Z is a promising treatment for drought-prone agriculture.",
+      "char_start": 265,
+      "char_end": 353,
+      "block_range": [
+        68,
+        353
+      ],
+      "issue": "The abstract conclusion generalizes from a single greenhouse experiment to drought-prone agriculture; field relevance is not established by the supplied text.",
+      "evidence": "The manuscript reports one greenhouse trial in one cultivar and mentions future field work, but no field data are supplied.",
+      "suggested_revision": "Consider qualifying the conclusion as preliminary greenhouse evidence.",
+      "question": "Does the case's review requirements treat this greenhouse-only result as sufficient support for the 'promising treatment' claim, or should it be qualified?",
+      "verified": true
+    }
+  ]
+}

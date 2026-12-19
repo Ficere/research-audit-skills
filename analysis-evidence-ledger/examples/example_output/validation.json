@@ -1,0 +1,69 @@
+{
+  "case_id": "SELF-DA-01",
+  "gate": "PASS",
+  "checks": [
+    {
+      "check": "case_id_present",
+      "ok": true,
+      "detail": "SELF-DA-01"
+    },
+    {
+      "check": "contract_present",
+      "ok": true,
+      "detail": "output_contract found in case.json"
+    },
+    {
+      "check": "all_contract_fields_present",
+      "ok": true,
+      "detail": {
+        "required": [
+          "cleaning_summary",
+          "descriptive_statistics",
+          "correlation",
+          "group_comparison",
+          "regression",
+          "sql_result",
+          "figures",
+          "findings"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "check": "status_valid",
+      "ok": true,
+      "detail": "complete"
+    },
+    {
+      "check": "artifacts_exist",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "stats_complete",
+      "ok": true,
+      "blocking": false,
+      "detail": "no analysis errors"
+    },
+    {
+      "check": "fields_file_present",
+      "ok": true,
+      "blocking": false,
+      "detail": "work/selfcheck/work/result_fields.json"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "result_sha256": "12c5dd13a40133e28cada119508a9299605b39e3faab77689320d7c1772a2f35",
+  "required_contract_fields": [
+    "cleaning_summary",
+    "descriptive_statistics",
+    "correlation",
+    "group_comparison",
+    "regression",
+    "sql_result",
+    "figures",
+    "findings"
+  ],
+  "n_artifacts": 20
+}

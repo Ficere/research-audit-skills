@@ -1,0 +1,219 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "criteria_source": "work/criteria.json",
+  "facets": {
+    "population": {
+      "description": "concrete specimens",
+      "terms": [
+        "concrete"
+      ]
+    },
+    "exposure": {
+      "description": "curing age",
+      "terms": [
+        "curing age",
+        "curing",
+        "age"
+      ]
+    },
+    "intervention": {
+      "description": "admixture X",
+      "terms": [
+        "admixture x",
+        "admixture"
+      ]
+    },
+    "outcome": {
+      "description": "compressive strength",
+      "terms": [
+        "compressive strength",
+        "strength"
+      ]
+    }
+  },
+  "weights": {
+    "facet_coverage": 0.4,
+    "evidence_strength": 0.25,
+    "metadata_completeness": 0.15,
+    "design_match": 0.1,
+    "recency": 0.1
+  },
+  "decisions": [
+    {
+      "cluster_id": "C001",
+      "decision": "include",
+      "reason_codes": [],
+      "facets_matched": [
+        "population",
+        "exposure",
+        "outcome"
+      ],
+      "evidence": [
+        {
+          "quote": "strength increases with curing age in all mixtures",
+          "locator": "abstract",
+          "verified": true,
+          "check": "exact_substring_after_whitespace_normalization"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": "duplicate exports merged; year/venue conflict remains for human review",
+      "design": "experiment",
+      "evidence_strength_agent": null,
+      "evidence_strength": "medium"
+    },
+    {
+      "cluster_id": "C002",
+      "decision": "include",
+      "reason_codes": [],
+      "facets_matched": [
+        "population",
+        "intervention",
+        "outcome"
+      ],
+      "evidence": [
+        {
+          "quote": "compressive strength improved by 15% at 28 days",
+          "locator": "abstract",
+          "verified": true,
+          "check": "exact_substring_after_whitespace_normalization"
+        }
+      ],
+      "confidence": 0.75,
+      "notes": "randomized trial of admixture X",
+      "design": "trial",
+      "evidence_strength_agent": null,
+      "evidence_strength": "medium"
+    },
+    {
+      "cluster_id": "C003",
+      "decision": "maybe",
+      "reason_codes": [],
+      "facets_matched": [
+        "population",
+        "intervention"
+      ],
+      "evidence": [
+        {
+          "quote": "We evaluate admixture X dosage levels",
+          "locator": "abstract",
+          "verified": true,
+          "check": "exact_substring_after_whitespace_normalization"
+        }
+      ],
+      "confidence": 0.5,
+      "notes": "outcome reporting unclear from abstract",
+      "design": "experiment",
+      "evidence_strength_agent": null,
+      "evidence_strength": "medium"
+    },
+    {
+      "cluster_id": "C004",
+      "decision": "exclude",
+      "reason_codes": [
+        "opinion_or_nonresearch"
+      ],
+      "facets_matched": [],
+      "evidence": [],
+      "confidence": null,
+      "notes": "review, not an experiment",
+      "design": null,
+      "evidence_strength_agent": null,
+      "evidence_strength": "n/a"
+    },
+    {
+      "cluster_id": "C005",
+      "decision": "exclude",
+      "reason_codes": [
+        "wrong_study_design"
+      ],
+      "facets_matched": [],
+      "evidence": [],
+      "confidence": null,
+      "notes": "dataset, no new experiment",
+      "design": null,
+      "evidence_strength_agent": null,
+      "evidence_strength": "n/a"
+    },
+    {
+      "cluster_id": "C006",
+      "decision": "exclude",
+      "reason_codes": [
+        "opinion_or_nonresearch"
+      ],
+      "facets_matched": [],
+      "evidence": [],
+      "confidence": null,
+      "notes": "separate cluster: same title, different first author (not merged)",
+      "design": null,
+      "evidence_strength_agent": null,
+      "evidence_strength": "n/a"
+    },
+    {
+      "cluster_id": "C007",
+      "decision": "include",
+      "reason_codes": [],
+      "facets_matched": [
+        "population",
+        "exposure",
+        "outcome"
+      ],
+      "evidence": [
+        {
+          "quote": "curing age strongly increased concrete compressive strength",
+          "locator": "fulltext",
+          "verified": true,
+          "check": "exact_substring_after_whitespace_normalization"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "full text supplied and merged by DOI",
+      "design": "experiment",
+      "evidence_strength_agent": null,
+      "evidence_strength": "strong"
+    },
+    {
+      "cluster_id": "C008",
+      "decision": "exclude",
+      "reason_codes": [
+        "insufficient_metadata"
+      ],
+      "facets_matched": [],
+      "evidence": [],
+      "confidence": null,
+      "notes": "title/year only",
+      "design": null,
+      "evidence_strength_agent": null,
+      "evidence_strength": "n/a"
+    }
+  ],
+  "coverage": {
+    "n_clusters": 8,
+    "n_screened": 8,
+    "n_include": 3,
+    "n_maybe": 1,
+    "n_exclude": 4,
+    "all_records_screened": true
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "allowed_reason_codes": [
+    "out_of_scope",
+    "wrong_population",
+    "wrong_intervention_or_method",
+    "wrong_outcome",
+    "wrong_study_design",
+    "opinion_or_nonresearch",
+    "insufficient_metadata",
+    "no_access",
+    "duplicate_version",
+    "off_topic",
+    "other"
+  ]
+}

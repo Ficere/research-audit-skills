@@ -1,0 +1,5 @@
+{
+  "<facet_1>": {"checked": true, "notes": "<what was checked, which signals verified, result>"},
+  "<facet_2>": {"checked": true, "notes": "..."},
+  "<facet_3>": {"checked": false, "notes": "not checked: <reason; listed in unchecked_facets and result_status=partial>"}
+}

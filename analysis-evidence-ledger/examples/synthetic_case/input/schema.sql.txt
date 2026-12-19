@@ -1,0 +1,2 @@
+CREATE TABLE measurements_raw (id INTEGER PRIMARY KEY, site TEXT NOT NULL, x REAL, y REAL);
+-- values are inserted by the caller's script; this file documents the DB schema.

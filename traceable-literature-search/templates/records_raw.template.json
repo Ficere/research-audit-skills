@@ -1,0 +1,8 @@
+[
+  {
+    "record_id": "R001",
+    "provenance": {"file": "manual.json", "json_path": "$", "database": "OpenAlex",
+                   "query": "<query string>", "rank": 1},
+    "fields": {"title": "", "abstract": "", "doi": "", "year": null, "authors": "", "venue": ""}
+  }
+]

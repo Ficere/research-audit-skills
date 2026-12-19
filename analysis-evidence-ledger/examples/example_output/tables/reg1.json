@@ -1,0 +1,74 @@
+{
+  "y": "y",
+  "x": [
+    "x"
+  ],
+  "intercept": true,
+  "n": 30,
+  "dropped_incomplete": 0,
+  "coefficients": [
+    {
+      "name": "intercept",
+      "coef": 1.0,
+      "se": 0.0,
+      "t": null,
+      "p_two_sided": null
+    },
+    {
+      "name": "x",
+      "coef": 2.0,
+      "se": 0.0,
+      "t": null,
+      "p_two_sided": null
+    }
+  ],
+  "r2": 1.0,
+  "adj_r2": 1.0,
+  "rss": 0.0,
+  "tss": 8990.0,
+  "df_residual": 28,
+  "rmse": 0.0,
+  "residual_summary": {
+    "n": 30,
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "q1": 0.0,
+    "median": 0.0,
+    "q3": 0.0,
+    "max": 0.0
+  },
+  "residuals": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "note": "OLS with complete-case rows; standard errors use (X'X)^-1 * RSS/df. Perfect fit: F statistic is infinite."
+}

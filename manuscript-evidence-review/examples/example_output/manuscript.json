@@ -1,0 +1,190 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "case_id": "SELF-MSR-01",
+  "source_file": "manuscript.md",
+  "sha256": "64f5a1352ff81febdc6534af5203fb730e8908e9a56a5352e3600af663e1394b",
+  "method": "plain_text",
+  "title": "Effects of compound Z on plant growth under drought",
+  "n_chars": 1487,
+  "n_blocks": 7,
+  "sections": [
+    {
+      "section_id": "S1",
+      "title": "Effects of compound Z on plant growth under drought",
+      "level": 1,
+      "start": 0,
+      "end": 55,
+      "is_references": false
+    },
+    {
+      "section_id": "S2",
+      "title": "Abstract",
+      "level": 2,
+      "start": 55,
+      "end": 355,
+      "is_references": false
+    },
+    {
+      "section_id": "S3",
+      "title": "Introduction",
+      "level": 2,
+      "start": 355,
+      "end": 597,
+      "is_references": false
+    },
+    {
+      "section_id": "S4",
+      "title": "Methods",
+      "level": 2,
+      "start": 597,
+      "end": 783,
+      "is_references": false
+    },
+    {
+      "section_id": "S5",
+      "title": "Results",
+      "level": 2,
+      "start": 783,
+      "end": 1003,
+      "is_references": false
+    },
+    {
+      "section_id": "S6",
+      "title": "Discussion",
+      "level": 2,
+      "start": 1003,
+      "end": 1305,
+      "is_references": false
+    },
+    {
+      "section_id": "S7",
+      "title": "References",
+      "level": 2,
+      "start": 1305,
+      "end": 1487,
+      "is_references": true
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "B0001",
+      "section": "Abstract",
+      "section_id": "S2",
+      "text": "We investigated whether compound Z improves drought tolerance in wheat. In a greenhouse experiment with n = 120 plants, compound Z increased shoot biomass by 25% compared with controls (p = 0.04). These results suggest compound Z is a promising treatment for drought-prone agriculture.",
+      "start": 68,
+      "end": 353,
+      "line_start": 5,
+      "line_end": 5,
+      "n_chars": 285,
+      "n_words": 44,
+      "is_reference": false,
+      "is_abstract": true,
+      "is_heading": false
+    },
+    {
+      "block_id": "B0002",
+      "section": "Introduction",
+      "section_id": "S3",
+      "text": "Drought reduces crop yields. Previous work has shown that compound Z can affect root growth [1]. Smith et al. (2019) reported that compound Z doubles yield under field conditions [2]. However, the mechanism remains unclear.",
+      "start": 372,
+      "end": 595,
+      "line_start": 9,
+      "line_end": 9,
+      "n_chars": 223,
+      "n_words": 35,
+      "is_reference": false,
+      "is_abstract": false,
+      "is_heading": false
+    },
+    {
+      "block_id": "B0003",
+      "section": "Methods",
+      "section_id": "S4",
+      "text": "We grew 110 wheat plants in a greenhouse and assigned them to control or compound Z treatment. Shoot biomass was measured after 21 days. Plants were watered every two days.",
+      "start": 609,
+      "end": 781,
+      "line_start": 13,
+      "line_end": 13,
+      "n_chars": 172,
+      "n_words": 30,
+      "is_reference": false,
+      "is_abstract": false,
+      "is_heading": false
+    },
+    {
+      "block_id": "B0004",
+      "section": "Results",
+      "section_id": "S5",
+      "text": "Across n = 110 plants, compound Z increased shoot biomass by 18% compared with controls (p = 0.04). Root length was also higher in treated plants. The effect was consistent across three harvests (Figure 1).",
+      "start": 795,
+      "end": 1001,
+      "line_start": 17,
+      "line_end": 17,
+      "n_chars": 206,
+      "n_words": 35,
+      "is_reference": false,
+      "is_abstract": false,
+      "is_heading": false
+    },
+    {
+      "block_id": "B0005",
+      "section": "Discussion",
+      "section_id": "S6",
+      "text": "Our results show that compound Z improves drought tolerance. This is consistent with Jones [2] who found similar effects. A recent meta-analysis [3] also supports this. The study has limitations, including a single cultivar and one greenhouse. Future work should test field conditions.",
+      "start": 1018,
+      "end": 1303,
+      "line_start": 21,
+      "line_end": 21,
+      "n_chars": 285,
+      "n_words": 43,
+      "is_reference": false,
+      "is_abstract": false,
+      "is_heading": false
+    },
+    {
+      "block_id": "B0006",
+      "section": "References",
+      "section_id": "S7",
+      "text": "[1] Smith JA, et al. (2019). Compound Z and root growth in wheat. Journal of Plant Science.",
+      "start": 1320,
+      "end": 1411,
+      "line_start": 25,
+      "line_end": 25,
+      "n_chars": 91,
+      "n_words": 17,
+      "is_reference": true,
+      "is_abstract": false,
+      "is_heading": false
+    },
+    {
+      "block_id": "B0007",
+      "section": "References",
+      "section_id": "S7",
+      "text": "[2] Jones B. (2020). Drought responses in cereals. Agricultural Research.",
+      "start": 1413,
+      "end": 1486,
+      "line_start": 27,
+      "line_end": 27,
+      "n_chars": 73,
+      "n_words": 10,
+      "is_reference": true,
+      "is_abstract": false,
+      "is_heading": false
+    }
+  ],
+  "references": [
+    {
+      "ref_id": "1",
+      "text": "Smith JA, et al. (2019). Compound Z and root growth in wheat. Journal of Plant Science.",
+      "block_id": "B0006"
+    },
+    {
+      "ref_id": "2",
+      "text": "Jones B. (2020). Drought responses in cereals. Agricultural Research.",
+      "block_id": "B0007"
+    }
+  ]
+}

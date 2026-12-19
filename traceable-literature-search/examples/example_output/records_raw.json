@@ -1,0 +1,255 @@
+[
+  {
+    "record_id": "R001",
+    "provenance": {
+      "file": "case.json",
+      "json_path": "$.exports[0].results[0]",
+      "database": "OpenAlex",
+      "query": "concrete compressive strength curing age",
+      "rank": 1,
+      "hit_score": null
+    },
+    "fields": {
+      "title": "Compressive strength of concrete with curing age",
+      "abstract": "We test concrete compressive strength across curing ages 7, 28 and 90 days and find that strength increases with curing age in all mixtures.",
+      "authors": "Smith J",
+      "year": 2020,
+      "venue": "Materials",
+      "doi": "10.1000/a1"
+    },
+    "raw_keys": [
+      "abstract",
+      "authors",
+      "doi",
+      "title",
+      "venue",
+      "year"
+    ]
+  },
+  {
+    "record_id": "R002",
+    "provenance": {
+      "file": "case.json",
+      "json_path": "$.exports[0].results[1]",
+      "database": "OpenAlex",
+      "query": "concrete compressive strength curing age",
+      "rank": 2,
+      "hit_score": null
+    },
+    "fields": {
+      "title": "Effect of admixture X on concrete compressive strength",
+      "abstract": "A randomized trial of admixture X in 40 mixtures; compressive strength improved by 15% at 28 days.",
+      "authors": "Doe A",
+      "year": 2019,
+      "venue": "Cement and Concrete Research",
+      "doi": "10.1000/b2"
+    },
+    "raw_keys": [
+      "abstract",
+      "authors",
+      "doi",
+      "title",
+      "venue",
+      "year"
+    ]
+  },
+  {
+    "record_id": "R003",
+    "provenance": {
+      "file": "case.json",
+      "json_path": "$.exports[0].results[2]",
+      "database": "OpenAlex",
+      "query": "concrete compressive strength curing age",
+      "rank": 3,
+      "hit_score": null
+    },
+    "fields": {
+      "title": "Mechanical properties of concrete with admixture X",
+      "abstract": "We evaluate admixture X dosage levels and report workability and strength outcomes.",
+      "authors": "Doe A",
+      "year": 2022,
+      "venue": "Construction and Building Materials",
+      "doi": "10.1000/c3"
+    },
+    "raw_keys": [
+      "abstract",
+      "authors",
+      "doi",
+      "title",
+      "venue",
+      "year"
+    ]
+  },
+  {
+    "record_id": "R004",
+    "provenance": {
+      "file": "case.json",
+      "json_path": "$.exports[0].results[3]",
+      "database": "OpenAlex",
+      "query": "concrete compressive strength curing age",
+      "rank": 4,
+      "hit_score": null
+    },
+    "fields": {
+      "title": "A review of sustainable concrete materials",
+      "abstract": "A review of sustainable concrete materials and admixtures, not an experiment.",
+      "authors": "Lee K",
+      "year": 2018,
+      "venue": "Sustainability",
+      "doi": "10.1000/d4"
+    },
+    "raw_keys": [
+      "abstract",
+      "authors",
+      "doi",
+      "title",
+      "venue",
+      "year"
+    ]
+  },
+  {
+    "record_id": "R005",
+    "provenance": {
+      "file": "case.json",
+      "json_path": "$.exports[2].results[0]",
+      "database": "PubMed",
+      "query": "concrete admixture compressive strength",
+      "rank": 1,
+      "hit_score": null
+    },
+    "fields": {
+      "title": "Compressive strength of concrete with curing age",
+      "abstract": "We test concrete compressive strength across curing ages 7, 28 and 90 days and find that strength increases with curing age in all mixtures.",
+      "authors": "Smith J",
+      "year": 2021,
+      "venue": "Materials Letters",
+      "doi": "10.1000/a1"
+    },
+    "raw_keys": [
+      "abstract",
+      "authors",
+      "doi",
+      "title",
+      "venue",
+      "year"
+    ]
+  },
+  {
+    "record_id": "R006",
+    "provenance": {
+      "file": "case.json",
+      "json_path": "$.exports[2].results[1]",
+      "database": "PubMed",
+      "query": "concrete admixture compressive strength",
+      "rank": 2,
+      "hit_score": null
+    },
+    "fields": {
+      "title": "Concrete strength dataset from 2015",
+      "abstract": "A dataset of concrete strength measurements without a new experiment.",
+      "authors": "Kim S",
+      "year": 2015,
+      "venue": "Data in Brief",
+      "doi": "10.1000/e5"
+    },
+    "raw_keys": [
+      "abstract",
+      "authors",
+      "doi",
+      "title",
+      "venue",
+      "year"
+    ]
+  },
+  {
+    "record_id": "R007",
+    "provenance": {
+      "file": "case.json",
+      "json_path": "$.exports[2].results[2]",
+      "database": "PubMed",
+      "query": "concrete admixture compressive strength",
+      "rank": 3,
+      "hit_score": null
+    },
+    "fields": {
+      "title": "A review of sustainable concrete materials",
+      "abstract": "An opinion piece on sustainable concrete materials, not an experiment.",
+      "authors": "Lee Q",
+      "year": 2019,
+      "venue": "Sustainability",
+      "doi": "10.1000/f6"
+    },
+    "raw_keys": [
+      "abstract",
+      "authors",
+      "doi",
+      "title",
+      "venue",
+      "year"
+    ]
+  },
+  {
+    "record_id": "R008",
+    "provenance": {
+      "file": "case.json",
+      "json_path": "$.exports[2].results[3]",
+      "database": "PubMed",
+      "query": "concrete admixture compressive strength",
+      "rank": 4,
+      "hit_score": null
+    },
+    "fields": {
+      "title": "Curing age and concrete strength: a systematic experiment",
+      "abstract": "Curing age strongly increases concrete compressive strength in a systematic experiment.",
+      "authors": "Smith J",
+      "year": 2021,
+      "venue": "Materials",
+      "doi": "10.1000/g7"
+    },
+    "raw_keys": [
+      "abstract",
+      "authors",
+      "doi",
+      "title",
+      "venue",
+      "year"
+    ]
+  },
+  {
+    "record_id": "R009",
+    "provenance": {
+      "file": "extra_export.json",
+      "json_path": "$.results[0]",
+      "database": "SemanticScholar",
+      "query": "concrete strength record",
+      "rank": 1,
+      "hit_score": null
+    },
+    "fields": {
+      "title": "Unclear record about concrete",
+      "year": 2017
+    },
+    "raw_keys": [
+      "note",
+      "title",
+      "year"
+    ]
+  },
+  {
+    "record_id": "R010",
+    "provenance": {
+      "file": "paper_g7.txt",
+      "json_path": null,
+      "database": "provided_paper",
+      "query": null,
+      "rank": null,
+      "extraction": "txt"
+    },
+    "fields": {
+      "title": "Curing age and concrete strength: a systematic experiment",
+      "fulltext": "Curing age and concrete strength: a systematic experiment\n\nDOI: 10.1000/g7\n\nAbstract\nCuring age strongly increases concrete compressive strength in a systematic experiment.\n\n1 Introduction\nConcrete compressive strength is a key property of concrete mixtures. Many studies examine curing age and admixture X but differ in mixture design and reporting. This experiment measures compressive strength at curing ages of 7, 28, 60 and 90 days under a fixed protocol, with 40 concrete specimens and three replicate batches per condition.\n\n2 Methods\nSpecimens were cured at 20 degrees Celsius and 95 percent relative humidity. Compressive strength was measured on a hydraulic press with a 0.5 MPa resolution. The primary outcome is mean compressive strength in MPa; uncertainty is reported as a 95 percent confidence interval over the replicate batches. Dosage of admixture X was fixed at the vendor recommended level for the admixture arm and zero for the control arm.\n\n3 Results\nIn the full experiment, curing age strongly increased concrete compressive strength: mean strength rose from 18 MPa at 7 days to 41 MPa at 90 days, while admixture X added a smaller but consistent gain at every curing age. Effect sizes and batch-level variability are reported in the supplementary tables.\n\n4 Discussion\nThe results support the hypothesis that curing age is the dominant factor for the studied mixtures and that admixture X provides an additional modest improvement. Limitations: a single laboratory, one cement type, and only one admixture X dosage were tested. No claim about generalization to other admixtures or field conditions is made in this report.\n",
+      "doi": "10.1000/g7"
+    },
+    "raw_keys": []
+  }
+]

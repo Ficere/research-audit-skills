@@ -1,0 +1,41 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "case_id": "SELF-LIT-01",
+  "input_dir": "work/selfcheck/input",
+  "n_questions": 1,
+  "n_queries": 4,
+  "n_records_raw": 10,
+  "n_opinions": 2,
+  "n_opinions_flagged_fixture": 2,
+  "n_records_with_abstract": 8,
+  "n_records_with_fulltext": 1,
+  "databases_seen": [
+    "OpenAlex",
+    "PubMed",
+    "SemanticScholar",
+    "provided_paper"
+  ],
+  "fulltext_files": [
+    {
+      "path": "paper_g7.txt",
+      "sha256": "84a4e99ae651ea632a4c1cbfd5a7746217daa6097e1b1230c78a7b06fa423032",
+      "method": "txt",
+      "chars": 1646,
+      "record_id": "R010"
+    }
+  ],
+  "criteria_found": [],
+  "notes": [],
+  "records_missing": {
+    "title": 0,
+    "authors": 2,
+    "year": 1,
+    "venue": 2,
+    "doi": 1,
+    "abstract": 2,
+    "fulltext": 9
+  }
+}

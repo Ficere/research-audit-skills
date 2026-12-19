@@ -1,0 +1,147 @@
+{
+  "skill": {
+    "name": "analysis-evidence-ledger",
+    "version": "1.0.0"
+  },
+  "n_records_raw": 10,
+  "n_unique_clusters": 8,
+  "n_merged_records": 2,
+  "n_clusters_with_field_conflicts": 1,
+  "n_clusters_needing_arbitration": 3,
+  "title_collisions_not_merged": [
+    {
+      "title": "a review of sustainable concrete materials",
+      "record_ids": [
+        "R004",
+        "R007"
+      ],
+      "first_authors": [
+        "k",
+        "q"
+      ],
+      "years": [
+        2018,
+        2019
+      ],
+      "reason": "same_title_different_first_author"
+    }
+  ],
+  "record_to_cluster": {
+    "R001": "C001",
+    "R005": "C001",
+    "R002": "C002",
+    "R003": "C003",
+    "R004": "C004",
+    "R006": "C005",
+    "R007": "C006",
+    "R008": "C007",
+    "R010": "C007",
+    "R009": "C008"
+  },
+  "rules": [
+    "merge on shared DOI/PMID/arXiv identifier",
+    "merge on normalized title + same year",
+    "merge on normalized title + same first author + |year diff| <= 1",
+    "same title + different first author is kept separate and flagged for human arbitration",
+    "conflicting fields inside a cluster are recorded, never silently resolved"
+  ],
+  "clusters": [
+    {
+      "cluster_id": "C001",
+      "title": "Compressive strength of concrete with curing age",
+      "year": 2020,
+      "doi": "10.1000/a1",
+      "members": [
+        "R001",
+        "R005"
+      ],
+      "needs_human_arbitration": true,
+      "arbitration_reasons": [
+        "field_conflict:venue",
+        "field_conflict:year"
+      ]
+    },
+    {
+      "cluster_id": "C002",
+      "title": "Effect of admixture X on concrete compressive strength",
+      "year": 2019,
+      "doi": "10.1000/b2",
+      "members": [
+        "R002"
+      ],
+      "needs_human_arbitration": false,
+      "arbitration_reasons": []
+    },
+    {
+      "cluster_id": "C003",
+      "title": "Mechanical properties of concrete with admixture X",
+      "year": 2022,
+      "doi": "10.1000/c3",
+      "members": [
+        "R003"
+      ],
+      "needs_human_arbitration": false,
+      "arbitration_reasons": []
+    },
+    {
+      "cluster_id": "C004",
+      "title": "A review of sustainable concrete materials",
+      "year": 2018,
+      "doi": "10.1000/d4",
+      "members": [
+        "R004"
+      ],
+      "needs_human_arbitration": true,
+      "arbitration_reasons": [
+        "same_title_different_first_author"
+      ]
+    },
+    {
+      "cluster_id": "C005",
+      "title": "Concrete strength dataset from 2015",
+      "year": 2015,
+      "doi": "10.1000/e5",
+      "members": [
+        "R006"
+      ],
+      "needs_human_arbitration": false,
+      "arbitration_reasons": []
+    },
+    {
+      "cluster_id": "C006",
+      "title": "A review of sustainable concrete materials",
+      "year": 2019,
+      "doi": "10.1000/f6",
+      "members": [
+        "R007"
+      ],
+      "needs_human_arbitration": true,
+      "arbitration_reasons": [
+        "same_title_different_first_author"
+      ]
+    },
+    {
+      "cluster_id": "C007",
+      "title": "Curing age and concrete strength: a systematic experiment",
+      "year": 2021,
+      "doi": "10.1000/g7",
+      "members": [
+        "R008",
+        "R010"
+      ],
+      "needs_human_arbitration": false,
+      "arbitration_reasons": []
+    },
+    {
+      "cluster_id": "C008",
+      "title": "Unclear record about concrete",
+      "year": 2017,
+      "doi": null,
+      "members": [
+        "R009"
+      ],
+      "needs_human_arbitration": false,
+      "arbitration_reasons": []
+    }
+  ]
+}

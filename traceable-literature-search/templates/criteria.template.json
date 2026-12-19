@@ -1,0 +1,15 @@
+{
+  "question_id": "Q1",
+  "facets": {
+    "population": {"description": "<研究对象>", "terms": ["<term>", "<synonym>"]},
+    "intervention": {"description": "<干预/暴露>", "terms": ["<term>", "<synonym>"]},
+    "outcome": {"description": "<结局>", "terms": ["<term>", "<synonym>"]},
+    "study_design": {"description": "<研究设计>", "terms": ["<term>"]}
+  },
+  "year_min": 2015,
+  "preferred_designs": ["experiment", "trial", "cohort"],
+  "weights": {"facet_coverage": 0.40, "evidence_strength": 0.25, "metadata_completeness": 0.15,
+              "design_match": 0.10, "recency": 0.10},
+  "inclusion_criteria": ["<criterion>"],
+  "exclusion_criteria": ["<criterion>"]
+}

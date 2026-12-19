@@ -1,0 +1,115 @@
+{
+  "n_rows": 30,
+  "columns": [
+    "x",
+    "y"
+  ],
+  "missing_requested_columns": [],
+  "stats": {
+    "x": {
+      "n_total": 30,
+      "n_missing": 0,
+      "n_non_missing": 30,
+      "n_unique": 30,
+      "n": 30,
+      "mean": 15.5,
+      "sd": 8.803408430829505,
+      "min": 1.0,
+      "q1": 8.25,
+      "median": 15.5,
+      "q3": 22.75,
+      "max": 30.0,
+      "type": "numeric"
+    },
+    "y": {
+      "n_total": 30,
+      "n_missing": 0,
+      "n_non_missing": 30,
+      "n_unique": 30,
+      "n": 30,
+      "mean": 32.0,
+      "sd": 17.60681686165901,
+      "min": 3.0,
+      "q1": 17.5,
+      "median": 32.0,
+      "q3": 46.5,
+      "max": 61.0,
+      "type": "numeric"
+    }
+  },
+  "groupby": [
+    "site"
+  ],
+  "groups": {
+    "A": {
+      "n_rows": 15,
+      "stats": {
+        "x": {
+          "n_total": 15,
+          "n_missing": 0,
+          "n_non_missing": 15,
+          "n_unique": 15,
+          "n": 15,
+          "mean": 8.0,
+          "sd": 4.47213595499958,
+          "min": 1.0,
+          "q1": 4.5,
+          "median": 8.0,
+          "q3": 11.5,
+          "max": 15.0,
+          "type": "numeric"
+        },
+        "y": {
+          "n_total": 15,
+          "n_missing": 0,
+          "n_non_missing": 15,
+          "n_unique": 15,
+          "n": 15,
+          "mean": 17.0,
+          "sd": 8.94427190999916,
+          "min": 3.0,
+          "q1": 10.0,
+          "median": 17.0,
+          "q3": 24.0,
+          "max": 31.0,
+          "type": "numeric"
+        }
+      }
+    },
+    "B": {
+      "n_rows": 15,
+      "stats": {
+        "x": {
+          "n_total": 15,
+          "n_missing": 0,
+          "n_non_missing": 15,
+          "n_unique": 15,
+          "n": 15,
+          "mean": 23.0,
+          "sd": 4.47213595499958,
+          "min": 16.0,
+          "q1": 19.5,
+          "median": 23.0,
+          "q3": 26.5,
+          "max": 30.0,
+          "type": "numeric"
+        },
+        "y": {
+          "n_total": 15,
+          "n_missing": 0,
+          "n_non_missing": 15,
+          "n_unique": 15,
+          "n": 15,
+          "mean": 47.0,
+          "sd": 8.94427190999916,
+          "min": 33.0,
+          "q1": 40.0,
+          "median": 47.0,
+          "q3": 54.0,
+          "max": 61.0,
+          "type": "numeric"
+        }
+      }
+    }
+  }
+}

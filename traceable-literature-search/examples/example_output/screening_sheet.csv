@@ -1,0 +1,9 @@
+cluster_id,decision_placeholder,title,year,authors_short,venue,doi,databases,n_members,has_fulltext,needs_human_arbitration,abstract_snippet,signal_population,signal_exposure,signal_intervention,signal_outcome,decision,reason_codes,facets_matched,evidence_quotes,confidence,notes
+C001,TODO,Compressive strength of concrete with curing age,2020,Smith J,Materials,10.1000/a1,OpenAlex;PubMed,2,False,True,"We test concrete compressive strength across curing ages 7, 28 and 90 days and find that strength increases with curing age in all mixtures.",1,3,0,2,,,,,,
+C002,TODO,Effect of admixture X on concrete compressive strength,2019,Doe A,Cement and Concrete Research,10.1000/b2,OpenAlex,1,False,False,A randomized trial of admixture X in 40 mixtures; compressive strength improved by 15% at 28 days.,1,0,2,2,,,,,,
+C003,TODO,Mechanical properties of concrete with admixture X,2022,Doe A,Construction and Building Materials,10.1000/c3,OpenAlex,1,False,False,We evaluate admixture X dosage levels and report workability and strength outcomes.,1,0,2,1,,,,,,
+C004,TODO,A review of sustainable concrete materials,2018,Lee K,Sustainability,10.1000/d4,OpenAlex,1,False,True,"A review of sustainable concrete materials and admixtures, not an experiment.",1,0,1,0,,,,,,
+C005,TODO,Concrete strength dataset from 2015,2015,Kim S,Data in Brief,10.1000/e5,PubMed,1,False,False,A dataset of concrete strength measurements without a new experiment.,1,0,0,1,,,,,,
+C006,TODO,A review of sustainable concrete materials,2019,Lee Q,Sustainability,10.1000/f6,PubMed,1,False,True,"An opinion piece on sustainable concrete materials, not an experiment.",1,0,0,0,,,,,,
+C007,TODO,Curing age and concrete strength: a systematic experiment,2021,Smith J,Materials,10.1000/g7,PubMed;provided_paper,2,True,False,Curing age strongly increases concrete compressive strength in a systematic experiment.,1,3,2,2,,,,,,
+C008,TODO,Unclear record about concrete,2017,,,,SemanticScholar,1,False,False,,1,0,0,0,,,,,,

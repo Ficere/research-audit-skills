@@ -1,0 +1,28 @@
+{
+  "query": "SELECT site, COUNT(*) AS n, AVG(y) AS mean_y FROM measurements_raw GROUP BY site ORDER BY site",
+  "params": [],
+  "columns": [
+    "site",
+    "n",
+    "mean_y"
+  ],
+  "n_rows": 3,
+  "truncated": false,
+  "rows": [
+    {
+      "site": "A",
+      "n": 3,
+      "mean_y": 7.0
+    },
+    {
+      "site": "B",
+      "n": 2,
+      "mean_y": 8.0
+    },
+    {
+      "site": "C",
+      "n": 1,
+      "mean_y": 11.0
+    }
+  ]
+}

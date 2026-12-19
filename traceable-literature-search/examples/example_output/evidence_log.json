@@ -1,0 +1,229 @@
+{
+  "case_id": "SELF-LIT-01",
+  "entries": [
+    {
+      "stage": "ingest",
+      "inputs": [
+        "case.json",
+        "extra_export.json",
+        "paper_g7.txt",
+        "task.md"
+      ],
+      "n_questions": 1,
+      "n_queries": 4,
+      "n_records_raw": 10,
+      "n_opinions": 2,
+      "notes": []
+    },
+    {
+      "stage": "dedupe",
+      "n_records_raw": 10,
+      "n_unique_clusters": 8,
+      "rules": [
+        "merge on shared DOI/PMID/arXiv identifier",
+        "merge on normalized title + same year",
+        "merge on normalized title + same first author + |year diff| <= 1",
+        "same title + different first author is kept separate and flagged for human arbitration",
+        "conflicting fields inside a cluster are recorded, never silently resolved"
+      ],
+      "record_to_cluster": {
+        "R001": "C001",
+        "R005": "C001",
+        "R002": "C002",
+        "R003": "C003",
+        "R004": "C004",
+        "R006": "C005",
+        "R007": "C006",
+        "R008": "C007",
+        "R010": "C007",
+        "R009": "C008"
+      },
+      "title_collisions": [
+        {
+          "title": "a review of sustainable concrete materials",
+          "record_ids": [
+            "R004",
+            "R007"
+          ],
+          "first_authors": [
+            "k",
+            "q"
+          ],
+          "years": [
+            2018,
+            2019
+          ],
+          "reason": "same_title_different_first_author"
+        }
+      ]
+    },
+    {
+      "stage": "screening",
+      "criteria_source": "work/criteria.json",
+      "coverage": {
+        "n_clusters": 8,
+        "n_screened": 8,
+        "n_include": 3,
+        "n_maybe": 1,
+        "n_exclude": 4,
+        "all_records_screened": true
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "decisions": [
+        {
+          "cluster_id": "C001",
+          "decision": "include",
+          "reason_codes": [],
+          "facets_matched": [
+            "population",
+            "exposure",
+            "outcome"
+          ],
+          "evidence": [
+            {
+              "quote": "strength increases with curing age in all mixtures",
+              "locator": "abstract",
+              "verified": true
+            }
+          ],
+          "confidence": 0.8
+        },
+        {
+          "cluster_id": "C002",
+          "decision": "include",
+          "reason_codes": [],
+          "facets_matched": [
+            "population",
+            "intervention",
+            "outcome"
+          ],
+          "evidence": [
+            {
+              "quote": "compressive strength improved by 15% at 28 days",
+              "locator": "abstract",
+              "verified": true
+            }
+          ],
+          "confidence": 0.75
+        },
+        {
+          "cluster_id": "C003",
+          "decision": "maybe",
+          "reason_codes": [],
+          "facets_matched": [
+            "population",
+            "intervention"
+          ],
+          "evidence": [
+            {
+              "quote": "We evaluate admixture X dosage levels",
+              "locator": "abstract",
+              "verified": true
+            }
+          ],
+          "confidence": 0.5
+        },
+        {
+          "cluster_id": "C004",
+          "decision": "exclude",
+          "reason_codes": [
+            "opinion_or_nonresearch"
+          ],
+          "facets_matched": [],
+          "evidence": [],
+          "confidence": null
+        },
+        {
+          "cluster_id": "C005",
+          "decision": "exclude",
+          "reason_codes": [
+            "wrong_study_design"
+          ],
+          "facets_matched": [],
+          "evidence": [],
+          "confidence": null
+        },
+        {
+          "cluster_id": "C006",
+          "decision": "exclude",
+          "reason_codes": [
+            "opinion_or_nonresearch"
+          ],
+          "facets_matched": [],
+          "evidence": [],
+          "confidence": null
+        },
+        {
+          "cluster_id": "C007",
+          "decision": "include",
+          "reason_codes": [],
+          "facets_matched": [
+            "population",
+            "exposure",
+            "outcome"
+          ],
+          "evidence": [
+            {
+              "quote": "curing age strongly increased concrete compressive strength",
+              "locator": "fulltext",
+              "verified": true
+            }
+          ],
+          "confidence": 0.9
+        },
+        {
+          "cluster_id": "C008",
+          "decision": "exclude",
+          "reason_codes": [
+            "insufficient_metadata"
+          ],
+          "facets_matched": [],
+          "evidence": [],
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "stage": "ranking",
+      "weights": {
+        "facet_coverage": 0.4,
+        "evidence_strength": 0.25,
+        "metadata_completeness": 0.15,
+        "design_match": 0.1,
+        "recency": 0.1
+      },
+      "formula": "score = facet_coverage*w1 + evidence_strength*w2 + metadata_completeness*w3 + + design_match*w4 + recency*w5 (weights from criteria.json or defaults)",
+      "included": [
+        {
+          "rank": 1,
+          "cluster_id": "C007",
+          "score": 0.9
+        },
+        {
+          "rank": 2,
+          "cluster_id": "C001",
+          "score": 0.8
+        },
+        {
+          "rank": 3,
+          "cluster_id": "C002",
+          "score": 0.8
+        }
+      ]
+    },
+    {
+      "stage": "conflicts",
+      "n_conflicts": 4,
+      "unresolved": [
+        "K001",
+        "K002",
+        "K003",
+        "K004"
+      ]
+    }
+  ]
+}
