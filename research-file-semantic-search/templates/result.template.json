@@ -1,0 +1,41 @@
+{
+  "_about": "result.template.json — shape of /app/output/result.json (written by compose_outputs.py). Contract fields are copied to the top level as field -> relative filename.",
+  "case_id": "CASE-ID",
+  "status": "ok | partial | failed",
+  "generated_at": "2026-01-01T00:00:00Z",
+  "summary": {
+    "documents": 9,
+    "indexed": 7,
+    "needs_ocr": 1,
+    "inaccessible": 1,
+    "unsupported": 0,
+    "works": 6,
+    "duplicates": 1,
+    "aliases": 1,
+    "questions": 5,
+    "answered": 3,
+    "partial": 0,
+    "not_found": 1,
+    "needs_review": 1,
+    "hits": 12,
+    "issues": 5,
+    "verification_errors": 0
+  },
+  "outputs": {
+    "answers": "answers.json",
+    "report": "search_report.md",
+    "library_index": "library_index.json",
+    "evidence": "evidence.json",
+    "issues": "issues.json",
+    "operations_log": "operations_log.json"
+  },
+  "answer_status": {"Q1": "answered", "Q2": "answered", "Q3": "not_found"},
+  "library": {"documents": 9, "works": 6, "duplicates": 1, "aliases": 1, "summary": {}},
+  "evidence": {"hits": 12, "independent_sources": ["W001", "W002"]},
+  "issues": [],
+  "limitations": [],
+  "sources": {"input_dir": "/input", "case_json": "/input/case.json", "task_md": "/input/task.md", "documents": []},
+  "run": {"skill": "research-file-semantic-search", "skill_version": "1.0.0", "work_dir": "/app/work", "python": "3.12.x"},
+  "answers": "answers.json",
+  "report": "search_report.md"
+}

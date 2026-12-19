@@ -1,0 +1,535 @@
+{
+  "case_id": "EXAMPLE-139745c7",
+  "generated_at": "2026-12-19T00:48:08Z",
+  "input_dir": "outputs/examples/synthetic_case/input",
+  "summary": {
+    "files": 5,
+    "indexed": 5,
+    "needs_ocr": 0,
+    "inaccessible": 0,
+    "parse_failed": 0,
+    "empty_text": 0,
+    "unsupported": 0,
+    "blocks": 27,
+    "text_chars": 819,
+    "by_type": {
+      "markdown": 4,
+      "json": 1
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "D001",
+      "path": "library/buffer_recipe_v1.md",
+      "name": "buffer_recipe_v1.md",
+      "ext": ".md",
+      "type": "markdown",
+      "size": 263,
+      "sha256": "48521b003413aaf4b64e1758a66f7ea1fc378b7f95daa35de3ca15fc94c77acd",
+      "readable": true,
+      "mode": "0o644",
+      "status": "indexed",
+      "blocks": 5,
+      "pages": null,
+      "text_chars": 146,
+      "title": "Buffer Recipe Notes",
+      "metadata": {
+        "title": "Buffer Recipe Notes",
+        "project": "PRJ-A",
+        "year": "2022",
+        "batch": "B1",
+        "version": "1",
+        "doc_type": "notes"
+      },
+      "metadata_provenance": {
+        "title": "embedded",
+        "project": "embedded",
+        "year": "embedded",
+        "batch": "embedded",
+        "version": "embedded",
+        "doc_type": "embedded"
+      },
+      "inferred": {},
+      "extraction_route": "stdlib-text",
+      "errors": [],
+      "sidecar": null
+    },
+    {
+      "doc_id": "D002",
+      "path": "library/buffer_recipe_v2.md",
+      "name": "buffer_recipe_v2.md",
+      "ext": ".md",
+      "type": "markdown",
+      "size": 316,
+      "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+      "readable": true,
+      "mode": "0o644",
+      "status": "indexed",
+      "blocks": 7,
+      "pages": null,
+      "text_chars": 192,
+      "title": "Buffer Recipe Notes",
+      "metadata": {
+        "title": "Buffer Recipe Notes",
+        "project": "PRJ-A",
+        "year": "2023",
+        "batch": "B2",
+        "version": "2",
+        "doc_type": "notes"
+      },
+      "metadata_provenance": {
+        "title": "embedded",
+        "project": "embedded",
+        "year": "embedded",
+        "batch": "embedded",
+        "version": "embedded",
+        "doc_type": "embedded"
+      },
+      "inferred": {},
+      "extraction_route": "stdlib-text",
+      "errors": [],
+      "sidecar": null
+    },
+    {
+      "doc_id": "D003",
+      "path": "library/buffer_recipe_v2_copy.md",
+      "name": "buffer_recipe_v2_copy.md",
+      "ext": ".md",
+      "type": "markdown",
+      "size": 316,
+      "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+      "readable": true,
+      "mode": "0o644",
+      "status": "indexed",
+      "blocks": 7,
+      "pages": null,
+      "text_chars": 192,
+      "title": "Buffer Recipe Notes",
+      "metadata": {
+        "title": "Buffer Recipe Notes",
+        "project": "PRJ-A",
+        "year": "2023",
+        "batch": "B2",
+        "version": "2",
+        "doc_type": "notes"
+      },
+      "metadata_provenance": {
+        "title": "embedded",
+        "project": "embedded",
+        "year": "embedded",
+        "batch": "embedded",
+        "version": "embedded",
+        "doc_type": "embedded"
+      },
+      "inferred": {},
+      "extraction_route": "stdlib-text",
+      "errors": [],
+      "sidecar": null
+    },
+    {
+      "doc_id": "D004",
+      "path": "library/culture_log.json",
+      "name": "culture_log.json",
+      "ext": ".json",
+      "type": "json",
+      "size": 211,
+      "sha256": "e0ea03169e6a8c541440d8128dc4266c298c2b1c3f92650e8c7f4bc6df1a1386",
+      "readable": true,
+      "mode": "0o644",
+      "status": "indexed",
+      "blocks": 5,
+      "pages": null,
+      "text_chars": 138,
+      "title": "Cell culture log",
+      "metadata": {
+        "title": "Cell culture log",
+        "year": 2022,
+        "project": "PRJ-B",
+        "doc_type": "log"
+      },
+      "metadata_provenance": {
+        "title": "embedded",
+        "year": "embedded",
+        "project": "embedded",
+        "doc_type": "case.json"
+      },
+      "inferred": {},
+      "extraction_route": "stdlib-json",
+      "errors": [],
+      "sidecar": null
+    },
+    {
+      "doc_id": "D005",
+      "path": "library/version_notes.md",
+      "name": "version_notes.md",
+      "ext": ".md",
+      "type": "markdown",
+      "size": 161,
+      "sha256": "081eee920f2a8c935ecf58fe56f8f37f7b206583c7a7446d2c7e36d3852cb7ac",
+      "readable": true,
+      "mode": "0o644",
+      "status": "indexed",
+      "blocks": 3,
+      "pages": null,
+      "text_chars": 151,
+      "title": "Version notes",
+      "metadata": {
+        "project": "PRJ-A",
+        "year": 2023,
+        "doc_type": "notes",
+        "title": "Version notes"
+      },
+      "metadata_provenance": {
+        "project": "case.json",
+        "year": "case.json",
+        "doc_type": "case.json",
+        "title": "first_heading"
+      },
+      "inferred": {},
+      "extraction_route": "stdlib-text",
+      "errors": [],
+      "sidecar": null
+    }
+  ],
+  "works": [
+    {
+      "work_id": "W001",
+      "title": "Buffer Recipe Notes",
+      "canonical_doc_id": "D002",
+      "latest_doc_id": "D002",
+      "members": [
+        {
+          "doc_id": "D001",
+          "path": "library/buffer_recipe_v1.md",
+          "sha256": "48521b003413aaf4b64e1758a66f7ea1fc378b7f95daa35de3ca15fc94c77acd",
+          "version": "1",
+          "work_id": "W001",
+          "canonical_doc_id": "D002",
+          "version_key": [
+            1,
+            1,
+            0
+          ],
+          "role": "version",
+          "status": "indexed",
+          "readable": true,
+          "independent": false,
+          "supersedes": null,
+          "superseded_by": null,
+          "content_copy_of": null
+        },
+        {
+          "doc_id": "D002",
+          "path": "library/buffer_recipe_v2.md",
+          "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+          "version": "2",
+          "work_id": "W001",
+          "canonical_doc_id": "D002",
+          "version_key": [
+            1,
+            2,
+            0
+          ],
+          "role": "canonical",
+          "status": "indexed",
+          "readable": true,
+          "independent": true,
+          "supersedes": "D001",
+          "superseded_by": null,
+          "content_copy_of": null
+        },
+        {
+          "doc_id": "D003",
+          "path": "library/buffer_recipe_v2_copy.md",
+          "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+          "version": "2",
+          "work_id": "W001",
+          "canonical_doc_id": "D002",
+          "version_key": [
+            1,
+            2,
+            0
+          ],
+          "role": "alias",
+          "status": "indexed",
+          "readable": true,
+          "independent": false,
+          "supersedes": null,
+          "superseded_by": null,
+          "content_copy_of": "D002"
+        }
+      ],
+      "version_order": [
+        "D001",
+        "D002"
+      ],
+      "duplicates": [
+        "D003"
+      ],
+      "conflicts": [
+        {
+          "field": "year",
+          "values": {
+            "D001": "2022",
+            "D002": "2023",
+            "D003": "2023"
+          },
+          "resolution": "work-level metadata prefers canonical doc D002; others kept for audit"
+        },
+        {
+          "field": "batch",
+          "values": {
+            "D001": "B1",
+            "D002": "B2",
+            "D003": "B2"
+          },
+          "resolution": "work-level metadata prefers canonical doc D002; others kept for audit"
+        },
+        {
+          "field": "version",
+          "values": {
+            "D001": "1",
+            "D002": "2",
+            "D003": "2"
+          },
+          "resolution": "work-level metadata prefers canonical doc D002; others kept for audit"
+        }
+      ],
+      "explicit_notes": [],
+      "sim_pairs": []
+    },
+    {
+      "work_id": "W002",
+      "title": "Cell culture log",
+      "canonical_doc_id": "D004",
+      "latest_doc_id": "D004",
+      "members": [
+        {
+          "doc_id": "D004",
+          "path": "library/culture_log.json",
+          "sha256": "e0ea03169e6a8c541440d8128dc4266c298c2b1c3f92650e8c7f4bc6df1a1386",
+          "version": null,
+          "work_id": "W002",
+          "canonical_doc_id": "D004",
+          "version_key": null,
+          "role": "canonical",
+          "status": "indexed",
+          "readable": true,
+          "independent": true,
+          "supersedes": null,
+          "superseded_by": null,
+          "content_copy_of": null
+        }
+      ],
+      "version_order": [
+        "D004"
+      ],
+      "duplicates": [],
+      "conflicts": [],
+      "explicit_notes": [],
+      "sim_pairs": []
+    },
+    {
+      "work_id": "W003",
+      "title": "Version notes",
+      "canonical_doc_id": "D005",
+      "latest_doc_id": "D005",
+      "members": [
+        {
+          "doc_id": "D005",
+          "path": "library/version_notes.md",
+          "sha256": "081eee920f2a8c935ecf58fe56f8f37f7b206583c7a7446d2c7e36d3852cb7ac",
+          "version": null,
+          "work_id": "W003",
+          "canonical_doc_id": "D005",
+          "version_key": null,
+          "role": "canonical",
+          "status": "indexed",
+          "readable": true,
+          "independent": true,
+          "supersedes": null,
+          "superseded_by": null,
+          "content_copy_of": null
+        }
+      ],
+      "version_order": [
+        "D005"
+      ],
+      "duplicates": [],
+      "conflicts": [],
+      "explicit_notes": [],
+      "sim_pairs": []
+    }
+  ],
+  "duplicates": [
+    {
+      "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+      "docs": [
+        "D002",
+        "D003"
+      ],
+      "canonical": "D002"
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "buffer_recipe_v2_copy.md",
+      "target": "buffer_recipe_v2.md",
+      "alias_doc": "D003",
+      "target_doc": "D002",
+      "source": "case.aliases",
+      "resolved": true
+    }
+  ],
+  "version_note_directives": [
+    {
+      "kind": "copy",
+      "docs": [
+        "D003",
+        "D002"
+      ],
+      "raw": "- buffer_recipe_v2_copy.md is a duplicate copy of buffer_recipe_v2.md."
+    }
+  ],
+  "unresolved_version_notes": [],
+  "doc_membership": {
+    "D001": {
+      "doc_id": "D001",
+      "path": "library/buffer_recipe_v1.md",
+      "sha256": "48521b003413aaf4b64e1758a66f7ea1fc378b7f95daa35de3ca15fc94c77acd",
+      "version": "1",
+      "work_id": "W001",
+      "canonical_doc_id": "D002",
+      "version_key": [
+        1,
+        1,
+        0
+      ],
+      "role": "version",
+      "status": "indexed",
+      "readable": true,
+      "independent": false,
+      "supersedes": null,
+      "superseded_by": null,
+      "content_copy_of": null
+    },
+    "D002": {
+      "doc_id": "D002",
+      "path": "library/buffer_recipe_v2.md",
+      "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+      "version": "2",
+      "work_id": "W001",
+      "canonical_doc_id": "D002",
+      "version_key": [
+        1,
+        2,
+        0
+      ],
+      "role": "canonical",
+      "status": "indexed",
+      "readable": true,
+      "independent": true,
+      "supersedes": "D001",
+      "superseded_by": null,
+      "content_copy_of": null
+    },
+    "D003": {
+      "doc_id": "D003",
+      "path": "library/buffer_recipe_v2_copy.md",
+      "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+      "version": "2",
+      "work_id": "W001",
+      "canonical_doc_id": "D002",
+      "version_key": [
+        1,
+        2,
+        0
+      ],
+      "role": "alias",
+      "status": "indexed",
+      "readable": true,
+      "independent": false,
+      "supersedes": null,
+      "superseded_by": null,
+      "content_copy_of": "D002"
+    },
+    "D004": {
+      "doc_id": "D004",
+      "path": "library/culture_log.json",
+      "sha256": "e0ea03169e6a8c541440d8128dc4266c298c2b1c3f92650e8c7f4bc6df1a1386",
+      "version": null,
+      "work_id": "W002",
+      "canonical_doc_id": "D004",
+      "version_key": null,
+      "role": "canonical",
+      "status": "indexed",
+      "readable": true,
+      "independent": true,
+      "supersedes": null,
+      "superseded_by": null,
+      "content_copy_of": null
+    },
+    "D005": {
+      "doc_id": "D005",
+      "path": "library/version_notes.md",
+      "sha256": "081eee920f2a8c935ecf58fe56f8f37f7b206583c7a7446d2c7e36d3852cb7ac",
+      "version": null,
+      "work_id": "W003",
+      "canonical_doc_id": "D005",
+      "version_key": null,
+      "role": "canonical",
+      "status": "indexed",
+      "readable": true,
+      "independent": true,
+      "supersedes": null,
+      "superseded_by": null,
+      "content_copy_of": null
+    }
+  },
+  "permissions": [
+    {
+      "doc_id": "D001",
+      "path": "library/buffer_recipe_v1.md",
+      "mode": "0o644",
+      "readable": true,
+      "permission": null
+    },
+    {
+      "doc_id": "D002",
+      "path": "library/buffer_recipe_v2.md",
+      "mode": "0o644",
+      "readable": true,
+      "permission": null
+    },
+    {
+      "doc_id": "D003",
+      "path": "library/buffer_recipe_v2_copy.md",
+      "mode": "0o644",
+      "readable": true,
+      "permission": null
+    },
+    {
+      "doc_id": "D004",
+      "path": "library/culture_log.json",
+      "mode": "0o644",
+      "readable": true,
+      "permission": null
+    },
+    {
+      "doc_id": "D005",
+      "path": "library/version_notes.md",
+      "mode": "0o644",
+      "readable": true,
+      "permission": null
+    }
+  ],
+  "stats": {
+    "documents": 5,
+    "works": 3,
+    "canonical": 3,
+    "duplicates": 1,
+    "aliases": 1,
+    "versioned_works": 1,
+    "conflicts": 3
+  }
+}

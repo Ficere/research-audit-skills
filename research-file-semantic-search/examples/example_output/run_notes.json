@@ -1,0 +1,37 @@
+{
+  "skill": "research-file-semantic-search",
+  "skill_version": "1.0.0",
+  "case_id": "EXAMPLE-139745c7",
+  "status": null,
+  "generated_at": "2026-12-19T00:48:08Z",
+  "python": "3.14.6",
+  "inputs": {
+    "input_dir": "outputs/examples/synthetic_case/input",
+    "case_json": "outputs/examples/synthetic_case/input/case.json",
+    "task_md": "outputs/examples/synthetic_case/input/task.md",
+    "documents": [
+      "library/buffer_recipe_v1.md",
+      "library/buffer_recipe_v2.md",
+      "library/buffer_recipe_v2_copy.md",
+      "library/culture_log.json",
+      "library/version_notes.md"
+    ]
+  },
+  "answer_plan_present": true,
+  "verification": {
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      "E1 questions/results: 4 case questions, 4 results",
+      "hits checked: 12"
+    ],
+    "hits": 12,
+    "questions": 4,
+    "answer_plan_present": true
+  },
+  "limitations": [
+    "Retrieval is lexical (phrase + token BM25 + concept coverage) with agent-supplied concept expansions; no embedding model is available. Recall depends on the variants listed in query_plan.json.",
+    "Metadata inferred from filenames is marked in metadata_provenance; missing filter fields exclude documents rather than assuming a match."
+  ],
+  "recovery_log_present": false
+}

@@ -1,0 +1,33 @@
+{
+  "answers": [
+    {
+      "id": "Q1", "status": "answered",
+      "answer": "项目 PRJ-A 的当前版本（v2）缓冲液配方在 Materials/Procedure 章节：Tris base 10 mM + NaCl 150 mM 溶于去离子水；用 HCl 调 pH 到 7.5 并 4 C 保存。",
+      "claims": [
+        {"text": "Tris base 10 mM and NaCl 150 mM were dissolved in deionized water.", "hit_ids": ["Q1-H2"]},
+        {"text": "The pH was adjusted to 7.5 with HCl and the buffer stored at 4 C.", "hit_ids": ["Q1-H1"]}
+      ]
+    },
+    {
+      "id": "Q2", "status": "answered",
+      "answer": "2022 年培养记录（run 1）使用 DMEM；run 2 使用 RPMI。",
+      "claims": [
+        {"text": "Run 1 used DMEM medium.", "hit_ids": ["Q2-H2"]},
+        {"text": "Run 2 used RPMI medium.", "hit_ids": ["Q2-H3"]}
+      ]
+    },
+    {
+      "id": "Q3", "status": "not_found",
+      "answer": "资料库中没有 PRJ-C、2024 年的文档：硬过滤排除了全部文件，未放宽任何条件。",
+      "claims": []
+    },
+    {
+      "id": "Q4", "status": "answered",
+      "answer": "旧版（v1）配方：HEPES 20 mM + KCl 100 mM；用 NaOH 调 pH 到 7.0。该旧版本不是独立证据，canonical 是 v2。",
+      "claims": [
+        {"text": "The earlier recipe used HEPES 20 mM and KCl 100 mM.", "hit_ids": ["Q4-H1"]},
+        {"text": "The earlier pH was adjusted to 7.0 with NaOH.", "hit_ids": ["Q4-H2"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Cell culture log",
+  "project": "PRJ-B",
+  "year": 2022,
+  "runs": [
+    {"run": 1, "medium": "DMEM", "note": "cells grew well"},
+    {"run": 2, "medium": "RPMI", "note": "no contamination"}
+  ]
+}

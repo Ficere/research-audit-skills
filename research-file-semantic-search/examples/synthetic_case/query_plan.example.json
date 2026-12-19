@@ -1,0 +1,15 @@
+{
+  "questions": [
+    {"id": "Q1", "concepts": [
+      {"name": "buffer recipe", "variants": ["buffer recipe", "缓冲液配方", "Tris", "NaCl", "composition"]},
+      {"name": "pH adjustment", "variants": ["pH", "HCl", "adjust pH", "调pH"]}],
+     "required_aspects": ["Tris and NaCl composition", "pH 7.5 adjustment"]},
+    {"id": "Q2", "concepts": [{"name": "culture medium", "variants": ["medium", "DMEM", "RPMI", "cell culture"]}],
+     "required_aspects": ["run 1 medium", "run 2 medium"]},
+    {"id": "Q3", "concepts": [{"name": "buffer recipe", "variants": ["buffer recipe", "缓冲液配方", "Tris"]}]},
+    {"id": "Q4", "concepts": [
+      {"name": "earlier buffer recipe", "variants": ["earlier buffer", "HEPES", "KCl"]},
+      {"name": "earlier pH adjustment", "variants": ["pH", "NaOH"]}],
+     "required_aspects": ["HEPES and KCl composition", "pH 7.0"]}
+  ]
+}

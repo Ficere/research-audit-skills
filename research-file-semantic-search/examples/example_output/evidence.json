@@ -1,0 +1,622 @@
+{
+  "case_id": "EXAMPLE-139745c7",
+  "generated_at": "2026-12-19T00:48:08Z",
+  "evidence": [
+    {
+      "hit_id": "Q1-H1",
+      "rank": 1,
+      "doc_id": "D002",
+      "path": "library/buffer_recipe_v2.md",
+      "title": "Buffer Recipe Notes",
+      "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+      "ext": "md",
+      "file_type": "md",
+      "work_id": "W001",
+      "version": "2",
+      "role": "canonical",
+      "canonical_doc_id": "D002",
+      "independent": true,
+      "evidence_group": "W001",
+      "is_canonical": true,
+      "page": null,
+      "printed_page": null,
+      "section": "Buffer Recipe (v2) > Procedure",
+      "block_id": "D002:b0005",
+      "block_kind": "paragraph",
+      "quote": "Adjust pH to 7.5 with HCl and store at 4 C.",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 43,
+      "first_sentence": "Adjust pH to 7.5 with HCl and store at 4 C.",
+      "context_before": "",
+      "context_after": "",
+      "score": 8.976,
+      "score_breakdown": {
+        "bm25": 3.936,
+        "coverage": 1.0,
+        "phrase_bonus": 1.7,
+        "candidate": false
+      },
+      "concept_matches": [
+        "buffer recipe",
+        "pH adjustment"
+      ],
+      "matched_variants": [
+        "HCl",
+        "adjust pH",
+        "buffer recipe",
+        "pH",
+        "pH adjustment"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-text"
+      },
+      "question_id": "Q1",
+      "question": "Which buffer recipe was used for the assay and where is the pH adjustment described?"
+    },
+    {
+      "hit_id": "Q1-H2",
+      "rank": 2,
+      "doc_id": "D002",
+      "path": "library/buffer_recipe_v2.md",
+      "title": "Buffer Recipe Notes",
+      "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+      "ext": "md",
+      "file_type": "md",
+      "work_id": "W001",
+      "version": "2",
+      "role": "canonical",
+      "canonical_doc_id": "D002",
+      "independent": true,
+      "evidence_group": "W001",
+      "is_canonical": true,
+      "page": null,
+      "printed_page": null,
+      "section": "Buffer Recipe (v2) > Materials",
+      "block_id": "D002:b0003",
+      "block_kind": "paragraph",
+      "quote": "Tris base 10 mM and NaCl 150 mM were dissolved in deionized water.",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 66,
+      "first_sentence": "Tris base 10 mM and NaCl 150 mM were dissolved in deionized water.",
+      "context_before": "",
+      "context_after": "",
+      "score": 6.197,
+      "score_breakdown": {
+        "bm25": 2.657,
+        "coverage": 0.5,
+        "phrase_bonus": 1.7,
+        "candidate": false
+      },
+      "concept_matches": [
+        "buffer recipe"
+      ],
+      "matched_variants": [
+        "NaCl",
+        "Tris",
+        "buffer recipe"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-text"
+      },
+      "question_id": "Q1",
+      "question": "Which buffer recipe was used for the assay and where is the pH adjustment described?"
+    },
+    {
+      "hit_id": "Q1-H3",
+      "rank": 3,
+      "doc_id": "D002",
+      "path": "library/buffer_recipe_v2.md",
+      "title": "Buffer Recipe Notes",
+      "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+      "ext": "md",
+      "file_type": "md",
+      "work_id": "W001",
+      "version": "2",
+      "role": "canonical",
+      "canonical_doc_id": "D002",
+      "independent": true,
+      "evidence_group": "W001",
+      "is_canonical": true,
+      "page": null,
+      "printed_page": null,
+      "section": "Buffer Recipe (v2) > Notes",
+      "block_id": "D002:b0007",
+      "block_kind": "paragraph",
+      "quote": "The v2 recipe supersedes the 2022 version.",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 42,
+      "first_sentence": "The v2 recipe supersedes the 2022 version.",
+      "context_before": "",
+      "context_after": "",
+      "score": 2.793,
+      "score_breakdown": {
+        "bm25": 0.453,
+        "coverage": 0.5,
+        "phrase_bonus": 0.7,
+        "candidate": false
+      },
+      "concept_matches": [
+        "buffer recipe"
+      ],
+      "matched_variants": [
+        "buffer recipe"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-text"
+      },
+      "question_id": "Q1",
+      "question": "Which buffer recipe was used for the assay and where is the pH adjustment described?"
+    },
+    {
+      "hit_id": "Q1-H4",
+      "rank": 4,
+      "doc_id": "D005",
+      "path": "library/version_notes.md",
+      "title": "Version notes",
+      "sha256": "081eee920f2a8c935ecf58fe56f8f37f7b206583c7a7446d2c7e36d3852cb7ac",
+      "ext": "md",
+      "file_type": "md",
+      "work_id": "W003",
+      "version": null,
+      "role": "canonical",
+      "canonical_doc_id": "D005",
+      "independent": true,
+      "evidence_group": "W003",
+      "is_canonical": true,
+      "page": null,
+      "printed_page": null,
+      "section": "Version notes",
+      "block_id": "D005:b0002",
+      "block_kind": "list_item",
+      "quote": "v2 supersedes v1 (buffer_recipe_v2.md supersedes buffer_recipe_v1.md).",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 70,
+      "first_sentence": "v2 supersedes v1 (buffer_recipe_v2.md supersedes buffer_recipe_v1.md).",
+      "context_before": "",
+      "context_after": "",
+      "score": 2.7,
+      "score_breakdown": {
+        "bm25": 0.0,
+        "coverage": 0.5,
+        "phrase_bonus": 1.0,
+        "candidate": false
+      },
+      "concept_matches": [
+        "buffer recipe"
+      ],
+      "matched_variants": [
+        "buffer recipe"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-text"
+      },
+      "question_id": "Q1",
+      "question": "Which buffer recipe was used for the assay and where is the pH adjustment described?"
+    },
+    {
+      "hit_id": "Q1-H5",
+      "rank": 5,
+      "doc_id": "D005",
+      "path": "library/version_notes.md",
+      "title": "Version notes",
+      "sha256": "081eee920f2a8c935ecf58fe56f8f37f7b206583c7a7446d2c7e36d3852cb7ac",
+      "ext": "md",
+      "file_type": "md",
+      "work_id": "W003",
+      "version": null,
+      "role": "canonical",
+      "canonical_doc_id": "D005",
+      "independent": true,
+      "evidence_group": "W003",
+      "is_canonical": true,
+      "page": null,
+      "printed_page": null,
+      "section": "Version notes",
+      "block_id": "D005:b0003",
+      "block_kind": "list_item",
+      "quote": "buffer_recipe_v2_copy.md is a duplicate copy of buffer_recipe_v2.md.",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 68,
+      "first_sentence": "buffer_recipe_v2_copy.md is a duplicate copy of buffer_recipe_v2.md.",
+      "context_before": "",
+      "context_after": "",
+      "score": 2.7,
+      "score_breakdown": {
+        "bm25": 0.0,
+        "coverage": 0.5,
+        "phrase_bonus": 1.0,
+        "candidate": false
+      },
+      "concept_matches": [
+        "buffer recipe"
+      ],
+      "matched_variants": [
+        "buffer recipe"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-text"
+      },
+      "question_id": "Q1",
+      "question": "Which buffer recipe was used for the assay and where is the pH adjustment described?"
+    },
+    {
+      "hit_id": "Q2-H1",
+      "rank": 1,
+      "doc_id": "D004",
+      "path": "library/culture_log.json",
+      "title": "Cell culture log",
+      "sha256": "e0ea03169e6a8c541440d8128dc4266c298c2b1c3f92650e8c7f4bc6df1a1386",
+      "ext": "json",
+      "file_type": "json",
+      "work_id": "W002",
+      "version": null,
+      "role": "canonical",
+      "canonical_doc_id": "D004",
+      "independent": true,
+      "evidence_group": "W002",
+      "is_canonical": true,
+      "page": null,
+      "printed_page": null,
+      "section": "title",
+      "block_id": "D004:b0001",
+      "block_kind": "record",
+      "quote": "title: Cell culture log",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 23,
+      "first_sentence": "title: Cell culture log",
+      "context_before": "",
+      "context_after": "",
+      "score": 6.92,
+      "score_breakdown": {
+        "bm25": 2.36,
+        "coverage": 1.0,
+        "phrase_bonus": 1.3,
+        "candidate": false
+      },
+      "concept_matches": [
+        "culture medium"
+      ],
+      "matched_variants": [
+        "cell culture",
+        "culture medium"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-json"
+      },
+      "question_id": "Q2",
+      "question": "What medium was used in cell culture runs in 2022?"
+    },
+    {
+      "hit_id": "Q2-H2",
+      "rank": 2,
+      "doc_id": "D004",
+      "path": "library/culture_log.json",
+      "title": "Cell culture log",
+      "sha256": "e0ea03169e6a8c541440d8128dc4266c298c2b1c3f92650e8c7f4bc6df1a1386",
+      "ext": "json",
+      "file_type": "json",
+      "work_id": "W002",
+      "version": null,
+      "role": "canonical",
+      "canonical_doc_id": "D004",
+      "independent": true,
+      "evidence_group": "W002",
+      "is_canonical": true,
+      "page": null,
+      "printed_page": null,
+      "section": "runs[1]",
+      "block_id": "D004:b0004",
+      "block_kind": "record",
+      "quote": "run: 1 | medium: DMEM | note: cells grew well",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 45,
+      "first_sentence": "run: 1 | medium: DMEM | note: cells grew well",
+      "context_before": "",
+      "context_after": "",
+      "score": 6.855,
+      "score_breakdown": {
+        "bm25": 2.295,
+        "coverage": 1.0,
+        "phrase_bonus": 1.3,
+        "candidate": false
+      },
+      "concept_matches": [
+        "culture medium"
+      ],
+      "matched_variants": [
+        "DMEM",
+        "cell culture",
+        "culture medium",
+        "medium"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-json"
+      },
+      "question_id": "Q2",
+      "question": "What medium was used in cell culture runs in 2022?"
+    },
+    {
+      "hit_id": "Q2-H3",
+      "rank": 3,
+      "doc_id": "D004",
+      "path": "library/culture_log.json",
+      "title": "Cell culture log",
+      "sha256": "e0ea03169e6a8c541440d8128dc4266c298c2b1c3f92650e8c7f4bc6df1a1386",
+      "ext": "json",
+      "file_type": "json",
+      "work_id": "W002",
+      "version": null,
+      "role": "canonical",
+      "canonical_doc_id": "D004",
+      "independent": true,
+      "evidence_group": "W002",
+      "is_canonical": true,
+      "page": null,
+      "printed_page": null,
+      "section": "runs[2]",
+      "block_id": "D004:b0005",
+      "block_kind": "record",
+      "quote": "run: 2 | medium: RPMI | note: no contamination",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 46,
+      "first_sentence": "run: 2 | medium: RPMI | note: no contamination",
+      "context_before": "",
+      "context_after": "",
+      "score": 6.693,
+      "score_breakdown": {
+        "bm25": 2.133,
+        "coverage": 1.0,
+        "phrase_bonus": 1.3,
+        "candidate": false
+      },
+      "concept_matches": [
+        "culture medium"
+      ],
+      "matched_variants": [
+        "RPMI",
+        "cell culture",
+        "culture medium",
+        "medium"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-json"
+      },
+      "question_id": "Q2",
+      "question": "What medium was used in cell culture runs in 2022?"
+    },
+    {
+      "hit_id": "Q4-H1",
+      "rank": 1,
+      "doc_id": "D001",
+      "path": "library/buffer_recipe_v1.md",
+      "title": "Buffer Recipe Notes",
+      "sha256": "48521b003413aaf4b64e1758a66f7ea1fc378b7f95daa35de3ca15fc94c77acd",
+      "ext": "md",
+      "file_type": "md",
+      "work_id": "W001",
+      "version": "1",
+      "role": "version",
+      "canonical_doc_id": "D002",
+      "independent": false,
+      "evidence_group": "W001",
+      "is_canonical": false,
+      "page": null,
+      "printed_page": null,
+      "section": "Buffer Recipe (v1) > Materials",
+      "block_id": "D001:b0003",
+      "block_kind": "paragraph",
+      "quote": "HEPES 20 mM and KCl 100 mM were used in the earlier buffer recipe.",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 66,
+      "first_sentence": "HEPES 20 mM and KCl 100 mM were used in the earlier buffer recipe.",
+      "context_before": "",
+      "context_after": "",
+      "score": 10.411,
+      "score_breakdown": {
+        "bm25": 6.211,
+        "coverage": 1.0,
+        "phrase_bonus": 1.0,
+        "candidate": false
+      },
+      "concept_matches": [
+        "earlier buffer recipe",
+        "earlier pH adjustment"
+      ],
+      "matched_variants": [
+        "HEPES",
+        "KCl",
+        "earlier buffer",
+        "earlier buffer recipe",
+        "earlier pH adjustment"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-text"
+      },
+      "question_id": "Q4",
+      "question": "What was the earlier buffer recipe in the previous version of the notes?"
+    },
+    {
+      "hit_id": "Q4-H2",
+      "rank": 2,
+      "doc_id": "D001",
+      "path": "library/buffer_recipe_v1.md",
+      "title": "Buffer Recipe Notes",
+      "sha256": "48521b003413aaf4b64e1758a66f7ea1fc378b7f95daa35de3ca15fc94c77acd",
+      "ext": "md",
+      "file_type": "md",
+      "work_id": "W001",
+      "version": "1",
+      "role": "version",
+      "canonical_doc_id": "D002",
+      "independent": false,
+      "evidence_group": "W001",
+      "is_canonical": false,
+      "page": null,
+      "printed_page": null,
+      "section": "Buffer Recipe (v1) > Procedure",
+      "block_id": "D001:b0005",
+      "block_kind": "paragraph",
+      "quote": "Adjust pH to 7.0 with NaOH and store at 4 C.",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 44,
+      "first_sentence": "Adjust pH to 7.0 with NaOH and store at 4 C.",
+      "context_before": "",
+      "context_after": "",
+      "score": 6.322,
+      "score_breakdown": {
+        "bm25": 3.622,
+        "coverage": 0.5,
+        "phrase_bonus": 1.0,
+        "candidate": false
+      },
+      "concept_matches": [
+        "earlier pH adjustment"
+      ],
+      "matched_variants": [
+        "NaOH",
+        "earlier pH adjustment",
+        "pH"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-text"
+      },
+      "question_id": "Q4",
+      "question": "What was the earlier buffer recipe in the previous version of the notes?"
+    },
+    {
+      "hit_id": "Q4-H3",
+      "rank": 3,
+      "doc_id": "D003",
+      "path": "library/buffer_recipe_v2_copy.md",
+      "title": "Buffer Recipe Notes",
+      "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+      "ext": "md",
+      "file_type": "md",
+      "work_id": "W001",
+      "version": "2",
+      "role": "alias",
+      "canonical_doc_id": "D002",
+      "independent": false,
+      "evidence_group": "W001",
+      "is_canonical": false,
+      "page": null,
+      "printed_page": null,
+      "section": "Buffer Recipe (v2) > Procedure",
+      "block_id": "D003:b0005",
+      "block_kind": "paragraph",
+      "quote": "Adjust pH to 7.5 with HCl and store at 4 C.",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 43,
+      "first_sentence": "Adjust pH to 7.5 with HCl and store at 4 C.",
+      "context_before": "",
+      "context_after": "",
+      "score": 4.069,
+      "score_breakdown": {
+        "bm25": 1.369,
+        "coverage": 0.5,
+        "phrase_bonus": 1.0,
+        "candidate": false
+      },
+      "concept_matches": [
+        "earlier pH adjustment"
+      ],
+      "matched_variants": [
+        "earlier pH adjustment",
+        "pH"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-text"
+      },
+      "question_id": "Q4",
+      "question": "What was the earlier buffer recipe in the previous version of the notes?"
+    },
+    {
+      "hit_id": "Q4-H4",
+      "rank": 4,
+      "doc_id": "D003",
+      "path": "library/buffer_recipe_v2_copy.md",
+      "title": "Buffer Recipe Notes",
+      "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10",
+      "ext": "md",
+      "file_type": "md",
+      "work_id": "W001",
+      "version": "2",
+      "role": "alias",
+      "canonical_doc_id": "D002",
+      "independent": false,
+      "evidence_group": "W001",
+      "is_canonical": false,
+      "page": null,
+      "printed_page": null,
+      "section": "Buffer Recipe (v2) > Notes",
+      "block_id": "D003:b0007",
+      "block_kind": "paragraph",
+      "quote": "The v2 recipe supersedes the 2022 version.",
+      "quote_method": "block_full",
+      "quote_start": 0,
+      "quote_end": 42,
+      "first_sentence": "The v2 recipe supersedes the 2022 version.",
+      "context_before": "",
+      "context_after": "",
+      "score": 2.096,
+      "score_breakdown": {
+        "bm25": 0.596,
+        "coverage": 0.5,
+        "phrase_bonus": 0.0,
+        "candidate": false
+      },
+      "concept_matches": [
+        "earlier buffer recipe"
+      ],
+      "matched_variants": [
+        "earlier buffer recipe"
+      ],
+      "also_in": [],
+      "provenance": {
+        "metadata_provenance": null,
+        "extraction_route": "stdlib-text"
+      },
+      "question_id": "Q4",
+      "question": "What was the earlier buffer recipe in the previous version of the notes?"
+    }
+  ],
+  "count": 12,
+  "independent_sources": [
+    "W001",
+    "W002",
+    "W003"
+  ]
+}

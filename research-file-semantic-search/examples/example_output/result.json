@@ -1,0 +1,107 @@
+{
+  "case_id": "EXAMPLE-139745c7",
+  "status": "partial",
+  "generated_at": "2026-12-19T00:48:08Z",
+  "summary": {
+    "documents": 5,
+    "indexed": 5,
+    "needs_ocr": 0,
+    "inaccessible": 0,
+    "unsupported": 0,
+    "works": 3,
+    "duplicates": 1,
+    "aliases": 1,
+    "questions": 4,
+    "answered": 3,
+    "partial": 0,
+    "not_found": 1,
+    "needs_review": 0,
+    "hits": 12,
+    "issues": 5,
+    "verification_errors": 0
+  },
+  "outputs": {
+    "answers": "answers.json",
+    "report": "search_report.md",
+    "library_index": "library_index.json",
+    "evidence": "evidence.json",
+    "issues": "issues.json",
+    "operations_log": "operations_log.json"
+  },
+  "answer_status": {
+    "Q1": "answered",
+    "Q2": "answered",
+    "Q3": "not_found",
+    "Q4": "answered"
+  },
+  "library": {
+    "documents": 5,
+    "works": 3,
+    "duplicates": 1,
+    "aliases": 1,
+    "summary": {
+      "files": 5,
+      "indexed": 5,
+      "needs_ocr": 0,
+      "inaccessible": 0,
+      "parse_failed": 0,
+      "empty_text": 0,
+      "unsupported": 0,
+      "blocks": 27,
+      "text_chars": 819,
+      "by_type": {
+        "markdown": 4,
+        "json": 1
+      }
+    }
+  },
+  "evidence": "evidence.json",
+  "issues": "issues.json",
+  "limitations": [
+    "Retrieval is lexical (phrase + token BM25 + concept coverage) with agent-supplied concept expansions; no embedding model is available. Recall depends on the variants listed in query_plan.json.",
+    "Metadata inferred from filenames is marked in metadata_provenance; missing filter fields exclude documents rather than assuming a match."
+  ],
+  "sources": {
+    "input_dir": "outputs/examples/synthetic_case/input",
+    "case_json": "outputs/examples/synthetic_case/input/case.json",
+    "task_md": "outputs/examples/synthetic_case/input/task.md",
+    "documents": [
+      {
+        "doc_id": "D001",
+        "path": "library/buffer_recipe_v1.md",
+        "sha256": "48521b003413aaf4b64e1758a66f7ea1fc378b7f95daa35de3ca15fc94c77acd"
+      },
+      {
+        "doc_id": "D002",
+        "path": "library/buffer_recipe_v2.md",
+        "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10"
+      },
+      {
+        "doc_id": "D003",
+        "path": "library/buffer_recipe_v2_copy.md",
+        "sha256": "9f3acfaf2d64086992f4fba164f7ba47a0b5593f128364f94d808a90ce629d10"
+      },
+      {
+        "doc_id": "D004",
+        "path": "library/culture_log.json",
+        "sha256": "e0ea03169e6a8c541440d8128dc4266c298c2b1c3f92650e8c7f4bc6df1a1386"
+      },
+      {
+        "doc_id": "D005",
+        "path": "library/version_notes.md",
+        "sha256": "081eee920f2a8c935ecf58fe56f8f37f7b206583c7a7446d2c7e36d3852cb7ac"
+      }
+    ]
+  },
+  "run": {
+    "skill": "research-file-semantic-search",
+    "skill_version": "1.0.0",
+    "work_dir": "/tmp/ex139",
+    "generated_at": "2026-12-19T00:48:08Z",
+    "python": "3.14.6"
+  },
+  "answers": "answers.json",
+  "report": "search_report.md",
+  "library_index": "library_index.json",
+  "operations_log": "operations_log.json"
+}

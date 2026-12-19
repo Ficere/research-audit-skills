@@ -1,0 +1,28 @@
+{
+  "case_id": "EXAMPLE-139745c7",
+  "output_contract": {
+    "answers": "answers.json",
+    "report": "search_report.md",
+    "library_index": "library_index.json",
+    "evidence": "evidence.json",
+    "issues": "issues.json",
+    "operations_log": "operations_log.json"
+  },
+  "documents": [
+    {"path": "library/buffer_recipe_v1.md", "project": "PRJ-A", "year": 2022, "batch": "B1", "version": "1", "doc_type": "notes"},
+    {"path": "library/buffer_recipe_v2.md", "project": "PRJ-A", "year": 2023, "batch": "B2", "version": "2", "doc_type": "notes"},
+    {"path": "library/buffer_recipe_v2_copy.md", "project": "PRJ-A", "year": 2023, "batch": "B2", "version": "2", "doc_type": "notes"},
+    {"path": "library/culture_log.json", "project": "PRJ-B", "year": 2022, "doc_type": "log"},
+    {"path": "library/version_notes.md", "project": "PRJ-A", "year": 2023, "doc_type": "notes"}
+  ],
+  "questions": [
+    {"id": "Q1", "question": "Which buffer recipe was used for the assay and where is the pH adjustment described?", "filters": {"project": "PRJ-A", "version": "latest"}},
+    {"id": "Q2", "question": "What medium was used in cell culture runs in 2022?", "filters": {"project": "PRJ-B", "year": 2022}},
+    {"id": "Q3", "question": "Find the buffer recipe for project PRJ-C in 2024", "filters": {"project": "PRJ-C", "year": 2024}},
+    {"id": "Q4", "question": "What was the earlier buffer recipe in the previous version of the notes?", "filters": {"project": "PRJ-A", "version": "old"}}
+  ],
+  "aliases": {"buffer_recipe_v2_copy.md": "buffer_recipe_v2.md"},
+  "version_notes": [
+    {"note": "buffer_recipe_v2.md supersedes buffer_recipe_v1.md."}
+  ]
+}

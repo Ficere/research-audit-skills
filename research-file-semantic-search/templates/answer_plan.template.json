@@ -1,0 +1,22 @@
+{
+  "_about": "answer_plan.template.json — write one entry per question after reading search_results.json. Every claim cites hit_ids from THIS question's hits; numbers in a claim must appear in the cited quote (or in the question/filters).",
+  "answers": [
+    {
+      "id": "Q1",
+      "status": "answered",
+      "answer": "项目 PRJ-A 的缓冲液配方在 notes 文档的 Materials/Procedure 章节：Tris base 10 mM + NaCl 150 mM，用 HCl 调 pH 到 7.5，4 C 保存。",
+      "claims": [
+        {"text": "Tris base 10 mM and NaCl 150 mM were dissolved in deionized water.", "hit_ids": ["Q1-H2"]},
+        {"text": "The pH was adjusted to 7.5 with HCl and the buffer stored at 4 C.", "hit_ids": ["Q1-H1"]}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "Q3",
+      "status": "not_found",
+      "answer": "资料库中没有 PRJ-C、2024 年的文档：硬过滤排除了全部文件（见 filter_audit），未放宽任何条件。",
+      "claims": [],
+      "notes": "relaxation_preview 仅供用户决定是否放宽，不作为答案。"
+    }
+  ]
+}

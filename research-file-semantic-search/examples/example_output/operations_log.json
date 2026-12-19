@@ -1,0 +1,135 @@
+{
+  "case_id": "EXAMPLE-139745c7",
+  "generated_at": "2026-12-19T00:48:08Z",
+  "count": 16,
+  "operations": [
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "extract",
+      "action": "start",
+      "target": "5 files",
+      "status": "ok",
+      "detail": "input=outputs/examples/synthetic_case/input prefer_sidecar=False"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "extract",
+      "action": "index_document",
+      "target": "library/buffer_recipe_v1.md",
+      "status": "ok",
+      "detail": "doc_id=D001 type=markdown status=indexed blocks=5 chars=146 route=stdlib-text"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "extract",
+      "action": "index_document",
+      "target": "library/buffer_recipe_v2.md",
+      "status": "ok",
+      "detail": "doc_id=D002 type=markdown status=indexed blocks=7 chars=192 route=stdlib-text"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "extract",
+      "action": "index_document",
+      "target": "library/buffer_recipe_v2_copy.md",
+      "status": "ok",
+      "detail": "doc_id=D003 type=markdown status=indexed blocks=7 chars=192 route=stdlib-text"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "extract",
+      "action": "index_document",
+      "target": "library/culture_log.json",
+      "status": "ok",
+      "detail": "doc_id=D004 type=json status=indexed blocks=5 chars=138 route=stdlib-json"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "extract",
+      "action": "index_document",
+      "target": "library/version_notes.md",
+      "status": "ok",
+      "detail": "doc_id=D005 type=markdown status=indexed blocks=3 chars=151 route=stdlib-text"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "extract",
+      "action": "finish",
+      "target": "library",
+      "status": "ok",
+      "detail": "{\"files\": 5, \"indexed\": 5, \"needs_ocr\": 0, \"inaccessible\": 0, \"parse_failed\": 0, \"empty_text\": 0, \"unsupported\": 0, \"blocks\": 27, \"text_chars\": 819, \"by_type\": {\"markdown\": 4, \"json\": 1}}"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "organize",
+      "action": "work_group",
+      "target": "W001",
+      "status": "ok",
+      "detail": "canonical=D002 members=[D001=version (not independent), D002=canonical, D003=alias (not independent)]"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "organize",
+      "action": "work_group",
+      "target": "W002",
+      "status": "ok",
+      "detail": "canonical=D004 members=[D004=canonical]"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "organize",
+      "action": "work_group",
+      "target": "W003",
+      "status": "ok",
+      "detail": "canonical=D005 members=[D005=canonical]"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "organize",
+      "action": "alias",
+      "target": "buffer_recipe_v2_copy.md",
+      "status": "ok",
+      "detail": "target=buffer_recipe_v2.md alias_doc=D003 target_doc=D002"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "organize",
+      "action": "version_note",
+      "target": "D003,D002",
+      "status": "ok",
+      "detail": "copy: - buffer_recipe_v2_copy.md is a duplicate copy of buffer_recipe_v2.md."
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "search",
+      "action": "question",
+      "target": "Q1",
+      "status": "answered",
+      "detail": "filters={\"project\": \"PRJ-A\", \"version\": \"latest\"} passed=2 hits=5 distinct_works=2"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "search",
+      "action": "question",
+      "target": "Q2",
+      "status": "answered",
+      "detail": "filters={\"project\": \"PRJ-B\", \"year\": 2022} passed=1 hits=3 distinct_works=1"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "search",
+      "action": "question",
+      "target": "Q3",
+      "status": "not_found",
+      "detail": "filters={\"project\": \"PRJ-C\", \"year\": 2024} passed=0 hits=0 distinct_works=0"
+    },
+    {
+      "ts": "2026-12-19T00:48:05Z",
+      "step": "search",
+      "action": "question",
+      "target": "Q4",
+      "status": "answered",
+      "detail": "filters={\"project\": \"PRJ-A\", \"version\": \"old\"} passed=2 hits=4 distinct_works=0"
+    }
+  ]
+}

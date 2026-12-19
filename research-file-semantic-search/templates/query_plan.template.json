@@ -1,0 +1,27 @@
+{
+  "_about": "query_plan.template.json — agent-written semantic query plan. Copy to /app/work/query_plan.json and edit. Keys other than questions[] are optional; filters are HARD constraints.",
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "Which buffer recipe was used for the assay and where is the pH adjustment described?",
+      "concepts": [
+        {"name": "buffer recipe", "variants": ["buffer recipe", "缓冲液配方", "Tris", "NaCl", "buffer composition", "配方"]},
+        {"name": "pH adjustment", "variants": ["pH", "HCl", "adjust pH", "调pH"]}
+      ],
+      "filters": {"project": "PRJ-A", "year": 2023, "file_type": "md", "version": "latest"},
+      "required_aspects": ["buffer components", "pH value"],
+      "must_include_all": [],
+      "must_include_any": [],
+      "candidate_blocks": ["D003:b0003", "D003:b0005"],
+      "candidate_docs": [],
+      "notes": "version=latest restricts to canonical documents; use version=old for superseded versions."
+    },
+    {
+      "id": "Q3",
+      "question": "Find the buffer recipe for project PRJ-C in 2024",
+      "concepts": [{"name": "buffer recipe", "variants": ["buffer recipe", "缓冲液配方", "Tris"]}],
+      "filters": {"project": "PRJ-C", "year": 2024},
+      "required_aspects": []
+    }
+  ]
+}

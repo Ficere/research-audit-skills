@@ -1,0 +1,14 @@
+{
+  "_about": "metadata_overrides.template.json — optional agent-authored corrections to document metadata. Copy to /app/work/metadata_overrides.json, keep the source field, then run extract_library.py --only <paths> and organize_versions.py again.",
+  "library/example_document.pdf": {
+    "title": "Assay manuscript (v1)",
+    "project": "PRJ-A",
+    "year": 2023,
+    "batch": "B2",
+    "version": "1",
+    "doc_type": "manuscript",
+    "permission": "restricted",
+    "tags": ["protocol", "buffer"],
+    "source": "case.json#documents[0]"
+  }
+}
