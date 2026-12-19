@@ -19,10 +19,44 @@ def main():
     work = ensure_dir(opts.get("work", "/app/work"))
     manifest = read_json(work / "input_manifest.json", {}) or {}
     db = opts.get("db")
+    if not db and (work / "db_path.txt").exists():
+        try:
+            db = (work / "db_path.txt").read_text(encoding="utf-8").strip() or None
+        except OSError:
+            db = None
     if not db:
         cands = manifest.get("db_candidates") or []
         if cands:
             db = cands[0].get("abs_path") or cands[0].get("path")
+    if not db:
+        # fallback: search input/work dirs for a SQLite file by magic header
+        import os
+        input_dir = Path(manifest.get("input_dir") or "/input")
+        skip_parts = {"backups", "output", "node_modules", ".git", "raw", ".venv", "__pycache__"}
+        magic = b"SQLite format 3\x00"
+        for base_dir in (input_dir, input_dir.parent, Path("/input"), Path("/app/work")):
+            if not base_dir or not Path(base_dir).exists():
+                continue
+            for cand in sorted(Path(base_dir).rglob("*")):
+                if not cand.is_file() or any(p in skip_parts for p in cand.parts):
+                    continue
+                if cand.name.startswith(("state_before", "before_ops")):
+                    continue
+                try:
+                    with open(cand, "rb") as fh:
+                        if fh.read(16) == magic:
+                            db = str(cand.resolve())
+                            break
+                except OSError:
+                    continue
+            if db:
+                break
+    if db:
+        write_text_quiet = None
+        try:
+            (work / "db_path.txt").write_text(str(db) + "\n", encoding="utf-8")
+        except OSError:
+            pass
     if not db:
         print("ERROR: no SQLite database supplied (use --db or put it under /input)")
         write_json(work / "state_before.json", {

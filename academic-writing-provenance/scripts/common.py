@@ -100,3 +100,54 @@ def parse_args(argv=None):
             pos.append(a)
         i += 1
     return opts, pos
+
+
+# ---- tolerant aliases for agent-authored structured files -------------------
+EVIDENCE_ALIASES = {
+    "claim": ("claim", "statement", "text", "deliverable_claim", "deliverable_quote",
+              "quote_in_deliverable"),
+    "block_id": ("block_id", "blockId", "block", "source_block", "source_block_id", "chunk_id"),
+    "source_file": ("source_file", "sourceFile", "file", "source", "source_path"),
+    "quote": ("quote", "excerpt", "evidence", "source_quote", "verbatim"),
+    "kind": ("kind", "type"),
+}
+CHANGE_ALIASES = {
+    "before": ("before", "old", "original", "from"),
+    "after": ("after", "new", "replacement", "to"),
+    "reason": ("reason", "why", "rationale", "justification"),
+    "locator": ("locator", "location", "where", "source_ref"),
+    "kind": ("kind", "type"),
+}
+UNCERTAINTY_ALIASES = {
+    "item": ("item", "title", "uncertainty", "name", "topic"),
+    "detail": ("detail", "description", "why", "note", "explanation"),
+    "type": ("type", "kind", "category"),
+    "impact": ("impact", "effect", "consequence"),
+    "source_ref": ("source_ref", "source", "locator", "evidence"),
+}
+
+
+def _apply_aliases(item, aliases):
+    if not isinstance(item, dict):
+        return item
+    out = dict(item)
+    for dst, names in aliases.items():
+        if out.get(dst) not in (None, ""):
+            continue
+        for a in names:
+            if a != dst and out.get(a) not in (None, ""):
+                out[dst] = out[a]
+                break
+    return out
+
+
+def norm_evidence_item(item):
+    return _apply_aliases(item, EVIDENCE_ALIASES)
+
+
+def norm_change_item(item):
+    return _apply_aliases(item, CHANGE_ALIASES)
+
+
+def norm_uncertainty_item(item):
+    return _apply_aliases(item, UNCERTAINTY_ALIASES)

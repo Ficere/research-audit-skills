@@ -219,6 +219,7 @@ python3 "$SKILL/scripts/assemble_outputs.py" --input "$I" --work "$W" --output "
 | 没有材料给出所需信息 | 写能支持的部分 + 在正文避免该事实 + uncertainties；不要补造 |
 | 校验报错但时间/请求将尽 | 先保证 `deliverable.md` + `evidence_map.json` + `change_log.json` + `uncertainties.json` 落盘并跑 `assemble_outputs.py`（会 `status=partial` 并在 `verification.json`/`limitations` 如实记录），之后有余量再修 |
 | 未知 `output_contract` 字段 | 先看题面/`task.md` 该字段的含义，写对应文件到 `$W`（脚本按字段名复制）或 `contract_values.json`；实在没有则接受 stub+limitation，不编内容 |
+| 题面要求 DOCX/PDF/PPTX/LaTeX 等格式 | 以 `deliverable.md` 为单一事实源，用 harness 的 office/LaTeX 工具转换并把生成文件放进 `/app/output`；二进制产物可保留，但 `deliverable.md` 与结构化文件仍要齐全；转换失败/缺工具如实记录在 `limitations`/`uncertainties`，不要伪造可编辑 Office 文件 |
 | 脚本报 Python 异常 | 记录到 `limitations`（可写 `$W/run_notes.json`），仍手工保证 `result.json` 存在且含全部契约字段（用已有 work 文件组装；不要删已有产物） |
 
 ### 效率建议（64 请求 / 900 秒内）

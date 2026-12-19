@@ -119,11 +119,18 @@ def main():
     work = ensure_dir(opts.get("work", "/app/work"))
     manifest = read_json(work / "input_manifest.json", {}) or {}
     db = opts.get("db")
+    if not db and (work / "db_path.txt").exists():
+        try:
+            db = (work / "db_path.txt").read_text(encoding="utf-8").strip() or None
+        except OSError:
+            db = None
     if not db:
         cands = manifest.get("db_candidates") or []
         if cands:
             db = cands[0].get("abs_path") or cands[0].get("path")
     before = read_json(work / "state_before.json", {}) or {}
+    if not db:
+        db = before.get("path")
     if opts.get("checks"):
         checks_path = Path(opts["checks"])
         if not checks_path.is_absolute():

@@ -41,7 +41,7 @@
   "run": {
     "skill": "academic-writing-provenance",
     "version": "1.0.0",
-    "generated_at": "2026-12-19T03:19:19Z",
+    "generated_at": "2026-12-19T03:21:00Z",
     "python": "3.14.6",
     "stdlib_only": true,
     "agent_contract_files": []

@@ -17,7 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (ensure_dir, now_iso, parse_args, read_json, read_jsonl, sha256_file,  # noqa: E402
                     write_json, write_text)
-from dbutil import snapshot  # noqa: E402
+from dbutil import backup_db, snapshot  # noqa: E402
 
 SKILL_NAME = "research-workflow-automation"
 SKILL_VERSION = "1.0.0"
@@ -89,8 +89,15 @@ def main():
     datasette_probe = read_json(work / "datasette_probe.json", {}) or {}
     registry = read_json(work / "source_registry.json", {}) or {}
     journal = read_jsonl(work / "journal.jsonl")
+    if not journal:
+        journal = read_jsonl(work / "journal.jsonl.txt")
 
     db = opts.get("db")
+    if not db and (work / "db_path.txt").exists():
+        try:
+            db = (work / "db_path.txt").read_text(encoding="utf-8").strip() or None
+        except OSError:
+            db = None
     if not db:
         cands = manifest.get("db_candidates") or []
         if cands:
@@ -119,11 +126,16 @@ def main():
         state_after = {k: v for k, v in snapshot_after.items()}
         custom = safe_name(plan.get("db_output_name") or "") if plan.get("db_output_name") else ""
         try:
-            shutil.copyfile(db, out / final_db_name)
+            backup_db(db, out / final_db_name)
             if custom and custom != final_db_name:
-                shutil.copyfile(db, out / custom)
+                backup_db(db, out / custom)
         except Exception as exc:
-            limitations.append("could not copy final database: %s" % exc)
+            try:
+                shutil.copyfile(db, out / final_db_name)
+                if custom and custom != final_db_name:
+                    shutil.copyfile(db, out / custom)
+            except Exception as exc2:
+                limitations.append("could not copy final database: %s / %s" % (exc, exc2))
         write_json(out / "state_after.json", state_after)
     else:
         limitations.append("no SQLite target available (no database found or it could not be read)")
@@ -501,6 +513,27 @@ def main():
         if hit:
             field_map[cf] = hit
             extra_files.append(hit)
+            continue
+        low = cf.lower()
+        heuristic = None
+        if any(k in low for k in ("trace", "log", "journal", "operation")):
+            heuristic = "operation_trace.jsonl"
+        elif any(k in low for k in ("recover", "failure", "conflict", "error")):
+            heuristic = "failure_recovery.json"
+        elif any(k in low for k in ("evidence", "source", "proof", "attribution", "citation")):
+            heuristic = "evidence_map.json"
+        elif any(k in low for k in ("uncertain", "limit", "risk", "gap", "open_question")):
+            heuristic = "uncertainties.json"
+        elif any(k in low for k in ("verif", "check", "gate")):
+            heuristic = "verification.json"
+        elif any(k in low for k in ("database", "sqlite", "library", "db")):
+            heuristic = final_db_name if db_exists else None
+        elif any(k in low for k in ("state", "result", "summary", "target", "workflow")):
+            heuristic = "workflow_result.json"
+        elif any(k in low for k in ("report", "deliverable", "output", "manifest", "note")):
+            heuristic = "workflow_report.md"
+        if heuristic is not None or "database" in low or "sqlite" in low:
+            field_map[cf] = heuristic
             continue
         stub = safe_name(cf) + ".json"
         write_json(out / stub, {"field": cf, "status": "not_produced",

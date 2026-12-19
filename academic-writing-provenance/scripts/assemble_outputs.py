@@ -17,7 +17,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ensure_dir, norm_ws, parse_args, read_json, sha256_file, write_json  # noqa: E402
+from common import (ensure_dir, norm_change_item, norm_evidence_item, norm_uncertainty_item,  # noqa: E402
+                    norm_ws, parse_args, read_json, sha256_file, write_json)
 
 SKILL_NAME = "academic-writing-provenance"
 SKILL_VERSION = "1.0.0"
@@ -34,6 +35,9 @@ KNOWN_FIELD_FILES = {
     "references": "references.json",
     "verification": "verification.json",
     "verify_report": "verification.json",
+    "references": "references.json",
+    "reference_list": "references.json",
+    "bib": "references.json",
 }
 WRITING_HINT = re.compile(r"deliver|manuscript|draft|text|article|writing|rewrite|revised|"
                           r"translation|abstract|summary|output|document|final", re.I)
@@ -135,7 +139,8 @@ def main():
         limitations.append("deliverable missing: no manuscript/rewrite text was produced")
 
     # ---------------- evidence map
-    agent_ev = load_items(work / "evidence_map.json", ("items", "evidence_map", "entries"))
+    agent_ev = load_items(work / "evidence_map.json", ("items", "evidence_map", "claims", "entries"))
+    agent_ev = [norm_evidence_item(x) for x in agent_ev]
     evidence = merge_evidence(agent_ev, auto_ev)
     write_json(out / "evidence_map.json", {
         "case_id": case_id, "count": len(evidence),
@@ -147,7 +152,9 @@ def main():
     })
 
     # ---------------- change log
-    changes = load_items(work / "change_log.json", ("changes", "items", "change_log", "entries"))
+    changes = load_items(work / "change_log.json", ("changes", "items", "change_log",
+                                                     "change_records", "entries"))
+    changes = [norm_change_item(x) for x in changes]
     if not changes:
         limitations.append("change_log empty: no edit/decision record supplied")
     write_json(out / "change_log.json", {
@@ -158,7 +165,8 @@ def main():
 
     # ---------------- uncertainties
     uncertainties = load_items(work / "uncertainties.json",
-                               ("uncertainties", "items", "entries"))
+                               ("uncertainties", "items", "open_questions", "entries"))
+    uncertainties = [norm_uncertainty_item(x) for x in uncertainties]
     mat_errors = materials.get("errors") or []
     if mat_errors and not any(any(e[:20] in json.dumps(u, ensure_ascii=False) for u in uncertainties)
                               for e in mat_errors):
@@ -242,6 +250,19 @@ def main():
             continue
         if WRITING_HINT.search(cf) and dtext.strip():
             field_map[cf] = deliv_name
+            continue
+        low = cf.lower()
+        if any(k in low for k in ("evidence", "source", "fact", "citation", "reference", "proof")):
+            field_map[cf] = "evidence_map.json"
+            continue
+        if any(k in low for k in ("change", "edit", "diff", "revision", "track")):
+            field_map[cf] = "change_log.json"
+            continue
+        if any(k in low for k in ("uncertain", "limit", "gap", "risk", "open_question")):
+            field_map[cf] = "uncertainties.json"
+            continue
+        if any(k in low for k in ("verif", "check", "gate")):
+            field_map[cf] = "verification.json"
             continue
         stub = safe_name(cf) + ".json"
         write_json(out / stub, {"field": cf, "status": "not_produced",

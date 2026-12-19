@@ -210,6 +210,16 @@ def parse_reference_section(text):
             m = re.match(r"^\s*[-*]\s+(.*\S)\s*$", line)
             if m:
                 entries.append({"number": len(entries) + 1, "text": m.group(1)})
+    if not entries:
+        # unnumbered author-year reference list, one entry per non-empty line
+        for line in lines[start:]:
+            raw = line.strip()
+            if not raw or re.match(r"^#{1,6}\s+\S", raw):
+                continue
+            m = re.match(r"^([A-Z][A-Za-z\u00C0-\u024F\-']+)[,.\s].*?\(?(1[89]\d{2}|20\d{2}[a-z]?)\)?", raw)
+            if m and len(raw) >= 15:
+                entries.append({"number": len(entries) + 1, "text": raw,
+                                "first_author": m.group(1), "year": m.group(2)})
     return entries
 
 
@@ -295,8 +305,11 @@ def main():
             for e in entries:
                 if not any(norm_ws(e["text"]) in norm_ws(r.get("title", "")) for r in references):
                     references.append({"key": "ref%d" % (len(references) + 1), "type": "listed",
-                                       "title": e["text"], "author": "", "first_author": "",
-                                       "year": "", "doi": "", "journal": "", "number": e.get("number")})
+                                       "title": e["text"],
+                                       "author": e.get("first_author", ""),
+                                       "first_author": e.get("first_author", ""),
+                                       "year": e.get("year", ""), "doi": "", "journal": "",
+                                       "number": e.get("number")})
 
     # ---------------- deliverable
     deliv_numbers = []

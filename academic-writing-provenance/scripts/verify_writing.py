@@ -20,7 +20,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ensure_dir, norm_ws, parse_args, read_json, write_json  # noqa: E402
+from common import (ensure_dir, norm_change_item, norm_evidence_item, norm_uncertainty_item,  # noqa: E402
+                    norm_ws, parse_args, read_json, write_json)
 from build_ledger import count_words, extract_numbers, mask_text  # noqa: E402
 
 PLACEHOLDER_RE = re.compile(
@@ -228,6 +229,7 @@ def main():
     agent_ev = load_list(work / "evidence_map.json") or []
     if not isinstance(agent_ev, list):
         agent_ev = []
+    agent_ev = [norm_evidence_item(x) for x in agent_ev]
     combined_ev = list(agent_ev) + list(ev_auto)
     bad_ev = []
     for i, item in enumerate(agent_ev):
@@ -297,7 +299,9 @@ def main():
         ok("evidence_number_coverage", "all deliverable numbers covered by evidence/derivations")
 
     # ---------------- change log
-    changes = load_list(work / "change_log.json")
+    changes = load_list(work / "change_log.json", ("changes", "items", "change_log", "change_records", "entries"))
+    if isinstance(changes, list):
+        changes = [norm_change_item(x) for x in changes]
     require_cl = constraints.get("require_change_log")
     if require_cl is None:
         require_cl = True
@@ -339,9 +343,11 @@ def main():
         ok("change_log", "%d change entries valid" % len(changes))
 
     # ---------------- uncertainties
-    uncertainties = load_list(work / "uncertainties.json")
+    uncertainties = load_list(work / "uncertainties.json", ("uncertainties", "items", "open_questions", "entries"))
     if uncertainties is None:
         uncertainties = []
+    if isinstance(uncertainties, list):
+        uncertainties = [norm_uncertainty_item(x) for x in uncertainties]
     mat_errors = materials.get("errors") or []
     require_unc = constraints.get("require_uncertainties")
     if require_unc is None:
