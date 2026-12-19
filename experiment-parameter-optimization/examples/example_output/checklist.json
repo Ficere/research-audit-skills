@@ -1,0 +1,107 @@
+{
+  "case_id": "SELF-OPT-01",
+  "items": [
+    {
+      "item": "candidate plans evaluated (all versions)",
+      "status": "ok",
+      "evidence": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "item": "parameter domains intersected (protocol/device/material/safety)",
+      "status": "ok",
+      "evidence": []
+    },
+    {
+      "item": "cost recomputed vs budget",
+      "status": "ok",
+      "evidence": [
+        3150.0,
+        2825.0,
+        6200.0
+      ]
+    },
+    {
+      "item": "duration recomputed vs deadline",
+      "status": "ok",
+      "evidence": [
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "item": "samples checked",
+      "status": "ok",
+      "evidence": [
+        "sufficient",
+        "sufficient",
+        "sufficient"
+      ]
+    },
+    {
+      "item": "required validation rules evaluated",
+      "status": "ok",
+      "evidence": [
+        "V1:True",
+        "V2:True",
+        "V3:True",
+        "V4:False",
+        "V5:True",
+        "V6:True",
+        "V1:True",
+        "V2:True",
+        "V3:True",
+        "V4:True",
+        "V5:True",
+        "V6:True",
+        "V1:False",
+        "V2:True",
+        "V3:True",
+        "V4:True",
+        "V5:True",
+        "V6:True"
+      ]
+    },
+    {
+      "item": "response metrics defined with measurement",
+      "status": "ok",
+      "evidence": [
+        "yield_pct"
+      ]
+    },
+    {
+      "item": "search strategy with initial points/adaptation/stopping",
+      "status": "ok",
+      "evidence": "model_assisted_sequential"
+    },
+    {
+      "item": "risks with trigger/mitigation/fallback",
+      "status": "ok",
+      "evidence": 5
+    },
+    {
+      "item": "exception scenarios covered",
+      "status": "ok",
+      "evidence": 7
+    },
+    {
+      "item": "confirmations listed",
+      "status": "ok",
+      "evidence": 2
+    },
+    {
+      "item": "missing_info/assumptions/limitations recorded",
+      "status": "ok",
+      "evidence": 1
+    },
+    {
+      "item": "evidence source_refs resolvable",
+      "status": "ok",
+      "evidence": "validation gate"
+    }
+  ]
+}

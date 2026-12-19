@@ -1,0 +1,145 @@
+{
+  "case_id": "SELF-OPT-01",
+  "findings": [
+    {
+      "id": "F1",
+      "type": "blocker",
+      "code": "parameter_out_of_domain",
+      "target": "P1",
+      "statement": "P1 (infeasible): temperature_C=37: value 37 > feasible_max 30",
+      "evidence": [
+        {
+          "source_ref": "case.json#candidate_plans[0]"
+        }
+      ],
+      "suggestion": "set temperature_C to 30.0 (currently 37)"
+    },
+    {
+      "id": "F2",
+      "type": "blocker",
+      "code": "param_out_of_domain",
+      "target": "P1",
+      "statement": "P1 (infeasible): value 37 > feasible_max 30",
+      "evidence": [
+        {
+          "source_ref": "case.json#candidate_plans[0]"
+        }
+      ],
+      "suggestion": "set temperature_C to 30.0 (currently 37)"
+    },
+    {
+      "id": "F3",
+      "type": "condition",
+      "code": "approval_not_started",
+      "target": "P1",
+      "statement": "P1 condition: ethics approval status=not_mentioned",
+      "evidence": [
+        {
+          "source_ref": "case.json#candidate_plans[0]"
+        }
+      ],
+      "suggestion": "confirm the condition / record the responsible person and date before running"
+    },
+    {
+      "id": "F4",
+      "type": "condition",
+      "code": "approval_lead_unknown",
+      "target": "P1",
+      "statement": "P1 condition: approval lead time not specified",
+      "evidence": [
+        {
+          "source_ref": "case.json#candidate_plans[0]"
+        }
+      ],
+      "suggestion": "confirm the condition / record the responsible person and date before running"
+    },
+    {
+      "id": "F5",
+      "type": "note",
+      "code": "feasible",
+      "target": "P2",
+      "statement": "P2 passes all evaluated constraints",
+      "evidence": [
+        {
+          "source_ref": "case.json#candidate_plans[1]"
+        }
+      ],
+      "suggestion": "proceed under the stated assumptions"
+    },
+    {
+      "id": "F6",
+      "type": "blocker",
+      "code": "over_budget",
+      "target": "P3",
+      "statement": "P3 (infeasible): cost 6200 > budget 6000",
+      "evidence": [
+        {
+          "source_ref": "case.json#candidate_plans[2]"
+        }
+      ],
+      "suggestion": "reduce cost by 200 or obtain budget approval"
+    },
+    {
+      "id": "F7",
+      "type": "blocker",
+      "code": "over_budget",
+      "target": "P3",
+      "statement": "P3 (infeasible): cost 6200 <= limit 6000",
+      "evidence": [
+        {
+          "source_ref": "case.json#candidate_plans[2]"
+        }
+      ],
+      "suggestion": "reduce cost by 200 or obtain budget approval"
+    },
+    {
+      "id": "F8",
+      "type": "repair",
+      "code": "repair_suggestion",
+      "target": "P1",
+      "statement": "set temperature_C to 30.0 (currently 37)",
+      "evidence": [
+        {
+          "source_ref": "case.json#candidate_plans[0]"
+        }
+      ],
+      "suggestion": "set temperature_C to 30.0 (currently 37)"
+    },
+    {
+      "id": "F9",
+      "type": "repair",
+      "code": "repair_suggestion",
+      "target": "P3",
+      "statement": "reduce cost by 200 or obtain budget approval",
+      "evidence": [
+        {
+          "source_ref": "case.json#candidate_plans[2]"
+        }
+      ],
+      "suggestion": "reduce cost by 200 or obtain budget approval"
+    },
+    {
+      "id": "F10",
+      "type": "repair",
+      "code": "repair_suggestion",
+      "target": "P3",
+      "statement": "reduce cost by ? or obtain budget approval",
+      "evidence": [
+        {
+          "source_ref": "case.json#candidate_plans[2]"
+        }
+      ],
+      "suggestion": "reduce cost by ? or obtain budget approval"
+    }
+  ],
+  "repair_suggestions": {
+    "P1": [
+      "set temperature_C to 30.0 (currently 37)"
+    ],
+    "P2": [],
+    "P3": [
+      "reduce cost by 200 or obtain budget approval",
+      "reduce cost by ? or obtain budget approval"
+    ]
+  }
+}

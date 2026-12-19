@@ -1,0 +1,25 @@
+{
+  "case_id": "SELF-OPT-01",
+  "prediction_methods": {
+    "P1": "response_model(linear)",
+    "P2": "response_model(linear)",
+    "P3": "response_model(linear)"
+  },
+  "metrics": [
+    {
+      "name": "yield_pct",
+      "unit": "%",
+      "direction": "max",
+      "target": 80.0,
+      "min_acceptable": 65.0,
+      "max_acceptable": null,
+      "measurement": "HPLC peak area ratio against an internal standard (3 injections)",
+      "acceptable_variation": "±3% relative",
+      "how_predicted": "response_model(linear)",
+      "predicted": 83.6,
+      "target_met": true,
+      "uncertainty": "no uncertainty stated in input",
+      "source_ref": "case.json#response_metrics[0]"
+    }
+  ]
+}

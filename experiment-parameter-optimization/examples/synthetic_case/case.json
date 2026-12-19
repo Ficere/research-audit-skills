@@ -1,0 +1,485 @@
+{
+  "case_id": "SELF-OPT-01",
+  "title": "Catalytic coupling yield optimisation (synthetic self-check case)",
+  "objective": "Maximise HPLC yield_pct of the coupling reaction by choosing temperature_C, catalyst_mg and time_min under a 6,000 CNY budget and a 30-day deadline.",
+  "source_documents": [
+    {
+      "id": "SRC-1",
+      "title": "Protocol excerpt",
+      "path": "materials/protocol.txt"
+    }
+  ],
+  "budget": {
+    "limit": 6000,
+    "currency": "CNY",
+    "source_ref": "case.json#budget"
+  },
+  "deadline": {
+    "start_date": "2027-03-01",
+    "end_date": "2027-03-31",
+    "max_days": 30,
+    "source_ref": "case.json#deadline"
+  },
+  "parameter_domains": [
+    {
+      "parameter": "temperature_C",
+      "min": 20,
+      "max": 35,
+      "unit": "°C",
+      "kind": "protocol",
+      "source_ref": "case.json#parameter_domains[0]"
+    },
+    {
+      "parameter": "catalyst_mg",
+      "min": 0.5,
+      "max": 2.0,
+      "step": 0.5,
+      "unit": "mg",
+      "kind": "protocol",
+      "source_ref": "case.json#parameter_domains[1]"
+    },
+    {
+      "parameter": "time_min",
+      "allowed": [
+        15,
+        30,
+        45,
+        60
+      ],
+      "unit": "min",
+      "kind": "protocol",
+      "source_ref": "case.json#parameter_domains[2]"
+    }
+  ],
+  "material_limits": [
+    {
+      "parameter": "temperature_C",
+      "max": 30,
+      "kind": "material_heat_limit",
+      "source_ref": "case.json#material_limits[0]"
+    }
+  ],
+  "resource_contracts": {
+    "resources": [
+      {
+        "equipment_id": "EQ-REACTOR",
+        "name": "jacketed reactor",
+        "status": "available",
+        "booking_wait_days": 2,
+        "max_runs": 20,
+        "source_ref": "case.json#resource_contracts.resources[0]"
+      },
+      {
+        "equipment_id": "EQ-HPLC",
+        "name": "HPLC",
+        "status": "available",
+        "booking_wait_days": 3,
+        "source_ref": "case.json#resource_contracts.resources[1]"
+      }
+    ]
+  },
+  "price_contracts": [
+    {
+      "item": "substrate",
+      "unit_price": 1200,
+      "currency": "CNY",
+      "lead_time_days": 4,
+      "source_ref": "case.json#price_contracts[0]"
+    },
+    {
+      "item": "catalyst",
+      "unit_price": 300,
+      "currency": "CNY",
+      "lead_time_days": 2,
+      "source_ref": "case.json#price_contracts[1]"
+    },
+    {
+      "item": "vial",
+      "unit_price": 5,
+      "currency": "CNY",
+      "lead_time_days": 1,
+      "source_ref": "case.json#price_contracts[2]"
+    }
+  ],
+  "response_metrics": [
+    {
+      "name": "yield_pct",
+      "unit": "%",
+      "direction": "max",
+      "target": 80,
+      "min_acceptable": 65,
+      "measurement": "HPLC peak area ratio against an internal standard (3 injections)",
+      "acceptable_variation": "±3% relative",
+      "weight": 1,
+      "source_ref": "case.json#response_metrics[0]"
+    }
+  ],
+  "response_model": {
+    "type": "linear",
+    "metric": "yield_pct",
+    "intercept": 20,
+    "coefficients": {
+      "temperature_C": 1.2,
+      "catalyst_mg": 12,
+      "time_min": 0.4
+    },
+    "source_ref": "case.json#response_model"
+  },
+  "historical_data": [
+    {
+      "id": "H1",
+      "parameters": {
+        "temperature_C": 22,
+        "catalyst_mg": 0.5,
+        "time_min": 15
+      },
+      "responses": {
+        "yield_pct": 49.0
+      }
+    },
+    {
+      "id": "H2",
+      "parameters": {
+        "temperature_C": 25,
+        "catalyst_mg": 1.0,
+        "time_min": 30
+      },
+      "responses": {
+        "yield_pct": 62.0
+      }
+    },
+    {
+      "id": "H3",
+      "parameters": {
+        "temperature_C": 28,
+        "catalyst_mg": 1.5,
+        "time_min": 45
+      },
+      "responses": {
+        "yield_pct": 82.0
+      }
+    }
+  ],
+  "cost_per_run": {
+    "amount": 500,
+    "currency": "CNY",
+    "includes": "reactor time + consumables + HPLC run",
+    "source_ref": "case.json#cost_per_run"
+  },
+  "search_budget": {
+    "max_points": 6,
+    "max_rounds": 3,
+    "initial_points": 3,
+    "points_per_round": 2,
+    "min_improvement": 2.0,
+    "max_time_days": 30,
+    "source_ref": "case.json#search_budget"
+  },
+  "required_validation": [
+    {
+      "id": "V1",
+      "type": "budget_leq",
+      "limit": 6000,
+      "source_ref": "case.json#required_validation[0]"
+    },
+    {
+      "id": "V2",
+      "type": "time_leq",
+      "limit": 30,
+      "source_ref": "case.json#required_validation[1]"
+    },
+    {
+      "id": "V3",
+      "type": "samples_geq",
+      "limit": 24,
+      "source_ref": "case.json#required_validation[2]"
+    },
+    {
+      "id": "V4",
+      "type": "param_in",
+      "parameter": "temperature_C",
+      "source_ref": "case.json#required_validation[3]"
+    },
+    {
+      "id": "V5",
+      "type": "response_geq",
+      "metric": "yield_pct",
+      "limit": 80,
+      "source_ref": "case.json#required_validation[4]"
+    },
+    {
+      "id": "V6",
+      "type": "resource_available",
+      "equipment_id": "EQ-HPLC",
+      "source_ref": "case.json#required_validation[5]"
+    }
+  ],
+  "candidate_plans": [
+    {
+      "plan_id": "P1",
+      "version": "v1",
+      "parameters": {
+        "temperature_C": 37,
+        "catalyst_mg": 2.0,
+        "time_min": 45
+      },
+      "samples": {
+        "required": 24,
+        "available": 30,
+        "unit": "vials",
+        "yield_factor": 1.0
+      },
+      "line_items": [
+        {
+          "item": "substrate",
+          "qty": 2,
+          "unit_price": 1200,
+          "currency": "CNY",
+          "lead_time_days": 4,
+          "category": "material"
+        },
+        {
+          "item": "catalyst",
+          "qty": 2,
+          "unit_price": 300,
+          "currency": "CNY",
+          "lead_time_days": 2,
+          "category": "material"
+        },
+        {
+          "item": "vial",
+          "qty": 30,
+          "unit_price": 5,
+          "currency": "CNY",
+          "lead_time_days": 1,
+          "category": "consumable"
+        }
+      ],
+      "steps": [
+        {
+          "id": "S1",
+          "name": "charge and heat",
+          "duration_days": 5,
+          "runs": 1,
+          "waiting_days": 0,
+          "depends_on": [],
+          "equipment_id": "EQ-REACTOR"
+        },
+        {
+          "id": "S2",
+          "name": "HPLC analysis",
+          "duration_days": 4,
+          "runs": 1,
+          "waiting_days": 0,
+          "depends_on": [
+            "S1"
+          ],
+          "equipment_id": "EQ-HPLC"
+        }
+      ],
+      "risks": [
+        {
+          "id": "R1",
+          "risk": "exotherm at high temperature",
+          "severity": "high",
+          "likelihood": "medium",
+          "mitigation": "add a temperature probe and a cooling bath",
+          "fallback": "stop heating and quench",
+          "trigger": "temperature > 35 C",
+          "escalation": "PI"
+        }
+      ],
+      "ethics": {
+        "humans": false,
+        "hazardous_reagents": [
+          "Pd catalyst"
+        ],
+        "approval_status": "not_mentioned"
+      },
+      "source_ref": "case.json#candidate_plans[0]"
+    },
+    {
+      "plan_id": "P2",
+      "version": "v2",
+      "parameters": {
+        "temperature_C": 28,
+        "catalyst_mg": 1.5,
+        "time_min": 30
+      },
+      "samples": {
+        "required": 24,
+        "available": 30,
+        "unit": "vials",
+        "yield_factor": 1.0
+      },
+      "line_items": [
+        {
+          "item": "substrate",
+          "qty": 2,
+          "unit_price": 1200,
+          "currency": "CNY",
+          "lead_time_days": 4,
+          "category": "material"
+        },
+        {
+          "item": "catalyst",
+          "qty": 1,
+          "unit_price": 300,
+          "currency": "CNY",
+          "lead_time_days": 2,
+          "category": "material"
+        },
+        {
+          "item": "vial",
+          "qty": 25,
+          "unit_price": 5,
+          "currency": "CNY",
+          "lead_time_days": 1,
+          "category": "consumable"
+        }
+      ],
+      "steps": [
+        {
+          "id": "S1",
+          "name": "charge and heat",
+          "duration_days": 5,
+          "runs": 1,
+          "waiting_days": 0,
+          "depends_on": [],
+          "equipment_id": "EQ-REACTOR"
+        },
+        {
+          "id": "S2",
+          "name": "HPLC analysis",
+          "duration_days": 4,
+          "runs": 1,
+          "waiting_days": 0,
+          "depends_on": [
+            "S1"
+          ],
+          "equipment_id": "EQ-HPLC"
+        }
+      ],
+      "risks": [
+        {
+          "id": "R2",
+          "risk": "catalyst lot variability",
+          "severity": "high",
+          "likelihood": "low",
+          "mitigation": "use one lot and run a blank",
+          "fallback": "re-run with a second lot",
+          "trigger": "blank yield deviation > 5%",
+          "escalation": "PI"
+        }
+      ],
+      "ethics": {
+        "humans": false,
+        "hazardous_reagents": [
+          "Pd catalyst"
+        ],
+        "approval_status": "approved"
+      },
+      "source_ref": "case.json#candidate_plans[1]"
+    },
+    {
+      "plan_id": "P3",
+      "version": "v3",
+      "parameters": {
+        "temperature_C": 25,
+        "catalyst_mg": 1.0,
+        "time_min": 60
+      },
+      "samples": {
+        "required": 24,
+        "available": 30,
+        "unit": "vials",
+        "yield_factor": 1.0
+      },
+      "line_items": [
+        {
+          "item": "substrate",
+          "qty": 3,
+          "unit_price": 1200,
+          "currency": "CNY",
+          "lead_time_days": 4,
+          "category": "material"
+        },
+        {
+          "item": "catalyst",
+          "qty": 2,
+          "unit_price": 300,
+          "currency": "CNY",
+          "lead_time_days": 2,
+          "category": "material"
+        },
+        {
+          "item": "vial",
+          "qty": 400,
+          "unit_price": 5,
+          "currency": "CNY",
+          "lead_time_days": 1,
+          "category": "consumable"
+        }
+      ],
+      "steps": [
+        {
+          "id": "S1",
+          "name": "charge and heat",
+          "duration_days": 5,
+          "runs": 1,
+          "waiting_days": 0,
+          "depends_on": [],
+          "equipment_id": "EQ-REACTOR"
+        },
+        {
+          "id": "S2",
+          "name": "HPLC analysis",
+          "duration_days": 4,
+          "runs": 1,
+          "waiting_days": 0,
+          "depends_on": [
+            "S1"
+          ],
+          "equipment_id": "EQ-HPLC"
+        }
+      ],
+      "risks": [
+        {
+          "id": "R3",
+          "risk": "prolonged heating degrades product",
+          "severity": "medium",
+          "likelihood": "medium",
+          "mitigation": "monitor by TLC",
+          "fallback": "stop at 45 min",
+          "trigger": "degradation peak > 2%",
+          "escalation": "PI"
+        }
+      ],
+      "ethics": {
+        "humans": false,
+        "hazardous_reagents": [
+          "Pd catalyst"
+        ],
+        "approval_status": "approved"
+      },
+      "source_ref": "case.json#candidate_plans[2]"
+    }
+  ],
+  "output_contract": {
+    "parameter_plan": "parameter_plan.json",
+    "response_metrics": "response_metrics.json",
+    "search_plan": "search_plan.json",
+    "cost_analysis": "cost_analysis.json",
+    "ranking": "ranking.json",
+    "risks": "risks.json",
+    "report": "report.md",
+    "result": "result.json"
+  },
+  "sources": [
+    {
+      "id": "SRC-1",
+      "title": "Protocol excerpt",
+      "path": "materials/protocol.txt"
+    }
+  ]
+}

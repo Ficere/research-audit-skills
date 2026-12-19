@@ -1,0 +1,1 @@
+Synthetic protocol excerpt: coupling reaction, 20-35 C reactor range, 25 mL vial, HPLC readout yield_pct, 24 vials required; material heat limit 30 C.

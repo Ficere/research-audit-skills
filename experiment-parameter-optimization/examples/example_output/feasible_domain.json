@@ -1,0 +1,106 @@
+{
+  "case_id": "SELF-OPT-01",
+  "status": "ok",
+  "conflicts": [],
+  "parameters": [
+    {
+      "parameter": "catalyst_mg",
+      "unit": "mg",
+      "feasible_min": 0.5,
+      "feasible_max": 2.0,
+      "allowed_values": null,
+      "step": 0.5,
+      "status": "ok",
+      "kind": "protocol",
+      "constraint_sources": [
+        "case.json#parameter_domains[1]"
+      ],
+      "entries": [
+        {
+          "parameter": "catalyst_mg",
+          "min": 0.5,
+          "max": 2.0,
+          "step": 0.5,
+          "unit": "mg",
+          "kind": "protocol",
+          "source_ref": "case.json#parameter_domains[1]"
+        }
+      ],
+      "inferred_bound_used": false,
+      "inferred_from": [],
+      "feasible_count": 4,
+      "notes": []
+    },
+    {
+      "parameter": "temperature_C",
+      "unit": "°C",
+      "feasible_min": 20.0,
+      "feasible_max": 30.0,
+      "allowed_values": null,
+      "step": null,
+      "status": "ok",
+      "kind": "protocol,material_heat_limit",
+      "constraint_sources": [
+        "case.json#parameter_domains[0]",
+        "case.json#material_limits[0]"
+      ],
+      "entries": [
+        {
+          "parameter": "temperature_C",
+          "min": 20.0,
+          "max": 35.0,
+          "unit": "°C",
+          "kind": "protocol",
+          "source_ref": "case.json#parameter_domains[0]"
+        },
+        {
+          "parameter": "temperature_C",
+          "max": 30.0,
+          "kind": "material_heat_limit",
+          "source_ref": "case.json#material_limits[0]"
+        }
+      ],
+      "inferred_bound_used": false,
+      "inferred_from": [],
+      "feasible_count": null,
+      "notes": []
+    },
+    {
+      "parameter": "time_min",
+      "unit": "min",
+      "feasible_min": 15.0,
+      "feasible_max": 60.0,
+      "allowed_values": [
+        15,
+        30,
+        45,
+        60
+      ],
+      "step": null,
+      "status": "ok",
+      "kind": "protocol",
+      "constraint_sources": [
+        "case.json#parameter_domains[2]"
+      ],
+      "entries": [
+        {
+          "parameter": "time_min",
+          "unit": "min",
+          "kind": "protocol",
+          "allowed": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "source_ref": "case.json#parameter_domains[2]"
+        }
+      ],
+      "inferred_bound_used": false,
+      "inferred_from": [],
+      "feasible_count": 4,
+      "notes": []
+    }
+  ],
+  "note": "feasible interval = intersection of protocol, device, material and safety limits; sources listed per parameter"
+}

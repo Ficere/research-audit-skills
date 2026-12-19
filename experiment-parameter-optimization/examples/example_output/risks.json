@@ -1,0 +1,134 @@
+{
+  "case_id": "SELF-OPT-01",
+  "risks": [
+    {
+      "id": "R1",
+      "plan_id": "P1",
+      "risk": "exotherm at high temperature",
+      "severity": "high",
+      "likelihood": "medium",
+      "trigger": "temperature > 35 C",
+      "mitigation": "add a temperature probe and a cooling bath",
+      "fallback": "stop heating and quench",
+      "escalation": "PI",
+      "source_ref": "case.json#candidate_plans[0].risks[0]"
+    },
+    {
+      "id": "R2",
+      "plan_id": "P2",
+      "risk": "catalyst lot variability",
+      "severity": "high",
+      "likelihood": "low",
+      "trigger": "blank yield deviation > 5%",
+      "mitigation": "use one lot and run a blank",
+      "fallback": "re-run with a second lot",
+      "escalation": "PI",
+      "source_ref": "case.json#candidate_plans[1].risks[0]"
+    },
+    {
+      "id": "R3",
+      "plan_id": "P3",
+      "risk": "prolonged heating degrades product",
+      "severity": "medium",
+      "likelihood": "medium",
+      "trigger": "degradation peak > 2%",
+      "mitigation": "monitor by TLC",
+      "fallback": "stop at 45 min",
+      "escalation": "PI",
+      "source_ref": "case.json#candidate_plans[2].risks[0]"
+    },
+    {
+      "id": "R4",
+      "plan_id": "all",
+      "risk": "ethics/approval lead time: ethics approval status=not_mentioned",
+      "severity": "high",
+      "likelihood": "medium",
+      "trigger": "approval not granted before the planned start",
+      "mitigation": "submit approval early, track status",
+      "fallback": "delay the start or switch to an approved alternative",
+      "escalation": "PI / ethics office",
+      "source_ref": "calculations.plans"
+    },
+    {
+      "id": "R5",
+      "plan_id": "all",
+      "risk": "ethics/approval lead time: approval lead time not specified",
+      "severity": "high",
+      "likelihood": "medium",
+      "trigger": "approval not granted before the planned start",
+      "mitigation": "submit approval early, track status",
+      "fallback": "delay the start or switch to an approved alternative",
+      "escalation": "PI / ethics office",
+      "source_ref": "calculations.plans"
+    }
+  ],
+  "exception_handling": [
+    {
+      "scenario": "no_feasible_solution",
+      "condition": "no candidate plan has verdict feasible/conditionally_feasible",
+      "action": "do not recommend any plan as-is; report the blockers and the minimum repair per plan; run the search only after a point satisfies all hard constraints",
+      "stop_or_continue": "stop",
+      "source_ref": "calculations.ranking"
+    },
+    {
+      "scenario": "constraint_conflict",
+      "condition": "a parameter's feasible domain is empty (min > max or allowed set empty)",
+      "action": "report which limits conflict with their sources; ask the PI to approve a specific relaxation; never silently drop a safety/material/device limit",
+      "stop_or_continue": "stop",
+      "source_ref": "calculations.feasible_domain"
+    },
+    {
+      "scenario": "missing_data",
+      "condition": "price, lead time, sample availability, duration or response target missing",
+      "action": "confirm from the protocol/vendor/device before running; record as missing_info; do not assume a value",
+      "stop_or_continue": "continue only for the parts that can be verified; otherwise stop",
+      "source_ref": "work/analysis.json"
+    },
+    {
+      "scenario": "device_error",
+      "condition": "equipment fails or is unavailable at run time",
+      "action": "switch to a listed backup/alternative with the same capability; if none, pause and escalate to the device manager; record the failed run",
+      "stop_or_continue": "continue after fallback is confirmed",
+      "source_ref": "calculations.plans"
+    },
+    {
+      "scenario": "contradictory_metrics",
+      "condition": "two response metrics point in opposite directions or replicates disagree",
+      "action": "use the pre-registered primary metric/weights; re-measure the conflicting metric with replicates; report both values",
+      "stop_or_continue": "pause until the conflict is resolved",
+      "source_ref": "calculations.contracts.response_metrics"
+    },
+    {
+      "scenario": "permission_denied",
+      "condition": "no authorisation / data-access / export permission",
+      "action": "do not start; record the missing permission and owner; provide the partial plan only",
+      "stop_or_continue": "stop",
+      "source_ref": "calculations.plans"
+    },
+    {
+      "scenario": "no_feasible_point_in_search",
+      "condition": "search pool is empty or budget cannot fund one point",
+      "action": "fall back to the best feasible candidate plan; if none, escalate the conflict",
+      "stop_or_continue": "stop",
+      "source_ref": "calculations.search"
+    }
+  ],
+  "confirmations": [
+    {
+      "id": "C1",
+      "item": "P1 ethics approval status/lead time",
+      "who": "ethics/PI",
+      "status": "needed",
+      "action": "confirm approval status and lead before scheduling",
+      "source_ref": "calculations"
+    },
+    {
+      "id": "C2",
+      "item": "P1 ethics approval status/lead time",
+      "who": "ethics/PI",
+      "status": "needed",
+      "action": "confirm approval status and lead before scheduling",
+      "source_ref": "calculations"
+    }
+  ]
+}

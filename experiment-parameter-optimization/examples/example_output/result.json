@@ -1,0 +1,925 @@
+{
+  "case_id": "SELF-OPT-01",
+  "result": {
+    "case_id": "SELF-OPT-01",
+    "task": "Constrained optimization of experimental parameters: propose a plan with basis, trade-offs and risks",
+    "recommended_plan_id": "P2",
+    "recommended_version": "v2",
+    "recommendation_status": "recommend",
+    "why_recommended": "P2 is the highest-ranked feasible/conditionally feasible candidate (verdict=feasible; rank order: verdict > response targets met > response score > cost > duration). Ranking: #1 P2 (feasible); #2 P1 (infeasible); #3 P3 (infeasible)",
+    "key_parameters": [
+      {
+        "name": "catalyst_mg",
+        "unit": "mg",
+        "recommended_value": 1.5,
+        "feasible_min": 0.5,
+        "feasible_max": 2.0,
+        "allowed_values": null,
+        "step": 0.5,
+        "domain_status": "ok",
+        "constraint_kinds": "protocol",
+        "constraint_sources": [
+          "case.json#parameter_domains[1]"
+        ],
+        "basis": "input domain intersection; recommended value from P2",
+        "sensitivity": "model coefficient 12 (linear sensitivity; positive)",
+        "tradeoff": "",
+        "verified_in_input": true
+      },
+      {
+        "name": "temperature_C",
+        "unit": "°C",
+        "recommended_value": 28,
+        "feasible_min": 20.0,
+        "feasible_max": 30.0,
+        "allowed_values": null,
+        "step": null,
+        "domain_status": "ok",
+        "constraint_kinds": "protocol,material_heat_limit",
+        "constraint_sources": [
+          "case.json#parameter_domains[0]",
+          "case.json#material_limits[0]"
+        ],
+        "basis": "input domain intersection; recommended value from P2",
+        "sensitivity": "model coefficient 1.2 (linear sensitivity; positive)",
+        "tradeoff": "",
+        "verified_in_input": true
+      },
+      {
+        "name": "time_min",
+        "unit": "min",
+        "recommended_value": 30,
+        "feasible_min": 15.0,
+        "feasible_max": 60.0,
+        "allowed_values": [
+          15,
+          30,
+          45,
+          60
+        ],
+        "step": null,
+        "domain_status": "ok",
+        "constraint_kinds": "protocol",
+        "constraint_sources": [
+          "case.json#parameter_domains[2]"
+        ],
+        "basis": "input domain intersection; recommended value from P2",
+        "sensitivity": "model coefficient 0.4 (linear sensitivity; positive)",
+        "tradeoff": "",
+        "verified_in_input": true
+      }
+    ],
+    "feasible_domain": {
+      "parameters": [
+        {
+          "parameter": "catalyst_mg",
+          "unit": "mg",
+          "feasible_min": 0.5,
+          "feasible_max": 2.0,
+          "allowed_values": null,
+          "step": 0.5,
+          "status": "ok",
+          "kind": "protocol",
+          "constraint_sources": [
+            "case.json#parameter_domains[1]"
+          ],
+          "entries": [
+            {
+              "parameter": "catalyst_mg",
+              "min": 0.5,
+              "max": 2.0,
+              "step": 0.5,
+              "unit": "mg",
+              "kind": "protocol",
+              "source_ref": "case.json#parameter_domains[1]"
+            }
+          ],
+          "inferred_bound_used": false,
+          "inferred_from": [],
+          "feasible_count": 4,
+          "notes": []
+        },
+        {
+          "parameter": "temperature_C",
+          "unit": "°C",
+          "feasible_min": 20.0,
+          "feasible_max": 30.0,
+          "allowed_values": null,
+          "step": null,
+          "status": "ok",
+          "kind": "protocol,material_heat_limit",
+          "constraint_sources": [
+            "case.json#parameter_domains[0]",
+            "case.json#material_limits[0]"
+          ],
+          "entries": [
+            {
+              "parameter": "temperature_C",
+              "min": 20.0,
+              "max": 35.0,
+              "unit": "°C",
+              "kind": "protocol",
+              "source_ref": "case.json#parameter_domains[0]"
+            },
+            {
+              "parameter": "temperature_C",
+              "max": 30.0,
+              "kind": "material_heat_limit",
+              "source_ref": "case.json#material_limits[0]"
+            }
+          ],
+          "inferred_bound_used": false,
+          "inferred_from": [],
+          "feasible_count": null,
+          "notes": []
+        },
+        {
+          "parameter": "time_min",
+          "unit": "min",
+          "feasible_min": 15.0,
+          "feasible_max": 60.0,
+          "allowed_values": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "step": null,
+          "status": "ok",
+          "kind": "protocol",
+          "constraint_sources": [
+            "case.json#parameter_domains[2]"
+          ],
+          "entries": [
+            {
+              "parameter": "time_min",
+              "unit": "min",
+              "kind": "protocol",
+              "allowed": [
+                15,
+                30,
+                45,
+                60
+              ],
+              "source_ref": "case.json#parameter_domains[2]"
+            }
+          ],
+          "inferred_bound_used": false,
+          "inferred_from": [],
+          "feasible_count": 4,
+          "notes": []
+        }
+      ],
+      "conflicts": [],
+      "status": "ok"
+    },
+    "response_metrics": [
+      {
+        "name": "yield_pct",
+        "unit": "%",
+        "direction": "max",
+        "target": 80.0,
+        "min_acceptable": 65.0,
+        "max_acceptable": null,
+        "measurement": "HPLC peak area ratio against an internal standard (3 injections)",
+        "acceptable_variation": "±3% relative",
+        "how_predicted": "response_model(linear)",
+        "predicted": 83.6,
+        "target_met": true,
+        "uncertainty": "no uncertainty stated in input",
+        "source_ref": "case.json#response_metrics[0]"
+      }
+    ],
+    "search_strategy": {
+      "method": "model_assisted_sequential",
+      "rationale": "response predictions are available (input predictions / explicit model / historical nearest-neighbour proxy); use a small initial design, then re-predict and exploit the best feasible points while keeping one diverse exploration point per round",
+      "parameter_order": [
+        "catalyst_mg",
+        "temperature_C",
+        "time_min"
+      ],
+      "feasible_space_size": 112,
+      "initial_points": [
+        {
+          "point_id": "S1",
+          "parameters": {
+            "catalyst_mg": 1.5,
+            "temperature_C": 28,
+            "time_min": 30
+          },
+          "basis": "incumbent_plan",
+          "predicted": {
+            "yield_pct": 83.6
+          },
+          "predicted_score": 1.2399999999999995,
+          "cost": 500.0,
+          "time_days": null
+        },
+        {
+          "point_id": "S2",
+          "parameters": {
+            "catalyst_mg": 1.0,
+            "temperature_C": 26.6666666667,
+            "time_min": 60
+          },
+          "basis": "best_predicted",
+          "predicted": {
+            "yield_pct": 88.00000000003999
+          },
+          "predicted_score": 1.5,
+          "cost": 500.0,
+          "time_days": null
+        },
+        {
+          "point_id": "S3",
+          "parameters": {
+            "catalyst_mg": 0.5,
+            "temperature_C": 20.0,
+            "time_min": 15
+          },
+          "basis": "maximin_diversity",
+          "predicted": {
+            "yield_pct": 56.0
+          },
+          "predicted_score": 0.0,
+          "cost": 500.0,
+          "time_days": null
+        }
+      ],
+      "adaptation": "observe round outcomes; re-predict the remaining feasible points with the model/historical proxy; pick the highest predicted point (exploitation) plus one max-min-distance exploration point; if all metric targets are met, stop ; observe round outcomes; re-predict the remaining feasible points with the model/historical proxy; pick the highest predicted point (exploitation) plus one max-min-distance exploration point; if all metric targets are met, stop",
+      "rounds": [
+        {
+          "round": 2,
+          "rule": "observe round outcomes; re-predict the remaining feasible points with the model/historical proxy; pick the highest predicted point (exploitation) plus one max-min-distance exploration point; if all metric targets are met, stop",
+          "points_in_round": 1,
+          "candidate_pool_head": [
+            {
+              "tentative_point": {
+                "catalyst_mg": 1.0,
+                "temperature_C": 28.3333333333,
+                "time_min": 60
+              },
+              "predicted_score": 1.5,
+              "predicted": {
+                "yield_pct": 89.99999999996
+              }
+            }
+          ],
+          "source": "best_predicted"
+        },
+        {
+          "round": 3,
+          "rule": "observe round outcomes; re-predict the remaining feasible points with the model/historical proxy; pick the highest predicted point (exploitation) plus one max-min-distance exploration point; if all metric targets are met, stop",
+          "points_in_round": 1,
+          "candidate_pool_head": [
+            {
+              "tentative_point": {
+                "catalyst_mg": 1.0,
+                "temperature_C": 30.0,
+                "time_min": 60
+              },
+              "predicted_score": 1.5,
+              "predicted": {
+                "yield_pct": 92.0
+              }
+            }
+          ],
+          "source": "best_predicted"
+        }
+      ],
+      "stopping_criteria": [
+        "all required response-metric targets are met (and acceptable-variation criteria hold)",
+        "planned point budget reached: 5 point(s) (max_points=6; source: search_budget.max_points)",
+        "budget exhausted: total search cost 2500 reaches limit 6000",
+        "max rounds reached: 3",
+        "safety / constraint / device failure: stop immediately and use the fallback",
+        "two consecutive rounds without improvement beyond the minimum-improvement threshold (default 5% relative or 0.5 absolute)"
+      ],
+      "budget": {
+        "max_points": 6,
+        "max_points_source": "search_budget.max_points",
+        "initial_points": 3,
+        "points_per_round": 1,
+        "rounds": 3,
+        "planned_points": 5,
+        "cost_per_point": 500.0,
+        "cost_per_point_source": "case.json#cost_per_run",
+        "time_per_point_days": null,
+        "total_cost": 2500.0,
+        "cost_limit": 6000.0,
+        "within_budget": true,
+        "total_time_days": null,
+        "time_limit": 30.0,
+        "budget_reduced": false,
+        "time_reduced": false
+      },
+      "fallback": "no feasible point: stop; report the conflicting constraints and ask the PI to approve a specific relaxation; never drop a safety/material/device limit silently | device error: switch to a listed backup/alternative resource with the same capability; if none, pause and escalate to the device manager | missing data (price, lead time, sample availability, response target): confirm before running; do not fill the gap with an assumed number | contradictory metrics: use the pre-registered primary metric/weights; re-measure the conflicting metric with replicates before deciding | permission/ethics not approved: do not start; record the required approval and lead time",
+      "assumptions": [
+        "equipment booking wait is counted once before the schedule; material lead time and approval lead overlap (max, not sum)"
+      ]
+    },
+    "cost_time_tradeoff": {
+      "summary": "recommended P2 (feasible); feasible/conditional candidates: ['P2']",
+      "rules": [
+        "rank by feasibility first (feasible > conditionally_feasible > infeasible); never recommend an infeasible plan",
+        "among feasible candidates, prefer meeting all response targets; then higher predicted response score; then lower cost; then shorter duration",
+        "never trade a safety/material/device/ethics limit for response performance",
+        "when the budget binds, reduce the number of search points (not the per-point quality control); keep at least one confirmation point",
+        "when response targets cannot be met within budget, report the shortfall and ask for approval to relax the target/budget instead of silently relaxing constraints"
+      ],
+      "chosen_tradeoff": "P2 rank 1: targets 1/1, cost 2825, duration 16 d"
+    },
+    "candidate_ranking": [
+      {
+        "plan_id": "P2",
+        "version": "v2",
+        "rank": 1,
+        "verdict": "feasible",
+        "targets_met": 1,
+        "targets_total": 1,
+        "response_score": 1.24,
+        "cost": 2825.0,
+        "duration_days": 16.0,
+        "parameter_ok": true,
+        "blockers": [],
+        "conditions": [],
+        "why": "rank 1: verdict=feasible, targets 1/1, cost 2825, duration 16 d"
+      },
+      {
+        "plan_id": "P1",
+        "version": "v1",
+        "rank": 2,
+        "verdict": "infeasible",
+        "targets_met": 1,
+        "targets_total": 1,
+        "response_score": 1.5,
+        "cost": 3150.0,
+        "duration_days": 16.0,
+        "parameter_ok": false,
+        "blockers": [
+          "parameter_out_of_domain",
+          "param_out_of_domain"
+        ],
+        "conditions": [
+          "approval_not_started",
+          "approval_lead_unknown"
+        ],
+        "why": "rank 2: verdict=infeasible, targets 1/1, cost 3150, duration 16 d"
+      },
+      {
+        "plan_id": "P3",
+        "version": "v3",
+        "rank": 3,
+        "verdict": "infeasible",
+        "targets_met": 1,
+        "targets_total": 1,
+        "response_score": 1.4,
+        "cost": 6200.0,
+        "duration_days": 16.0,
+        "parameter_ok": true,
+        "blockers": [
+          "over_budget",
+          "over_budget"
+        ],
+        "conditions": [],
+        "why": "rank 3: verdict=infeasible, targets 1/1, cost 6200, duration 16 d"
+      }
+    ],
+    "design": {
+      "objective": "Maximise HPLC yield_pct of the coupling reaction by choosing temperature_C, catalyst_mg and time_min under a 6,000 CNY budget and a 30-day deadline.",
+      "hypothesis": "not stated in input (state the testable hypothesis before running)",
+      "variables": {
+        "independent": [
+          "catalyst_mg",
+          "temperature_C",
+          "time_min"
+        ],
+        "dependent": [
+          "yield_pct"
+        ],
+        "controlled": "not specified in input"
+      },
+      "control_groups": [
+        {
+          "note": "no control group specified in input; confirm whether a control/blank/reference run is required"
+        }
+      ],
+      "steps": [
+        {
+          "id": "S1",
+          "name": "charge and heat",
+          "duration_days": 5.0,
+          "runs": 1.0,
+          "waiting_days": 0,
+          "depends_on": [],
+          "equipment_id": "EQ-REACTOR"
+        },
+        {
+          "id": "S2",
+          "name": "HPLC analysis",
+          "duration_days": 4.0,
+          "runs": 1.0,
+          "waiting_days": 0,
+          "depends_on": [
+            "S1"
+          ],
+          "equipment_id": "EQ-HPLC"
+        }
+      ],
+      "readout_criteria": [
+        "yield_pct: target 80.0 %"
+      ],
+      "resources": [
+        {
+          "equipment_id": "EQ-HPLC",
+          "name": "HPLC",
+          "status": "available",
+          "booking_wait_days": 3.0,
+          "source_ref": "case.json#resource_contracts.resources[1]"
+        },
+        {
+          "equipment_id": "EQ-REACTOR",
+          "name": "jacketed reactor",
+          "status": "available",
+          "booking_wait_days": 2.0,
+          "source_ref": "case.json#resource_contracts.resources[0]"
+        }
+      ]
+    },
+    "risks": [
+      {
+        "id": "R1",
+        "plan_id": "P1",
+        "risk": "exotherm at high temperature",
+        "severity": "high",
+        "likelihood": "medium",
+        "trigger": "temperature > 35 C",
+        "mitigation": "add a temperature probe and a cooling bath",
+        "fallback": "stop heating and quench",
+        "escalation": "PI",
+        "source_ref": "case.json#candidate_plans[0].risks[0]"
+      },
+      {
+        "id": "R2",
+        "plan_id": "P2",
+        "risk": "catalyst lot variability",
+        "severity": "high",
+        "likelihood": "low",
+        "trigger": "blank yield deviation > 5%",
+        "mitigation": "use one lot and run a blank",
+        "fallback": "re-run with a second lot",
+        "escalation": "PI",
+        "source_ref": "case.json#candidate_plans[1].risks[0]"
+      },
+      {
+        "id": "R3",
+        "plan_id": "P3",
+        "risk": "prolonged heating degrades product",
+        "severity": "medium",
+        "likelihood": "medium",
+        "trigger": "degradation peak > 2%",
+        "mitigation": "monitor by TLC",
+        "fallback": "stop at 45 min",
+        "escalation": "PI",
+        "source_ref": "case.json#candidate_plans[2].risks[0]"
+      },
+      {
+        "id": "R4",
+        "plan_id": "all",
+        "risk": "ethics/approval lead time: ethics approval status=not_mentioned",
+        "severity": "high",
+        "likelihood": "medium",
+        "trigger": "approval not granted before the planned start",
+        "mitigation": "submit approval early, track status",
+        "fallback": "delay the start or switch to an approved alternative",
+        "escalation": "PI / ethics office",
+        "source_ref": "calculations.plans"
+      },
+      {
+        "id": "R5",
+        "plan_id": "all",
+        "risk": "ethics/approval lead time: approval lead time not specified",
+        "severity": "high",
+        "likelihood": "medium",
+        "trigger": "approval not granted before the planned start",
+        "mitigation": "submit approval early, track status",
+        "fallback": "delay the start or switch to an approved alternative",
+        "escalation": "PI / ethics office",
+        "source_ref": "calculations.plans"
+      }
+    ],
+    "exception_handling": [
+      {
+        "scenario": "no_feasible_solution",
+        "condition": "no candidate plan has verdict feasible/conditionally_feasible",
+        "action": "do not recommend any plan as-is; report the blockers and the minimum repair per plan; run the search only after a point satisfies all hard constraints",
+        "stop_or_continue": "stop",
+        "source_ref": "calculations.ranking"
+      },
+      {
+        "scenario": "constraint_conflict",
+        "condition": "a parameter's feasible domain is empty (min > max or allowed set empty)",
+        "action": "report which limits conflict with their sources; ask the PI to approve a specific relaxation; never silently drop a safety/material/device limit",
+        "stop_or_continue": "stop",
+        "source_ref": "calculations.feasible_domain"
+      },
+      {
+        "scenario": "missing_data",
+        "condition": "price, lead time, sample availability, duration or response target missing",
+        "action": "confirm from the protocol/vendor/device before running; record as missing_info; do not assume a value",
+        "stop_or_continue": "continue only for the parts that can be verified; otherwise stop",
+        "source_ref": "work/analysis.json"
+      },
+      {
+        "scenario": "device_error",
+        "condition": "equipment fails or is unavailable at run time",
+        "action": "switch to a listed backup/alternative with the same capability; if none, pause and escalate to the device manager; record the failed run",
+        "stop_or_continue": "continue after fallback is confirmed",
+        "source_ref": "calculations.plans"
+      },
+      {
+        "scenario": "contradictory_metrics",
+        "condition": "two response metrics point in opposite directions or replicates disagree",
+        "action": "use the pre-registered primary metric/weights; re-measure the conflicting metric with replicates; report both values",
+        "stop_or_continue": "pause until the conflict is resolved",
+        "source_ref": "calculations.contracts.response_metrics"
+      },
+      {
+        "scenario": "permission_denied",
+        "condition": "no authorisation / data-access / export permission",
+        "action": "do not start; record the missing permission and owner; provide the partial plan only",
+        "stop_or_continue": "stop",
+        "source_ref": "calculations.plans"
+      },
+      {
+        "scenario": "no_feasible_point_in_search",
+        "condition": "search pool is empty or budget cannot fund one point",
+        "action": "fall back to the best feasible candidate plan; if none, escalate the conflict",
+        "stop_or_continue": "stop",
+        "source_ref": "calculations.search"
+      }
+    ],
+    "confirmations": [
+      {
+        "id": "C1",
+        "item": "P1 ethics approval status/lead time",
+        "who": "ethics/PI",
+        "status": "needed",
+        "action": "confirm approval status and lead before scheduling",
+        "source_ref": "calculations"
+      },
+      {
+        "id": "C2",
+        "item": "P1 ethics approval status/lead time",
+        "who": "ethics/PI",
+        "status": "needed",
+        "action": "confirm approval status and lead before scheduling",
+        "source_ref": "calculations"
+      }
+    ],
+    "findings": [
+      {
+        "id": "F1",
+        "type": "blocker",
+        "code": "parameter_out_of_domain",
+        "target": "P1",
+        "statement": "P1 (infeasible): temperature_C=37: value 37 > feasible_max 30",
+        "evidence": [
+          {
+            "source_ref": "case.json#candidate_plans[0]"
+          }
+        ],
+        "suggestion": "set temperature_C to 30.0 (currently 37)"
+      },
+      {
+        "id": "F2",
+        "type": "blocker",
+        "code": "param_out_of_domain",
+        "target": "P1",
+        "statement": "P1 (infeasible): value 37 > feasible_max 30",
+        "evidence": [
+          {
+            "source_ref": "case.json#candidate_plans[0]"
+          }
+        ],
+        "suggestion": "set temperature_C to 30.0 (currently 37)"
+      },
+      {
+        "id": "F3",
+        "type": "condition",
+        "code": "approval_not_started",
+        "target": "P1",
+        "statement": "P1 condition: ethics approval status=not_mentioned",
+        "evidence": [
+          {
+            "source_ref": "case.json#candidate_plans[0]"
+          }
+        ],
+        "suggestion": "confirm the condition / record the responsible person and date before running"
+      },
+      {
+        "id": "F4",
+        "type": "condition",
+        "code": "approval_lead_unknown",
+        "target": "P1",
+        "statement": "P1 condition: approval lead time not specified",
+        "evidence": [
+          {
+            "source_ref": "case.json#candidate_plans[0]"
+          }
+        ],
+        "suggestion": "confirm the condition / record the responsible person and date before running"
+      },
+      {
+        "id": "F5",
+        "type": "note",
+        "code": "feasible",
+        "target": "P2",
+        "statement": "P2 passes all evaluated constraints",
+        "evidence": [
+          {
+            "source_ref": "case.json#candidate_plans[1]"
+          }
+        ],
+        "suggestion": "proceed under the stated assumptions"
+      },
+      {
+        "id": "F6",
+        "type": "blocker",
+        "code": "over_budget",
+        "target": "P3",
+        "statement": "P3 (infeasible): cost 6200 > budget 6000",
+        "evidence": [
+          {
+            "source_ref": "case.json#candidate_plans[2]"
+          }
+        ],
+        "suggestion": "reduce cost by 200 or obtain budget approval"
+      },
+      {
+        "id": "F7",
+        "type": "blocker",
+        "code": "over_budget",
+        "target": "P3",
+        "statement": "P3 (infeasible): cost 6200 <= limit 6000",
+        "evidence": [
+          {
+            "source_ref": "case.json#candidate_plans[2]"
+          }
+        ],
+        "suggestion": "reduce cost by 200 or obtain budget approval"
+      },
+      {
+        "id": "F8",
+        "type": "repair",
+        "code": "repair_suggestion",
+        "target": "P1",
+        "statement": "set temperature_C to 30.0 (currently 37)",
+        "evidence": [
+          {
+            "source_ref": "case.json#candidate_plans[0]"
+          }
+        ],
+        "suggestion": "set temperature_C to 30.0 (currently 37)"
+      },
+      {
+        "id": "F9",
+        "type": "repair",
+        "code": "repair_suggestion",
+        "target": "P3",
+        "statement": "reduce cost by 200 or obtain budget approval",
+        "evidence": [
+          {
+            "source_ref": "case.json#candidate_plans[2]"
+          }
+        ],
+        "suggestion": "reduce cost by 200 or obtain budget approval"
+      },
+      {
+        "id": "F10",
+        "type": "repair",
+        "code": "repair_suggestion",
+        "target": "P3",
+        "statement": "reduce cost by ? or obtain budget approval",
+        "evidence": [
+          {
+            "source_ref": "case.json#candidate_plans[2]"
+          }
+        ],
+        "suggestion": "reduce cost by ? or obtain budget approval"
+      }
+    ],
+    "missing_info": [
+      "P1: approval lead time not specified"
+    ],
+    "assumptions": [
+      "equipment booking wait is counted once before the schedule; material lead time and approval lead overlap (max, not sum)"
+    ],
+    "limitations": [
+      "planning scenario only: the input is not a claim of actual lab/vendor quote/safety approval or measured future response"
+    ],
+    "plans": [
+      {
+        "plan_id": "P1",
+        "version": "v1",
+        "verdict": "infeasible",
+        "cost": 3150.0,
+        "duration_days": 16.0,
+        "parameters_ok": false,
+        "blockers": [
+          "parameter_out_of_domain",
+          "param_out_of_domain"
+        ],
+        "conditions": [
+          "approval_not_started",
+          "approval_lead_unknown"
+        ],
+        "source_ref": "case.json#candidate_plans[0]"
+      },
+      {
+        "plan_id": "P2",
+        "version": "v2",
+        "verdict": "feasible",
+        "cost": 2825.0,
+        "duration_days": 16.0,
+        "parameters_ok": true,
+        "blockers": [],
+        "conditions": [],
+        "source_ref": "case.json#candidate_plans[1]"
+      },
+      {
+        "plan_id": "P3",
+        "version": "v3",
+        "verdict": "infeasible",
+        "cost": 6200.0,
+        "duration_days": 16.0,
+        "parameters_ok": true,
+        "blockers": [
+          "over_budget",
+          "over_budget"
+        ],
+        "conditions": [],
+        "source_ref": "case.json#candidate_plans[2]"
+      }
+    ],
+    "validation": {
+      "ok": true,
+      "errors": []
+    }
+  },
+  "evidence": [
+    {
+      "finding_id": "F1",
+      "target": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F2",
+      "target": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F3",
+      "target": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F4",
+      "target": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F5",
+      "target": "P2",
+      "source_ref": "case.json#candidate_plans[1]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F6",
+      "target": "P3",
+      "source_ref": "case.json#candidate_plans[2]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F7",
+      "target": "P3",
+      "source_ref": "case.json#candidate_plans[2]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F8",
+      "target": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F9",
+      "target": "P3",
+      "source_ref": "case.json#candidate_plans[2]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F10",
+      "target": "P3",
+      "source_ref": "case.json#candidate_plans[2]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "source_ref": "materials/protocol.txt",
+      "title": "Protocol excerpt",
+      "note": "declared source"
+    }
+  ],
+  "status": "ok",
+  "status_code": "ok",
+  "status_zh": "成功",
+  "status_reason": "all gates passed",
+  "uncertainties": [
+    "P1: approval lead time not specified",
+    "planning scenario only: the input is not a claim of actual lab/vendor quote/safety approval or measured future response"
+  ],
+  "output_contract_map": {
+    "parameter_plan": {
+      "file": "parameter_plan.json",
+      "kind": "parameter_plan"
+    },
+    "response_metrics": {
+      "file": "response_metrics.json",
+      "kind": "response_metrics"
+    },
+    "search_plan": {
+      "file": "search_plan.json",
+      "kind": "search_strategy"
+    },
+    "cost_analysis": {
+      "file": "cost_analysis.json",
+      "kind": "cost_analysis"
+    },
+    "ranking": {
+      "file": "ranking.json",
+      "kind": "candidate_ranking"
+    },
+    "risks": {
+      "file": "risks.json",
+      "kind": "risks"
+    },
+    "report": {
+      "file": "report.md",
+      "kind": "report"
+    },
+    "result": {
+      "file": "result.json",
+      "kind": "result"
+    }
+  },
+  "output_files": [
+    "calculations.json",
+    "candidate_ranking.json",
+    "checklist.json",
+    "cost_analysis.json",
+    "evidence.json",
+    "feasible_domain.json",
+    "findings.json",
+    "parameter_plan.json",
+    "ranking.json",
+    "report.md",
+    "response_metrics.json",
+    "result.json",
+    "risks.json",
+    "search_plan.json",
+    "search_strategy.json",
+    "validation_results.json"
+  ],
+  "generated_by": "experiment-parameter-optimization skill (stdlib pipeline)",
+  "parameter_plan": "parameter_plan.json",
+  "response_metrics": "response_metrics.json",
+  "search_plan": "search_plan.json",
+  "cost_analysis": "cost_analysis.json",
+  "ranking": "ranking.json",
+  "risks": "risks.json",
+  "report": "report.md"
+}

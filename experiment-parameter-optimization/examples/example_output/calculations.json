@@ -1,0 +1,1460 @@
+{
+  "case_id": "SELF-OPT-01",
+  "objective": "Maximise HPLC yield_pct of the coupling reaction by choosing temperature_C, catalyst_mg and time_min under a 6,000 CNY budget and a 30-day deadline.",
+  "currency": "CNY",
+  "plans": [
+    {
+      "plan_id": "P1",
+      "version": "v1",
+      "label": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "parameters": {
+        "temperature_C": 37,
+        "catalyst_mg": 2.0,
+        "time_min": 45
+      },
+      "cost": {
+        "items": [
+          {
+            "item": "substrate",
+            "qty": 2.0,
+            "unit_price": 1200.0,
+            "lead_time_days": 4.0,
+            "currency": "CNY",
+            "category": "material",
+            "equipment_id": "",
+            "source_ref": "case.json#candidate_plans[0].line_items[0]",
+            "subtotal": 2400.0
+          },
+          {
+            "item": "catalyst",
+            "qty": 2.0,
+            "unit_price": 300.0,
+            "lead_time_days": 2.0,
+            "currency": "CNY",
+            "category": "material",
+            "equipment_id": "",
+            "source_ref": "case.json#candidate_plans[0].line_items[1]",
+            "subtotal": 600.0
+          },
+          {
+            "item": "vial",
+            "qty": 30.0,
+            "unit_price": 5.0,
+            "lead_time_days": 1.0,
+            "currency": "CNY",
+            "category": "consumable",
+            "equipment_id": "",
+            "source_ref": "case.json#candidate_plans[0].line_items[2]",
+            "subtotal": 150.0
+          }
+        ],
+        "subtotal": 3150.0,
+        "total": 3150.0,
+        "currency": "CNY",
+        "source": "sum(line_items qty*unit_price)",
+        "missing_prices": [],
+        "lead_time_days": 4.0,
+        "lead_time_missing_items": [],
+        "stated_total_cost": null,
+        "warnings": []
+      },
+      "steps": {
+        "critical_path_days": 9.0,
+        "critical_chain": [
+          "S1",
+          "S2"
+        ],
+        "nodes": [
+          {
+            "id": "S1",
+            "dur": 5.0,
+            "deps": [],
+            "equipment_id": "EQ-REACTOR"
+          },
+          {
+            "id": "S2",
+            "dur": 4.0,
+            "deps": [
+              "S1"
+            ],
+            "equipment_id": "EQ-HPLC"
+          }
+        ],
+        "cycles": [],
+        "missing_duration": [],
+        "order": [
+          "S1",
+          "S2"
+        ]
+      },
+      "duration": {
+        "critical_path_days": 9.0,
+        "stated_duration_days": null,
+        "critical_chain": [
+          "S1",
+          "S2"
+        ],
+        "material_lead_time_days": 4.0,
+        "approval_days": 0.0,
+        "equipment_wait_days": 3.0,
+        "total_duration_days": 16.0
+      },
+      "total_duration_days": 16.0,
+      "equipment_used": [
+        {
+          "equipment_id": "EQ-HPLC",
+          "name": "HPLC",
+          "status": "available",
+          "booking_wait_days": 3.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[1]"
+        },
+        {
+          "equipment_id": "EQ-REACTOR",
+          "name": "jacketed reactor",
+          "status": "available",
+          "booking_wait_days": 2.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[0]"
+        }
+      ],
+      "resources_used": [
+        {
+          "equipment_id": "EQ-HPLC",
+          "name": "HPLC",
+          "status": "available",
+          "booking_wait_days": 3.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[1]"
+        },
+        {
+          "equipment_id": "EQ-REACTOR",
+          "name": "jacketed reactor",
+          "status": "available",
+          "booking_wait_days": 2.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[0]"
+        }
+      ],
+      "ethics": {
+        "involved": true,
+        "status": "not_mentioned",
+        "approval_days": 0.0,
+        "lead_days": null,
+        "flags": [
+          "hazardous_reagents"
+        ]
+      },
+      "samples": {
+        "required": 24.0,
+        "available": 30.0,
+        "yield_factor": 1.0,
+        "effective": 30.0,
+        "status": "sufficient",
+        "unit": "vials",
+        "source_ref": "case.json#candidate_plans[0].samples",
+        "deficit": 0.0
+      },
+      "parameter_checks": [
+        {
+          "parameter": "temperature_C",
+          "value": 37,
+          "ok": false,
+          "reason": "above_max",
+          "detail": "value 37 > feasible_max 30",
+          "domain_present": true,
+          "allowed_values": null,
+          "feasible_min": 20.0,
+          "feasible_max": 30.0
+        },
+        {
+          "parameter": "catalyst_mg",
+          "value": 2.0,
+          "ok": true,
+          "reason": "ok",
+          "detail": "within feasible bounds",
+          "domain_present": true,
+          "allowed_values": null,
+          "feasible_min": 0.5,
+          "feasible_max": 2.0
+        },
+        {
+          "parameter": "time_min",
+          "value": 45,
+          "ok": true,
+          "reason": "ok",
+          "detail": "value 45 in allowed set",
+          "domain_present": true,
+          "allowed_values": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "feasible_min": 15.0,
+          "feasible_max": 60.0
+        }
+      ],
+      "parameters_ok": false,
+      "response_predictions": {
+        "yield_pct": 106.4
+      },
+      "prediction_method": "response_model(linear)",
+      "prediction_uncertainty": {},
+      "prediction_neighbors": {},
+      "response_eval": {
+        "yield_pct": {
+          "name": "yield_pct",
+          "predicted": 106.4,
+          "target": 80.0,
+          "direction": "max",
+          "met": true,
+          "acceptable": true,
+          "status": "predicted",
+          "margin": 26.400000000000006,
+          "score": 1.5
+        }
+      },
+      "domain_checks_global": [
+        {
+          "parameter": "catalyst_mg",
+          "status": "ok",
+          "notes": []
+        },
+        {
+          "parameter": "temperature_C",
+          "status": "ok",
+          "notes": []
+        },
+        {
+          "parameter": "time_min",
+          "status": "ok",
+          "notes": []
+        }
+      ],
+      "risk_summary": [
+        {
+          "id": "R1",
+          "risk": "exotherm at high temperature",
+          "severity": "high",
+          "likelihood": "medium",
+          "mitigation": "add a temperature probe and a cooling bath",
+          "trigger": "temperature > 35 C",
+          "fallback": "stop heating and quench",
+          "escalation": "PI",
+          "source_ref": "case.json#candidate_plans[0].risks[0]"
+        }
+      ],
+      "runs": null,
+      "missing_info": [],
+      "blockers": [
+        {
+          "code": "parameter_out_of_domain",
+          "parameter": "temperature_C",
+          "detail": "temperature_C=37: value 37 > feasible_max 30"
+        },
+        {
+          "code": "param_out_of_domain",
+          "validation_id": "V4",
+          "detail": "value 37 > feasible_max 30"
+        }
+      ],
+      "conditions": [
+        {
+          "code": "approval_not_started",
+          "detail": "ethics approval status=not_mentioned"
+        },
+        {
+          "code": "approval_lead_unknown",
+          "detail": "approval lead time not specified"
+        }
+      ],
+      "warnings": [],
+      "required_validations": [
+        {
+          "id": "V1",
+          "type": "budget_leq",
+          "rule_source_ref": "case.json#required_validation[0]",
+          "evaluated": true,
+          "passed": true,
+          "value": 3150.0,
+          "limit": 6000.0,
+          "detail": "cost 3150 <= limit 6000",
+          "code": "budget_ok"
+        },
+        {
+          "id": "V2",
+          "type": "time_leq",
+          "rule_source_ref": "case.json#required_validation[1]",
+          "evaluated": true,
+          "passed": true,
+          "value": 16.0,
+          "limit": 30.0,
+          "detail": "duration 16 <= limit 30",
+          "code": "time_ok"
+        },
+        {
+          "id": "V3",
+          "type": "samples_geq",
+          "rule_source_ref": "case.json#required_validation[2]",
+          "evaluated": true,
+          "passed": true,
+          "value": 30.0,
+          "limit": 24.0,
+          "detail": "available 30 >= required 24",
+          "code": "samples_ok"
+        },
+        {
+          "id": "V4",
+          "type": "param_in",
+          "rule_source_ref": "case.json#required_validation[3]",
+          "evaluated": true,
+          "passed": false,
+          "value": 37,
+          "limit": null,
+          "detail": "value 37 > feasible_max 30",
+          "code": "param_out_of_domain",
+          "parameter": "temperature_C"
+        },
+        {
+          "id": "V5",
+          "type": "response_geq",
+          "rule_source_ref": "case.json#required_validation[4]",
+          "evaluated": true,
+          "passed": true,
+          "value": 106.4,
+          "limit": 80.0,
+          "detail": "predicted 106.4 vs target 80",
+          "code": "response_target_ok",
+          "metric": "yield_pct"
+        },
+        {
+          "id": "V6",
+          "type": "resource_available",
+          "rule_source_ref": "case.json#required_validation[5]",
+          "evaluated": true,
+          "passed": true,
+          "value": "available",
+          "limit": null,
+          "detail": "equipment EQ-HPLC status=available",
+          "code": "resource_ok",
+          "equipment_id": "EQ-HPLC"
+        }
+      ],
+      "verdict": "infeasible"
+    },
+    {
+      "plan_id": "P2",
+      "version": "v2",
+      "label": "P2",
+      "source_ref": "case.json#candidate_plans[1]",
+      "parameters": {
+        "temperature_C": 28,
+        "catalyst_mg": 1.5,
+        "time_min": 30
+      },
+      "cost": {
+        "items": [
+          {
+            "item": "substrate",
+            "qty": 2.0,
+            "unit_price": 1200.0,
+            "lead_time_days": 4.0,
+            "currency": "CNY",
+            "category": "material",
+            "equipment_id": "",
+            "source_ref": "case.json#candidate_plans[1].line_items[0]",
+            "subtotal": 2400.0
+          },
+          {
+            "item": "catalyst",
+            "qty": 1.0,
+            "unit_price": 300.0,
+            "lead_time_days": 2.0,
+            "currency": "CNY",
+            "category": "material",
+            "equipment_id": "",
+            "source_ref": "case.json#candidate_plans[1].line_items[1]",
+            "subtotal": 300.0
+          },
+          {
+            "item": "vial",
+            "qty": 25.0,
+            "unit_price": 5.0,
+            "lead_time_days": 1.0,
+            "currency": "CNY",
+            "category": "consumable",
+            "equipment_id": "",
+            "source_ref": "case.json#candidate_plans[1].line_items[2]",
+            "subtotal": 125.0
+          }
+        ],
+        "subtotal": 2825.0,
+        "total": 2825.0,
+        "currency": "CNY",
+        "source": "sum(line_items qty*unit_price)",
+        "missing_prices": [],
+        "lead_time_days": 4.0,
+        "lead_time_missing_items": [],
+        "stated_total_cost": null,
+        "warnings": []
+      },
+      "steps": {
+        "critical_path_days": 9.0,
+        "critical_chain": [
+          "S1",
+          "S2"
+        ],
+        "nodes": [
+          {
+            "id": "S1",
+            "dur": 5.0,
+            "deps": [],
+            "equipment_id": "EQ-REACTOR"
+          },
+          {
+            "id": "S2",
+            "dur": 4.0,
+            "deps": [
+              "S1"
+            ],
+            "equipment_id": "EQ-HPLC"
+          }
+        ],
+        "cycles": [],
+        "missing_duration": [],
+        "order": [
+          "S1",
+          "S2"
+        ]
+      },
+      "duration": {
+        "critical_path_days": 9.0,
+        "stated_duration_days": null,
+        "critical_chain": [
+          "S1",
+          "S2"
+        ],
+        "material_lead_time_days": 4.0,
+        "approval_days": 0.0,
+        "equipment_wait_days": 3.0,
+        "total_duration_days": 16.0
+      },
+      "total_duration_days": 16.0,
+      "equipment_used": [
+        {
+          "equipment_id": "EQ-HPLC",
+          "name": "HPLC",
+          "status": "available",
+          "booking_wait_days": 3.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[1]"
+        },
+        {
+          "equipment_id": "EQ-REACTOR",
+          "name": "jacketed reactor",
+          "status": "available",
+          "booking_wait_days": 2.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[0]"
+        }
+      ],
+      "resources_used": [
+        {
+          "equipment_id": "EQ-HPLC",
+          "name": "HPLC",
+          "status": "available",
+          "booking_wait_days": 3.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[1]"
+        },
+        {
+          "equipment_id": "EQ-REACTOR",
+          "name": "jacketed reactor",
+          "status": "available",
+          "booking_wait_days": 2.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[0]"
+        }
+      ],
+      "ethics": {
+        "involved": true,
+        "status": "approved",
+        "approval_days": 0.0,
+        "lead_days": null,
+        "flags": [
+          "hazardous_reagents"
+        ]
+      },
+      "samples": {
+        "required": 24.0,
+        "available": 30.0,
+        "yield_factor": 1.0,
+        "effective": 30.0,
+        "status": "sufficient",
+        "unit": "vials",
+        "source_ref": "case.json#candidate_plans[1].samples",
+        "deficit": 0.0
+      },
+      "parameter_checks": [
+        {
+          "parameter": "temperature_C",
+          "value": 28,
+          "ok": true,
+          "reason": "ok",
+          "detail": "within feasible bounds",
+          "domain_present": true,
+          "allowed_values": null,
+          "feasible_min": 20.0,
+          "feasible_max": 30.0
+        },
+        {
+          "parameter": "catalyst_mg",
+          "value": 1.5,
+          "ok": true,
+          "reason": "ok",
+          "detail": "within feasible bounds",
+          "domain_present": true,
+          "allowed_values": null,
+          "feasible_min": 0.5,
+          "feasible_max": 2.0
+        },
+        {
+          "parameter": "time_min",
+          "value": 30,
+          "ok": true,
+          "reason": "ok",
+          "detail": "value 30 in allowed set",
+          "domain_present": true,
+          "allowed_values": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "feasible_min": 15.0,
+          "feasible_max": 60.0
+        }
+      ],
+      "parameters_ok": true,
+      "response_predictions": {
+        "yield_pct": 83.6
+      },
+      "prediction_method": "response_model(linear)",
+      "prediction_uncertainty": {},
+      "prediction_neighbors": {},
+      "response_eval": {
+        "yield_pct": {
+          "name": "yield_pct",
+          "predicted": 83.6,
+          "target": 80.0,
+          "direction": "max",
+          "met": true,
+          "acceptable": true,
+          "status": "predicted",
+          "margin": 3.5999999999999943,
+          "score": 1.2399999999999995
+        }
+      },
+      "domain_checks_global": [
+        {
+          "parameter": "catalyst_mg",
+          "status": "ok",
+          "notes": []
+        },
+        {
+          "parameter": "temperature_C",
+          "status": "ok",
+          "notes": []
+        },
+        {
+          "parameter": "time_min",
+          "status": "ok",
+          "notes": []
+        }
+      ],
+      "risk_summary": [
+        {
+          "id": "R2",
+          "risk": "catalyst lot variability",
+          "severity": "high",
+          "likelihood": "low",
+          "mitigation": "use one lot and run a blank",
+          "trigger": "blank yield deviation > 5%",
+          "fallback": "re-run with a second lot",
+          "escalation": "PI",
+          "source_ref": "case.json#candidate_plans[1].risks[0]"
+        }
+      ],
+      "runs": null,
+      "missing_info": [],
+      "blockers": [],
+      "conditions": [],
+      "warnings": [],
+      "required_validations": [
+        {
+          "id": "V1",
+          "type": "budget_leq",
+          "rule_source_ref": "case.json#required_validation[0]",
+          "evaluated": true,
+          "passed": true,
+          "value": 2825.0,
+          "limit": 6000.0,
+          "detail": "cost 2825 <= limit 6000",
+          "code": "budget_ok"
+        },
+        {
+          "id": "V2",
+          "type": "time_leq",
+          "rule_source_ref": "case.json#required_validation[1]",
+          "evaluated": true,
+          "passed": true,
+          "value": 16.0,
+          "limit": 30.0,
+          "detail": "duration 16 <= limit 30",
+          "code": "time_ok"
+        },
+        {
+          "id": "V3",
+          "type": "samples_geq",
+          "rule_source_ref": "case.json#required_validation[2]",
+          "evaluated": true,
+          "passed": true,
+          "value": 30.0,
+          "limit": 24.0,
+          "detail": "available 30 >= required 24",
+          "code": "samples_ok"
+        },
+        {
+          "id": "V4",
+          "type": "param_in",
+          "rule_source_ref": "case.json#required_validation[3]",
+          "evaluated": true,
+          "passed": true,
+          "value": 28,
+          "limit": null,
+          "detail": "within feasible bounds",
+          "code": "param_ok",
+          "parameter": "temperature_C"
+        },
+        {
+          "id": "V5",
+          "type": "response_geq",
+          "rule_source_ref": "case.json#required_validation[4]",
+          "evaluated": true,
+          "passed": true,
+          "value": 83.6,
+          "limit": 80.0,
+          "detail": "predicted 83.6 vs target 80",
+          "code": "response_target_ok",
+          "metric": "yield_pct"
+        },
+        {
+          "id": "V6",
+          "type": "resource_available",
+          "rule_source_ref": "case.json#required_validation[5]",
+          "evaluated": true,
+          "passed": true,
+          "value": "available",
+          "limit": null,
+          "detail": "equipment EQ-HPLC status=available",
+          "code": "resource_ok",
+          "equipment_id": "EQ-HPLC"
+        }
+      ],
+      "verdict": "feasible"
+    },
+    {
+      "plan_id": "P3",
+      "version": "v3",
+      "label": "P3",
+      "source_ref": "case.json#candidate_plans[2]",
+      "parameters": {
+        "temperature_C": 25,
+        "catalyst_mg": 1.0,
+        "time_min": 60
+      },
+      "cost": {
+        "items": [
+          {
+            "item": "substrate",
+            "qty": 3.0,
+            "unit_price": 1200.0,
+            "lead_time_days": 4.0,
+            "currency": "CNY",
+            "category": "material",
+            "equipment_id": "",
+            "source_ref": "case.json#candidate_plans[2].line_items[0]",
+            "subtotal": 3600.0
+          },
+          {
+            "item": "catalyst",
+            "qty": 2.0,
+            "unit_price": 300.0,
+            "lead_time_days": 2.0,
+            "currency": "CNY",
+            "category": "material",
+            "equipment_id": "",
+            "source_ref": "case.json#candidate_plans[2].line_items[1]",
+            "subtotal": 600.0
+          },
+          {
+            "item": "vial",
+            "qty": 400.0,
+            "unit_price": 5.0,
+            "lead_time_days": 1.0,
+            "currency": "CNY",
+            "category": "consumable",
+            "equipment_id": "",
+            "source_ref": "case.json#candidate_plans[2].line_items[2]",
+            "subtotal": 2000.0
+          }
+        ],
+        "subtotal": 6200.0,
+        "total": 6200.0,
+        "currency": "CNY",
+        "source": "sum(line_items qty*unit_price)",
+        "missing_prices": [],
+        "lead_time_days": 4.0,
+        "lead_time_missing_items": [],
+        "stated_total_cost": null,
+        "warnings": []
+      },
+      "steps": {
+        "critical_path_days": 9.0,
+        "critical_chain": [
+          "S1",
+          "S2"
+        ],
+        "nodes": [
+          {
+            "id": "S1",
+            "dur": 5.0,
+            "deps": [],
+            "equipment_id": "EQ-REACTOR"
+          },
+          {
+            "id": "S2",
+            "dur": 4.0,
+            "deps": [
+              "S1"
+            ],
+            "equipment_id": "EQ-HPLC"
+          }
+        ],
+        "cycles": [],
+        "missing_duration": [],
+        "order": [
+          "S1",
+          "S2"
+        ]
+      },
+      "duration": {
+        "critical_path_days": 9.0,
+        "stated_duration_days": null,
+        "critical_chain": [
+          "S1",
+          "S2"
+        ],
+        "material_lead_time_days": 4.0,
+        "approval_days": 0.0,
+        "equipment_wait_days": 3.0,
+        "total_duration_days": 16.0
+      },
+      "total_duration_days": 16.0,
+      "equipment_used": [
+        {
+          "equipment_id": "EQ-HPLC",
+          "name": "HPLC",
+          "status": "available",
+          "booking_wait_days": 3.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[1]"
+        },
+        {
+          "equipment_id": "EQ-REACTOR",
+          "name": "jacketed reactor",
+          "status": "available",
+          "booking_wait_days": 2.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[0]"
+        }
+      ],
+      "resources_used": [
+        {
+          "equipment_id": "EQ-HPLC",
+          "name": "HPLC",
+          "status": "available",
+          "booking_wait_days": 3.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[1]"
+        },
+        {
+          "equipment_id": "EQ-REACTOR",
+          "name": "jacketed reactor",
+          "status": "available",
+          "booking_wait_days": 2.0,
+          "purchase_lead_days": null,
+          "source_ref": "case.json#resource_contracts.resources[0]"
+        }
+      ],
+      "ethics": {
+        "involved": true,
+        "status": "approved",
+        "approval_days": 0.0,
+        "lead_days": null,
+        "flags": [
+          "hazardous_reagents"
+        ]
+      },
+      "samples": {
+        "required": 24.0,
+        "available": 30.0,
+        "yield_factor": 1.0,
+        "effective": 30.0,
+        "status": "sufficient",
+        "unit": "vials",
+        "source_ref": "case.json#candidate_plans[2].samples",
+        "deficit": 0.0
+      },
+      "parameter_checks": [
+        {
+          "parameter": "temperature_C",
+          "value": 25,
+          "ok": true,
+          "reason": "ok",
+          "detail": "within feasible bounds",
+          "domain_present": true,
+          "allowed_values": null,
+          "feasible_min": 20.0,
+          "feasible_max": 30.0
+        },
+        {
+          "parameter": "catalyst_mg",
+          "value": 1.0,
+          "ok": true,
+          "reason": "ok",
+          "detail": "within feasible bounds",
+          "domain_present": true,
+          "allowed_values": null,
+          "feasible_min": 0.5,
+          "feasible_max": 2.0
+        },
+        {
+          "parameter": "time_min",
+          "value": 60,
+          "ok": true,
+          "reason": "ok",
+          "detail": "value 60 in allowed set",
+          "domain_present": true,
+          "allowed_values": [
+            15,
+            30,
+            45,
+            60
+          ],
+          "feasible_min": 15.0,
+          "feasible_max": 60.0
+        }
+      ],
+      "parameters_ok": true,
+      "response_predictions": {
+        "yield_pct": 86.0
+      },
+      "prediction_method": "response_model(linear)",
+      "prediction_uncertainty": {},
+      "prediction_neighbors": {},
+      "response_eval": {
+        "yield_pct": {
+          "name": "yield_pct",
+          "predicted": 86.0,
+          "target": 80.0,
+          "direction": "max",
+          "met": true,
+          "acceptable": true,
+          "status": "predicted",
+          "margin": 6.0,
+          "score": 1.4
+        }
+      },
+      "domain_checks_global": [
+        {
+          "parameter": "catalyst_mg",
+          "status": "ok",
+          "notes": []
+        },
+        {
+          "parameter": "temperature_C",
+          "status": "ok",
+          "notes": []
+        },
+        {
+          "parameter": "time_min",
+          "status": "ok",
+          "notes": []
+        }
+      ],
+      "risk_summary": [
+        {
+          "id": "R3",
+          "risk": "prolonged heating degrades product",
+          "severity": "medium",
+          "likelihood": "medium",
+          "mitigation": "monitor by TLC",
+          "trigger": "degradation peak > 2%",
+          "fallback": "stop at 45 min",
+          "escalation": "PI",
+          "source_ref": "case.json#candidate_plans[2].risks[0]"
+        }
+      ],
+      "runs": null,
+      "missing_info": [],
+      "blockers": [
+        {
+          "code": "over_budget",
+          "value": 6200.0,
+          "limit": 6000.0,
+          "detail": "cost 6200 > budget 6000"
+        },
+        {
+          "code": "over_budget",
+          "validation_id": "V1",
+          "detail": "cost 6200 <= limit 6000"
+        }
+      ],
+      "conditions": [],
+      "warnings": [],
+      "required_validations": [
+        {
+          "id": "V1",
+          "type": "budget_leq",
+          "rule_source_ref": "case.json#required_validation[0]",
+          "evaluated": true,
+          "passed": false,
+          "value": 6200.0,
+          "limit": 6000.0,
+          "detail": "cost 6200 <= limit 6000",
+          "code": "over_budget"
+        },
+        {
+          "id": "V2",
+          "type": "time_leq",
+          "rule_source_ref": "case.json#required_validation[1]",
+          "evaluated": true,
+          "passed": true,
+          "value": 16.0,
+          "limit": 30.0,
+          "detail": "duration 16 <= limit 30",
+          "code": "time_ok"
+        },
+        {
+          "id": "V3",
+          "type": "samples_geq",
+          "rule_source_ref": "case.json#required_validation[2]",
+          "evaluated": true,
+          "passed": true,
+          "value": 30.0,
+          "limit": 24.0,
+          "detail": "available 30 >= required 24",
+          "code": "samples_ok"
+        },
+        {
+          "id": "V4",
+          "type": "param_in",
+          "rule_source_ref": "case.json#required_validation[3]",
+          "evaluated": true,
+          "passed": true,
+          "value": 25,
+          "limit": null,
+          "detail": "within feasible bounds",
+          "code": "param_ok",
+          "parameter": "temperature_C"
+        },
+        {
+          "id": "V5",
+          "type": "response_geq",
+          "rule_source_ref": "case.json#required_validation[4]",
+          "evaluated": true,
+          "passed": true,
+          "value": 86.0,
+          "limit": 80.0,
+          "detail": "predicted 86 vs target 80",
+          "code": "response_target_ok",
+          "metric": "yield_pct"
+        },
+        {
+          "id": "V6",
+          "type": "resource_available",
+          "rule_source_ref": "case.json#required_validation[5]",
+          "evaluated": true,
+          "passed": true,
+          "value": "available",
+          "limit": null,
+          "detail": "equipment EQ-HPLC status=available",
+          "code": "resource_ok",
+          "equipment_id": "EQ-HPLC"
+        }
+      ],
+      "verdict": "infeasible"
+    }
+  ],
+  "contracts": {
+    "budget": {
+      "limit": 6000.0,
+      "currency": "CNY",
+      "source_ref": "case.json#budget"
+    },
+    "budget_limit": 6000.0,
+    "deadline": {
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-31",
+      "max_days": 30.0,
+      "source_ref": "case.json#deadline"
+    },
+    "time_limit_days": 30.0,
+    "required_validation": [
+      {
+        "id": "V1",
+        "type": "budget_leq",
+        "parameter": null,
+        "metric": null,
+        "limit": 6000.0,
+        "min": null,
+        "max": null,
+        "allowed": null,
+        "equipment_id": null,
+        "direction": null,
+        "source_ref": "case.json#required_validation[0]"
+      },
+      {
+        "id": "V2",
+        "type": "time_leq",
+        "parameter": null,
+        "metric": null,
+        "limit": 30.0,
+        "min": null,
+        "max": null,
+        "allowed": null,
+        "equipment_id": null,
+        "direction": null,
+        "source_ref": "case.json#required_validation[1]"
+      },
+      {
+        "id": "V3",
+        "type": "samples_geq",
+        "parameter": null,
+        "metric": null,
+        "limit": 24.0,
+        "min": null,
+        "max": null,
+        "allowed": null,
+        "equipment_id": null,
+        "direction": null,
+        "source_ref": "case.json#required_validation[2]"
+      },
+      {
+        "id": "V4",
+        "type": "param_in",
+        "parameter": "temperature_C",
+        "metric": null,
+        "limit": null,
+        "min": null,
+        "max": null,
+        "allowed": null,
+        "equipment_id": null,
+        "direction": null,
+        "source_ref": "case.json#required_validation[3]"
+      },
+      {
+        "id": "V5",
+        "type": "response_geq",
+        "parameter": null,
+        "metric": "yield_pct",
+        "limit": 80.0,
+        "min": null,
+        "max": null,
+        "allowed": null,
+        "equipment_id": null,
+        "direction": null,
+        "source_ref": "case.json#required_validation[4]"
+      },
+      {
+        "id": "V6",
+        "type": "resource_available",
+        "parameter": null,
+        "metric": null,
+        "limit": null,
+        "min": null,
+        "max": null,
+        "allowed": null,
+        "equipment_id": "EQ-HPLC",
+        "direction": null,
+        "source_ref": "case.json#required_validation[5]"
+      }
+    ],
+    "response_metrics": [
+      {
+        "name": "yield_pct",
+        "unit": "%",
+        "direction": "max",
+        "target": 80.0,
+        "min_acceptable": 65.0,
+        "max_acceptable": null,
+        "measurement": "HPLC peak area ratio against an internal standard (3 injections)",
+        "acceptable_variation": "±3% relative",
+        "weight": 1.0,
+        "formula": "",
+        "source_ref": "case.json#response_metrics[0]"
+      }
+    ],
+    "cost_per_run": {
+      "amount": 500.0,
+      "currency": "CNY",
+      "includes": "reactor time + consumables + HPLC run",
+      "source_ref": "case.json#cost_per_run"
+    },
+    "search_budget": {
+      "max_points": 6.0,
+      "max_rounds": 3.0,
+      "initial_points": 3.0,
+      "points_per_round": 2.0,
+      "min_improvement": 2.0,
+      "max_time_days": 30.0,
+      "source_ref": "case.json#search_budget"
+    }
+  },
+  "feasible_domain": {
+    "parameters": [
+      {
+        "parameter": "catalyst_mg",
+        "unit": "mg",
+        "feasible_min": 0.5,
+        "feasible_max": 2.0,
+        "allowed_values": null,
+        "step": 0.5,
+        "status": "ok",
+        "kind": "protocol",
+        "constraint_sources": [
+          "case.json#parameter_domains[1]"
+        ],
+        "entries": [
+          {
+            "parameter": "catalyst_mg",
+            "min": 0.5,
+            "max": 2.0,
+            "step": 0.5,
+            "unit": "mg",
+            "kind": "protocol",
+            "source_ref": "case.json#parameter_domains[1]"
+          }
+        ],
+        "inferred_bound_used": false,
+        "inferred_from": [],
+        "feasible_count": 4,
+        "notes": []
+      },
+      {
+        "parameter": "temperature_C",
+        "unit": "°C",
+        "feasible_min": 20.0,
+        "feasible_max": 30.0,
+        "allowed_values": null,
+        "step": null,
+        "status": "ok",
+        "kind": "protocol,material_heat_limit",
+        "constraint_sources": [
+          "case.json#parameter_domains[0]",
+          "case.json#material_limits[0]"
+        ],
+        "entries": [
+          {
+            "parameter": "temperature_C",
+            "min": 20.0,
+            "max": 35.0,
+            "unit": "°C",
+            "kind": "protocol",
+            "source_ref": "case.json#parameter_domains[0]"
+          },
+          {
+            "parameter": "temperature_C",
+            "max": 30.0,
+            "kind": "material_heat_limit",
+            "source_ref": "case.json#material_limits[0]"
+          }
+        ],
+        "inferred_bound_used": false,
+        "inferred_from": [],
+        "feasible_count": null,
+        "notes": []
+      },
+      {
+        "parameter": "time_min",
+        "unit": "min",
+        "feasible_min": 15.0,
+        "feasible_max": 60.0,
+        "allowed_values": [
+          15,
+          30,
+          45,
+          60
+        ],
+        "step": null,
+        "status": "ok",
+        "kind": "protocol",
+        "constraint_sources": [
+          "case.json#parameter_domains[2]"
+        ],
+        "entries": [
+          {
+            "parameter": "time_min",
+            "unit": "min",
+            "kind": "protocol",
+            "allowed": [
+              15,
+              30,
+              45,
+              60
+            ],
+            "source_ref": "case.json#parameter_domains[2]"
+          }
+        ],
+        "inferred_bound_used": false,
+        "inferred_from": [],
+        "feasible_count": 4,
+        "notes": []
+      }
+    ],
+    "conflicts": [],
+    "status": "ok"
+  },
+  "ranking": [
+    {
+      "plan_id": "P2",
+      "version": "v2",
+      "label": "P2",
+      "verdict": "feasible",
+      "targets_met": 1,
+      "targets_total": 1,
+      "response_score": 1.24,
+      "cost": 2825.0,
+      "duration_days": 16.0,
+      "parameter_ok": true,
+      "blockers": [],
+      "conditions": [],
+      "rank": 1
+    },
+    {
+      "plan_id": "P1",
+      "version": "v1",
+      "label": "P1",
+      "verdict": "infeasible",
+      "targets_met": 1,
+      "targets_total": 1,
+      "response_score": 1.5,
+      "cost": 3150.0,
+      "duration_days": 16.0,
+      "parameter_ok": false,
+      "blockers": [
+        "parameter_out_of_domain",
+        "param_out_of_domain"
+      ],
+      "conditions": [
+        "approval_not_started",
+        "approval_lead_unknown"
+      ],
+      "rank": 2
+    },
+    {
+      "plan_id": "P3",
+      "version": "v3",
+      "label": "P3",
+      "verdict": "infeasible",
+      "targets_met": 1,
+      "targets_total": 1,
+      "response_score": 1.4,
+      "cost": 6200.0,
+      "duration_days": 16.0,
+      "parameter_ok": true,
+      "blockers": [
+        "over_budget",
+        "over_budget"
+      ],
+      "conditions": [],
+      "rank": 3
+    }
+  ],
+  "recommended": {
+    "plan_id": "P2",
+    "version": "v2",
+    "status": "recommend",
+    "verdict": "feasible",
+    "conditions": [],
+    "rationale": "highest-ranked plan with verdict feasible/conditionally_feasible; ranking: verdict, response targets met, response score, cost, duration"
+  },
+  "repair_suggestions": {
+    "P1": [
+      "set temperature_C to 30.0 (currently 37)"
+    ],
+    "P2": [],
+    "P3": [
+      "reduce cost by 200 or obtain budget approval",
+      "reduce cost by ? or obtain budget approval"
+    ]
+  },
+  "search": {
+    "status": "planned",
+    "method": "model_assisted_sequential",
+    "rationale": "response predictions are available (input predictions / explicit model / historical nearest-neighbour proxy); use a small initial design, then re-predict and exploit the best feasible points while keeping one diverse exploration point per round",
+    "pool_mode": "grid_enumeration",
+    "feasible_space_size": 112,
+    "pool_generated": 115,
+    "parameter_order": [
+      "catalyst_mg",
+      "temperature_C",
+      "time_min"
+    ],
+    "initial_points": [
+      {
+        "point_id": "S1",
+        "round": 1,
+        "parameters": {
+          "catalyst_mg": 1.5,
+          "temperature_C": 28,
+          "time_min": 30
+        },
+        "basis": "incumbent_plan",
+        "prediction_method": "response_model(linear)",
+        "predicted": {
+          "yield_pct": 83.6
+        },
+        "predicted_score": 1.2399999999999995,
+        "cost": 500.0,
+        "time_days": null
+      },
+      {
+        "point_id": "S2",
+        "round": 1,
+        "parameters": {
+          "catalyst_mg": 1.0,
+          "temperature_C": 26.6666666667,
+          "time_min": 60
+        },
+        "basis": "best_predicted",
+        "prediction_method": "response_model(linear)",
+        "predicted": {
+          "yield_pct": 88.00000000003999
+        },
+        "predicted_score": 1.5,
+        "cost": 500.0,
+        "time_days": null
+      },
+      {
+        "point_id": "S3",
+        "round": 1,
+        "parameters": {
+          "catalyst_mg": 0.5,
+          "temperature_C": 20.0,
+          "time_min": 15
+        },
+        "basis": "maximin_diversity",
+        "prediction_method": "response_model(linear)",
+        "predicted": {
+          "yield_pct": 56.0
+        },
+        "predicted_score": 0.0,
+        "cost": 500.0,
+        "time_days": null
+      }
+    ],
+    "rounds": [
+      {
+        "round": 2,
+        "rule": "observe round outcomes; re-predict the remaining feasible points with the model/historical proxy; pick the highest predicted point (exploitation) plus one max-min-distance exploration point; if all metric targets are met, stop",
+        "points_in_round": 1,
+        "candidate_pool_head": [
+          {
+            "tentative_point": {
+              "catalyst_mg": 1.0,
+              "temperature_C": 28.3333333333,
+              "time_min": 60
+            },
+            "predicted_score": 1.5,
+            "predicted": {
+              "yield_pct": 89.99999999996
+            }
+          }
+        ],
+        "source": "best_predicted"
+      },
+      {
+        "round": 3,
+        "rule": "observe round outcomes; re-predict the remaining feasible points with the model/historical proxy; pick the highest predicted point (exploitation) plus one max-min-distance exploration point; if all metric targets are met, stop",
+        "points_in_round": 1,
+        "candidate_pool_head": [
+          {
+            "tentative_point": {
+              "catalyst_mg": 1.0,
+              "temperature_C": 30.0,
+              "time_min": 60
+            },
+            "predicted_score": 1.5,
+            "predicted": {
+              "yield_pct": 92.0
+            }
+          }
+        ],
+        "source": "best_predicted"
+      }
+    ],
+    "stopping_criteria": [
+      "all required response-metric targets are met (and acceptable-variation criteria hold)",
+      "planned point budget reached: 5 point(s) (max_points=6; source: search_budget.max_points)",
+      "budget exhausted: total search cost 2500 reaches limit 6000",
+      "max rounds reached: 3",
+      "safety / constraint / device failure: stop immediately and use the fallback",
+      "two consecutive rounds without improvement beyond the minimum-improvement threshold (default 5% relative or 0.5 absolute)"
+    ],
+    "fallback": "no feasible point: stop; report the conflicting constraints and ask the PI to approve a specific relaxation; never drop a safety/material/device limit silently | device error: switch to a listed backup/alternative resource with the same capability; if none, pause and escalate to the device manager | missing data (price, lead time, sample availability, response target): confirm before running; do not fill the gap with an assumed number | contradictory metrics: use the pre-registered primary metric/weights; re-measure the conflicting metric with replicates before deciding | permission/ethics not approved: do not start; record the required approval and lead time",
+    "fallbacks": [
+      "no feasible point: stop; report the conflicting constraints and ask the PI to approve a specific relaxation; never drop a safety/material/device limit silently",
+      "device error: switch to a listed backup/alternative resource with the same capability; if none, pause and escalate to the device manager",
+      "missing data (price, lead time, sample availability, response target): confirm before running; do not fill the gap with an assumed number",
+      "contradictory metrics: use the pre-registered primary metric/weights; re-measure the conflicting metric with replicates before deciding",
+      "permission/ethics not approved: do not start; record the required approval and lead time"
+    ],
+    "budget": {
+      "max_points": 6,
+      "max_points_source": "search_budget.max_points",
+      "initial_points": 3,
+      "points_per_round": 1,
+      "rounds": 3,
+      "planned_points": 5,
+      "cost_per_point": 500.0,
+      "cost_per_point_source": "case.json#cost_per_run",
+      "time_per_point_days": null,
+      "total_cost": 2500.0,
+      "cost_limit": 6000.0,
+      "within_budget": true,
+      "total_time_days": null,
+      "time_limit": 30.0,
+      "budget_reduced": false,
+      "time_reduced": false
+    },
+    "assumptions": [
+      "equipment booking wait is counted once before the schedule; material lead time and approval lead overlap (max, not sum)"
+    ]
+  },
+  "prediction_methods": {
+    "P1": "response_model(linear)",
+    "P2": "response_model(linear)",
+    "P3": "response_model(linear)"
+  },
+  "assumptions": [
+    "equipment booking wait is counted once before the schedule; material lead time and approval lead overlap (max, not sum)"
+  ],
+  "missing_info": [
+    "P1: approval lead time not specified"
+  ],
+  "unknown_cost_or_duration_plans": []
+}

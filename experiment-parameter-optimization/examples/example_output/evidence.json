@@ -1,0 +1,90 @@
+{
+  "case_id": "SELF-OPT-01",
+  "evidence": [
+    {
+      "finding_id": "F1",
+      "target": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F2",
+      "target": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F3",
+      "target": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F4",
+      "target": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F5",
+      "target": "P2",
+      "source_ref": "case.json#candidate_plans[1]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F6",
+      "target": "P3",
+      "source_ref": "case.json#candidate_plans[2]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F7",
+      "target": "P3",
+      "source_ref": "case.json#candidate_plans[2]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F8",
+      "target": "P1",
+      "source_ref": "case.json#candidate_plans[0]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F9",
+      "target": "P3",
+      "source_ref": "case.json#candidate_plans[2]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "finding_id": "F10",
+      "target": "P3",
+      "source_ref": "case.json#candidate_plans[2]",
+      "quote": "",
+      "locator": "",
+      "note": ""
+    },
+    {
+      "source_ref": "materials/protocol.txt",
+      "title": "Protocol excerpt",
+      "note": "declared source"
+    }
+  ]
+}

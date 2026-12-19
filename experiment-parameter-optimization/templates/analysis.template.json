@@ -1,0 +1,60 @@
+{
+  "_comment": "work/analysis.json 模板：seed_analysis.py 会生成更完整的草稿；缺失字段保持 null/省略，绝不填假设数字。",
+  "case_id": "CASE-01",
+  "title": "",
+  "objective": "",
+  "currency": "CNY",
+  "plans": [
+    {
+      "plan_id": "P1",
+      "version": "v1",
+      "label": "",
+      "source_ref": "case.json#candidate_plans[0]",
+      "parameters": {},
+      "response_predictions": {},
+      "line_items": [
+        {"item": "", "qty": null, "unit_price": null, "currency": "CNY", "lead_time_days": null, "category": "", "equipment_id": "", "source_ref": ""}
+      ],
+      "steps": [
+        {"id": "S1", "name": "", "duration_days": null, "runs": 1, "waiting_days": 0, "depends_on": [], "equipment_id": "", "source_ref": ""}
+      ],
+      "samples": {"required": null, "available": null, "unit": "", "yield_factor": 1.0, "source_ref": ""},
+      "control_groups": [],
+      "variables": {},
+      "decision_criteria": [],
+      "hypothesis": "",
+      "risks": [
+        {"id": "R1", "risk": "", "severity": "high", "likelihood": "medium", "trigger": "", "mitigation": "", "fallback": "", "escalation": "", "source_ref": ""}
+      ],
+      "ethics": {"humans": false, "human_samples": false, "animals": false, "hazardous_reagents": [], "personal_data": false, "approval_status": "not_mentioned", "approval_lead_days": null},
+      "missing_info": []
+    }
+  ],
+  "contracts": {
+    "budget": {"limit": null, "currency": "CNY", "source_ref": "case.json#budget"},
+    "deadline": {"start_date": "", "end_date": "", "max_days": null, "source_ref": "case.json#deadline"},
+    "resources": [
+      {"equipment_id": "", "name": "", "status": "not_specified", "booking_wait_days": null, "purchase_lead_days": null, "max_runs": null, "source_ref": ""}
+    ],
+    "domains": [
+      {"parameter": "", "min": null, "max": null, "step": null, "allowed": null, "unit": "", "kind": "protocol", "source_ref": ""}
+    ],
+    "inferred_device_limits": [],
+    "required_validation": [
+      {"id": "V1", "type": "budget_leq", "limit": null, "source_ref": ""}
+    ],
+    "response_metrics": [
+      {"name": "", "unit": "", "direction": "max", "target": null, "min_acceptable": null, "max_acceptable": null, "measurement": "", "acceptable_variation": "", "weight": 1, "source_ref": ""}
+    ],
+    "price_contracts": [],
+    "cost_per_run": {"amount": null, "currency": "CNY", "includes": "", "source_ref": ""},
+    "time_per_point_days": null,
+    "search_budget": {"max_points": null, "max_rounds": null, "initial_points": null, "points_per_round": null, "min_improvement": null, "max_time_days": null, "source_ref": ""}
+  },
+  "response_model": null,
+  "historical_data": [],
+  "design": {"hypothesis": "", "variables": {}, "control_groups": [], "decision_criteria": [], "steps": [], "ethics": {}, "samples": null},
+  "sources": [],
+  "assumptions": [],
+  "missing_info": []
+}

@@ -1,0 +1,314 @@
+{
+  "case_id": "SELF-OPT-01",
+  "gate": {
+    "ok": true,
+    "case_id": "SELF-OPT-01",
+    "review_path": "work/_selfcheck/case/param_review.draft.json",
+    "counts": {
+      "key_parameters": 3,
+      "response_metrics": 1,
+      "ranking": 3,
+      "risks": 5,
+      "exception_scenarios": 7,
+      "confirmations": 2,
+      "findings": 10
+    },
+    "errors": [],
+    "warnings": []
+  },
+  "required_validation": [
+    {
+      "id": "V1",
+      "type": "budget_leq",
+      "parameter": null,
+      "metric": null,
+      "limit": 6000.0,
+      "min": null,
+      "max": null,
+      "allowed": null,
+      "equipment_id": null,
+      "direction": null,
+      "source_ref": "case.json#required_validation[0]"
+    },
+    {
+      "id": "V2",
+      "type": "time_leq",
+      "parameter": null,
+      "metric": null,
+      "limit": 30.0,
+      "min": null,
+      "max": null,
+      "allowed": null,
+      "equipment_id": null,
+      "direction": null,
+      "source_ref": "case.json#required_validation[1]"
+    },
+    {
+      "id": "V3",
+      "type": "samples_geq",
+      "parameter": null,
+      "metric": null,
+      "limit": 24.0,
+      "min": null,
+      "max": null,
+      "allowed": null,
+      "equipment_id": null,
+      "direction": null,
+      "source_ref": "case.json#required_validation[2]"
+    },
+    {
+      "id": "V4",
+      "type": "param_in",
+      "parameter": "temperature_C",
+      "metric": null,
+      "limit": null,
+      "min": null,
+      "max": null,
+      "allowed": null,
+      "equipment_id": null,
+      "direction": null,
+      "source_ref": "case.json#required_validation[3]"
+    },
+    {
+      "id": "V5",
+      "type": "response_geq",
+      "parameter": null,
+      "metric": "yield_pct",
+      "limit": 80.0,
+      "min": null,
+      "max": null,
+      "allowed": null,
+      "equipment_id": null,
+      "direction": null,
+      "source_ref": "case.json#required_validation[4]"
+    },
+    {
+      "id": "V6",
+      "type": "resource_available",
+      "parameter": null,
+      "metric": null,
+      "limit": null,
+      "min": null,
+      "max": null,
+      "allowed": null,
+      "equipment_id": "EQ-HPLC",
+      "direction": null,
+      "source_ref": "case.json#required_validation[5]"
+    }
+  ],
+  "per_plan": {
+    "P1": [
+      {
+        "id": "V1",
+        "type": "budget_leq",
+        "rule_source_ref": "case.json#required_validation[0]",
+        "evaluated": true,
+        "passed": true,
+        "value": 3150.0,
+        "limit": 6000.0,
+        "detail": "cost 3150 <= limit 6000",
+        "code": "budget_ok"
+      },
+      {
+        "id": "V2",
+        "type": "time_leq",
+        "rule_source_ref": "case.json#required_validation[1]",
+        "evaluated": true,
+        "passed": true,
+        "value": 16.0,
+        "limit": 30.0,
+        "detail": "duration 16 <= limit 30",
+        "code": "time_ok"
+      },
+      {
+        "id": "V3",
+        "type": "samples_geq",
+        "rule_source_ref": "case.json#required_validation[2]",
+        "evaluated": true,
+        "passed": true,
+        "value": 30.0,
+        "limit": 24.0,
+        "detail": "available 30 >= required 24",
+        "code": "samples_ok"
+      },
+      {
+        "id": "V4",
+        "type": "param_in",
+        "rule_source_ref": "case.json#required_validation[3]",
+        "evaluated": true,
+        "passed": false,
+        "value": 37,
+        "limit": null,
+        "detail": "value 37 > feasible_max 30",
+        "code": "param_out_of_domain",
+        "parameter": "temperature_C"
+      },
+      {
+        "id": "V5",
+        "type": "response_geq",
+        "rule_source_ref": "case.json#required_validation[4]",
+        "evaluated": true,
+        "passed": true,
+        "value": 106.4,
+        "limit": 80.0,
+        "detail": "predicted 106.4 vs target 80",
+        "code": "response_target_ok",
+        "metric": "yield_pct"
+      },
+      {
+        "id": "V6",
+        "type": "resource_available",
+        "rule_source_ref": "case.json#required_validation[5]",
+        "evaluated": true,
+        "passed": true,
+        "value": "available",
+        "limit": null,
+        "detail": "equipment EQ-HPLC status=available",
+        "code": "resource_ok",
+        "equipment_id": "EQ-HPLC"
+      }
+    ],
+    "P2": [
+      {
+        "id": "V1",
+        "type": "budget_leq",
+        "rule_source_ref": "case.json#required_validation[0]",
+        "evaluated": true,
+        "passed": true,
+        "value": 2825.0,
+        "limit": 6000.0,
+        "detail": "cost 2825 <= limit 6000",
+        "code": "budget_ok"
+      },
+      {
+        "id": "V2",
+        "type": "time_leq",
+        "rule_source_ref": "case.json#required_validation[1]",
+        "evaluated": true,
+        "passed": true,
+        "value": 16.0,
+        "limit": 30.0,
+        "detail": "duration 16 <= limit 30",
+        "code": "time_ok"
+      },
+      {
+        "id": "V3",
+        "type": "samples_geq",
+        "rule_source_ref": "case.json#required_validation[2]",
+        "evaluated": true,
+        "passed": true,
+        "value": 30.0,
+        "limit": 24.0,
+        "detail": "available 30 >= required 24",
+        "code": "samples_ok"
+      },
+      {
+        "id": "V4",
+        "type": "param_in",
+        "rule_source_ref": "case.json#required_validation[3]",
+        "evaluated": true,
+        "passed": true,
+        "value": 28,
+        "limit": null,
+        "detail": "within feasible bounds",
+        "code": "param_ok",
+        "parameter": "temperature_C"
+      },
+      {
+        "id": "V5",
+        "type": "response_geq",
+        "rule_source_ref": "case.json#required_validation[4]",
+        "evaluated": true,
+        "passed": true,
+        "value": 83.6,
+        "limit": 80.0,
+        "detail": "predicted 83.6 vs target 80",
+        "code": "response_target_ok",
+        "metric": "yield_pct"
+      },
+      {
+        "id": "V6",
+        "type": "resource_available",
+        "rule_source_ref": "case.json#required_validation[5]",
+        "evaluated": true,
+        "passed": true,
+        "value": "available",
+        "limit": null,
+        "detail": "equipment EQ-HPLC status=available",
+        "code": "resource_ok",
+        "equipment_id": "EQ-HPLC"
+      }
+    ],
+    "P3": [
+      {
+        "id": "V1",
+        "type": "budget_leq",
+        "rule_source_ref": "case.json#required_validation[0]",
+        "evaluated": true,
+        "passed": false,
+        "value": 6200.0,
+        "limit": 6000.0,
+        "detail": "cost 6200 <= limit 6000",
+        "code": "over_budget"
+      },
+      {
+        "id": "V2",
+        "type": "time_leq",
+        "rule_source_ref": "case.json#required_validation[1]",
+        "evaluated": true,
+        "passed": true,
+        "value": 16.0,
+        "limit": 30.0,
+        "detail": "duration 16 <= limit 30",
+        "code": "time_ok"
+      },
+      {
+        "id": "V3",
+        "type": "samples_geq",
+        "rule_source_ref": "case.json#required_validation[2]",
+        "evaluated": true,
+        "passed": true,
+        "value": 30.0,
+        "limit": 24.0,
+        "detail": "available 30 >= required 24",
+        "code": "samples_ok"
+      },
+      {
+        "id": "V4",
+        "type": "param_in",
+        "rule_source_ref": "case.json#required_validation[3]",
+        "evaluated": true,
+        "passed": true,
+        "value": 25,
+        "limit": null,
+        "detail": "within feasible bounds",
+        "code": "param_ok",
+        "parameter": "temperature_C"
+      },
+      {
+        "id": "V5",
+        "type": "response_geq",
+        "rule_source_ref": "case.json#required_validation[4]",
+        "evaluated": true,
+        "passed": true,
+        "value": 86.0,
+        "limit": 80.0,
+        "detail": "predicted 86 vs target 80",
+        "code": "response_target_ok",
+        "metric": "yield_pct"
+      },
+      {
+        "id": "V6",
+        "type": "resource_available",
+        "rule_source_ref": "case.json#required_validation[5]",
+        "evaluated": true,
+        "passed": true,
+        "value": "available",
+        "limit": null,
+        "detail": "equipment EQ-HPLC status=available",
+        "code": "resource_ok",
+        "equipment_id": "EQ-HPLC"
+      }
+    ]
+  }
+}

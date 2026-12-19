@@ -1,0 +1,246 @@
+{
+  "case_id": "SELF-OPT-01",
+  "objective": "Maximise HPLC yield_pct of the coupling reaction by choosing temperature_C, catalyst_mg and time_min under a 6,000 CNY budget and a 30-day deadline.",
+  "recommended_plan_id": "P2",
+  "recommended_version": "v2",
+  "recommendation_status": "recommend",
+  "why_recommended": "P2 is the highest-ranked feasible/conditionally feasible candidate (verdict=feasible; rank order: verdict > response targets met > response score > cost > duration). Ranking: #1 P2 (feasible); #2 P1 (infeasible); #3 P3 (infeasible)",
+  "key_parameters": [
+    {
+      "name": "catalyst_mg",
+      "unit": "mg",
+      "recommended_value": 1.5,
+      "feasible_min": 0.5,
+      "feasible_max": 2.0,
+      "allowed_values": null,
+      "step": 0.5,
+      "domain_status": "ok",
+      "constraint_kinds": "protocol",
+      "constraint_sources": [
+        "case.json#parameter_domains[1]"
+      ],
+      "basis": "input domain intersection; recommended value from P2",
+      "sensitivity": "model coefficient 12 (linear sensitivity; positive)",
+      "tradeoff": "",
+      "verified_in_input": true
+    },
+    {
+      "name": "temperature_C",
+      "unit": "°C",
+      "recommended_value": 28,
+      "feasible_min": 20.0,
+      "feasible_max": 30.0,
+      "allowed_values": null,
+      "step": null,
+      "domain_status": "ok",
+      "constraint_kinds": "protocol,material_heat_limit",
+      "constraint_sources": [
+        "case.json#parameter_domains[0]",
+        "case.json#material_limits[0]"
+      ],
+      "basis": "input domain intersection; recommended value from P2",
+      "sensitivity": "model coefficient 1.2 (linear sensitivity; positive)",
+      "tradeoff": "",
+      "verified_in_input": true
+    },
+    {
+      "name": "time_min",
+      "unit": "min",
+      "recommended_value": 30,
+      "feasible_min": 15.0,
+      "feasible_max": 60.0,
+      "allowed_values": [
+        15,
+        30,
+        45,
+        60
+      ],
+      "step": null,
+      "domain_status": "ok",
+      "constraint_kinds": "protocol",
+      "constraint_sources": [
+        "case.json#parameter_domains[2]"
+      ],
+      "basis": "input domain intersection; recommended value from P2",
+      "sensitivity": "model coefficient 0.4 (linear sensitivity; positive)",
+      "tradeoff": "",
+      "verified_in_input": true
+    }
+  ],
+  "design": {
+    "objective": "Maximise HPLC yield_pct of the coupling reaction by choosing temperature_C, catalyst_mg and time_min under a 6,000 CNY budget and a 30-day deadline.",
+    "hypothesis": "not stated in input (state the testable hypothesis before running)",
+    "variables": {
+      "independent": [
+        "catalyst_mg",
+        "temperature_C",
+        "time_min"
+      ],
+      "dependent": [
+        "yield_pct"
+      ],
+      "controlled": "not specified in input"
+    },
+    "control_groups": [
+      {
+        "note": "no control group specified in input; confirm whether a control/blank/reference run is required"
+      }
+    ],
+    "steps": [
+      {
+        "id": "S1",
+        "name": "charge and heat",
+        "duration_days": 5.0,
+        "runs": 1.0,
+        "waiting_days": 0,
+        "depends_on": [],
+        "equipment_id": "EQ-REACTOR"
+      },
+      {
+        "id": "S2",
+        "name": "HPLC analysis",
+        "duration_days": 4.0,
+        "runs": 1.0,
+        "waiting_days": 0,
+        "depends_on": [
+          "S1"
+        ],
+        "equipment_id": "EQ-HPLC"
+      }
+    ],
+    "readout_criteria": [
+      "yield_pct: target 80.0 %"
+    ],
+    "resources": [
+      {
+        "equipment_id": "EQ-HPLC",
+        "name": "HPLC",
+        "status": "available",
+        "booking_wait_days": 3.0,
+        "source_ref": "case.json#resource_contracts.resources[1]"
+      },
+      {
+        "equipment_id": "EQ-REACTOR",
+        "name": "jacketed reactor",
+        "status": "available",
+        "booking_wait_days": 2.0,
+        "source_ref": "case.json#resource_contracts.resources[0]"
+      }
+    ]
+  },
+  "feasible_domain": {
+    "parameters": [
+      {
+        "parameter": "catalyst_mg",
+        "unit": "mg",
+        "feasible_min": 0.5,
+        "feasible_max": 2.0,
+        "allowed_values": null,
+        "step": 0.5,
+        "status": "ok",
+        "kind": "protocol",
+        "constraint_sources": [
+          "case.json#parameter_domains[1]"
+        ],
+        "entries": [
+          {
+            "parameter": "catalyst_mg",
+            "min": 0.5,
+            "max": 2.0,
+            "step": 0.5,
+            "unit": "mg",
+            "kind": "protocol",
+            "source_ref": "case.json#parameter_domains[1]"
+          }
+        ],
+        "inferred_bound_used": false,
+        "inferred_from": [],
+        "feasible_count": 4,
+        "notes": []
+      },
+      {
+        "parameter": "temperature_C",
+        "unit": "°C",
+        "feasible_min": 20.0,
+        "feasible_max": 30.0,
+        "allowed_values": null,
+        "step": null,
+        "status": "ok",
+        "kind": "protocol,material_heat_limit",
+        "constraint_sources": [
+          "case.json#parameter_domains[0]",
+          "case.json#material_limits[0]"
+        ],
+        "entries": [
+          {
+            "parameter": "temperature_C",
+            "min": 20.0,
+            "max": 35.0,
+            "unit": "°C",
+            "kind": "protocol",
+            "source_ref": "case.json#parameter_domains[0]"
+          },
+          {
+            "parameter": "temperature_C",
+            "max": 30.0,
+            "kind": "material_heat_limit",
+            "source_ref": "case.json#material_limits[0]"
+          }
+        ],
+        "inferred_bound_used": false,
+        "inferred_from": [],
+        "feasible_count": null,
+        "notes": []
+      },
+      {
+        "parameter": "time_min",
+        "unit": "min",
+        "feasible_min": 15.0,
+        "feasible_max": 60.0,
+        "allowed_values": [
+          15,
+          30,
+          45,
+          60
+        ],
+        "step": null,
+        "status": "ok",
+        "kind": "protocol",
+        "constraint_sources": [
+          "case.json#parameter_domains[2]"
+        ],
+        "entries": [
+          {
+            "parameter": "time_min",
+            "unit": "min",
+            "kind": "protocol",
+            "allowed": [
+              15,
+              30,
+              45,
+              60
+            ],
+            "source_ref": "case.json#parameter_domains[2]"
+          }
+        ],
+        "inferred_bound_used": false,
+        "inferred_from": [],
+        "feasible_count": 4,
+        "notes": []
+      }
+    ],
+    "conflicts": [],
+    "status": "ok"
+  },
+  "cost_time_tradeoff": {
+    "summary": "recommended P2 (feasible); feasible/conditional candidates: ['P2']",
+    "rules": [
+      "rank by feasibility first (feasible > conditionally_feasible > infeasible); never recommend an infeasible plan",
+      "among feasible candidates, prefer meeting all response targets; then higher predicted response score; then lower cost; then shorter duration",
+      "never trade a safety/material/device/ethics limit for response performance",
+      "when the budget binds, reduce the number of search points (not the per-point quality control); keep at least one confirmation point",
+      "when response targets cannot be met within budget, report the shortfall and ask for approval to relax the target/budget instead of silently relaxing constraints"
+    ],
+    "chosen_tradeoff": "P2 rank 1: targets 1/1, cost 2825, duration 16 d"
+  }
+}

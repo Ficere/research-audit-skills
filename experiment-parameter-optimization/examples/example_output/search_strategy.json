@@ -1,0 +1,129 @@
+{
+  "case_id": "SELF-OPT-01",
+  "method": "model_assisted_sequential",
+  "rationale": "response predictions are available (input predictions / explicit model / historical nearest-neighbour proxy); use a small initial design, then re-predict and exploit the best feasible points while keeping one diverse exploration point per round",
+  "parameter_order": [
+    "catalyst_mg",
+    "temperature_C",
+    "time_min"
+  ],
+  "feasible_space_size": 112,
+  "initial_points": [
+    {
+      "point_id": "S1",
+      "parameters": {
+        "catalyst_mg": 1.5,
+        "temperature_C": 28,
+        "time_min": 30
+      },
+      "basis": "incumbent_plan",
+      "predicted": {
+        "yield_pct": 83.6
+      },
+      "predicted_score": 1.2399999999999995,
+      "cost": 500.0,
+      "time_days": null
+    },
+    {
+      "point_id": "S2",
+      "parameters": {
+        "catalyst_mg": 1.0,
+        "temperature_C": 26.6666666667,
+        "time_min": 60
+      },
+      "basis": "best_predicted",
+      "predicted": {
+        "yield_pct": 88.00000000003999
+      },
+      "predicted_score": 1.5,
+      "cost": 500.0,
+      "time_days": null
+    },
+    {
+      "point_id": "S3",
+      "parameters": {
+        "catalyst_mg": 0.5,
+        "temperature_C": 20.0,
+        "time_min": 15
+      },
+      "basis": "maximin_diversity",
+      "predicted": {
+        "yield_pct": 56.0
+      },
+      "predicted_score": 0.0,
+      "cost": 500.0,
+      "time_days": null
+    }
+  ],
+  "adaptation": "observe round outcomes; re-predict the remaining feasible points with the model/historical proxy; pick the highest predicted point (exploitation) plus one max-min-distance exploration point; if all metric targets are met, stop ; observe round outcomes; re-predict the remaining feasible points with the model/historical proxy; pick the highest predicted point (exploitation) plus one max-min-distance exploration point; if all metric targets are met, stop",
+  "rounds": [
+    {
+      "round": 2,
+      "rule": "observe round outcomes; re-predict the remaining feasible points with the model/historical proxy; pick the highest predicted point (exploitation) plus one max-min-distance exploration point; if all metric targets are met, stop",
+      "points_in_round": 1,
+      "candidate_pool_head": [
+        {
+          "tentative_point": {
+            "catalyst_mg": 1.0,
+            "temperature_C": 28.3333333333,
+            "time_min": 60
+          },
+          "predicted_score": 1.5,
+          "predicted": {
+            "yield_pct": 89.99999999996
+          }
+        }
+      ],
+      "source": "best_predicted"
+    },
+    {
+      "round": 3,
+      "rule": "observe round outcomes; re-predict the remaining feasible points with the model/historical proxy; pick the highest predicted point (exploitation) plus one max-min-distance exploration point; if all metric targets are met, stop",
+      "points_in_round": 1,
+      "candidate_pool_head": [
+        {
+          "tentative_point": {
+            "catalyst_mg": 1.0,
+            "temperature_C": 30.0,
+            "time_min": 60
+          },
+          "predicted_score": 1.5,
+          "predicted": {
+            "yield_pct": 92.0
+          }
+        }
+      ],
+      "source": "best_predicted"
+    }
+  ],
+  "stopping_criteria": [
+    "all required response-metric targets are met (and acceptable-variation criteria hold)",
+    "planned point budget reached: 5 point(s) (max_points=6; source: search_budget.max_points)",
+    "budget exhausted: total search cost 2500 reaches limit 6000",
+    "max rounds reached: 3",
+    "safety / constraint / device failure: stop immediately and use the fallback",
+    "two consecutive rounds without improvement beyond the minimum-improvement threshold (default 5% relative or 0.5 absolute)"
+  ],
+  "budget": {
+    "max_points": 6,
+    "max_points_source": "search_budget.max_points",
+    "initial_points": 3,
+    "points_per_round": 1,
+    "rounds": 3,
+    "planned_points": 5,
+    "cost_per_point": 500.0,
+    "cost_per_point_source": "case.json#cost_per_run",
+    "time_per_point_days": null,
+    "total_cost": 2500.0,
+    "cost_limit": 6000.0,
+    "within_budget": true,
+    "total_time_days": null,
+    "time_limit": 30.0,
+    "budget_reduced": false,
+    "time_reduced": false
+  },
+  "fallback": "no feasible point: stop; report the conflicting constraints and ask the PI to approve a specific relaxation; never drop a safety/material/device limit silently | device error: switch to a listed backup/alternative resource with the same capability; if none, pause and escalate to the device manager | missing data (price, lead time, sample availability, response target): confirm before running; do not fill the gap with an assumed number | contradictory metrics: use the pre-registered primary metric/weights; re-measure the conflicting metric with replicates before deciding | permission/ethics not approved: do not start; record the required approval and lead time",
+  "assumptions": [
+    "equipment booking wait is counted once before the schedule; material lead time and approval lead overlap (max, not sum)"
+  ]
+}

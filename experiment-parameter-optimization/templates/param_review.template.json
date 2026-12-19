@@ -1,0 +1,46 @@
+{
+  "_comment": "work/param_review.json 模板。calc_param.py 会生成 param_review.draft.json（已填好确定性字段）；建议复制 draft 后修订，而不是从零手写。字段说明见 reference/output_schema.md。",
+  "case_id": "CASE-01",
+  "recommended_plan_id": "P2",
+  "recommended_version": "v2",
+  "recommendation_status": "recommend",
+  "why_recommended": "",
+  "key_parameters": [
+    {
+      "name": "",
+      "unit": "",
+      "recommended_value": null,
+      "feasible_min": null,
+      "feasible_max": null,
+      "allowed_values": null,
+      "step": null,
+      "domain_status": "ok",
+      "constraint_kinds": "",
+      "constraint_sources": [],
+      "basis": "",
+      "sensitivity": "",
+      "tradeoff": ""
+    }
+  ],
+  "response_metrics": [],
+  "search_strategy": {
+    "method": "",
+    "rationale": "",
+    "initial_points": [],
+    "adaptation": "",
+    "rounds": [],
+    "stopping_criteria": [],
+    "budget": {},
+    "fallback": ""
+  },
+  "cost_time_tradeoff": {"summary": "", "rules": [], "chosen_tradeoff": ""},
+  "candidate_ranking": [],
+  "design": {"objective": "", "hypothesis": "", "variables": {}, "control_groups": [], "steps": [], "readout_criteria": [], "resources": []},
+  "risks": [],
+  "exception_handling": [],
+  "confirmations": [],
+  "findings": [],
+  "missing_info": [],
+  "assumptions": [],
+  "limitations": []
+}

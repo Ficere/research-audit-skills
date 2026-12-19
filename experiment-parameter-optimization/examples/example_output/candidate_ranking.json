@@ -1,0 +1,68 @@
+{
+  "case_id": "SELF-OPT-01",
+  "ranking_rule": "verdict (feasible > conditionally_feasible > infeasible) > response targets met > response score > cost > duration",
+  "recommended": {
+    "plan_id": "P2",
+    "version": "v2",
+    "status": "recommend",
+    "verdict": "feasible",
+    "conditions": [],
+    "rationale": "highest-ranked plan with verdict feasible/conditionally_feasible; ranking: verdict, response targets met, response score, cost, duration"
+  },
+  "ranking": [
+    {
+      "plan_id": "P2",
+      "version": "v2",
+      "rank": 1,
+      "verdict": "feasible",
+      "targets_met": 1,
+      "targets_total": 1,
+      "response_score": 1.24,
+      "cost": 2825.0,
+      "duration_days": 16.0,
+      "parameter_ok": true,
+      "blockers": [],
+      "conditions": [],
+      "why": "rank 1: verdict=feasible, targets 1/1, cost 2825, duration 16 d"
+    },
+    {
+      "plan_id": "P1",
+      "version": "v1",
+      "rank": 2,
+      "verdict": "infeasible",
+      "targets_met": 1,
+      "targets_total": 1,
+      "response_score": 1.5,
+      "cost": 3150.0,
+      "duration_days": 16.0,
+      "parameter_ok": false,
+      "blockers": [
+        "parameter_out_of_domain",
+        "param_out_of_domain"
+      ],
+      "conditions": [
+        "approval_not_started",
+        "approval_lead_unknown"
+      ],
+      "why": "rank 2: verdict=infeasible, targets 1/1, cost 3150, duration 16 d"
+    },
+    {
+      "plan_id": "P3",
+      "version": "v3",
+      "rank": 3,
+      "verdict": "infeasible",
+      "targets_met": 1,
+      "targets_total": 1,
+      "response_score": 1.4,
+      "cost": 6200.0,
+      "duration_days": 16.0,
+      "parameter_ok": true,
+      "blockers": [
+        "over_budget",
+        "over_budget"
+      ],
+      "conditions": [],
+      "why": "rank 3: verdict=infeasible, targets 1/1, cost 6200, duration 16 d"
+    }
+  ]
+}
