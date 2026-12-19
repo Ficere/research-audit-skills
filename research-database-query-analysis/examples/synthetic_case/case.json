@@ -1,0 +1,97 @@
+{
+  "case_id": "SELF-DB-01",
+  "title": "Reaction yield database analysis (synthetic self-check)",
+  "objective": "Query the lab database and analyse the determinants of yield_pct across treatments and batches.",
+  "table": "measurements",
+  "target": "yield_pct",
+  "features": [
+    "temp_C",
+    "impurity_pct"
+  ],
+  "group_by": [
+    "treatment"
+  ],
+  "data_dictionary": {
+    "measurements": {
+      "sample_id": {
+        "description": "Unique sample identifier",
+        "type": "text"
+      },
+      "batch_id": {
+        "description": "Batch identifier; joins to batches.batch_id",
+        "type": "text"
+      },
+      "treatment": {
+        "description": "Catalyst treatment arm (A/B/C)",
+        "type": "category"
+      },
+      "temp_C": {
+        "description": "Reaction temperature",
+        "unit": "°C",
+        "type": "numeric"
+      },
+      "yield_pct": {
+        "description": "HPLC yield of the target product",
+        "unit": "%",
+        "type": "numeric"
+      },
+      "impurity_pct": {
+        "description": "Total impurity area percent",
+        "unit": "%",
+        "type": "numeric"
+      },
+      "measured_at": {
+        "description": "Measurement date (YYYY-MM-DD, synthetic)",
+        "type": "date"
+      }
+    },
+    "batches": {
+      "batch_id": {
+        "description": "Batch identifier (primary key)",
+        "type": "text"
+      },
+      "operator": {
+        "description": "Operator who ran the batch",
+        "type": "category"
+      },
+      "reactor": {
+        "description": "Reactor identifier",
+        "type": "category"
+      },
+      "site": {
+        "description": "Site code; joins to sites.site",
+        "type": "text"
+      },
+      "started_on": {
+        "description": "Batch start date",
+        "type": "date"
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "How many measurements are in the database, and how many per treatment?"
+    },
+    {
+      "id": "Q2",
+      "question": "What is the mean yield_pct per treatment (after removing exact duplicate rows)?"
+    },
+    {
+      "id": "Q3",
+      "question": "What is the R-squared of the OLS regression of yield_pct on temp_C and impurity_pct?"
+    }
+  ],
+  "output_contract": {
+    "analysis_results": "analysis_results.json",
+    "cleaned_data": "cleaned_data.csv",
+    "summary_statistics": "summary_statistics.csv",
+    "quality_report": "quality_report.json",
+    "query_results": "query_results.json",
+    "sql_queries": "sql_queries.sql",
+    "charts": "charts_manifest.json",
+    "data_dictionary": "data_dictionary.json",
+    "report": "report.md",
+    "result": "result.json"
+  }
+}

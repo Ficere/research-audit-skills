@@ -1,0 +1,82 @@
+{
+  "case_id": "SELF-DB-01",
+  "table": "measurements",
+  "target": "yield_pct",
+  "features": [
+    "temp_C",
+    "impurity_pct"
+  ],
+  "group_by": [
+    "treatment"
+  ],
+  "key_columns": [],
+  "cleaning": {
+    "drop_duplicates": true,
+    "required_columns": [],
+    "missing_policy": "report",
+    "outlier_policy": "report",
+    "iqr_k": 1.5,
+    "notes": "default: exact duplicate rows dropped (logged); missing/outliers reported, not dropped or imputed"
+  },
+  "charts": [
+    {
+      "id": "CH1",
+      "type": "histogram",
+      "column": "yield_pct",
+      "rationale": "target distribution shape / skew / outliers before modelling"
+    },
+    {
+      "id": "CH2",
+      "type": "boxplot",
+      "column": "yield_pct",
+      "group_by": "treatment",
+      "rationale": "compare target distribution across groups (median/spread/outliers)"
+    },
+    {
+      "id": "CH3",
+      "type": "scatter",
+      "x": "temp_C",
+      "y": "yield_pct",
+      "rationale": "inspect relationship and non-linearity between the first predictor and the target"
+    },
+    {
+      "id": "CH4",
+      "type": "heatmap",
+      "columns": [
+        "temp_C",
+        "impurity_pct"
+      ],
+      "rationale": "correlation matrix across numeric variables (direction/magnitude/ collinearity)"
+    },
+    {
+      "id": "CH5",
+      "type": "histogram",
+      "column": "temp_C",
+      "rationale": "check predictor distribution (skew/outliers) before regression"
+    },
+    {
+      "id": "CH6",
+      "type": "histogram",
+      "column": "impurity_pct",
+      "rationale": "check predictor distribution (skew/outliers) before regression"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "How many measurements are in the database, and how many per treatment?"
+    },
+    {
+      "id": "Q2",
+      "question": "What is the mean yield_pct per treatment (after removing exact duplicate rows)?"
+    },
+    {
+      "id": "Q3",
+      "question": "What is the R-squared of the OLS regression of yield_pct on temp_C and impurity_pct?"
+    }
+  ],
+  "notes": [
+    "Review this draft against the task and data dictionary before running clean_and_stats.py.",
+    "Set cleaning.missing_policy/outlier_policy explicitly if the task asks for cleaning; every action is logged."
+  ]
+}

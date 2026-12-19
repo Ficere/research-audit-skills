@@ -1,0 +1,15 @@
+{
+  "_comment": "work/queries.json：只允许只读 SELECT；写/DDL 会被拒绝并记录。每个查询有唯一 id、用途与可执行 SQL；出错后修好并用同一 id 重跑（日志保留全部尝试）。",
+  "queries": [
+    {
+      "id": "Q1",
+      "purpose": "count rows per group",
+      "sql": "SELECT treatment, COUNT(*) AS n FROM measurements GROUP BY treatment ORDER BY treatment"
+    },
+    {
+      "id": "Q2",
+      "purpose": "safe N:1 join (many-side table joins unique key on the one-side table)",
+      "sql": "SELECT b.operator, AVG(m.yield_pct) AS mean_yield FROM measurements m JOIN batches b ON m.batch_id = b.batch_id GROUP BY b.operator"
+    }
+  ]
+}

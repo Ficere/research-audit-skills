@@ -1,0 +1,30 @@
+{
+  "_comment": "work/answers.json：每个 question_id 恰好一条。evidence 必须可解析（query/stat/group/test/field/chart/quality/snapshot）。带 value 且证据为 stat/group 时，value 会与重算值比较。",
+  "case_id": "CASE-01",
+  "answers": [
+    {
+      "question_id": "Q1",
+      "question": "How many measurements are in the database, and how many per treatment?",
+      "answer": "41 raw rows (one exact duplicate); per treatment A=14, B=14, C=13.",
+      "value": 41,
+      "evidence": [
+        {"type": "query", "ref": "Q1"},
+        {"type": "query", "ref": "Q4"}
+      ],
+      "uncertainty": "raw count includes one duplicate; 40 unique rows after the logged dedup rule"
+    },
+    {
+      "question_id": "Q2",
+      "question": "What is the mean yield_pct per treatment after dedup?",
+      "answer": "Treatment A mean yield_pct = 78.1234 (group_stats, cleaned data).",
+      "value": 78.1234,
+      "evidence": [
+        {"type": "group", "ref": "group_stats:treatment:A:yield_pct:mean"},
+        {"type": "query", "ref": "Q2"}
+      ],
+      "uncertainty": "missing values were reported, not imputed"
+    }
+  ],
+  "uncertainties": ["Q5 write attempt rejected by the read-only guard"],
+  "limitations": ["associational analysis only; no causal claim"]
+}

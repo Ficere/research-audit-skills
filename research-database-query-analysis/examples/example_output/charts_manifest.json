@@ -1,0 +1,118 @@
+{
+  "case_id": "SELF-DB-01",
+  "charts": [
+    {
+      "id": "CH1",
+      "type": "histogram",
+      "file": "charts/CH1_histogram.svg",
+      "title": "histogram",
+      "columns": [
+        "yield_pct"
+      ],
+      "group_by": null,
+      "rationale": "target distribution shape / skew / outliers before modelling",
+      "n_points": 38,
+      "format": "svg"
+    },
+    {
+      "id": "CH2",
+      "type": "boxplot",
+      "file": "charts/CH2_boxplot.svg",
+      "title": "boxplot",
+      "columns": [
+        "yield_pct",
+        "treatment"
+      ],
+      "group_by": "treatment",
+      "rationale": "compare target distribution across groups (median/spread/outliers)",
+      "n_points": 38,
+      "format": "svg"
+    },
+    {
+      "id": "CH3",
+      "type": "scatter",
+      "file": "charts/CH3_scatter.svg",
+      "title": "scatter",
+      "columns": [
+        "temp_C",
+        "yield_pct"
+      ],
+      "group_by": null,
+      "rationale": "inspect relationship and non-linearity between the first predictor and the target",
+      "n_points": 37,
+      "format": "svg"
+    },
+    {
+      "id": "CH4",
+      "type": "heatmap",
+      "file": "charts/CH4_heatmap.svg",
+      "title": "heatmap",
+      "columns": [
+        "temp_C",
+        "impurity_pct"
+      ],
+      "group_by": null,
+      "rationale": "correlation matrix across numeric variables (direction/magnitude/ collinearity)",
+      "n_points": 40,
+      "format": "svg"
+    },
+    {
+      "id": "CH5",
+      "type": "histogram",
+      "file": "charts/CH5_histogram.svg",
+      "title": "histogram",
+      "columns": [
+        "temp_C"
+      ],
+      "group_by": null,
+      "rationale": "check predictor distribution (skew/outliers) before regression",
+      "n_points": 39,
+      "format": "svg"
+    },
+    {
+      "id": "CH6",
+      "type": "histogram",
+      "file": "charts/CH6_histogram.svg",
+      "title": "histogram",
+      "columns": [
+        "impurity_pct"
+      ],
+      "group_by": null,
+      "rationale": "check predictor distribution (skew/outliers) before regression",
+      "n_points": 40,
+      "format": "svg"
+    }
+  ],
+  "selection": [
+    {
+      "chart_id": "CH1",
+      "type": "histogram",
+      "why": "target distribution shape / skew / outliers before modelling"
+    },
+    {
+      "chart_id": "CH2",
+      "type": "boxplot",
+      "why": "compare target distribution across groups (median/spread/outliers)"
+    },
+    {
+      "chart_id": "CH3",
+      "type": "scatter",
+      "why": "inspect relationship and non-linearity between the first predictor and the target"
+    },
+    {
+      "chart_id": "CH4",
+      "type": "heatmap",
+      "why": "correlation matrix across numeric variables (direction/magnitude/ collinearity)"
+    },
+    {
+      "chart_id": "CH5",
+      "type": "histogram",
+      "why": "check predictor distribution (skew/outliers) before regression"
+    },
+    {
+      "chart_id": "CH6",
+      "type": "histogram",
+      "why": "check predictor distribution (skew/outliers) before regression"
+    }
+  ]
+}

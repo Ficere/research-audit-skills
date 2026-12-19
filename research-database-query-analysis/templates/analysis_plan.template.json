@@ -1,0 +1,22 @@
+{
+  "_comment": "work/analysis_plan.json（或不写则用 draft）。cleaning 默认只报告缺失/异常；要删/填/截断必须显式写策略，脚本会记录规则与影响行数。charts 每项必须有 rationale。",
+  "case_id": "CASE-01",
+  "table": "measurements",
+  "target": "yield_pct",
+  "features": ["temp_C", "impurity_pct"],
+  "group_by": ["treatment"],
+  "key_columns": ["sample_id"],
+  "cleaning": {
+    "drop_duplicates": true,
+    "required_columns": [],
+    "missing_policy": "report",
+    "outlier_policy": "report",
+    "iqr_k": 1.5
+  },
+  "charts": [
+    {"id": "CH1", "type": "histogram", "column": "yield_pct", "rationale": "target distribution shape/outliers"},
+    {"id": "CH2", "type": "boxplot", "column": "yield_pct", "group_by": "treatment", "rationale": "compare target across groups"},
+    {"id": "CH3", "type": "scatter", "x": "temp_C", "y": "yield_pct", "rationale": "relationship between temperature and yield"},
+    {"id": "CH4", "type": "heatmap", "columns": ["temp_C", "impurity_pct", "yield_pct"], "rationale": "correlation/collinearity check"}
+  ]
+}

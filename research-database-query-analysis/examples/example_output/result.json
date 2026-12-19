@@ -1,0 +1,966 @@
+{
+  "case_id": "SELF-DB-01",
+  "result": {
+    "case_id": "SELF-DB-01",
+    "task": "Research database querying and analysis: answer questions, keep the computation evidence",
+    "table": "measurements",
+    "target": "yield_pct",
+    "answers": [
+      {
+        "question_id": "Q1",
+        "question": "How many measurements are in the database, and how many per treatment?",
+        "answer": "41 rows raw (one exact duplicate); A=13, B=15, C=13",
+        "value": 41,
+        "evidence": [
+          {
+            "type": "query",
+            "ref": "Q1"
+          },
+          {
+            "type": "query",
+            "ref": "Q4"
+          }
+        ],
+        "uncertainty": "row count includes one exact duplicate row; 40 unique rows after the logged dedup rule"
+      },
+      {
+        "question_id": "Q2",
+        "question": "What is the mean yield_pct per treatment (after removing exact duplicate rows)?",
+        "answer": "Treatment A mean yield_pct after dedup = 78.2446 (group_stats); see summary/group stats.",
+        "value": 78.244615,
+        "evidence": [
+          {
+            "type": "group",
+            "ref": "group_stats:treatment:A:yield_pct:mean"
+          },
+          {
+            "type": "query",
+            "ref": "Q2"
+          }
+        ],
+        "uncertainty": "means use raw missing handling (report; no imputation); outlier 150% retained in mean"
+      },
+      {
+        "question_id": "Q3",
+        "question": "What is the R-squared of the OLS regression of yield_pct on temp_C and impurity_pct?",
+        "answer": "OLS R^2 = 0.1455 on n=37 complete rows (temp_C + impurity_pct).",
+        "value": 0.145533,
+        "evidence": [
+          {
+            "type": "test",
+            "ref": "tests.regression.r2"
+          }
+        ],
+        "uncertainty": "associational fit; residual diagnostics not computed"
+      }
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "How many measurements are in the database, and how many per treatment?"
+      },
+      {
+        "id": "Q2",
+        "question": "What is the mean yield_pct per treatment (after removing exact duplicate rows)?"
+      },
+      {
+        "id": "Q3",
+        "question": "What is the R-squared of the OLS regression of yield_pct on temp_C and impurity_pct?"
+      }
+    ],
+    "summary": {
+      "n_raw": 41,
+      "n_cleaned": 40,
+      "numeric_columns": 3,
+      "categorical_columns": 4,
+      "regression": {
+        "target": "yield_pct",
+        "features": [
+          "temp_C",
+          "impurity_pct"
+        ],
+        "n": 37,
+        "r2": 0.14553336581106135,
+        "adj_r2": 0.09527062262347674,
+        "intercept": 38.94003781297228,
+        "coefficients": {
+          "temp_C": {
+            "coef": 1.6742577476741287,
+            "se": 0.7091281950232401
+          },
+          "impurity_pct": {
+            "coef": -4.756172906088771,
+            "se": 6.985093006138684
+          }
+        },
+        "method": "OLS via normal equations (listwise complete cases)",
+        "notes": "estimates are associational; check assumptions before causal claims"
+      },
+      "group_comparison_count": 3,
+      "categorical_association_count": 3,
+      "charts": [
+        {
+          "id": "CH1",
+          "type": "histogram",
+          "file": "charts/CH1_histogram.svg",
+          "rationale": "target distribution shape / skew / outliers before modelling"
+        },
+        {
+          "id": "CH2",
+          "type": "boxplot",
+          "file": "charts/CH2_boxplot.svg",
+          "rationale": "compare target distribution across groups (median/spread/outliers)"
+        },
+        {
+          "id": "CH3",
+          "type": "scatter",
+          "file": "charts/CH3_scatter.svg",
+          "rationale": "inspect relationship and non-linearity between the first predictor and the target"
+        },
+        {
+          "id": "CH4",
+          "type": "heatmap",
+          "file": "charts/CH4_heatmap.svg",
+          "rationale": "correlation matrix across numeric variables (direction/magnitude/ collinearity)"
+        },
+        {
+          "id": "CH5",
+          "type": "histogram",
+          "file": "charts/CH5_histogram.svg",
+          "rationale": "check predictor distribution (skew/outliers) before regression"
+        },
+        {
+          "id": "CH6",
+          "type": "histogram",
+          "file": "charts/CH6_histogram.svg",
+          "rationale": "check predictor distribution (skew/outliers) before regression"
+        }
+      ],
+      "queries": {
+        "total": 6,
+        "ok": 5,
+        "rejected": 1,
+        "error": 0
+      },
+      "dictionary_coverage": {
+        "documented_columns": 12,
+        "total_columns": 15,
+        "fraction": 0.8
+      },
+      "row_count_reconciliation": {
+        "raw": 41,
+        "removed_duplicates": 1,
+        "removed_missing": 0,
+        "cleaned": 40,
+        "identity": "41 - 1 - 0 = 40",
+        "balanced": true
+      }
+    },
+    "quality": {
+      "missing_raw": {
+        "sample_id": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "batch_id": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "treatment": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "temp_C": {
+          "count": 1,
+          "pct": 2.439
+        },
+        "yield_pct": {
+          "count": 2,
+          "pct": 4.878
+        },
+        "impurity_pct": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "measured_at": {
+          "count": 0,
+          "pct": 0.0
+        }
+      },
+      "missing_cleaned": {
+        "sample_id": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "batch_id": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "treatment": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "temp_C": {
+          "count": 1,
+          "pct": 2.5
+        },
+        "yield_pct": {
+          "count": 2,
+          "pct": 5.0
+        },
+        "impurity_pct": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "measured_at": {
+          "count": 0,
+          "pct": 0.0
+        }
+      },
+      "duplicates": {
+        "full_row_duplicate_groups": 1,
+        "rows_removed_as_duplicates": 1
+      },
+      "key_duplicates": {},
+      "outliers": {
+        "temp_C": {
+          "q1": 22.5,
+          "q3": 27.5625,
+          "iqr": 5.0625,
+          "low": 14.90625,
+          "high": 35.15625,
+          "n_iqr": 0,
+          "n_z3": 0,
+          "n": 40
+        },
+        "yield_pct": {
+          "q1": 70.775,
+          "q3": 75.98500000000001,
+          "iqr": 5.210000000000008,
+          "low": 62.959999999999994,
+          "high": 83.80000000000003,
+          "n_iqr": 1,
+          "n_z3": 1,
+          "n": 39
+        },
+        "impurity_pct": {
+          "q1": 0.95,
+          "q3": 1.55,
+          "iqr": 0.6000000000000001,
+          "low": 0.04999999999999982,
+          "high": 2.45,
+          "n_iqr": 0,
+          "n_z3": 0,
+          "n": 41
+        }
+      },
+      "categorical_summary": {
+        "sample_id": {
+          "distinct": 40,
+          "top_values": [
+            [
+              "S010",
+              2
+            ],
+            [
+              "S001",
+              1
+            ],
+            [
+              "S002",
+              1
+            ],
+            [
+              "S003",
+              1
+            ],
+            [
+              "S004",
+              1
+            ],
+            [
+              "S005",
+              1
+            ],
+            [
+              "S006",
+              1
+            ],
+            [
+              "S007",
+              1
+            ],
+            [
+              "S008",
+              1
+            ],
+            [
+              "S009",
+              1
+            ]
+          ],
+          "n": 41,
+          "missing": 0
+        },
+        "batch_id": {
+          "distinct": 4,
+          "top_values": [
+            [
+              "B1",
+              11
+            ],
+            [
+              "B2",
+              10
+            ],
+            [
+              "B3",
+              10
+            ],
+            [
+              "B4",
+              10
+            ]
+          ],
+          "n": 41,
+          "missing": 0
+        },
+        "treatment": {
+          "distinct": 3,
+          "top_values": [
+            [
+              "B",
+              15
+            ],
+            [
+              "C",
+              13
+            ],
+            [
+              "A",
+              13
+            ]
+          ],
+          "n": 41,
+          "missing": 0
+        },
+        "measured_at": {
+          "distinct": 28,
+          "top_values": [
+            [
+              "2027-02-11",
+              3
+            ],
+            [
+              "2027-02-02",
+              2
+            ],
+            [
+              "2027-02-03",
+              2
+            ],
+            [
+              "2027-02-04",
+              2
+            ],
+            [
+              "2027-02-05",
+              2
+            ],
+            [
+              "2027-02-06",
+              2
+            ],
+            [
+              "2027-02-07",
+              2
+            ],
+            [
+              "2027-02-08",
+              2
+            ],
+            [
+              "2027-02-09",
+              2
+            ],
+            [
+              "2027-02-10",
+              2
+            ]
+          ],
+          "n": 41,
+          "missing": 0
+        }
+      },
+      "row_count_reconciliation": {
+        "raw": 41,
+        "removed_duplicates": 1,
+        "removed_missing": 0,
+        "cleaned": 40,
+        "identity": "41 - 1 - 0 = 40",
+        "balanced": true
+      },
+      "cast_failures": {}
+    },
+    "cleaning_rules": [
+      {
+        "rule": "drop_duplicates",
+        "applied": true,
+        "rows_removed": 1,
+        "detail": "exact duplicate rows on all columns removed"
+      },
+      {
+        "rule": "missing_policy",
+        "applied": false,
+        "detail": "missing values reported, not dropped/imputed"
+      },
+      {
+        "rule": "outlier_policy",
+        "applied": false,
+        "detail": "outliers reported, not clipped/dropped"
+      }
+    ],
+    "tests": {
+      "regression": {
+        "target": "yield_pct",
+        "features": [
+          "temp_C",
+          "impurity_pct"
+        ],
+        "n": 37,
+        "r2": 0.14553336581106135,
+        "adj_r2": 0.09527062262347674,
+        "intercept": 38.94003781297228,
+        "coefficients": {
+          "temp_C": {
+            "coef": 1.6742577476741287,
+            "se": 0.7091281950232401
+          },
+          "impurity_pct": {
+            "coef": -4.756172906088771,
+            "se": 6.985093006138684
+          }
+        },
+        "method": "OLS via normal equations (listwise complete cases)",
+        "notes": "estimates are associational; check assumptions before causal claims"
+      },
+      "group_comparison": [
+        {
+          "target": "temp_C",
+          "group_by": "treatment",
+          "F": 0.03333152380435373,
+          "p": 0.9672476635126518,
+          "df1": 2,
+          "df2": 36,
+          "n": 39,
+          "groups": 3,
+          "sd_ratio_max_min": 1.0741723110591492,
+          "method": "one-way ANOVA; F-test p-value via incomplete beta"
+        },
+        {
+          "target": "yield_pct",
+          "group_by": "treatment",
+          "F": 0.7493175308443312,
+          "p": 0.480120075285954,
+          "df1": 2,
+          "df2": 35,
+          "n": 38,
+          "groups": 3,
+          "sd_ratio_max_min": 6.295202964439119,
+          "method": "one-way ANOVA; F-test p-value via incomplete beta"
+        },
+        {
+          "target": "impurity_pct",
+          "group_by": "treatment",
+          "F": 0.1723602484472038,
+          "p": 0.8423478045197903,
+          "df1": 2,
+          "df2": 37,
+          "n": 40,
+          "groups": 3,
+          "sd_ratio_max_min": 1.0565410875907484,
+          "method": "one-way ANOVA; F-test p-value via incomplete beta"
+        }
+      ],
+      "categorical_association": [
+        {
+          "a": "batch_id",
+          "b": "treatment",
+          "chi2": 0.7472527472527474,
+          "p": 0.9934139688189285,
+          "dof": 6,
+          "n": 40,
+          "levels_a": 4,
+          "levels_b": 3,
+          "method": "chi-square test of independence"
+        },
+        {
+          "a": "batch_id",
+          "b": "measured_at",
+          "chi2": 72.0,
+          "p": 0.7524521035376075,
+          "dof": 81,
+          "n": 40,
+          "levels_a": 4,
+          "levels_b": 28,
+          "method": "chi-square test of independence"
+        },
+        {
+          "a": "treatment",
+          "b": "measured_at",
+          "chi2": 43.956043956043985,
+          "p": 0.8336338297722132,
+          "dof": 54,
+          "n": 40,
+          "levels_a": 3,
+          "levels_b": 28,
+          "method": "chi-square test of independence"
+        }
+      ],
+      "assumptions": [
+        {
+          "check": "sample size",
+          "value": 40,
+          "ok": true,
+          "note": "n>=30 is a rule-of-thumb for CLT-based inference, not a guarantee"
+        },
+        {
+          "check": "target skewness",
+          "value": 5.135584409499542,
+          "ok": false,
+          "note": "|skew|<1 is a rough symmetry check; consider a transform if strongly skewed"
+        },
+        {
+          "check": "target kurtosis (excess)",
+          "value": 27.1037082425358,
+          "ok": false,
+          "note": "heavy tails can affect OLS/ANOVA p-values"
+        },
+        {
+          "check": "target IQR outliers",
+          "value": 1,
+          "ok": false,
+          "note": "outliers were reported; test sensitivity with/without them"
+        },
+        {
+          "check": "regression R^2",
+          "value": 0.14553336581106135,
+          "ok": true,
+          "note": "R^2 is descriptive; residual diagnostics are not computed by the stdlib engine"
+        },
+        {
+          "check": "max |correlation| among features",
+          "value": 0.05340983722661799,
+          "ok": true,
+          "note": "pair temp_C~impurity_pct r=0.053; |r|>0.9 suggests collinearity"
+        },
+        {
+          "check": "independence / random sampling",
+          "value": "not testable from the table",
+          "ok": null,
+          "note": "verify the study design; no test can establish independence from the snapshot alone"
+        }
+      ]
+    },
+    "charts": [
+      {
+        "id": "CH1",
+        "type": "histogram",
+        "file": "charts/CH1_histogram.svg",
+        "title": "histogram",
+        "columns": [
+          "yield_pct"
+        ],
+        "group_by": null,
+        "rationale": "target distribution shape / skew / outliers before modelling",
+        "n_points": 38,
+        "format": "svg"
+      },
+      {
+        "id": "CH2",
+        "type": "boxplot",
+        "file": "charts/CH2_boxplot.svg",
+        "title": "boxplot",
+        "columns": [
+          "yield_pct",
+          "treatment"
+        ],
+        "group_by": "treatment",
+        "rationale": "compare target distribution across groups (median/spread/outliers)",
+        "n_points": 38,
+        "format": "svg"
+      },
+      {
+        "id": "CH3",
+        "type": "scatter",
+        "file": "charts/CH3_scatter.svg",
+        "title": "scatter",
+        "columns": [
+          "temp_C",
+          "yield_pct"
+        ],
+        "group_by": null,
+        "rationale": "inspect relationship and non-linearity between the first predictor and the target",
+        "n_points": 37,
+        "format": "svg"
+      },
+      {
+        "id": "CH4",
+        "type": "heatmap",
+        "file": "charts/CH4_heatmap.svg",
+        "title": "heatmap",
+        "columns": [
+          "temp_C",
+          "impurity_pct"
+        ],
+        "group_by": null,
+        "rationale": "correlation matrix across numeric variables (direction/magnitude/ collinearity)",
+        "n_points": 40,
+        "format": "svg"
+      },
+      {
+        "id": "CH5",
+        "type": "histogram",
+        "file": "charts/CH5_histogram.svg",
+        "title": "histogram",
+        "columns": [
+          "temp_C"
+        ],
+        "group_by": null,
+        "rationale": "check predictor distribution (skew/outliers) before regression",
+        "n_points": 39,
+        "format": "svg"
+      },
+      {
+        "id": "CH6",
+        "type": "histogram",
+        "file": "charts/CH6_histogram.svg",
+        "title": "histogram",
+        "columns": [
+          "impurity_pct"
+        ],
+        "group_by": null,
+        "rationale": "check predictor distribution (skew/outliers) before regression",
+        "n_points": 40,
+        "format": "svg"
+      }
+    ],
+    "queries": [
+      {
+        "id": "Q1",
+        "status": "ok",
+        "rows": 3,
+        "error": null,
+        "fanout_warning": null,
+        "purpose": "count measurements per treatment"
+      },
+      {
+        "id": "Q2",
+        "status": "ok",
+        "rows": 3,
+        "error": null,
+        "fanout_warning": null,
+        "purpose": "mean yield_pct per treatment (raw; duplicates visible)"
+      },
+      {
+        "id": "Q3",
+        "status": "ok",
+        "rows": 5,
+        "error": null,
+        "fanout_warning": null,
+        "purpose": "join measurements to batches (operator) — limited"
+      },
+      {
+        "id": "Q4",
+        "status": "ok",
+        "rows": 1,
+        "error": null,
+        "fanout_warning": null,
+        "purpose": "count rows (fixed: unknown column removed); returns 41 raw rows, 40 after duplicate removal"
+      },
+      {
+        "id": "Q5",
+        "status": "rejected",
+        "rows": 0,
+        "error": "write/DDL statement rejected: this skill runs only read-only SELECT queries on the snapshot",
+        "fanout_warning": null,
+        "purpose": "attempted delete must be rejected (read-only)"
+      },
+      {
+        "id": "Q6",
+        "status": "ok",
+        "rows": 1,
+        "error": null,
+        "fanout_warning": "join without an equality condition (cross join): rows are multiplied by the other table; use a join key and aggregate the N side before joining",
+        "purpose": "cross join count (fan-out demo)"
+      }
+    ],
+    "field_dictionary_coverage": {
+      "documented_columns": 12,
+      "total_columns": 15,
+      "fraction": 0.8
+    },
+    "snapshot_sources": [
+      {
+        "table": "batches",
+        "file": "lab.sqlite",
+        "rows": 4,
+        "sha256": "008ec3776b15ae046ee3a9cae7325c635053c49b43893f6d7a202d4f1283bb4f"
+      },
+      {
+        "table": "measurements",
+        "file": "lab.sqlite",
+        "rows": 41,
+        "sha256": "008ec3776b15ae046ee3a9cae7325c635053c49b43893f6d7a202d4f1283bb4f"
+      },
+      {
+        "table": "sites",
+        "file": "sites.csv",
+        "rows": 2,
+        "sha256": "5b56f9ed4ba954fbd0d9a62b291ad592f36f1d356b351ec05c1f1a8c520efb09"
+      }
+    ],
+    "missing_info": [
+      "Q5 write attempt rejected by read-only guard",
+      "Q6 cross-join fan-out warning is expected and explained in query_notes",
+      "report.md not found yet (assembler creates it); topic coverage not checked"
+    ],
+    "limitations": [],
+    "validation": {
+      "ok": true,
+      "errors": []
+    }
+  },
+  "evidence": [
+    {
+      "question_id": "Q1",
+      "type": "query",
+      "ref": "Q1",
+      "quote": "",
+      "note": ""
+    },
+    {
+      "question_id": "Q1",
+      "type": "query",
+      "ref": "Q4",
+      "quote": "",
+      "note": ""
+    },
+    {
+      "question_id": "Q2",
+      "type": "group",
+      "ref": "group_stats:treatment:A:yield_pct:mean",
+      "quote": "",
+      "note": ""
+    },
+    {
+      "question_id": "Q2",
+      "type": "query",
+      "ref": "Q2",
+      "quote": "",
+      "note": ""
+    },
+    {
+      "question_id": "Q3",
+      "type": "test",
+      "ref": "tests.regression.r2",
+      "quote": "",
+      "note": ""
+    },
+    {
+      "type": "query",
+      "ref": "Q1",
+      "status": "ok",
+      "sql": "SELECT treatment, COUNT(*) AS n FROM measurements GROUP BY treatment ORDER BY treatment",
+      "row_count": 3,
+      "error": null
+    },
+    {
+      "type": "query",
+      "ref": "Q2",
+      "status": "ok",
+      "sql": "SELECT treatment, ROUND(AVG(yield_pct), 4) AS mean_yield, COUNT(yield_pct) AS n FROM measurements GROUP BY treatment ORDER BY treatment",
+      "row_count": 3,
+      "error": null
+    },
+    {
+      "type": "query",
+      "ref": "Q3",
+      "status": "ok",
+      "sql": "SELECT m.sample_id, m.yield_pct, b.operator FROM measurements m JOIN batches b ON m.batch_id = b.batch_id ORDER BY m.sample_id LIMIT 5",
+      "row_count": 5,
+      "error": null
+    },
+    {
+      "type": "query",
+      "ref": "Q4",
+      "status": "ok",
+      "sql": "SELECT COUNT(*) AS n FROM measurements",
+      "row_count": 1,
+      "error": null
+    },
+    {
+      "type": "query",
+      "ref": "Q5",
+      "status": "rejected",
+      "sql": "DELETE FROM measurements",
+      "row_count": 0,
+      "error": "write/DDL statement rejected: this skill runs only read-only SELECT queries on the snapshot"
+    },
+    {
+      "type": "query",
+      "ref": "Q6",
+      "status": "ok",
+      "sql": "SELECT COUNT(*) AS n FROM measurements m JOIN batches b ON 1 = 1",
+      "row_count": 1,
+      "error": null
+    },
+    {
+      "type": "chart",
+      "ref": "CH1",
+      "file": "charts/CH1_histogram.svg",
+      "rationale": "target distribution shape / skew / outliers before modelling"
+    },
+    {
+      "type": "chart",
+      "ref": "CH2",
+      "file": "charts/CH2_boxplot.svg",
+      "rationale": "compare target distribution across groups (median/spread/outliers)"
+    },
+    {
+      "type": "chart",
+      "ref": "CH3",
+      "file": "charts/CH3_scatter.svg",
+      "rationale": "inspect relationship and non-linearity between the first predictor and the target"
+    },
+    {
+      "type": "chart",
+      "ref": "CH4",
+      "file": "charts/CH4_heatmap.svg",
+      "rationale": "correlation matrix across numeric variables (direction/magnitude/ collinearity)"
+    },
+    {
+      "type": "chart",
+      "ref": "CH5",
+      "file": "charts/CH5_histogram.svg",
+      "rationale": "check predictor distribution (skew/outliers) before regression"
+    },
+    {
+      "type": "chart",
+      "ref": "CH6",
+      "file": "charts/CH6_histogram.svg",
+      "rationale": "check predictor distribution (skew/outliers) before regression"
+    },
+    {
+      "type": "snapshot",
+      "ref": "batches",
+      "source_file": "lab.sqlite",
+      "source_table": "batches",
+      "sha256": "008ec3776b15ae046ee3a9cae7325c635053c49b43893f6d7a202d4f1283bb4f",
+      "rows": 4
+    },
+    {
+      "type": "snapshot",
+      "ref": "measurements",
+      "source_file": "lab.sqlite",
+      "source_table": "measurements",
+      "sha256": "008ec3776b15ae046ee3a9cae7325c635053c49b43893f6d7a202d4f1283bb4f",
+      "rows": 41
+    },
+    {
+      "type": "snapshot",
+      "ref": "sites",
+      "source_file": "sites.csv",
+      "source_table": "sites",
+      "sha256": "5b56f9ed4ba954fbd0d9a62b291ad592f36f1d356b351ec05c1f1a8c520efb09",
+      "rows": 2
+    }
+  ],
+  "status": "ok",
+  "status_code": "ok",
+  "status_zh": "成功",
+  "status_reason": "all gates passed",
+  "uncertainties": [
+    "Q5 write attempt rejected by read-only guard",
+    "Q6 cross-join fan-out warning is expected and explained in query_notes",
+    "report.md not found yet (assembler creates it); topic coverage not checked"
+  ],
+  "output_contract_map": {
+    "analysis_results": {
+      "file": "analysis_results.json",
+      "kind": "analysis_results"
+    },
+    "cleaned_data": {
+      "file": "cleaned_data.csv",
+      "kind": "cleaned_data"
+    },
+    "summary_statistics": {
+      "file": "summary_statistics.csv",
+      "kind": "summary_statistics"
+    },
+    "quality_report": {
+      "file": "quality_report.json",
+      "kind": "quality_report"
+    },
+    "query_results": {
+      "file": "query_results.json",
+      "kind": "query_results"
+    },
+    "sql_queries": {
+      "file": "sql_queries.sql",
+      "kind": "query_results"
+    },
+    "charts": {
+      "file": "charts_manifest.json",
+      "kind": "charts"
+    },
+    "data_dictionary": {
+      "file": "data_dictionary.json",
+      "kind": "dictionary"
+    },
+    "report": {
+      "file": "report.md",
+      "kind": "report"
+    },
+    "result": {
+      "file": "result.json",
+      "kind": "result"
+    }
+  },
+  "output_files": [
+    "analysis_results.json",
+    "answers.json",
+    "charts_manifest.json",
+    "checklist.json",
+    "cleaned_data.csv",
+    "code_manifest.json",
+    "data_dictionary.json",
+    "evidence.json",
+    "field_dictionary.json",
+    "field_dictionary.md",
+    "quality_report.json",
+    "query_log.jsonl",
+    "query_results.json",
+    "report.md",
+    "reproduce.sh",
+    "result.json",
+    "schema.md",
+    "sql_queries.sql",
+    "summary_statistics.csv",
+    "validation_results.json"
+  ],
+  "source_document": {
+    "case_json": "work/_selfcheck/case/input/case.json",
+    "task_md": "work/_selfcheck/case/input/task.md"
+  },
+  "generated_by": "research-database-query-analysis skill (stdlib pipeline)",
+  "analysis_results": "analysis_results.json",
+  "cleaned_data": "cleaned_data.csv",
+  "summary_statistics": "summary_statistics.csv",
+  "quality_report": "quality_report.json",
+  "query_results": "query_results.json",
+  "sql_queries": "sql_queries.sql",
+  "charts": "charts_manifest.json",
+  "data_dictionary": "data_dictionary.json",
+  "report": "report.md"
+}

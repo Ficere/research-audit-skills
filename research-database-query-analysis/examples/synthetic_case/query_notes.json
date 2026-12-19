@@ -1,0 +1,4 @@
+{
+  "Q5": "DELETE is rejected by the read-only guard (mode=ro + query_only); kept in the log as a guarded attempt, no data changed.",
+  "Q6": "Deliberate cross join (no join key) — demonstrates row inflation 41x4=164; used only as a fan-out check, not for analysis."
+}

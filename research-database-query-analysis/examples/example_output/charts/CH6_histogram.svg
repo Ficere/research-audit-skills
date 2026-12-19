@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380">
+<rect width="640" height="380" fill="#ffffff"/>
+<text x="320" y="18" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="bold">Histogram of impurity_pct</text>
+<line x1="55" y1="325" x2="620" y2="325" stroke="#333"/>
+<line x1="55" y1="325" x2="55" y2="40" stroke="#333"/>
+<line x1="51" y1="325.0" x2="620" y2="325.0" stroke="#e5e5e5"/>
+<text x="49" y="329.0" text-anchor="end" font-family="Helvetica,Arial" font-size="9" fill="#555">0</text>
+<line x1="51" y1="253.8" x2="620" y2="253.8" stroke="#e5e5e5"/>
+<text x="49" y="257.8" text-anchor="end" font-family="Helvetica,Arial" font-size="9" fill="#555">1.65</text>
+<line x1="51" y1="182.5" x2="620" y2="182.5" stroke="#e5e5e5"/>
+<text x="49" y="186.5" text-anchor="end" font-family="Helvetica,Arial" font-size="9" fill="#555">3.3</text>
+<line x1="51" y1="111.2" x2="620" y2="111.2" stroke="#e5e5e5"/>
+<text x="49" y="115.2" text-anchor="end" font-family="Helvetica,Arial" font-size="9" fill="#555">4.95</text>
+<line x1="51" y1="40.0" x2="620" y2="40.0" stroke="#e5e5e5"/>
+<text x="49" y="44.0" text-anchor="end" font-family="Helvetica,Arial" font-size="9" fill="#555">6.6</text>
+<line x1="55.0" y1="325" x2="55.0" y2="329" stroke="#333"/>
+<text x="55.0" y="341" text-anchor="middle" font-family="Helvetica,Arial" font-size="9" fill="#555">0.755</text>
+<line x1="196.2" y1="325" x2="196.2" y2="329" stroke="#333"/>
+<text x="196.2" y="341" text-anchor="middle" font-family="Helvetica,Arial" font-size="9" fill="#555">1</text>
+<line x1="337.5" y1="325" x2="337.5" y2="329" stroke="#333"/>
+<text x="337.5" y="341" text-anchor="middle" font-family="Helvetica,Arial" font-size="9" fill="#555">1.25</text>
+<line x1="478.8" y1="325" x2="478.8" y2="329" stroke="#333"/>
+<text x="478.8" y="341" text-anchor="middle" font-family="Helvetica,Arial" font-size="9" fill="#555">1.5</text>
+<line x1="620.0" y1="325" x2="620.0" y2="329" stroke="#333"/>
+<text x="620.0" y="341" text-anchor="middle" font-family="Helvetica,Arial" font-size="9" fill="#555">1.74</text>
+<text x="338" y="374" text-anchor="middle" font-family="Helvetica,Arial" font-size="10">impurity_pct</text>
+<text transform="translate(14,182) rotate(-90)" text-anchor="middle" font-family="Helvetica,Arial" font-size="10">count</text>
+<rect x="55.0" y="109.1" width="27.2" height="215.9" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="83.2" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="111.5" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="139.8" y="65.9" width="27.2" height="259.1" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="168.0" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="196.2" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="224.5" y="65.9" width="27.2" height="259.1" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="252.8" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="281.0" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="309.2" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="337.5" y="65.9" width="27.2" height="259.1" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="365.8" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="394.0" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="422.2" y="65.9" width="27.2" height="259.1" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="450.5" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="478.8" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="507.0" y="65.9" width="27.2" height="259.1" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="535.2" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="563.5" y="325.0" width="27.2" height="0.0" fill="#2f6fb3" fill-opacity="0.75"/>
+<rect x="591.8" y="109.1" width="27.2" height="215.9" fill="#2f6fb3" fill-opacity="0.75"/>
+</svg>

@@ -1,0 +1,34 @@
+{
+  "queries": [
+    {
+      "id": "Q1",
+      "purpose": "count measurements per treatment",
+      "sql": "SELECT treatment, COUNT(*) AS n FROM measurements GROUP BY treatment ORDER BY treatment"
+    },
+    {
+      "id": "Q2",
+      "purpose": "mean yield_pct per treatment (raw; duplicates visible)",
+      "sql": "SELECT treatment, ROUND(AVG(yield_pct), 4) AS mean_yield, COUNT(yield_pct) AS n FROM measurements GROUP BY treatment ORDER BY treatment"
+    },
+    {
+      "id": "Q3",
+      "purpose": "join measurements to batches (operator) — limited",
+      "sql": "SELECT m.sample_id, m.yield_pct, b.operator FROM measurements m JOIN batches b ON m.batch_id = b.batch_id ORDER BY m.sample_id LIMIT 5"
+    },
+    {
+      "id": "Q4",
+      "purpose": "count rows (fixed: unknown column removed); returns 41 raw rows, 40 after duplicate removal",
+      "sql": "SELECT COUNT(*) AS n FROM measurements"
+    },
+    {
+      "id": "Q5",
+      "purpose": "attempted delete must be rejected (read-only)",
+      "sql": "DELETE FROM measurements"
+    },
+    {
+      "id": "Q6",
+      "purpose": "cross join count (fan-out demo)",
+      "sql": "SELECT COUNT(*) AS n FROM measurements m JOIN batches b ON 1 = 1"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "case_id": "SELF-DB-01",
+  "answers": [
+    {
+      "question_id": "Q1",
+      "question": "How many measurements are in the database, and how many per treatment?",
+      "answer": "41 rows raw (one exact duplicate); A=13, B=15, C=13",
+      "value": 41,
+      "evidence": [
+        {
+          "type": "query",
+          "ref": "Q1"
+        },
+        {
+          "type": "query",
+          "ref": "Q4"
+        }
+      ],
+      "uncertainty": "row count includes one exact duplicate row; 40 unique rows after the logged dedup rule"
+    },
+    {
+      "question_id": "Q2",
+      "question": "What is the mean yield_pct per treatment (after removing exact duplicate rows)?",
+      "answer": "Treatment A mean yield_pct after dedup = 78.2446 (group_stats); see summary/group stats.",
+      "value": 78.244615,
+      "evidence": [
+        {
+          "type": "group",
+          "ref": "group_stats:treatment:A:yield_pct:mean"
+        },
+        {
+          "type": "query",
+          "ref": "Q2"
+        }
+      ],
+      "uncertainty": "means use raw missing handling (report; no imputation); outlier 150% retained in mean"
+    },
+    {
+      "question_id": "Q3",
+      "question": "What is the R-squared of the OLS regression of yield_pct on temp_C and impurity_pct?",
+      "answer": "OLS R^2 = 0.1455 on n=37 complete rows (temp_C + impurity_pct).",
+      "value": 0.145533,
+      "evidence": [
+        {
+          "type": "test",
+          "ref": "tests.regression.r2"
+        }
+      ],
+      "uncertainty": "associational fit; residual diagnostics not computed"
+    }
+  ],
+  "uncertainties": [
+    "Q5 write attempt rejected by read-only guard",
+    "Q6 cross-join fan-out warning is expected and explained in query_notes"
+  ]
+}
