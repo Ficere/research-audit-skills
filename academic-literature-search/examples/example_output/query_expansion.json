@@ -1,0 +1,77 @@
+{
+  "concepts": [
+    {
+      "label": "exercise",
+      "terms": [
+        "supervised exercise",
+        "supervised-exercise",
+        "supervised exercises",
+        "supervized exercize",
+        "exercise training",
+        "exercise-training",
+        "exercise trainings",
+        "exercize training",
+        "physical activity",
+        "physical-activity",
+        "physical activitys",
+        "walking",
+        "walkings",
+        "aerobic training",
+        "aerobic-training",
+        "aerobic trainings"
+      ]
+    },
+    {
+      "label": "blood pressure",
+      "terms": [
+        "blood pressure",
+        "blood-pressure",
+        "blood pressures",
+        "systolic blood pressure",
+        "systolic-blood-pressure",
+        "systolic blood pressures",
+        "hypertension",
+        "hypertensions",
+        "BP",
+        "BPs"
+      ]
+    },
+    {
+      "label": "older adults",
+      "terms": [
+        "older adults",
+        "older-adults",
+        "older adult",
+        "elderly",
+        "elderlys",
+        "aged 60",
+        "aged-60",
+        "aged 60s",
+        "older people",
+        "older-people",
+        "older peoples",
+        "seniors",
+        "senior"
+      ]
+    },
+    {
+      "label": "dose-response",
+      "terms": [
+        "dose-response",
+        "dose response",
+        "dose-responses",
+        "dose responses",
+        "exercise dose",
+        "exercise-dose",
+        "exercise doses",
+        "exercize dose",
+        "dose-response relationship",
+        "dose-response-relationship",
+        "dose response relationship",
+        "dose-response relationships"
+      ]
+    }
+  ],
+  "extra_terms": [],
+  "note": "Expansion = spelling/hyphen/plural/UK-US variants + case/lexicon synonyms; lock additions in case_brief.overrides.json if wrong."
+}

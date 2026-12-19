@@ -1,0 +1,80 @@
+{
+  "case_id": "SYNTH-SEARCH-001",
+  "n_seeds": 4,
+  "matched_included": 3,
+  "matched_maybe": 0,
+  "missed": 1,
+  "seed_recall": 0.75,
+  "rows": [
+    {
+      "seed": {
+        "title": "Supervised exercise training and blood pressure in older adults: a randomized trial",
+        "doi": "10.1000/a1",
+        "year": 2023,
+        "source_file": "known_key_papers.json"
+      },
+      "status": "included",
+      "matched": {
+        "rid": "europepmc:00005",
+        "title": "Supervised exercise training and blood pressure in older adults — a randomised trial",
+        "doi": "10.1000/a1",
+        "year": 2023,
+        "rank": 2
+      },
+      "similarity": 1.0,
+      "by": "doi"
+    },
+    {
+      "seed": {
+        "title": "Aerobic training lowers systolic blood pressure in older people: a meta-analysis",
+        "doi": "",
+        "year": 2021,
+        "source_file": "known_key_papers.json"
+      },
+      "status": "included",
+      "matched": {
+        "rid": "openalex:00009",
+        "title": "Aerobic training lowers systolic blood pressure in older people: a meta-analysis",
+        "doi": "10.1000/a3",
+        "year": 2021,
+        "rank": 4
+      },
+      "similarity": 1.0,
+      "by": "title"
+    },
+    {
+      "seed": {
+        "title": "Blood pressure response to exercise training in older adults",
+        "doi": "",
+        "year": 2022,
+        "source_file": "known_key_papers.json"
+      },
+      "status": "included",
+      "matched": {
+        "rid": "openalex:00012",
+        "title": "Blood pressure response to exercise training in older adults",
+        "doi": "10.1000/a11",
+        "year": 2022,
+        "rank": 3
+      },
+      "similarity": 1.0,
+      "by": "title"
+    },
+    {
+      "seed": {
+        "title": "Exercise and hypertension in older adults: the EXER-HTN trial",
+        "doi": "10.1000/missed",
+        "year": 2024,
+        "source_file": "known_key_papers.json"
+      },
+      "status": "missed",
+      "best_candidate": {
+        "rid": "crossref:00003",
+        "title": "Supervised exercise and blood pressure in older adults",
+        "rank": 7
+      },
+      "similarity": 0.54
+    }
+  ],
+  "note": "Seed/known-paper files are used only to audit recall; they are not added to the candidate list unless retrieved."
+}

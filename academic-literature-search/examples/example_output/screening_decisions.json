@@ -1,0 +1,164 @@
+{
+  "case_id": "SYNTH-SEARCH-001",
+  "counts": {
+    "include": 8,
+    "maybe": 4,
+    "exclude": 2
+  },
+  "decisions": [
+    {
+      "rank": 1,
+      "rid": "openalex:00007",
+      "title": "Dose-response relationship between exercise intensity and blood pressure in older adults",
+      "year": 2022,
+      "doi": "10.1000/a16",
+      "decision": "include",
+      "score": 83.7,
+      "concept_cov": 0.9,
+      "reason": "matches 4/4 concepts: exercise (abstract_phrase), blood pressure (title_phrase), older adults (title_phrase), dose-response (title_phrase); score=83.7 [concept=0.90, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+    },
+    {
+      "rank": 2,
+      "rid": "europepmc:00005",
+      "title": "Supervised exercise training and blood pressure in older adults — a randomised trial",
+      "year": 2023,
+      "doi": "10.1000/a1",
+      "decision": "include",
+      "score": 78.0,
+      "concept_cov": 0.75,
+      "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (title_phrase), older adults (title_phrase); missing: dose-response; score=78.0 [concept=0.75, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.50]"
+    },
+    {
+      "rank": 3,
+      "rid": "openalex:00012",
+      "title": "Blood pressure response to exercise training in older adults",
+      "year": 2022,
+      "doi": "10.1000/a11",
+      "decision": "include",
+      "score": 78.0,
+      "concept_cov": 0.75,
+      "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (title_phrase), older adults (title_phrase); missing: dose-response; score=78.0 [concept=0.75, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.50]"
+    },
+    {
+      "rank": 4,
+      "rid": "openalex:00009",
+      "title": "Aerobic training lowers systolic blood pressure in older people: a meta-analysis",
+      "year": 2021,
+      "doi": "10.1000/a3",
+      "decision": "include",
+      "score": 78.0,
+      "concept_cov": 0.75,
+      "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (title_phrase), older adults (title_phrase); missing: dose-response; score=78.0 [concept=0.75, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.50]"
+    },
+    {
+      "rank": 5,
+      "rid": "crossref:00001",
+      "title": "Walking programmes for blood pressure control in seniors",
+      "year": 2020,
+      "doi": "10.1000/a4",
+      "decision": "include",
+      "score": 75.0,
+      "concept_cov": 0.75,
+      "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (title_phrase), older adults (title_phrase); missing: dose-response; score=75.0 [concept=0.75, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+    },
+    {
+      "rank": 6,
+      "rid": "europepmc:00006",
+      "title": "Physical activity and hypertension in the elderly: a cohort study",
+      "year": 2019,
+      "doi": "10.1000/a2",
+      "decision": "include",
+      "score": 75.0,
+      "concept_cov": 0.75,
+      "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (abstract_phrase), older adults (abstract_phrase); missing: dose-response; score=75.0 [concept=0.75, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+    },
+    {
+      "rank": 7,
+      "rid": "crossref:00003",
+      "title": "Supervised exercise and blood pressure in older adults",
+      "year": null,
+      "doi": "10.1000/a13",
+      "decision": "include",
+      "score": 70.0,
+      "concept_cov": 0.75,
+      "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (title_phrase), older adults (title_phrase); missing: dose-response; score=70.0 [concept=0.75, title=0.75, type=1.0, meta=0.67, recency=0.5, corroboration=0.00]"
+    },
+    {
+      "rank": 8,
+      "rid": "pubmed:00017",
+      "title": "Resistance training and blood pressure in adults aged 60 years and older.",
+      "year": 2020,
+      "doi": "10.1000/a12",
+      "decision": "include",
+      "score": 64.7,
+      "concept_cov": 0.65,
+      "reason": "matches 3/4 concepts: exercise (abstract_phrase), blood pressure (title_phrase), older adults (title_tokens); missing: dose-response; score=64.7 [concept=0.65, title=0.50, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+    },
+    {
+      "rank": 9,
+      "rid": "openalex:00010",
+      "title": "Exercise interventions in older adults: a systematic review",
+      "year": 2018,
+      "doi": "10.1000/a7",
+      "decision": "maybe",
+      "score": 54.4,
+      "concept_cov": 0.55,
+      "reason": "matches 3/4 concepts: exercise (abstract_phrase), blood pressure (abstract_phrase), older adults (title_phrase); missing: dose-response; score=54.4 [concept=0.55, title=0.25, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+    },
+    {
+      "rank": 10,
+      "rid": "pubmed:00015",
+      "title": "Blood pressure and cognitive decline in older men.",
+      "year": 2016,
+      "doi": "10.1000/a9",
+      "decision": "maybe",
+      "score": 45.7,
+      "concept_cov": 0.4,
+      "reason": "matches 2/4 concepts: blood pressure (title_phrase), older adults (abstract_phrase); missing: exercise, dose-response; score=45.7 [concept=0.40, title=0.25, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+    },
+    {
+      "rank": 11,
+      "rid": "crossref:00002",
+      "title": "Hypertension management in primary care",
+      "year": 2017,
+      "doi": "10.1000/a8",
+      "decision": "maybe",
+      "score": 37.0,
+      "concept_cov": 0.25,
+      "reason": "matches 1/4 concepts: blood pressure (title_phrase); missing: exercise, older adults, dose-response; score=37.0 [concept=0.25, title=0.25, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+    },
+    {
+      "rank": 12,
+      "rid": "openalex:00011",
+      "title": "Sedentary behaviour and cardiometabolic risk in older adults",
+      "year": 2017,
+      "doi": "10.1000/a10",
+      "decision": "maybe",
+      "score": 37.0,
+      "concept_cov": 0.25,
+      "reason": "matches 1/4 concepts: older adults (title_phrase); missing: exercise, blood pressure, dose-response; score=37.0 [concept=0.25, title=0.25, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+    },
+    {
+      "rank": 13,
+      "rid": "openalex:00013",
+      "title": "Deep learning for protein structure prediction",
+      "year": 2022,
+      "doi": "10.1000/x1",
+      "decision": "exclude",
+      "score": 18.0,
+      "concept_cov": 0.0,
+      "reason": "matches 0/4 concepts; missing: exercise, blood pressure, older adults, dose-response; score=18.0 [concept=0.00, title=0.00, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+    },
+    {
+      "rank": 14,
+      "rid": "crossref:00004",
+      "title": "Machine learning for early cancer detection",
+      "year": 2022,
+      "doi": "10.1000/x2",
+      "decision": "exclude",
+      "score": 17.0,
+      "concept_cov": 0.0,
+      "reason": "matches 0/4 concepts; missing: exercise, blood pressure, older adults, dose-response; score=17.0 [concept=0.00, title=0.00, type=1.0, meta=0.83, recency=1.0, corroboration=0.00]"
+    }
+  ]
+}

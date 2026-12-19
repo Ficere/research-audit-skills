@@ -1,0 +1,21 @@
+{
+  "case_id": "SYNTH-SEARCH-001",
+  "suggestions": [
+    {
+      "reason": "only 12.5% of included candidates match this concept",
+      "gap_concept": "dose-response",
+      "query": "\"dose-response\" AND \"supervised exercise\" AND \"blood pressure\" AND \"older adults\"",
+      "suggested_terms": [
+        "dose-response",
+        "dose response",
+        "exercise dose",
+        "dose-response relationship"
+      ]
+    },
+    {
+      "reason": "seed/known paper not retrieved",
+      "seed_title": "Exercise and hypertension in older adults: the EXER-HTN trial",
+      "query": "\"Exercise and hypertension in older adults: the EXER-HTN trial\""
+    }
+  ]
+}

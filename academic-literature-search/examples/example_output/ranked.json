@@ -1,0 +1,1699 @@
+{
+  "case_id": "SYNTH-SEARCH-001",
+  "research_question": "Does supervised exercise reduce blood pressure in older adults, and what is the dose-response?",
+  "config": {
+    "weights": {
+      "concept": 0.58,
+      "title": 0.18,
+      "type": 0.06,
+      "meta": 0.06,
+      "recency": 0.06,
+      "corr": 0.06
+    },
+    "include_threshold": 55.0,
+    "maybe_threshold": 35.0,
+    "include_min_concept_cov": 0.5,
+    "maybe_min_concept_cov": 0.34,
+    "dedupe": {
+      "auto_title": 0.92,
+      "auto_title_strong": 0.96,
+      "review_title": 0.82
+    }
+  },
+  "concepts": [
+    {
+      "label": "exercise",
+      "terms": [
+        "supervised exercise",
+        "supervised-exercise",
+        "supervised exercises",
+        "supervized exercize",
+        "exercise training",
+        "exercise-training",
+        "exercise trainings",
+        "exercize training",
+        "physical activity",
+        "physical-activity",
+        "physical activitys",
+        "walking",
+        "walkings",
+        "aerobic training",
+        "aerobic-training",
+        "aerobic trainings"
+      ]
+    },
+    {
+      "label": "blood pressure",
+      "terms": [
+        "blood pressure",
+        "blood-pressure",
+        "blood pressures",
+        "systolic blood pressure",
+        "systolic-blood-pressure",
+        "systolic blood pressures",
+        "hypertension",
+        "hypertensions",
+        "BP",
+        "BPs"
+      ]
+    },
+    {
+      "label": "older adults",
+      "terms": [
+        "older adults",
+        "older-adults",
+        "older adult",
+        "elderly",
+        "elderlys",
+        "aged 60",
+        "aged-60",
+        "aged 60s",
+        "older people",
+        "older-people",
+        "older peoples",
+        "seniors",
+        "senior"
+      ]
+    },
+    {
+      "label": "dose-response",
+      "terms": [
+        "dose-response",
+        "dose response",
+        "dose-responses",
+        "dose responses",
+        "exercise dose",
+        "exercise-dose",
+        "exercise doses",
+        "exercize dose",
+        "dose-response relationship",
+        "dose-response-relationship",
+        "dose response relationship",
+        "dose-response relationships"
+      ]
+    }
+  ],
+  "counts": {
+    "input_records": 17,
+    "unique": 14,
+    "include": 8,
+    "maybe": 4,
+    "exclude": 2,
+    "candidates_returned": 8,
+    "max_results": 20
+  },
+  "records": [
+    {
+      "title": "Dose-response relationship between exercise intensity and blood pressure in older adults",
+      "doi": "10.1000/a16",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Haddad",
+          "given": "Omar",
+          "name": "Omar Haddad"
+        }
+      ],
+      "author_names": [
+        "Omar Haddad"
+      ],
+      "year": 2022,
+      "venue": "Journal of Hypertension",
+      "type": "article",
+      "type_raw": "article",
+      "abstract": "Exercise training showed a dose-response relation with blood pressure in older adults.",
+      "url": "https://doi.org/10.1000/a16",
+      "keywords": "",
+      "cited_by": 61,
+      "source_id": "10.1000/a16",
+      "missing": [],
+      "db": "openalex",
+      "provenance": {
+        "file": "openalex_dose_response.json",
+        "pointer": "$[0].results[0]",
+        "query": "exercise training blood pressure older adults dose-response",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "openalex:00007",
+      "title_variants": [
+        {
+          "title": "Dose-response relationship between exercise intensity and blood pressure in older adults",
+          "db": "openalex"
+        }
+      ],
+      "queries": [
+        "exercise training blood pressure older adults dose-response"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "openalex"
+      ],
+      "member_rids": [
+        "openalex:00007"
+      ],
+      "provenance_all": [
+        {
+          "file": "openalex_dose_response.json",
+          "pointer": "$[0].results[0]",
+          "query": "exercise training blood pressure older adults dose-response",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 83.7,
+        "decision": "include",
+        "concept_cov": 0.9,
+        "title_cov": 0.75,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.0,
+        "matched_concepts": [
+          {
+            "concept": "exercise",
+            "score": 0.6,
+            "title_hit": false,
+            "where": "abstract_phrase",
+            "terms": [
+              "exercise training",
+              "exercise-training"
+            ]
+          },
+          {
+            "concept": "blood pressure",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "blood pressure",
+              "blood-pressure"
+            ]
+          },
+          {
+            "concept": "older adults",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "older adults",
+              "older-adults",
+              "older adult"
+            ]
+          },
+          {
+            "concept": "dose-response",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "dose-response",
+              "dose response",
+              "exercise dose",
+              "exercise-dose",
+              "dose-response relationship",
+              "dose-response-relationship"
+            ]
+          }
+        ],
+        "missing_concepts": [],
+        "reason": "matches 4/4 concepts: exercise (abstract_phrase), blood pressure (title_phrase), older adults (title_phrase), dose-response (title_phrase); score=83.7 [concept=0.90, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+      },
+      "rank": 1,
+      "candidate_rank": 1
+    },
+    {
+      "title": "Supervised exercise training and blood pressure in older adults — a randomised trial",
+      "doi": "10.1000/a1",
+      "pmid": "40000001",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Smith",
+          "given": "A",
+          "name": "Smith A"
+        },
+        {
+          "family": "Lei",
+          "given": "B",
+          "name": "Lei B"
+        }
+      ],
+      "author_names": [
+        "Smith A",
+        "Lei B"
+      ],
+      "year": 2023,
+      "venue": "Journal of Aging and Health",
+      "type": "article",
+      "type_raw": "Journal Article",
+      "abstract": "Supervised exercise training lowered blood pressure in older adults in this randomised trial.",
+      "url": "https://doi.org/10.1000/a1",
+      "keywords": "",
+      "cited_by": 30,
+      "source_id": "10.1000/a1",
+      "missing": [],
+      "db": "europepmc",
+      "provenance": {
+        "file": "europepmc_results.json",
+        "pointer": "$[0].resultList.result[0]",
+        "query": "(exercise OR physical activity) AND (blood pressure OR hypertension) AND (older adults OR elderly)",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "europepmc:00005",
+      "title_variants": [
+        {
+          "title": "Supervised exercise training and blood pressure in older adults — a randomised trial",
+          "db": "europepmc"
+        },
+        {
+          "title": "Supervised exercise training and blood pressure in older adults: a randomized trial",
+          "db": "openalex"
+        }
+      ],
+      "queries": [
+        "(exercise OR physical activity) AND (blood pressure OR hypertension) AND (older adults OR elderly)",
+        "supervised exercise blood pressure older adults"
+      ],
+      "n_queries": 2,
+      "db_sources": [
+        "europepmc",
+        "openalex"
+      ],
+      "member_rids": [
+        "europepmc:00005",
+        "openalex:00008"
+      ],
+      "provenance_all": [
+        {
+          "file": "europepmc_results.json",
+          "pointer": "$[0].resultList.result[0]",
+          "query": "(exercise OR physical activity) AND (blood pressure OR hypertension) AND (older adults OR elderly)",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        },
+        {
+          "file": "openalex_results.json",
+          "pointer": "$[0].results[0]",
+          "query": "supervised exercise blood pressure older adults",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [
+        {
+          "kind": "identifier",
+          "field": "doi",
+          "value": "10.1000/a1"
+        }
+      ],
+      "relevance": {
+        "score": 78.0,
+        "decision": "include",
+        "concept_cov": 0.75,
+        "title_cov": 0.75,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.5,
+        "matched_concepts": [
+          {
+            "concept": "exercise",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "supervised exercise",
+              "supervised-exercise",
+              "exercise training",
+              "exercise-training"
+            ]
+          },
+          {
+            "concept": "blood pressure",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "blood pressure",
+              "blood-pressure"
+            ]
+          },
+          {
+            "concept": "older adults",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "older adults",
+              "older-adults",
+              "older adult"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "dose-response"
+        ],
+        "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (title_phrase), older adults (title_phrase); missing: dose-response; score=78.0 [concept=0.75, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.50]"
+      },
+      "rank": 2,
+      "candidate_rank": 2
+    },
+    {
+      "title": "Blood pressure response to exercise training in older adults",
+      "doi": "10.1000/a11",
+      "pmid": "40000011",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Berg",
+          "given": "Nina",
+          "name": "Nina Berg"
+        }
+      ],
+      "author_names": [
+        "Nina Berg"
+      ],
+      "year": 2022,
+      "venue": "Hypertension",
+      "type": "article",
+      "type_raw": "article",
+      "abstract": "Exercise training lowers blood pressure in older adults.",
+      "url": "https://doi.org/10.1000/a11",
+      "keywords": "",
+      "cited_by": 33,
+      "source_id": "10.1000/a11",
+      "missing": [],
+      "db": "openalex",
+      "provenance": {
+        "file": "openalex_results.json",
+        "pointer": "$[0].results[4]",
+        "query": "supervised exercise blood pressure older adults",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "openalex:00012",
+      "title_variants": [
+        {
+          "title": "Blood pressure response to exercise training in older adults",
+          "db": "openalex"
+        }
+      ],
+      "queries": [
+        "supervised exercise blood pressure older adults",
+        "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60"
+      ],
+      "n_queries": 2,
+      "db_sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "member_rids": [
+        "openalex:00012",
+        "pubmed:00016"
+      ],
+      "provenance_all": [
+        {
+          "file": "openalex_results.json",
+          "pointer": "$[0].results[4]",
+          "query": "supervised exercise blood pressure older adults",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        },
+        {
+          "file": "pubmed_results.json",
+          "pointer": "$[0].result['40000011']",
+          "query": "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [
+        {
+          "kind": "fuzzy",
+          "field": "title",
+          "value": "1.000"
+        }
+      ],
+      "relevance": {
+        "score": 78.0,
+        "decision": "include",
+        "concept_cov": 0.75,
+        "title_cov": 0.75,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.5,
+        "matched_concepts": [
+          {
+            "concept": "exercise",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "exercise training",
+              "exercise-training"
+            ]
+          },
+          {
+            "concept": "blood pressure",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "blood pressure",
+              "blood-pressure"
+            ]
+          },
+          {
+            "concept": "older adults",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "older adults",
+              "older-adults",
+              "older adult"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "dose-response"
+        ],
+        "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (title_phrase), older adults (title_phrase); missing: dose-response; score=78.0 [concept=0.75, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.50]"
+      },
+      "rank": 3,
+      "candidate_rank": 3
+    },
+    {
+      "title": "Aerobic training lowers systolic blood pressure in older people: a meta-analysis",
+      "doi": "10.1000/a3",
+      "pmid": "33333333",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Ng",
+          "given": "Cara",
+          "name": "Cara Ng"
+        }
+      ],
+      "author_names": [
+        "Cara Ng"
+      ],
+      "year": 2021,
+      "venue": "Sports Medicine",
+      "type": "review",
+      "type_raw": "review",
+      "abstract": "Aerobic training reduces systolic blood pressure in older people.",
+      "url": "https://doi.org/10.1000/a3",
+      "keywords": "",
+      "cited_by": 50,
+      "source_id": "10.1000/a3",
+      "missing": [],
+      "db": "openalex",
+      "provenance": {
+        "file": "openalex_results.json",
+        "pointer": "$[0].results[1]",
+        "query": "supervised exercise blood pressure older adults",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "openalex:00009",
+      "title_variants": [
+        {
+          "title": "Aerobic training lowers systolic blood pressure in older people: a meta-analysis",
+          "db": "openalex"
+        }
+      ],
+      "queries": [
+        "supervised exercise blood pressure older adults",
+        "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60"
+      ],
+      "n_queries": 2,
+      "db_sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "member_rids": [
+        "openalex:00009",
+        "pubmed:00014"
+      ],
+      "provenance_all": [
+        {
+          "file": "openalex_results.json",
+          "pointer": "$[0].results[1]",
+          "query": "supervised exercise blood pressure older adults",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        },
+        {
+          "file": "pubmed_results.json",
+          "pointer": "$[0].result['33333333']",
+          "query": "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [
+        {
+          "kind": "fuzzy",
+          "field": "title",
+          "value": "1.000"
+        }
+      ],
+      "relevance": {
+        "score": 78.0,
+        "decision": "include",
+        "concept_cov": 0.75,
+        "title_cov": 0.75,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.5,
+        "matched_concepts": [
+          {
+            "concept": "exercise",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "aerobic training",
+              "aerobic-training"
+            ]
+          },
+          {
+            "concept": "blood pressure",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "blood pressure",
+              "blood-pressure",
+              "systolic blood pressure",
+              "systolic-blood-pressure"
+            ]
+          },
+          {
+            "concept": "older adults",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "older people",
+              "older-people"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "dose-response"
+        ],
+        "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (title_phrase), older adults (title_phrase); missing: dose-response; score=78.0 [concept=0.75, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.50]"
+      },
+      "rank": 4,
+      "candidate_rank": 4
+    },
+    {
+      "title": "Walking programmes for blood pressure control in seniors",
+      "doi": "10.1000/a4",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Ito",
+          "given": "Hana",
+          "name": "Hana Ito"
+        }
+      ],
+      "author_names": [
+        "Hana Ito"
+      ],
+      "year": 2020,
+      "venue": "BMC Geriatrics",
+      "type": "article",
+      "type_raw": "journal-article",
+      "abstract": "Walking programmes reduced blood pressure in seniors.",
+      "url": "https://doi.org/10.1000/a4",
+      "keywords": "",
+      "cited_by": null,
+      "source_id": "10.1000/a4",
+      "missing": [],
+      "db": "crossref",
+      "provenance": {
+        "file": "crossref_results.json",
+        "pointer": "$[0].message.items[0]",
+        "query": "exercise blood pressure older adults",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "crossref:00001",
+      "title_variants": [
+        {
+          "title": "Walking programmes for blood pressure control in seniors",
+          "db": "crossref"
+        }
+      ],
+      "queries": [
+        "exercise blood pressure older adults"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "crossref"
+      ],
+      "member_rids": [
+        "crossref:00001"
+      ],
+      "provenance_all": [
+        {
+          "file": "crossref_results.json",
+          "pointer": "$[0].message.items[0]",
+          "query": "exercise blood pressure older adults",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 75.0,
+        "decision": "include",
+        "concept_cov": 0.75,
+        "title_cov": 0.75,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.0,
+        "matched_concepts": [
+          {
+            "concept": "exercise",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "walking"
+            ]
+          },
+          {
+            "concept": "blood pressure",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "blood pressure",
+              "blood-pressure"
+            ]
+          },
+          {
+            "concept": "older adults",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "seniors",
+              "senior"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "dose-response"
+        ],
+        "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (title_phrase), older adults (title_phrase); missing: dose-response; score=75.0 [concept=0.75, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+      },
+      "rank": 5,
+      "candidate_rank": 5
+    },
+    {
+      "title": "Physical activity and hypertension in the elderly: a cohort study",
+      "doi": "10.1000/a2",
+      "pmid": "40000002",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Patel",
+          "given": "R",
+          "name": "Patel R"
+        },
+        {
+          "family": "Kim",
+          "given": "S",
+          "name": "Kim S"
+        }
+      ],
+      "author_names": [
+        "Patel R",
+        "Kim S"
+      ],
+      "year": 2019,
+      "venue": "Family Practice",
+      "type": "article",
+      "type_raw": "Journal Article",
+      "abstract": "Physical activity was associated with lower blood pressure in older adults.",
+      "url": "https://doi.org/10.1000/a2",
+      "keywords": "",
+      "cited_by": 18,
+      "source_id": "10.1000/a2",
+      "missing": [],
+      "db": "europepmc",
+      "provenance": {
+        "file": "europepmc_results.json",
+        "pointer": "$[0].resultList.result[1]",
+        "query": "(exercise OR physical activity) AND (blood pressure OR hypertension) AND (older adults OR elderly)",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "europepmc:00006",
+      "title_variants": [
+        {
+          "title": "Physical activity and hypertension in the elderly: a cohort study",
+          "db": "europepmc"
+        }
+      ],
+      "queries": [
+        "(exercise OR physical activity) AND (blood pressure OR hypertension) AND (older adults OR elderly)"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "europepmc"
+      ],
+      "member_rids": [
+        "europepmc:00006"
+      ],
+      "provenance_all": [
+        {
+          "file": "europepmc_results.json",
+          "pointer": "$[0].resultList.result[1]",
+          "query": "(exercise OR physical activity) AND (blood pressure OR hypertension) AND (older adults OR elderly)",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 75.0,
+        "decision": "include",
+        "concept_cov": 0.75,
+        "title_cov": 0.75,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.0,
+        "matched_concepts": [
+          {
+            "concept": "exercise",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "physical activity",
+              "physical-activity"
+            ]
+          },
+          {
+            "concept": "blood pressure",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "abstract_phrase",
+            "terms": [
+              "blood pressure",
+              "blood-pressure",
+              "hypertension"
+            ]
+          },
+          {
+            "concept": "older adults",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "abstract_phrase",
+            "terms": [
+              "older adults",
+              "older-adults",
+              "older adult",
+              "elderly"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "dose-response"
+        ],
+        "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (abstract_phrase), older adults (abstract_phrase); missing: dose-response; score=75.0 [concept=0.75, title=0.75, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+      },
+      "rank": 6,
+      "candidate_rank": 6
+    },
+    {
+      "title": "Supervised exercise and blood pressure in older adults",
+      "doi": "10.1000/a13",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Klein",
+          "given": "Eva",
+          "name": "Eva Klein"
+        }
+      ],
+      "author_names": [
+        "Eva Klein"
+      ],
+      "year": null,
+      "venue": "",
+      "type": "article",
+      "type_raw": "journal-article",
+      "abstract": "",
+      "url": "https://doi.org/10.1000/a13",
+      "keywords": "",
+      "cited_by": null,
+      "source_id": "10.1000/a13",
+      "missing": [
+        "year",
+        "venue",
+        "abstract"
+      ],
+      "db": "crossref",
+      "provenance": {
+        "file": "crossref_results.json",
+        "pointer": "$[0].message.items[2]",
+        "query": "exercise blood pressure older adults",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "crossref:00003",
+      "title_variants": [
+        {
+          "title": "Supervised exercise and blood pressure in older adults",
+          "db": "crossref"
+        }
+      ],
+      "queries": [
+        "exercise blood pressure older adults"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "crossref"
+      ],
+      "member_rids": [
+        "crossref:00003"
+      ],
+      "provenance_all": [
+        {
+          "file": "crossref_results.json",
+          "pointer": "$[0].message.items[2]",
+          "query": "exercise blood pressure older adults",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 70.0,
+        "decision": "include",
+        "concept_cov": 0.75,
+        "title_cov": 0.75,
+        "type_bonus": 1.0,
+        "metadata": 0.667,
+        "recency": 0.5,
+        "corroboration": 0.0,
+        "matched_concepts": [
+          {
+            "concept": "exercise",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "supervised exercise",
+              "supervised-exercise"
+            ]
+          },
+          {
+            "concept": "blood pressure",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "blood pressure",
+              "blood-pressure"
+            ]
+          },
+          {
+            "concept": "older adults",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "older adults",
+              "older-adults",
+              "older adult"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "dose-response"
+        ],
+        "reason": "matches 3/4 concepts: exercise (title_phrase), blood pressure (title_phrase), older adults (title_phrase); missing: dose-response; score=70.0 [concept=0.75, title=0.75, type=1.0, meta=0.67, recency=0.5, corroboration=0.00]"
+      },
+      "rank": 7,
+      "candidate_rank": 7
+    },
+    {
+      "title": "Resistance training and blood pressure in adults aged 60 years and older.",
+      "doi": "10.1000/a12",
+      "pmid": "40000012",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Rossi",
+          "given": "L",
+          "name": "Rossi L"
+        }
+      ],
+      "author_names": [
+        "Rossi L"
+      ],
+      "year": 2020,
+      "venue": "J Aging Phys Act",
+      "type": "article",
+      "type_raw": "Journal Article",
+      "abstract": "Resistance exercise training and blood pressure were assessed in older adults.",
+      "url": "https://doi.org/10.1000/a12",
+      "keywords": "",
+      "cited_by": null,
+      "source_id": "10.1000/a12",
+      "missing": [],
+      "db": "pubmed",
+      "provenance": {
+        "file": "pubmed_results.json",
+        "pointer": "$[0].result['40000012']",
+        "query": "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "pubmed:00017",
+      "title_variants": [
+        {
+          "title": "Resistance training and blood pressure in adults aged 60 years and older.",
+          "db": "pubmed"
+        }
+      ],
+      "queries": [
+        "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "pubmed"
+      ],
+      "member_rids": [
+        "pubmed:00017"
+      ],
+      "provenance_all": [
+        {
+          "file": "pubmed_results.json",
+          "pointer": "$[0].result['40000012']",
+          "query": "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 64.7,
+        "decision": "include",
+        "concept_cov": 0.65,
+        "title_cov": 0.5,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.0,
+        "matched_concepts": [
+          {
+            "concept": "exercise",
+            "score": 0.6,
+            "title_hit": false,
+            "where": "abstract_phrase",
+            "terms": [
+              "exercise training",
+              "exercise-training"
+            ]
+          },
+          {
+            "concept": "blood pressure",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "blood pressure",
+              "blood-pressure"
+            ]
+          },
+          {
+            "concept": "older adults",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_tokens",
+            "terms": [
+              "older adults",
+              "older-adults",
+              "older adult",
+              "aged 60",
+              "aged-60"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "dose-response"
+        ],
+        "reason": "matches 3/4 concepts: exercise (abstract_phrase), blood pressure (title_phrase), older adults (title_tokens); missing: dose-response; score=64.7 [concept=0.65, title=0.50, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+      },
+      "rank": 8,
+      "candidate_rank": 8
+    },
+    {
+      "title": "Exercise interventions in older adults: a systematic review",
+      "doi": "10.1000/a7",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Chen",
+          "given": "Wei",
+          "name": "Wei Chen"
+        }
+      ],
+      "author_names": [
+        "Wei Chen"
+      ],
+      "year": 2018,
+      "venue": "Ageing Research Reviews",
+      "type": "review",
+      "type_raw": "review",
+      "abstract": "This systematic review summarizes supervised exercise interventions and their effects on blood pressure in older adults.",
+      "url": "https://doi.org/10.1000/a7",
+      "keywords": "",
+      "cited_by": 25,
+      "source_id": "10.1000/a7",
+      "missing": [],
+      "db": "openalex",
+      "provenance": {
+        "file": "openalex_results.json",
+        "pointer": "$[0].results[2]",
+        "query": "supervised exercise blood pressure older adults",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "openalex:00010",
+      "title_variants": [
+        {
+          "title": "Exercise interventions in older adults: a systematic review",
+          "db": "openalex"
+        }
+      ],
+      "queries": [
+        "supervised exercise blood pressure older adults"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "openalex"
+      ],
+      "member_rids": [
+        "openalex:00010"
+      ],
+      "provenance_all": [
+        {
+          "file": "openalex_results.json",
+          "pointer": "$[0].results[2]",
+          "query": "supervised exercise blood pressure older adults",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 54.4,
+        "decision": "maybe",
+        "concept_cov": 0.55,
+        "title_cov": 0.25,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.0,
+        "matched_concepts": [
+          {
+            "concept": "exercise",
+            "score": 0.6,
+            "title_hit": false,
+            "where": "abstract_phrase",
+            "terms": [
+              "supervised exercise",
+              "supervised-exercise"
+            ]
+          },
+          {
+            "concept": "blood pressure",
+            "score": 0.6,
+            "title_hit": false,
+            "where": "abstract_phrase",
+            "terms": [
+              "blood pressure",
+              "blood-pressure"
+            ]
+          },
+          {
+            "concept": "older adults",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "older adults",
+              "older-adults",
+              "older adult"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "dose-response"
+        ],
+        "reason": "matches 3/4 concepts: exercise (abstract_phrase), blood pressure (abstract_phrase), older adults (title_phrase); missing: dose-response; score=54.4 [concept=0.55, title=0.25, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+      },
+      "rank": 9
+    },
+    {
+      "title": "Blood pressure and cognitive decline in older men.",
+      "doi": "10.1000/a9",
+      "pmid": "40000009",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Diaz",
+          "given": "M",
+          "name": "Diaz M"
+        }
+      ],
+      "author_names": [
+        "Diaz M"
+      ],
+      "year": 2016,
+      "venue": "J Hypertens",
+      "type": "article",
+      "type_raw": "Journal Article",
+      "abstract": "Blood pressure trajectories and cognitive decline were studied in older adults.",
+      "url": "https://doi.org/10.1000/a9",
+      "keywords": "",
+      "cited_by": null,
+      "source_id": "10.1000/a9",
+      "missing": [],
+      "db": "pubmed",
+      "provenance": {
+        "file": "pubmed_results.json",
+        "pointer": "$[0].result['40000009']",
+        "query": "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "pubmed:00015",
+      "title_variants": [
+        {
+          "title": "Blood pressure and cognitive decline in older men.",
+          "db": "pubmed"
+        }
+      ],
+      "queries": [
+        "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "pubmed"
+      ],
+      "member_rids": [
+        "pubmed:00015"
+      ],
+      "provenance_all": [
+        {
+          "file": "pubmed_results.json",
+          "pointer": "$[0].result['40000009']",
+          "query": "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 45.7,
+        "decision": "maybe",
+        "concept_cov": 0.4,
+        "title_cov": 0.25,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.0,
+        "matched_concepts": [
+          {
+            "concept": "blood pressure",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "blood pressure",
+              "blood-pressure"
+            ]
+          },
+          {
+            "concept": "older adults",
+            "score": 0.6,
+            "title_hit": false,
+            "where": "abstract_phrase",
+            "terms": [
+              "older adults",
+              "older-adults",
+              "older adult"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "exercise",
+          "dose-response"
+        ],
+        "reason": "matches 2/4 concepts: blood pressure (title_phrase), older adults (abstract_phrase); missing: exercise, dose-response; score=45.7 [concept=0.40, title=0.25, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+      },
+      "rank": 10
+    },
+    {
+      "title": "Hypertension management in primary care",
+      "doi": "10.1000/a8",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Adams",
+          "given": "Paul",
+          "name": "Paul Adams"
+        }
+      ],
+      "author_names": [
+        "Paul Adams"
+      ],
+      "year": 2017,
+      "venue": "Lancet",
+      "type": "article",
+      "type_raw": "journal-article",
+      "abstract": "",
+      "url": "https://doi.org/10.1000/a8",
+      "keywords": "",
+      "cited_by": null,
+      "source_id": "10.1000/a8",
+      "missing": [
+        "abstract"
+      ],
+      "db": "crossref",
+      "provenance": {
+        "file": "crossref_results.json",
+        "pointer": "$[0].message.items[1]",
+        "query": "exercise blood pressure older adults",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "crossref:00002",
+      "title_variants": [
+        {
+          "title": "Hypertension management in primary care",
+          "db": "crossref"
+        }
+      ],
+      "queries": [
+        "exercise blood pressure older adults"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "crossref"
+      ],
+      "member_rids": [
+        "crossref:00002"
+      ],
+      "provenance_all": [
+        {
+          "file": "crossref_results.json",
+          "pointer": "$[0].message.items[1]",
+          "query": "exercise blood pressure older adults",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 37.0,
+        "decision": "maybe",
+        "concept_cov": 0.25,
+        "title_cov": 0.25,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.0,
+        "matched_concepts": [
+          {
+            "concept": "blood pressure",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "hypertension"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "exercise",
+          "older adults",
+          "dose-response"
+        ],
+        "reason": "matches 1/4 concepts: blood pressure (title_phrase); missing: exercise, older adults, dose-response; score=37.0 [concept=0.25, title=0.25, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+      },
+      "rank": 11
+    },
+    {
+      "title": "Sedentary behaviour and cardiometabolic risk in older adults",
+      "doi": "10.1000/a10",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Garcia",
+          "given": "Maria",
+          "name": "Maria Garcia"
+        }
+      ],
+      "author_names": [
+        "Maria Garcia"
+      ],
+      "year": 2017,
+      "venue": "Preventive Medicine",
+      "type": "article",
+      "type_raw": "article",
+      "abstract": "Sedentary behaviour and cardiometabolic risk.",
+      "url": "https://doi.org/10.1000/a10",
+      "keywords": "",
+      "cited_by": 20,
+      "source_id": "10.1000/a10",
+      "missing": [],
+      "db": "openalex",
+      "provenance": {
+        "file": "openalex_results.json",
+        "pointer": "$[0].results[3]",
+        "query": "supervised exercise blood pressure older adults",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "openalex:00011",
+      "title_variants": [
+        {
+          "title": "Sedentary behaviour and cardiometabolic risk in older adults",
+          "db": "openalex"
+        }
+      ],
+      "queries": [
+        "supervised exercise blood pressure older adults"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "openalex"
+      ],
+      "member_rids": [
+        "openalex:00011"
+      ],
+      "provenance_all": [
+        {
+          "file": "openalex_results.json",
+          "pointer": "$[0].results[3]",
+          "query": "supervised exercise blood pressure older adults",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 37.0,
+        "decision": "maybe",
+        "concept_cov": 0.25,
+        "title_cov": 0.25,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.0,
+        "matched_concepts": [
+          {
+            "concept": "older adults",
+            "score": 1.0,
+            "title_hit": true,
+            "where": "title_phrase",
+            "terms": [
+              "older adults",
+              "older-adults",
+              "older adult"
+            ]
+          }
+        ],
+        "missing_concepts": [
+          "exercise",
+          "blood pressure",
+          "dose-response"
+        ],
+        "reason": "matches 1/4 concepts: older adults (title_phrase); missing: exercise, blood pressure, dose-response; score=37.0 [concept=0.25, title=0.25, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+      },
+      "rank": 12
+    },
+    {
+      "title": "Deep learning for protein structure prediction",
+      "doi": "10.1000/x1",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Wang",
+          "given": "Li",
+          "name": "Li Wang"
+        }
+      ],
+      "author_names": [
+        "Li Wang"
+      ],
+      "year": 2022,
+      "venue": "Nature Methods",
+      "type": "article",
+      "type_raw": "article",
+      "abstract": "Deep learning predicts protein structures.",
+      "url": "https://doi.org/10.1000/x1",
+      "keywords": "",
+      "cited_by": 900,
+      "source_id": "10.1000/x1",
+      "missing": [],
+      "db": "openalex",
+      "provenance": {
+        "file": "openalex_results.json",
+        "pointer": "$[0].results[5]",
+        "query": "supervised exercise blood pressure older adults",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "openalex:00013",
+      "title_variants": [
+        {
+          "title": "Deep learning for protein structure prediction",
+          "db": "openalex"
+        }
+      ],
+      "queries": [
+        "supervised exercise blood pressure older adults"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "openalex"
+      ],
+      "member_rids": [
+        "openalex:00013"
+      ],
+      "provenance_all": [
+        {
+          "file": "openalex_results.json",
+          "pointer": "$[0].results[5]",
+          "query": "supervised exercise blood pressure older adults",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 18.0,
+        "decision": "exclude",
+        "concept_cov": 0.0,
+        "title_cov": 0.0,
+        "type_bonus": 1.0,
+        "metadata": 1.0,
+        "recency": 1.0,
+        "corroboration": 0.0,
+        "matched_concepts": [],
+        "missing_concepts": [
+          "exercise",
+          "blood pressure",
+          "older adults",
+          "dose-response"
+        ],
+        "reason": "matches 0/4 concepts; missing: exercise, blood pressure, older adults, dose-response; score=18.0 [concept=0.00, title=0.00, type=1.0, meta=1.00, recency=1.0, corroboration=0.00]"
+      },
+      "rank": 13
+    },
+    {
+      "title": "Machine learning for early cancer detection",
+      "doi": "10.1000/x2",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "s2_id": "",
+      "authors": [
+        {
+          "family": "Wang",
+          "given": "Xin",
+          "name": "Xin Wang"
+        }
+      ],
+      "author_names": [
+        "Xin Wang"
+      ],
+      "year": 2022,
+      "venue": "",
+      "type": "article",
+      "type_raw": "journal-article",
+      "abstract": "",
+      "url": "https://doi.org/10.1000/x2",
+      "keywords": "",
+      "cited_by": null,
+      "source_id": "10.1000/x2",
+      "missing": [
+        "venue",
+        "abstract"
+      ],
+      "db": "crossref",
+      "provenance": {
+        "file": "crossref_results.json",
+        "pointer": "$[0].message.items[3]",
+        "query": "exercise blood pressure older adults",
+        "round": null,
+        "retrieved_at": null,
+        "embedded_query": ""
+      },
+      "rid": "crossref:00004",
+      "title_variants": [
+        {
+          "title": "Machine learning for early cancer detection",
+          "db": "crossref"
+        }
+      ],
+      "queries": [
+        "exercise blood pressure older adults"
+      ],
+      "n_queries": 1,
+      "db_sources": [
+        "crossref"
+      ],
+      "member_rids": [
+        "crossref:00004"
+      ],
+      "provenance_all": [
+        {
+          "file": "crossref_results.json",
+          "pointer": "$[0].message.items[3]",
+          "query": "exercise blood pressure older adults",
+          "round": null,
+          "retrieved_at": null,
+          "embedded_query": ""
+        }
+      ],
+      "dedupe_edges": [],
+      "relevance": {
+        "score": 17.0,
+        "decision": "exclude",
+        "concept_cov": 0.0,
+        "title_cov": 0.0,
+        "type_bonus": 1.0,
+        "metadata": 0.833,
+        "recency": 1.0,
+        "corroboration": 0.0,
+        "matched_concepts": [],
+        "missing_concepts": [
+          "exercise",
+          "blood pressure",
+          "older adults",
+          "dose-response"
+        ],
+        "reason": "matches 0/4 concepts; missing: exercise, blood pressure, older adults, dose-response; score=17.0 [concept=0.00, title=0.00, type=1.0, meta=0.83, recency=1.0, corroboration=0.00]"
+      },
+      "rank": 14
+    }
+  ]
+}

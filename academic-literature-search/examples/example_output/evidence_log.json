@@ -1,0 +1,87 @@
+{
+  "case_id": "SYNTH-SEARCH-001",
+  "execution_mode": "stored_results",
+  "query_log_entries": [
+    {
+      "db": "openalex",
+      "query": "supervised exercise blood pressure older adults",
+      "file": "openalex_results.json",
+      "round": 1,
+      "source_log": "queries.json",
+      "executed_at": null,
+      "n_results": null
+    },
+    {
+      "db": "openalex",
+      "query": "exercise training blood pressure older adults dose-response",
+      "file": "openalex_dose_response.json",
+      "round": 3,
+      "source_log": "queries.json",
+      "executed_at": null,
+      "n_results": null
+    },
+    {
+      "db": "europepmc",
+      "query": "(exercise OR physical activity) AND (blood pressure OR hypertension) AND (older adults OR elderly)",
+      "file": "europepmc_results.json",
+      "round": 2,
+      "source_log": "queries.json",
+      "executed_at": null,
+      "n_results": null
+    },
+    {
+      "db": "pubmed",
+      "query": "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60",
+      "file": "pubmed_results.json",
+      "round": 1,
+      "source_log": "queries.json",
+      "executed_at": null,
+      "n_results": null
+    },
+    {
+      "db": "crossref",
+      "query": "exercise blood pressure older adults",
+      "file": "crossref_results.json",
+      "round": 1,
+      "source_log": "queries.json",
+      "executed_at": null,
+      "n_results": null
+    },
+    {
+      "db": "semantic_scholar",
+      "query": "exercise blood pressure older adults",
+      "file": "semantic_scholar_results.json",
+      "round": 1,
+      "source_log": "queries.json",
+      "executed_at": null,
+      "n_results": null
+    }
+  ],
+  "queries_by_db": {
+    "openalex": [
+      "supervised exercise blood pressure older adults",
+      "exercise training blood pressure older adults dose-response"
+    ],
+    "europepmc": [
+      "(exercise OR physical activity) AND (blood pressure OR hypertension) AND (older adults OR elderly)"
+    ],
+    "pubmed": [
+      "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60"
+    ],
+    "crossref": [
+      "exercise blood pressure older adults"
+    ],
+    "semantic_scholar": [
+      "exercise blood pressure older adults"
+    ]
+  },
+  "per_db_record_counts": {
+    "crossref": 4,
+    "europepmc": 2,
+    "openalex": 7,
+    "pubmed": 4,
+    "semantic_scholar": 0
+  },
+  "live_fetch": [],
+  "note": "Queries come from supplied query logs/embedded request fields or from the live fetch log; records without an attached query keep query=''."
+}

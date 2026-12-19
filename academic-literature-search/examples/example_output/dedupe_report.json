@@ -1,0 +1,33 @@
+{
+  "case_id": "SYNTH-SEARCH-001",
+  "input_records": 17,
+  "unique_works": 14,
+  "duplicates_removed": 3,
+  "duplicate_rate": 0.176,
+  "clusters_by_size": {
+    "1": 11,
+    "2": 3
+  },
+  "multi_query_clusters": 3,
+  "merges_by_identifier": 1,
+  "merges_by_fuzzy": 2,
+  "review_pairs": [],
+  "thresholds": {
+    "auto_title": 0.92,
+    "auto_title_strong": 0.96,
+    "review_title": 0.82
+  },
+  "rules": {
+    "identifiers": [
+      "doi",
+      "pmid",
+      "pmcid",
+      "arxiv_id",
+      "openalex_id",
+      "s2_id"
+    ],
+    "fuzzy": "title_sim>=0.92 + (author overlap>=1 or authors missing) + |year diff|<=1; title_sim>=0.96; title_sim>=0.90 + author overlap>=2 + same year",
+    "review": "title_sim 0.82-0.92 -> listed in review_pairs, not merged",
+    "representative": "most complete metadata record; identifiers unioned; all member provenance kept"
+  }
+}

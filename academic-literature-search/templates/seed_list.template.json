@@ -1,0 +1,7 @@
+{
+  "note": "Known/key papers used ONLY to audit recall after retrieval; they are not added to candidates automatically. Put this file under /input (or as a seeds file in the case package) with a name containing seed/known/key_paper/reference.",
+  "known_papers": [
+    {"title": "Supervised exercise training and blood pressure in older adults: a randomized trial", "doi": "10.1000/a1", "year": 2023},
+    {"title": "Aerobic training lowers systolic blood pressure in older people: a meta-analysis", "doi": null, "year": 2021}
+  ]
+}

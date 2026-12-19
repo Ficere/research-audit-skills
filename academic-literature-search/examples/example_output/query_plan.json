@@ -1,0 +1,253 @@
+{
+  "case_id": "SYNTH-SEARCH-001",
+  "research_question": "Does supervised exercise reduce blood pressure in older adults, and what is the dose-response?",
+  "concepts": [
+    {
+      "label": "exercise",
+      "terms": [
+        "supervised exercise",
+        "supervised-exercise",
+        "supervised exercises",
+        "supervized exercize",
+        "exercise training",
+        "exercise-training",
+        "exercise trainings",
+        "exercize training",
+        "physical activity",
+        "physical-activity",
+        "physical activitys",
+        "walking",
+        "walkings",
+        "aerobic training",
+        "aerobic-training",
+        "aerobic trainings"
+      ]
+    },
+    {
+      "label": "blood pressure",
+      "terms": [
+        "blood pressure",
+        "blood-pressure",
+        "blood pressures",
+        "systolic blood pressure",
+        "systolic-blood-pressure",
+        "systolic blood pressures",
+        "hypertension",
+        "hypertensions",
+        "BP",
+        "BPs"
+      ]
+    },
+    {
+      "label": "older adults",
+      "terms": [
+        "older adults",
+        "older-adults",
+        "older adult",
+        "elderly",
+        "elderlys",
+        "aged 60",
+        "aged-60",
+        "aged 60s",
+        "older people",
+        "older-people",
+        "older peoples",
+        "seniors",
+        "senior"
+      ]
+    },
+    {
+      "label": "dose-response",
+      "terms": [
+        "dose-response",
+        "dose response",
+        "dose-responses",
+        "dose responses",
+        "exercise dose",
+        "exercise-dose",
+        "exercise doses",
+        "exercize dose",
+        "dose-response relationship",
+        "dose-response-relationship",
+        "dose response relationship",
+        "dose-response relationships"
+      ]
+    }
+  ],
+  "execution_mode": "stored_results",
+  "execution_note": "Stored results are provided: the plan documents the intended query strategy; the actual queries that produced stored files are in evidence_log.json. Do not claim live execution you did not perform.",
+  "constraints": {
+    "year_from": 2015,
+    "year_to": 2025,
+    "max_results": 20,
+    "max_queries": 10,
+    "per_db_query_budget": 2
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "goal": "core concepts (AND) with primary terms",
+      "formula": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\")"
+    },
+    {
+      "round": 2,
+      "goal": "synonym/abbreviation/spelling expansion (recall)",
+      "formula": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\" OR \"supervized exercize\" OR \"exercise training\" OR \"exercise-training\" OR \"exercise trainings\" OR \"exercize training\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\" OR \"systolic blood pressure\" OR \"systolic-blood-pressure\" OR \"systolic blood pressures\" OR \"hypertension\" OR \"hypertensions\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\" OR \"elderly\" OR \"elderlys\" OR \"aged 60\" OR \"aged-60\" OR \"aged 60s\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\" OR \"dose responses\" OR \"exercise dose\" OR \"exercise-dose\" OR \"exercise doses\" OR \"exercize dose\")"
+    },
+    {
+      "round": 3,
+      "goal": "gap-filling: drop the narrowest concept; add gap/case keywords",
+      "formula": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\" OR \"supervized exercize\" OR \"exercise training\" OR \"exercise-training\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\" OR \"systolic blood pressure\" OR \"systolic-blood-pressure\" OR \"systolic blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\" OR \"elderly\" OR \"elderlys\" OR \"aged 60\")",
+      "extra_terms": []
+    },
+    {
+      "round": 4,
+      "goal": "seed/snowball (optional): if key papers become known, re-query their exact titles/DOIs",
+      "formula": "",
+      "extra_terms": []
+    }
+  ],
+  "queries": [
+    {
+      "db": "crossref",
+      "round": 1,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\")",
+      "purpose": "core concepts (AND) with primary terms",
+      "url": "https://api.crossref.org/works?query.bibliographic=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22%29&rows=20&filter=from-pub-date:2015-01-01,until-pub-date:2025-12-31&select=DOI,title,author,issued,container-title,type,abstract,URL",
+      "endpoint": "https://api.crossref.org/works",
+      "syntax": "query.bibliographic;(filter from-pub-date/until-pub-date); rows"
+    },
+    {
+      "db": "europepmc",
+      "round": 1,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\")",
+      "purpose": "core concepts (AND) with primary terms",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22%29+AND+%28FIRST_PDATE%3A%5B2015-01-01+TO+2025-12-31%5D%29&format=json&pageSize=20&resultType=core",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "syntax": "query=...; resultType=core; pageSize"
+    },
+    {
+      "db": "openalex",
+      "round": 1,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\")",
+      "purpose": "core concepts (AND) with primary terms",
+      "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22%29,from_publication_date:2015-01-01,to_publication_date:2025-12-31&per-page=20&select=id,doi,title,authorships,publication_year,primary_location,type,abstract_inverted_index,cited_by_count,ids",
+      "endpoint": "https://api.openalex.org/works",
+      "syntax": "filter=title_and_abstract.search:(A AND B); per-page; select"
+    },
+    {
+      "db": "pubmed",
+      "round": 1,
+      "query": "(\"supervised exercise\"[Title/Abstract] OR \"supervised-exercise\"[Title/Abstract] OR \"supervised exercises\"[Title/Abstract]) AND (\"blood pressure\"[Title/Abstract] OR \"blood-pressure\"[Title/Abstract] OR \"blood pressures\"[Title/Abstract]) AND (\"older adults\"[Title/Abstract] OR \"older-adults\"[Title/Abstract] OR \"older adult\"[Title/Abstract]) AND (\"dose-response\"[Title/Abstract] OR \"dose response\"[Title/Abstract] OR \"dose-responses\"[Title/Abstract])",
+      "purpose": "core concepts (AND) with primary terms",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22supervised+exercise%22%5BTitle%2FAbstract%5D+OR+%22supervised-exercise%22%5BTitle%2FAbstract%5D+OR+%22supervised+exercises%22%5BTitle%2FAbstract%5D%29+AND+%28%22blood+pressure%22%5BTitle%2FAbstract%5D+OR+%22blood-pressure%22%5BTitle%2FAbstract%5D+OR+%22blood+pressures%22%5BTitle%2FAbstract%5D%29+AND+%28%22older+adults%22%5BTitle%2FAbstract%5D+OR+%22older-adults%22%5BTitle%2FAbstract%5D+OR+%22older+adult%22%5BTitle%2FAbstract%5D%29+AND+%28%22dose-response%22%5BTitle%2FAbstract%5D+OR+%22dose+response%22%5BTitle%2FAbstract%5D+OR+%22dose-responses%22%5BTitle%2FAbstract%5D%29&retmax=20&retmode=json&sort=relevance",
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "syntax": "term=(A[Title/Abstract] AND B[Title/Abstract]); retmax; then esummary/efetch"
+    },
+    {
+      "db": "semantic_scholar",
+      "round": 1,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\")",
+      "purpose": "core concepts (AND) with primary terms",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22%29&limit=20&year=2015-2025&fields=title,authors,year,venue,externalIds,abstract,citationCount,publicationTypes,url",
+      "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search",
+      "syntax": "query; year; limit; fields"
+    },
+    {
+      "db": "crossref",
+      "round": 2,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\" OR \"supervized exercize\" OR \"exercise training\" OR \"exercise-training\" OR \"exercise trainings\" OR \"exercize training\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\" OR \"systolic blood pressure\" OR \"systolic-blood-pressure\" OR \"systolic blood pressures\" OR \"hypertension\" OR \"hypertensions\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\" OR \"elderly\" OR \"elderlys\" OR \"aged 60\" OR \"aged-60\" OR \"aged 60s\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\" OR \"dose responses\" OR \"exercise dose\" OR \"exercise-dose\" OR \"exercise doses\" OR \"exercize dose\")",
+      "purpose": "synonym/abbreviation/spelling expansion (recall)",
+      "url": "https://api.crossref.org/works?query.bibliographic=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22+OR+%22supervized+exercize%22+OR+%22exercise+training%22+OR+%22exercise-training%22+OR+%22exercise+trainings%22+OR+%22exercize+training%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22+OR+%22systolic+blood+pressure%22+OR+%22systolic-blood-pressure%22+OR+%22systolic+blood+pressures%22+OR+%22hypertension%22+OR+%22hypertensions%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22+OR+%22elderly%22+OR+%22elderlys%22+OR+%22aged+60%22+OR+%22aged-60%22+OR+%22aged+60s%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22+OR+%22dose+responses%22+OR+%22exercise+dose%22+OR+%22exercise-dose%22+OR+%22exercise+doses%22+OR+%22exercize+dose%22%29&rows=20&filter=from-pub-date:2015-01-01,until-pub-date:2025-12-31&select=DOI,title,author,issued,container-title,type,abstract,URL",
+      "endpoint": "https://api.crossref.org/works",
+      "syntax": "query.bibliographic;(filter from-pub-date/until-pub-date); rows"
+    },
+    {
+      "db": "europepmc",
+      "round": 2,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\" OR \"supervized exercize\" OR \"exercise training\" OR \"exercise-training\" OR \"exercise trainings\" OR \"exercize training\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\" OR \"systolic blood pressure\" OR \"systolic-blood-pressure\" OR \"systolic blood pressures\" OR \"hypertension\" OR \"hypertensions\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\" OR \"elderly\" OR \"elderlys\" OR \"aged 60\" OR \"aged-60\" OR \"aged 60s\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\" OR \"dose responses\" OR \"exercise dose\" OR \"exercise-dose\" OR \"exercise doses\" OR \"exercize dose\")",
+      "purpose": "synonym/abbreviation/spelling expansion (recall)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22+OR+%22supervized+exercize%22+OR+%22exercise+training%22+OR+%22exercise-training%22+OR+%22exercise+trainings%22+OR+%22exercize+training%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22+OR+%22systolic+blood+pressure%22+OR+%22systolic-blood-pressure%22+OR+%22systolic+blood+pressures%22+OR+%22hypertension%22+OR+%22hypertensions%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22+OR+%22elderly%22+OR+%22elderlys%22+OR+%22aged+60%22+OR+%22aged-60%22+OR+%22aged+60s%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22+OR+%22dose+responses%22+OR+%22exercise+dose%22+OR+%22exercise-dose%22+OR+%22exercise+doses%22+OR+%22exercize+dose%22%29+AND+%28FIRST_PDATE%3A%5B2015-01-01+TO+2025-12-31%5D%29&format=json&pageSize=20&resultType=core",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "syntax": "query=...; resultType=core; pageSize"
+    },
+    {
+      "db": "openalex",
+      "round": 2,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\" OR \"supervized exercize\" OR \"exercise training\" OR \"exercise-training\" OR \"exercise trainings\" OR \"exercize training\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\" OR \"systolic blood pressure\" OR \"systolic-blood-pressure\" OR \"systolic blood pressures\" OR \"hypertension\" OR \"hypertensions\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\" OR \"elderly\" OR \"elderlys\" OR \"aged 60\" OR \"aged-60\" OR \"aged 60s\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\" OR \"dose responses\" OR \"exercise dose\" OR \"exercise-dose\" OR \"exercise doses\" OR \"exercize dose\")",
+      "purpose": "synonym/abbreviation/spelling expansion (recall)",
+      "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22+OR+%22supervized+exercize%22+OR+%22exercise+training%22+OR+%22exercise-training%22+OR+%22exercise+trainings%22+OR+%22exercize+training%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22+OR+%22systolic+blood+pressure%22+OR+%22systolic-blood-pressure%22+OR+%22systolic+blood+pressures%22+OR+%22hypertension%22+OR+%22hypertensions%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22+OR+%22elderly%22+OR+%22elderlys%22+OR+%22aged+60%22+OR+%22aged-60%22+OR+%22aged+60s%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22+OR+%22dose+responses%22+OR+%22exercise+dose%22+OR+%22exercise-dose%22+OR+%22exercise+doses%22+OR+%22exercize+dose%22%29,from_publication_date:2015-01-01,to_publication_date:2025-12-31&per-page=20&select=id,doi,title,authorships,publication_year,primary_location,type,abstract_inverted_index,cited_by_count,ids",
+      "endpoint": "https://api.openalex.org/works",
+      "syntax": "filter=title_and_abstract.search:(A AND B); per-page; select"
+    },
+    {
+      "db": "pubmed",
+      "round": 2,
+      "query": "(\"supervised exercise\"[Title/Abstract] OR \"supervised-exercise\"[Title/Abstract] OR \"supervised exercises\"[Title/Abstract] OR \"supervized exercize\"[Title/Abstract] OR \"exercise training\"[Title/Abstract] OR \"exercise-training\"[Title/Abstract] OR \"exercise trainings\"[Title/Abstract] OR \"exercize training\"[Title/Abstract]) AND (\"blood pressure\"[Title/Abstract] OR \"blood-pressure\"[Title/Abstract] OR \"blood pressures\"[Title/Abstract] OR \"systolic blood pressure\"[Title/Abstract] OR \"systolic-blood-pressure\"[Title/Abstract] OR \"systolic blood pressures\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"hypertensions\"[Title/Abstract]) AND (\"older adults\"[Title/Abstract] OR \"older-adults\"[Title/Abstract] OR \"older adult\"[Title/Abstract] OR \"elderly\"[Title/Abstract] OR \"elderlys\"[Title/Abstract] OR \"aged 60\"[Title/Abstract] OR \"aged-60\"[Title/Abstract] OR \"aged 60s\"[Title/Abstract]) AND (\"dose-response\"[Title/Abstract] OR \"dose response\"[Title/Abstract] OR \"dose-responses\"[Title/Abstract] OR \"dose responses\"[Title/Abstract] OR \"exercise dose\"[Title/Abstract] OR \"exercise-dose\"[Title/Abstract] OR \"exercise doses\"[Title/Abstract] OR \"exercize dose\"[Title/Abstract])",
+      "purpose": "synonym/abbreviation/spelling expansion (recall)",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22supervised+exercise%22%5BTitle%2FAbstract%5D+OR+%22supervised-exercise%22%5BTitle%2FAbstract%5D+OR+%22supervised+exercises%22%5BTitle%2FAbstract%5D+OR+%22supervized+exercize%22%5BTitle%2FAbstract%5D+OR+%22exercise+training%22%5BTitle%2FAbstract%5D+OR+%22exercise-training%22%5BTitle%2FAbstract%5D+OR+%22exercise+trainings%22%5BTitle%2FAbstract%5D+OR+%22exercize+training%22%5BTitle%2FAbstract%5D%29+AND+%28%22blood+pressure%22%5BTitle%2FAbstract%5D+OR+%22blood-pressure%22%5BTitle%2FAbstract%5D+OR+%22blood+pressures%22%5BTitle%2FAbstract%5D+OR+%22systolic+blood+pressure%22%5BTitle%2FAbstract%5D+OR+%22systolic-blood-pressure%22%5BTitle%2FAbstract%5D+OR+%22systolic+blood+pressures%22%5BTitle%2FAbstract%5D+OR+%22hypertension%22%5BTitle%2FAbstract%5D+OR+%22hypertensions%22%5BTitle%2FAbstract%5D%29+AND+%28%22older+adults%22%5BTitle%2FAbstract%5D+OR+%22older-adults%22%5BTitle%2FAbstract%5D+OR+%22older+adult%22%5BTitle%2FAbstract%5D+OR+%22elderly%22%5BTitle%2FAbstract%5D+OR+%22elderlys%22%5BTitle%2FAbstract%5D+OR+%22aged+60%22%5BTitle%2FAbstract%5D+OR+%22aged-60%22%5BTitle%2FAbstract%5D+OR+%22aged+60s%22%5BTitle%2FAbstract%5D%29+AND+%28%22dose-response%22%5BTitle%2FAbstract%5D+OR+%22dose+response%22%5BTitle%2FAbstract%5D+OR+%22dose-responses%22%5BTitle%2FAbstract%5D+OR+%22dose+responses%22%5BTitle%2FAbstract%5D+OR+%22exercise+dose%22%5BTitle%2FAbstract%5D+OR+%22exercise-dose%22%5BTitle%2FAbstract%5D+OR+%22exercise+doses%22%5BTitle%2FAbstract%5D+OR+%22exercize+dose%22%5BTitle%2FAbstract%5D%29&retmax=20&retmode=json&sort=relevance",
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "syntax": "term=(A[Title/Abstract] AND B[Title/Abstract]); retmax; then esummary/efetch"
+    },
+    {
+      "db": "semantic_scholar",
+      "round": 2,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\" OR \"supervized exercize\" OR \"exercise training\" OR \"exercise-training\" OR \"exercise trainings\" OR \"exercize training\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\" OR \"systolic blood pressure\" OR \"systolic-blood-pressure\" OR \"systolic blood pressures\" OR \"hypertension\" OR \"hypertensions\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\" OR \"elderly\" OR \"elderlys\" OR \"aged 60\" OR \"aged-60\" OR \"aged 60s\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\" OR \"dose responses\" OR \"exercise dose\" OR \"exercise-dose\" OR \"exercise doses\" OR \"exercize dose\")",
+      "purpose": "synonym/abbreviation/spelling expansion (recall)",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22+OR+%22supervized+exercize%22+OR+%22exercise+training%22+OR+%22exercise-training%22+OR+%22exercise+trainings%22+OR+%22exercize+training%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22+OR+%22systolic+blood+pressure%22+OR+%22systolic-blood-pressure%22+OR+%22systolic+blood+pressures%22+OR+%22hypertension%22+OR+%22hypertensions%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22+OR+%22elderly%22+OR+%22elderlys%22+OR+%22aged+60%22+OR+%22aged-60%22+OR+%22aged+60s%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22+OR+%22dose+responses%22+OR+%22exercise+dose%22+OR+%22exercise-dose%22+OR+%22exercise+doses%22+OR+%22exercize+dose%22%29&limit=20&year=2015-2025&fields=title,authors,year,venue,externalIds,abstract,citationCount,publicationTypes,url",
+      "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search",
+      "syntax": "query; year; limit; fields"
+    },
+    {
+      "db": "crossref",
+      "round": 3,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\" OR \"supervized exercize\" OR \"exercise training\" OR \"exercise-training\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\" OR \"systolic blood pressure\" OR \"systolic-blood-pressure\" OR \"systolic blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\" OR \"elderly\" OR \"elderlys\" OR \"aged 60\")",
+      "purpose": "gap-filling: drop the narrowest concept; add gap/case keywords",
+      "url": "https://api.crossref.org/works?query.bibliographic=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22+OR+%22supervized+exercize%22+OR+%22exercise+training%22+OR+%22exercise-training%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22+OR+%22systolic+blood+pressure%22+OR+%22systolic-blood-pressure%22+OR+%22systolic+blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22+OR+%22elderly%22+OR+%22elderlys%22+OR+%22aged+60%22%29&rows=20&filter=from-pub-date:2015-01-01,until-pub-date:2025-12-31&select=DOI,title,author,issued,container-title,type,abstract,URL",
+      "endpoint": "https://api.crossref.org/works",
+      "syntax": "query.bibliographic;(filter from-pub-date/until-pub-date); rows"
+    },
+    {
+      "db": "europepmc",
+      "round": 3,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\" OR \"supervized exercize\" OR \"exercise training\" OR \"exercise-training\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\" OR \"systolic blood pressure\" OR \"systolic-blood-pressure\" OR \"systolic blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\" OR \"elderly\" OR \"elderlys\" OR \"aged 60\")",
+      "purpose": "gap-filling: drop the narrowest concept; add gap/case keywords",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22+OR+%22supervized+exercize%22+OR+%22exercise+training%22+OR+%22exercise-training%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22+OR+%22systolic+blood+pressure%22+OR+%22systolic-blood-pressure%22+OR+%22systolic+blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22+OR+%22elderly%22+OR+%22elderlys%22+OR+%22aged+60%22%29+AND+%28FIRST_PDATE%3A%5B2015-01-01+TO+2025-12-31%5D%29&format=json&pageSize=20&resultType=core",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "syntax": "query=...; resultType=core; pageSize"
+    },
+    {
+      "db": "openalex",
+      "round": 3,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\" OR \"supervized exercize\" OR \"exercise training\" OR \"exercise-training\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\" OR \"systolic blood pressure\" OR \"systolic-blood-pressure\" OR \"systolic blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\" OR \"elderly\" OR \"elderlys\" OR \"aged 60\")",
+      "purpose": "gap-filling: drop the narrowest concept; add gap/case keywords",
+      "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22+OR+%22supervized+exercize%22+OR+%22exercise+training%22+OR+%22exercise-training%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22+OR+%22systolic+blood+pressure%22+OR+%22systolic-blood-pressure%22+OR+%22systolic+blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22+OR+%22elderly%22+OR+%22elderlys%22+OR+%22aged+60%22%29,from_publication_date:2015-01-01,to_publication_date:2025-12-31&per-page=20&select=id,doi,title,authorships,publication_year,primary_location,type,abstract_inverted_index,cited_by_count,ids",
+      "endpoint": "https://api.openalex.org/works",
+      "syntax": "filter=title_and_abstract.search:(A AND B); per-page; select"
+    },
+    {
+      "db": "pubmed",
+      "round": 3,
+      "query": "(\"supervised exercise\"[Title/Abstract] OR \"supervised-exercise\"[Title/Abstract] OR \"supervised exercises\"[Title/Abstract] OR \"supervized exercize\"[Title/Abstract] OR \"exercise training\"[Title/Abstract] OR \"exercise-training\"[Title/Abstract]) AND (\"blood pressure\"[Title/Abstract] OR \"blood-pressure\"[Title/Abstract] OR \"blood pressures\"[Title/Abstract] OR \"systolic blood pressure\"[Title/Abstract] OR \"systolic-blood-pressure\"[Title/Abstract] OR \"systolic blood pressures\"[Title/Abstract]) AND (\"older adults\"[Title/Abstract] OR \"older-adults\"[Title/Abstract] OR \"older adult\"[Title/Abstract] OR \"elderly\"[Title/Abstract] OR \"elderlys\"[Title/Abstract] OR \"aged 60\"[Title/Abstract])",
+      "purpose": "gap-filling: drop the narrowest concept; add gap/case keywords",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22supervised+exercise%22%5BTitle%2FAbstract%5D+OR+%22supervised-exercise%22%5BTitle%2FAbstract%5D+OR+%22supervised+exercises%22%5BTitle%2FAbstract%5D+OR+%22supervized+exercize%22%5BTitle%2FAbstract%5D+OR+%22exercise+training%22%5BTitle%2FAbstract%5D+OR+%22exercise-training%22%5BTitle%2FAbstract%5D%29+AND+%28%22blood+pressure%22%5BTitle%2FAbstract%5D+OR+%22blood-pressure%22%5BTitle%2FAbstract%5D+OR+%22blood+pressures%22%5BTitle%2FAbstract%5D+OR+%22systolic+blood+pressure%22%5BTitle%2FAbstract%5D+OR+%22systolic-blood-pressure%22%5BTitle%2FAbstract%5D+OR+%22systolic+blood+pressures%22%5BTitle%2FAbstract%5D%29+AND+%28%22older+adults%22%5BTitle%2FAbstract%5D+OR+%22older-adults%22%5BTitle%2FAbstract%5D+OR+%22older+adult%22%5BTitle%2FAbstract%5D+OR+%22elderly%22%5BTitle%2FAbstract%5D+OR+%22elderlys%22%5BTitle%2FAbstract%5D+OR+%22aged+60%22%5BTitle%2FAbstract%5D%29&retmax=20&retmode=json&sort=relevance",
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "syntax": "term=(A[Title/Abstract] AND B[Title/Abstract]); retmax; then esummary/efetch"
+    },
+    {
+      "db": "semantic_scholar",
+      "round": 3,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\" OR \"supervized exercize\" OR \"exercise training\" OR \"exercise-training\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\" OR \"systolic blood pressure\" OR \"systolic-blood-pressure\" OR \"systolic blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\" OR \"elderly\" OR \"elderlys\" OR \"aged 60\")",
+      "purpose": "gap-filling: drop the narrowest concept; add gap/case keywords",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22+OR+%22supervized+exercize%22+OR+%22exercise+training%22+OR+%22exercise-training%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22+OR+%22systolic+blood+pressure%22+OR+%22systolic-blood-pressure%22+OR+%22systolic+blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22+OR+%22elderly%22+OR+%22elderlys%22+OR+%22aged+60%22%29&limit=20&year=2015-2025&fields=title,authors,year,venue,externalIds,abstract,citationCount,publicationTypes,url",
+      "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search",
+      "syntax": "query; year; limit; fields"
+    }
+  ],
+  "stop_rules": [
+    "stop a database round when it adds < 5% new unique included records",
+    "stop expansion when the last round's new included count is 0",
+    "stop when all concept groups have >= 3 included candidates or the query budget is exhausted",
+    "always keep within max_queries and mark any unexecuted planned query as not_run"
+  ]
+}

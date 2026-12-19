@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE_ID_VERBATIM",
+  "status": "ok | partial",
+  "candidates": "candidates.json",
+  "evidence_log": "evidence_log.json",
+  "query_plan": "query_plan.json",
+  "coverage_audit": "coverage_audit.json",
+  "seed_coverage": "seed_coverage.json",
+  "dedup_report": "dedupe_report.json",
+  "artifacts": {
+    "candidates": "candidates.json",
+    "candidates_csv": "candidates.csv",
+    "ranked": "ranked.json",
+    "screening_decisions": "screening_decisions.json",
+    "evidence_log": "evidence_log.json",
+    "query_plan": "query_plan.json",
+    "query_expansion": "query_expansion.json",
+    "coverage_audit": "coverage_audit.json",
+    "seed_coverage": "seed_coverage.json",
+    "dedupe_report": "dedupe_report.json",
+    "next_round_queries": "next_round_queries.json",
+    "search_report": "search_report.md",
+    "search_strategy": "search_strategy.md",
+    "limitations": "limitations.md"
+  },
+  "summary": {"identified": 0, "unique": 0, "included": 0, "maybe": 0, "excluded": 0, "gaps": [], "seed_recall": null, "failed_files": []},
+  "degraded": false,
+  "needs_more_search": false,
+  "next_round_suggestions": [],
+  "limitations": [],
+  "unresolved": [],
+  "note": "Replace every output_contract field from the real case.json with its artifact path; this template shows the shape only."
+}

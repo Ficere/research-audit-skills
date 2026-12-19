@@ -1,0 +1,189 @@
+{
+  "case_id": "SYNTH-SEARCH-001",
+  "status": "partial",
+  "candidates": "candidates.json",
+  "evidence_log": "evidence_log.json",
+  "query_plan": "query_plan.json",
+  "coverage_audit": "coverage_audit.json",
+  "seed_coverage": "seed_coverage.json",
+  "dedup_report": "dedupe_report.json",
+  "artifacts": {
+    "candidates": "candidates.json",
+    "candidates_csv": "candidates.csv",
+    "ranked": "ranked.json",
+    "screening_decisions": "screening_decisions.json",
+    "evidence_log": "evidence_log.json",
+    "query_plan": "query_plan.json",
+    "query_expansion": "query_expansion.json",
+    "coverage_audit": "coverage_audit.json",
+    "seed_coverage": "seed_coverage.json",
+    "dedupe_report": "dedupe_report.json",
+    "next_round_queries": "next_round_queries.json",
+    "search_report": "search_report.md",
+    "search_strategy": "search_strategy.md",
+    "limitations": "limitations.md"
+  },
+  "output_contract_fields": {
+    "candidates": "排序后的候选文献与选择依据",
+    "evidence_log": "查询与每条结果的来源记录",
+    "query_plan": "多轮检索策略与关键词扩展",
+    "coverage_audit": "概念/来源覆盖与遗漏说明",
+    "seed_coverage": "关键文献召回",
+    "dedup_report": "去重记录",
+    "status": "运行状态与局限"
+  },
+  "contract_field_artifacts": {
+    "candidates": "contract_fields/candidates.json",
+    "evidence_log": "contract_fields/evidence_log.json",
+    "query_plan": "contract_fields/query_plan.json",
+    "coverage_audit": "contract_fields/coverage_audit.json",
+    "seed_coverage": "contract_fields/seed_coverage.json",
+    "dedup_report": "contract_fields/dedup_report.json",
+    "status": "contract_fields/status.json"
+  },
+  "mapping_log": {
+    "case_id": {
+      "primary": "case_id",
+      "rule": "verbatim case_id"
+    },
+    "candidates": {
+      "primary": "candidates.json",
+      "rule": "ranked candidates"
+    },
+    "evidence_log": {
+      "primary": "evidence_log.json",
+      "rule": "query + per-query stats + record provenance"
+    },
+    "query_plan": {
+      "primary": "query_plan.json",
+      "rule": "multi-round query plan"
+    },
+    "coverage_audit": {
+      "primary": "coverage_audit.json",
+      "rule": "concept/query/source coverage and gaps"
+    },
+    "seed_coverage": {
+      "primary": "seed_coverage.json",
+      "rule": "seed/known-paper recall"
+    },
+    "dedup_report": {
+      "primary": "dedupe_report.json",
+      "rule": "duplicate clusters and thresholds"
+    },
+    "status": {
+      "primary": "partial",
+      "rule": "run status"
+    }
+  },
+  "degraded": true,
+  "needs_more_search": true,
+  "summary": {
+    "identified": 17,
+    "unique": 14,
+    "included": 8,
+    "maybe": 4,
+    "excluded": 2,
+    "gaps": [
+      "dose-response"
+    ],
+    "seed_recall": 0.75,
+    "queries_with_results": 5,
+    "failed_files": [
+      "semantic_scholar_results.json"
+    ]
+  },
+  "next_round_suggestions": [
+    {
+      "reason": "only 12.5% of included candidates match this concept",
+      "gap_concept": "dose-response",
+      "query": "\"dose-response\" AND \"supervised exercise\" AND \"blood pressure\" AND \"older adults\"",
+      "suggested_terms": [
+        "dose-response",
+        "dose response",
+        "exercise dose",
+        "dose-response relationship"
+      ]
+    },
+    {
+      "reason": "seed/known paper not retrieved",
+      "seed_title": "Exercise and hypertension in older adults: the EXER-HTN trial",
+      "query": "\"Exercise and hypertension in older adults: the EXER-HTN trial\""
+    }
+  ],
+  "limitations": [
+    "Coverage is measured only against the candidates actually retrieved/ingested; it is not a global recall estimate.",
+    "Precision proxy = included/unique per query, not a human relevance judgement.",
+    "Seed recall is computed only if known/seed papers were supplied in /input; otherwise it is null.",
+    "Scores use lexical concept matching; semantic equivalents outside the term list are missed unless added to concepts/overrides.",
+    "No live remote coverage claim; stored results or runtime-authorized retrieval only."
+  ],
+  "unresolved": [
+    {
+      "issue": "failed_result_file",
+      "message": "semantic_scholar_results.json error: Too Many Requests"
+    },
+    {
+      "issue": "concept_gap",
+      "message": "dose-response: only 12.5% of included candidates match this concept"
+    },
+    {
+      "issue": "seed_missed",
+      "message": "1 known/seed papers not retrieved"
+    }
+  ],
+  "sources": [
+    {
+      "file": "case.json",
+      "kind": "brief",
+      "sha256": "4b335f2fae091e36e04215532de91720c3f2c92fe9c5226e417d0e0693646fb5"
+    },
+    {
+      "file": "crossref_results.json",
+      "kind": "stored_results",
+      "sha256": "4bbe8187b640701e6c6c246beba619e39d87953d481b6d16a22ea4cb8e6c0659"
+    },
+    {
+      "file": "europepmc_results.json",
+      "kind": "stored_results",
+      "sha256": "831c4ae11799e758bc5f42332c6ef0fd96ce5f826bbdb71c6cd5c9d6d6b75faf"
+    },
+    {
+      "file": "known_key_papers.json",
+      "kind": "seeds",
+      "sha256": "1d996b9c9c3985f0ab5c70999bd4c3908f9eba1e8266d6693da846183f0fa303"
+    },
+    {
+      "file": "openalex_dose_response.json",
+      "kind": "stored_results",
+      "sha256": "6d52cc716093528f087791e45f6676fbe7e062c789035af716447870d66d95ac"
+    },
+    {
+      "file": "openalex_results.json",
+      "kind": "stored_results",
+      "sha256": "cdc01458cf280eb7c0ce803bb28247408b90f66c82cc6fd3e52f2e5b41697886"
+    },
+    {
+      "file": "pubmed_results.json",
+      "kind": "stored_results",
+      "sha256": "859cb2a2471ba7314457243d9f79420d0a857a6f4f60fb665c8e949d96e03ddd"
+    },
+    {
+      "file": "queries.json",
+      "kind": "query_logs",
+      "sha256": "ba19f9d3040b5cd701065d2ea124b8be550fa984dd0f6d065889da92c9e2fb3d"
+    },
+    {
+      "file": "semantic_scholar_results.json",
+      "kind": "stored_results",
+      "sha256": "98b663cff0528547a8a3fb1a07aadef369749f9f691c8e37d047229f2c855ea3"
+    },
+    {
+      "file": "task.md",
+      "kind": "brief",
+      "sha256": "cbf068e394f20947fdacd973eefc7289d463583a2ded4bd9635866bd02ea20a4"
+    }
+  ],
+  "checks": {
+    "liveness": "no live-network claim; stored/saved results only unless search_collect --fetch was used and logged"
+  }
+}

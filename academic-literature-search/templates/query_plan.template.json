@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_ID",
+  "research_question": "Does supervised exercise reduce blood pressure in older adults, and what is the dose-response?",
+  "concepts": [
+    {"label": "exercise", "terms": ["supervised exercise", "exercise training", "physical activity", "walking", "aerobic training"]},
+    {"label": "blood pressure", "terms": ["blood pressure", "systolic blood pressure", "hypertension", "BP"]},
+    {"label": "older adults", "terms": ["older adults", "elderly", "aged 60", "older people", "seniors"]}
+  ],
+  "execution_mode": "stored_results | live_retrieval_required",
+  "constraints": {"year_from": 2015, "year_to": 2025, "max_results": 20, "max_queries": 8},
+  "rounds": [
+    {"round": 1, "goal": "core concepts (AND) with primary terms", "formula": "(\"supervised exercise\" OR \"exercise training\") AND (\"blood pressure\" OR hypertension) AND (\"older adults\" OR elderly)"},
+    {"round": 2, "goal": "synonym/abbreviation/spelling expansion (recall)", "formula": "..."},
+    {"round": 3, "goal": "gap-filling: drop narrowest concept; add gap terms", "formula": "...", "extra_terms": []},
+    {"round": 4, "goal": "seed/snowball: exact title/DOI lookups", "formula": "..."}
+  ],
+  "queries": [
+    {"db": "openalex", "round": 1, "query": "...", "url": "https://api.openalex.org/works?filter=title_and_abstract.search:...", "endpoint": "https://api.openalex.org/works", "syntax": "filter=title_and_abstract.search:(A AND B); per-page; select", "purpose": "..."}
+  ],
+  "stop_rules": ["stop when a round adds <5% new included records", "stop when all concepts have >=3 included candidates", "stay within max_queries and mark unexecuted queries as not_run"]
+}

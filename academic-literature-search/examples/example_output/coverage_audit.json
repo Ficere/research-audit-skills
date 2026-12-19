@@ -1,0 +1,312 @@
+{
+  "case_id": "SYNTH-SEARCH-001",
+  "research_question": "Does supervised exercise reduce blood pressure in older adults, and what is the dose-response?",
+  "counts": {
+    "identified_records": 17,
+    "unique_records": 14,
+    "screened": 14,
+    "included": 8,
+    "maybe": 4,
+    "excluded": 2,
+    "candidates_returned": 8
+  },
+  "prisma_like": {
+    "identification": 17,
+    "after_dedup": 14,
+    "screened": 14,
+    "included": 8,
+    "maybe": 4,
+    "excluded": 2
+  },
+  "concept_coverage": {
+    "exercise": {
+      "records_any": 9,
+      "included_hits": 8,
+      "included_pct": 100.0,
+      "example_included": [
+        {
+          "rank": 1,
+          "title": "Dose-response relationship between exercise intensity and blood pressure in older adults"
+        },
+        {
+          "rank": 2,
+          "title": "Supervised exercise training and blood pressure in older adults — a randomised trial"
+        },
+        {
+          "rank": 3,
+          "title": "Blood pressure response to exercise training in older adults"
+        }
+      ]
+    },
+    "blood pressure": {
+      "records_any": 11,
+      "included_hits": 8,
+      "included_pct": 100.0,
+      "example_included": [
+        {
+          "rank": 1,
+          "title": "Dose-response relationship between exercise intensity and blood pressure in older adults"
+        },
+        {
+          "rank": 2,
+          "title": "Supervised exercise training and blood pressure in older adults — a randomised trial"
+        },
+        {
+          "rank": 3,
+          "title": "Blood pressure response to exercise training in older adults"
+        }
+      ]
+    },
+    "older adults": {
+      "records_any": 11,
+      "included_hits": 8,
+      "included_pct": 100.0,
+      "example_included": [
+        {
+          "rank": 1,
+          "title": "Dose-response relationship between exercise intensity and blood pressure in older adults"
+        },
+        {
+          "rank": 2,
+          "title": "Supervised exercise training and blood pressure in older adults — a randomised trial"
+        },
+        {
+          "rank": 3,
+          "title": "Blood pressure response to exercise training in older adults"
+        }
+      ]
+    },
+    "dose-response": {
+      "records_any": 1,
+      "included_hits": 1,
+      "included_pct": 12.5,
+      "example_included": [
+        {
+          "rank": 1,
+          "title": "Dose-response relationship between exercise intensity and blood pressure in older adults"
+        }
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "concept": "dose-response",
+      "reason": "only 12.5% of included candidates match this concept",
+      "n_any_records": 1,
+      "n_included": 1
+    }
+  ],
+  "query_effectiveness": [
+    {
+      "query": "supervised exercise blood pressure older adults",
+      "dbs": [
+        "europepmc",
+        "openalex"
+      ],
+      "records": 6,
+      "unique": 6,
+      "included": 3,
+      "maybe": 2,
+      "precision_proxy": 0.5
+    },
+    {
+      "query": "exercise training[Title/Abstract] AND blood pressure[Title/Abstract] AND aged 60",
+      "dbs": [
+        "openalex",
+        "pubmed"
+      ],
+      "records": 4,
+      "unique": 4,
+      "included": 3,
+      "maybe": 1,
+      "precision_proxy": 0.75
+    },
+    {
+      "query": "exercise blood pressure older adults",
+      "dbs": [
+        "crossref"
+      ],
+      "records": 4,
+      "unique": 4,
+      "included": 2,
+      "maybe": 1,
+      "precision_proxy": 0.5
+    },
+    {
+      "query": "(exercise OR physical activity) AND (blood pressure OR hypertension) AND (older adults OR elderly)",
+      "dbs": [
+        "europepmc"
+      ],
+      "records": 2,
+      "unique": 2,
+      "included": 2,
+      "maybe": 0,
+      "precision_proxy": 1.0
+    },
+    {
+      "query": "exercise training blood pressure older adults dose-response",
+      "dbs": [
+        "openalex"
+      ],
+      "records": 1,
+      "unique": 1,
+      "included": 1,
+      "maybe": 0,
+      "precision_proxy": 1.0
+    }
+  ],
+  "planned_but_not_executed_round1": [
+    {
+      "db": "crossref",
+      "round": 1,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\")",
+      "purpose": "core concepts (AND) with primary terms",
+      "url": "https://api.crossref.org/works?query.bibliographic=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22%29&rows=20&filter=from-pub-date:2015-01-01,until-pub-date:2025-12-31&select=DOI,title,author,issued,container-title,type,abstract,URL",
+      "endpoint": "https://api.crossref.org/works",
+      "syntax": "query.bibliographic;(filter from-pub-date/until-pub-date); rows"
+    },
+    {
+      "db": "europepmc",
+      "round": 1,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\")",
+      "purpose": "core concepts (AND) with primary terms",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22%29+AND+%28FIRST_PDATE%3A%5B2015-01-01+TO+2025-12-31%5D%29&format=json&pageSize=20&resultType=core",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "syntax": "query=...; resultType=core; pageSize"
+    },
+    {
+      "db": "openalex",
+      "round": 1,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\")",
+      "purpose": "core concepts (AND) with primary terms",
+      "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22%29,from_publication_date:2015-01-01,to_publication_date:2025-12-31&per-page=20&select=id,doi,title,authorships,publication_year,primary_location,type,abstract_inverted_index,cited_by_count,ids",
+      "endpoint": "https://api.openalex.org/works",
+      "syntax": "filter=title_and_abstract.search:(A AND B); per-page; select"
+    },
+    {
+      "db": "pubmed",
+      "round": 1,
+      "query": "(\"supervised exercise\"[Title/Abstract] OR \"supervised-exercise\"[Title/Abstract] OR \"supervised exercises\"[Title/Abstract]) AND (\"blood pressure\"[Title/Abstract] OR \"blood-pressure\"[Title/Abstract] OR \"blood pressures\"[Title/Abstract]) AND (\"older adults\"[Title/Abstract] OR \"older-adults\"[Title/Abstract] OR \"older adult\"[Title/Abstract]) AND (\"dose-response\"[Title/Abstract] OR \"dose response\"[Title/Abstract] OR \"dose-responses\"[Title/Abstract])",
+      "purpose": "core concepts (AND) with primary terms",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22supervised+exercise%22%5BTitle%2FAbstract%5D+OR+%22supervised-exercise%22%5BTitle%2FAbstract%5D+OR+%22supervised+exercises%22%5BTitle%2FAbstract%5D%29+AND+%28%22blood+pressure%22%5BTitle%2FAbstract%5D+OR+%22blood-pressure%22%5BTitle%2FAbstract%5D+OR+%22blood+pressures%22%5BTitle%2FAbstract%5D%29+AND+%28%22older+adults%22%5BTitle%2FAbstract%5D+OR+%22older-adults%22%5BTitle%2FAbstract%5D+OR+%22older+adult%22%5BTitle%2FAbstract%5D%29+AND+%28%22dose-response%22%5BTitle%2FAbstract%5D+OR+%22dose+response%22%5BTitle%2FAbstract%5D+OR+%22dose-responses%22%5BTitle%2FAbstract%5D%29&retmax=20&retmode=json&sort=relevance",
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "syntax": "term=(A[Title/Abstract] AND B[Title/Abstract]); retmax; then esummary/efetch"
+    },
+    {
+      "db": "semantic_scholar",
+      "round": 1,
+      "query": "(\"supervised exercise\" OR \"supervised-exercise\" OR \"supervised exercises\") AND (\"blood pressure\" OR \"blood-pressure\" OR \"blood pressures\") AND (\"older adults\" OR \"older-adults\" OR \"older adult\") AND (\"dose-response\" OR \"dose response\" OR \"dose-responses\")",
+      "purpose": "core concepts (AND) with primary terms",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=%28%22supervised+exercise%22+OR+%22supervised-exercise%22+OR+%22supervised+exercises%22%29+AND+%28%22blood+pressure%22+OR+%22blood-pressure%22+OR+%22blood+pressures%22%29+AND+%28%22older+adults%22+OR+%22older-adults%22+OR+%22older+adult%22%29+AND+%28%22dose-response%22+OR+%22dose+response%22+OR+%22dose-responses%22%29&limit=20&year=2015-2025&fields=title,authors,year,venue,externalIds,abstract,citationCount,publicationTypes,url",
+      "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search",
+      "syntax": "query; year; limit; fields"
+    }
+  ],
+  "source_coverage": {
+    "crossref": {
+      "unique": 4,
+      "included": 2,
+      "include_rate": 0.5,
+      "single_db_only": 4,
+      "records_parsed": 4
+    },
+    "europepmc": {
+      "unique": 2,
+      "included": 2,
+      "include_rate": 1.0,
+      "single_db_only": 1,
+      "records_parsed": 2
+    },
+    "openalex": {
+      "unique": 7,
+      "included": 4,
+      "include_rate": 0.571,
+      "single_db_only": 4,
+      "records_parsed": 7
+    },
+    "pubmed": {
+      "unique": 4,
+      "included": 3,
+      "include_rate": 0.75,
+      "single_db_only": 2,
+      "records_parsed": 4
+    }
+  },
+  "metadata_gaps_included": {
+    "doi": {
+      "missing": 0,
+      "pct_present": 100.0
+    },
+    "authors": {
+      "missing": 0,
+      "pct_present": 100.0
+    },
+    "year": {
+      "missing": 1,
+      "pct_present": 87.5
+    },
+    "venue": {
+      "missing": 1,
+      "pct_present": 87.5
+    },
+    "abstract": {
+      "missing": 1,
+      "pct_present": 87.5
+    },
+    "url": {
+      "missing": 0,
+      "pct_present": 100.0
+    }
+  },
+  "year_distribution_included": {
+    "0": 1,
+    "2019": 1,
+    "2020": 2,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1
+  },
+  "seed_coverage": {
+    "n_seeds": 4,
+    "matched_included": 3,
+    "matched_maybe": 0,
+    "missed": 1,
+    "seed_recall": 0.75
+  },
+  "next_round_suggestions": [
+    {
+      "reason": "only 12.5% of included candidates match this concept",
+      "gap_concept": "dose-response",
+      "query": "\"dose-response\" AND \"supervised exercise\" AND \"blood pressure\" AND \"older adults\"",
+      "suggested_terms": [
+        "dose-response",
+        "dose response",
+        "exercise dose",
+        "dose-response relationship"
+      ]
+    },
+    {
+      "reason": "seed/known paper not retrieved",
+      "seed_title": "Exercise and hypertension in older adults: the EXER-HTN trial",
+      "query": "\"Exercise and hypertension in older adults: the EXER-HTN trial\""
+    }
+  ],
+  "failed_files": [
+    {
+      "file": "semantic_scholar_results.json",
+      "db": "semantic_scholar",
+      "schema": "json",
+      "status": "error",
+      "records": 0,
+      "error": "Too Many Requests",
+      "query": ""
+    }
+  ],
+  "limitations": [
+    "Coverage is measured only against the candidates actually retrieved/ingested; it is not a global recall estimate.",
+    "Precision proxy = included/unique per query, not a human relevance judgement.",
+    "Seed recall is computed only if known/seed papers were supplied in /input; otherwise it is null.",
+    "Scores use lexical concept matching; semantic equivalents outside the term list are missed unless added to concepts/overrides.",
+    "No live remote coverage claim; stored results or runtime-authorized retrieval only."
+  ]
+}
