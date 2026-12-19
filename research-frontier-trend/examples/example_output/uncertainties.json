@@ -1,0 +1,106 @@
+{
+  "case_id": "SELF-TREND-01",
+  "limitations": [
+    "仅 13 条纳入记录，年度计数离散，不做显著性或因果推断",
+    "主题标签来自输入关键词，未归并的同义标签可能造成主题计数偏差",
+    "空白判断限于所给检索范围与材料，不代表全球研究空白"
+  ],
+  "facts_vs_inference": {
+    "facts": [
+      "14 条记录中 13 条纳入统计（R14 为社论被排除）",
+      "纳入记录年份跨度 2016-2024，其中 1 条有 online_year 且与 year 不同"
+    ],
+    "inferences": [
+      "2020-2022 年产出抬升可能与组学测序成本下降有关（推断，输入未提供直接证据）"
+    ],
+    "unknowns": [
+      "检索是否穷尽未知（仅使用 case.json 声明的检索协议）",
+      "有 2 条记录缺被引数据，阶段内被引序不完整",
+      "部分结论仅基于摘要，未读全文"
+    ]
+  },
+  "data_notes": [
+    "N=13 dated records: yearly counts are small integers; no significance test is run",
+    "year basis 'online_year' moves 1 records vs 'year'",
+    "1 raw topic labels are not in term_map; review synonyms",
+    "1 records lack a citation count; citation rank is partial"
+  ],
+  "missing_years_in_span": [],
+  "records_without_year": [],
+  "records_without_citations": [
+    "R8"
+  ],
+  "unmapped_terms": [
+    "transcriptomics"
+  ],
+  "year_field_discrepancies": [
+    {
+      "field": "online_year",
+      "counts_by_year": {
+        "2021": 1,
+        "2023": 1
+      },
+      "moved_records": [
+        {
+          "record_id": "R5",
+          "primary": 2022,
+          "alt": 2021
+        }
+      ],
+      "years_with_different_counts": {
+        "2016": {
+          "primary": 1,
+          "alt": 0
+        },
+        "2017": {
+          "primary": 1,
+          "alt": 0
+        },
+        "2018": {
+          "primary": 1,
+          "alt": 0
+        },
+        "2019": {
+          "primary": 1,
+          "alt": 0
+        },
+        "2020": {
+          "primary": 1,
+          "alt": 0
+        },
+        "2021": {
+          "primary": 2,
+          "alt": 1
+        },
+        "2022": {
+          "primary": 3,
+          "alt": 0
+        },
+        "2024": {
+          "primary": 2,
+          "alt": 0
+        }
+      }
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "冷害对根系微生物组多样性的影响方向",
+      "claim_a": "R4 报告两季试验中根系微生物组 alpha 多样性下降",
+      "claim_b": "R9 报告单点田间条件下多样性无显著变化",
+      "records": [
+        "R4",
+        "R9"
+      ],
+      "evidence_refs": [
+        "case.json#records[3]",
+        "case.json#records[8]"
+      ],
+      "resolution": "unresolved：样本量、测序深度与冷害强度口径不同，输入未给出可裁决的统一测量"
+    }
+  ],
+  "gap_exhaustiveness": {
+    "G1": "bounded",
+    "G2": "bounded"
+  }
+}

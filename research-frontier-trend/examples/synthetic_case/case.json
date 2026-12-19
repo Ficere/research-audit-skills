@@ -1,0 +1,211 @@
+{
+  "case_id": "SELF-TREND-01",
+  "task_instruction": "合成自检案例（虚构）：分析 2016-2024 年水稻冷害与根系微生物组文献的趋势、主题演化、代表作与空白。",
+  "search_protocol": {
+    "sources": [
+      "OpenAlex",
+      "Europe PMC"
+    ],
+    "date_range": "2016-2024",
+    "queries": [
+      "(rice OR Oryza) AND (chilling tolerance OR cold tolerance) AND (root microbiome OR rhizosphere microbiome)"
+    ],
+    "inclusion": "research articles, preprints, reviews, conference papers on rice cold stress and root microbiome",
+    "exclusion": "editorials, non-rice studies, no year information",
+    "retrieved_at": "2025-01-15"
+  },
+  "output_contract": [
+    "case_id",
+    "status",
+    "result",
+    "evidence",
+    "uncertainties",
+    "source_locations"
+  ],
+  "records": [
+    {
+      "id": "R1",
+      "title": "Chilling tolerance and rhizosphere microbiome of rice seedlings: a first survey",
+      "year": 2016,
+      "type": "journal-article",
+      "venue": "Plant Stress",
+      "keywords": [
+        "chilling tolerance",
+        "rhizosphere microbiome"
+      ],
+      "cited_by_count": 12,
+      "abstract": "First survey linking chilling tolerance phenotypes and rhizosphere microbiome in rice seedlings."
+    },
+    {
+      "id": "R2",
+      "title": "Low-temperature tolerance QTL revisited in a minor rice panel",
+      "year": 2017,
+      "type": "article",
+      "venue": "Field Crops Research",
+      "keywords": [
+        "low-temperature tolerance",
+        "MAS"
+      ],
+      "cited_by_count": 3,
+      "abstract": "A small panel QTL study; limited citations, early methodological contribution."
+    },
+    {
+      "id": "R3",
+      "title": "Root microbiota shifts under cold stress: a controlled seedling assay",
+      "year": 2018,
+      "type": "article",
+      "venue": "Rice Science",
+      "keywords": [
+        "root microbiota",
+        "chilling tolerance"
+      ],
+      "cited_by_count": 21,
+      "abstract": "Controlled seedling assay."
+    },
+    {
+      "id": "R4",
+      "title": "Chilling reduces root microbiome diversity in a two-season trial",
+      "year": 2019,
+      "type": "article",
+      "venue": "Environmental Microbiology",
+      "keywords": [
+        "root microbiome",
+        "cold tolerance"
+      ],
+      "cited_by_count": 30,
+      "abstract": "Two-season trial; diversity decreased."
+    },
+    {
+      "id": "R5",
+      "title": "A benchmark dataset for rice root microbiome under cold stress",
+      "year": 2022,
+      "online_year": 2021,
+      "type": "article",
+      "venue": "Scientific Data",
+      "keywords": [
+        "root microbiome",
+        "chilling tolerance"
+      ],
+      "cited_by_count": 44,
+      "abstract": "Benchmark dataset and pipeline."
+    },
+    {
+      "id": "R6",
+      "title": "Microbiome-mediated chilling tolerance: a review of hypotheses",
+      "year": 2020,
+      "type": "review",
+      "venue": "Trends in Plant Science",
+      "keywords": [
+        "cold tolerance",
+        "rhizosphere microbiome",
+        "transcriptomics"
+      ],
+      "cited_by_count": 58,
+      "abstract": "Review of hypotheses; mechanisms untested."
+    },
+    {
+      "id": "R7",
+      "title": "Transcriptomic and microbiome correlation under low-temperature stress",
+      "year": 2021,
+      "type": "article",
+      "venue": "BMC Genomics",
+      "keywords": [
+        "transcriptomics",
+        "chilling tolerance"
+      ],
+      "cited_by_count": 18,
+      "abstract": "Correlation only."
+    },
+    {
+      "id": "R8",
+      "title": "Preprint: marker-assisted selection for chilling tolerance in rice",
+      "year": 2021,
+      "type": "preprint",
+      "venue": "bioRxiv",
+      "keywords": [
+        "MAS",
+        "low-temperature tolerance"
+      ],
+      "cited_by_count": null,
+      "abstract": "Preprint."
+    },
+    {
+      "id": "R9",
+      "title": "No significant change in root microbiome diversity under field chilling: a single-site study",
+      "year": 2022,
+      "type": "article",
+      "venue": "Field Crops Research",
+      "keywords": [
+        "rhizosphere microbiome",
+        "cold tolerance"
+      ],
+      "cited_by_count": 8,
+      "abstract": "Single site; no significant change."
+    },
+    {
+      "id": "R10",
+      "title": "Conference abstract: cold tolerance loci and root microbiota",
+      "year": 2022,
+      "type": "conference-paper",
+      "venue": "Rice Genetics Symposium",
+      "keywords": [
+        "cold tolerance",
+        "root microbiota"
+      ],
+      "cited_by_count": 1,
+      "abstract": "Conference abstract."
+    },
+    {
+      "id": "R11",
+      "title": "Multi-year field validation of chilling tolerance and root microbiome",
+      "year": 2023,
+      "online_year": 2023,
+      "type": "article",
+      "venue": "New Phytologist",
+      "keywords": [
+        "chilling tolerance",
+        "root microbiome"
+      ],
+      "cited_by_count": 27,
+      "abstract": "Multi-year field validation."
+    },
+    {
+      "id": "R12",
+      "title": "Root microbiome assembly under cold stress: a greenhouse time series",
+      "year": 2024,
+      "type": "article",
+      "venue": "Plant Cell & Environment",
+      "keywords": [
+        "root microbiota",
+        "low-temperature tolerance"
+      ],
+      "cited_by_count": 5,
+      "abstract": "Greenhouse time series."
+    },
+    {
+      "id": "R13",
+      "title": "Preprint: field chilling and rhizosphere microbiome, a multi-site report",
+      "year": 2024,
+      "type": "preprint",
+      "venue": "bioRxiv",
+      "keywords": [
+        "rhizosphere microbiome",
+        "cold tolerance"
+      ],
+      "cited_by_count": 2,
+      "abstract": "Preprint, multi-site."
+    },
+    {
+      "id": "R14",
+      "title": "Editorial: rice stress biology in a changing climate",
+      "year": 2023,
+      "type": "editorial",
+      "venue": "Rice",
+      "keywords": [
+        "cold tolerance"
+      ],
+      "cited_by_count": 0,
+      "abstract": "Editorial, not a research study."
+    }
+  ]
+}

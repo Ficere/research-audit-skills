@@ -1,0 +1,48 @@
+{
+  "case_id": "<must equal input_manifest.json case_id>",
+  "task_summary": "<what materials were read and which reading tasks are requested, >=10 chars>",
+  "source_scope": {
+    "files": ["<material files actually read>"],
+    "notes": "<what was read fully / partially / not read; parse failures>"
+  },
+  "questions": [
+    {
+      "question_id": "Q1",
+      "type": "qa",
+      "text": "<task text from case.json/task.md>",
+      "source_hint": "task.md#1 or case.json#questions[0]",
+      "required_evidence": "verbatim quote + file + locator"
+    },
+    {
+      "question_id": "Q2",
+      "type": "extraction",
+      "text": "<...>",
+      "source_hint": "task.md#2",
+      "required_evidence": "structured fields + quotes"
+    },
+    {
+      "question_id": "Q3",
+      "type": "qa",
+      "text": "<...>"
+    },
+    {
+      "question_id": "Q4",
+      "type": "translation",
+      "text": "<...>"
+    },
+    {
+      "question_id": "Q5",
+      "type": "verification",
+      "text": "<...>"
+    },
+    {
+      "question_id": "Q6",
+      "type": "calculation",
+      "text": "<...>"
+    }
+  ],
+  "glossary": [
+    {"source_term": "<source term>", "target_term": "<fixed translation>", "note": "<basis>"}
+  ],
+  "uncertainties": ["<plan-level uncertainties>"]
+}

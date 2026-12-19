@@ -1,0 +1,292 @@
+{
+  "case_id": "SELF-DESIGN-01",
+  "objective": "评估内生菌接种（2 水平）× 盐浓度（3 水平）对小麦幼苗地上部干重与叶绿素含量的影响，并在 90 天、60,000 CNY 约束内完成。",
+  "testable_question": "在盐浓度为 0/100/200 mM 时，与不接种相比，内生菌接种能否提高小麦地上部干重 0.45 g 以上？",
+  "hypothesis": {
+    "statement": "接种内生菌在不加盐与盐胁迫条件下均能提高小麦地上部干重，且效应量至少为 0.45 g/株。",
+    "null": "接种与不接种的地上部干重均值差为 0。",
+    "alternative": "接种组地上部干重均值高于未接种组 0.45 g/株以上。",
+    "falsification": "若接种组相对未接种组的干重差 < 0.45 g 且 95% CI 跨 0，则假设被证否。"
+  },
+  "variables": {
+    "independent": [
+      {
+        "name": "inoculation",
+        "levels": [
+          "control",
+          "inoculated"
+        ],
+        "source_ref": "case.json#candidate_plans[1].factors[0]"
+      },
+      {
+        "name": "salt_mM",
+        "levels": [
+          0,
+          100,
+          200
+        ],
+        "unit": "mM",
+        "source_ref": "case.json#candidate_plans[1].factors[1]"
+      }
+    ],
+    "dependent": [
+      {
+        "name": "shoot_dry_biomass",
+        "metric": "shoot dry biomass per plant (g), day 21"
+      },
+      {
+        "name": "leaf_chlorophyll",
+        "metric": "SPAD reading, day 21"
+      }
+    ],
+    "controlled": [
+      {
+        "name": "genotype",
+        "how": "single cultivar (same seed lot)"
+      },
+      {
+        "name": "light_hours",
+        "how": "14 h/day in climate chamber"
+      },
+      {
+        "name": "chamber_temp_C",
+        "how": "22 °C"
+      }
+    ],
+    "randomization": "stratified by block (bench position), randomized within block with a fixed seed",
+    "blinding": "assay assessor blind to treatment labels; pots coded",
+    "blocking": "3 blocks control greenhouse bench position"
+  },
+  "controls": [
+    {
+      "name": "blank substrate (negative control)",
+      "role": "negative",
+      "n_per_group": 12,
+      "description": "pots with substrate only, no seedlings: checks contamination"
+    },
+    {
+      "name": "salt-free baseline",
+      "role": "baseline",
+      "n_per_group": 8,
+      "description": "0 mM NaCl with the same inoculation scheme: reference for salt effect"
+    }
+  ],
+  "recommended_plan": "v2",
+  "plan_verdicts": [
+    {
+      "plan_id": "v1",
+      "verdict": "infeasible",
+      "blocking_reasons": [
+        "samples required 42 < 48 (V3 samples_ge fails)",
+        "planned n=6 per group gives ~0.34 power < 0.80 (V4 power_ge fails)"
+      ]
+    },
+    {
+      "plan_id": "v2",
+      "verdict": "conditionally_feasible",
+      "conditions": [
+        "biosafety approval pending (10 d) must be obtained before inoculation",
+        "external spectrophotometer booking (5 d wait) must be reserved"
+      ]
+    },
+    {
+      "plan_id": "v3",
+      "verdict": "infeasible",
+      "blocking_reasons": [
+        "cost 87270 CNY exceeds 60000 limit (budget)",
+        "light_hours=18 outside domain [12,16]",
+        "biosafety approval not started",
+        "120 samples available < 144 required",
+        "only 1 control group < 2 required",
+        "randomization not specified (V9)"
+      ]
+    }
+  ],
+  "justification": {
+    "why": "v2 is the only plan that meets the pre-specified power (>=0.80), sample (>=48), control (>=2) and domain rules within budget and deadline; it stays conditional only on biosafety approval and the external instrument booking.",
+    "tradeoffs": [
+      "v2 costs ~23.4k CNY and ~46 d versus v1's smaller footprint, because v1 cannot reach 80% power or 48 samples",
+      "v3 buys a field extension but exceeds budget, violates the light domain and leaves controls/randomization unspecified"
+    ],
+    "comparison_matrix": [
+      {
+        "criterion": "cost (CNY)",
+        "v1": "11361",
+        "v2": "23394",
+        "v3": "96306"
+      },
+      {
+        "criterion": "total duration (d)",
+        "v1": "43",
+        "v2": "46",
+        "v3": ">90"
+      },
+      {
+        "criterion": "samples vs available",
+        "v1": "42 vs 48",
+        "v2": "156 vs 200",
+        "v3": "144 vs 120"
+      },
+      {
+        "criterion": "power at planned n",
+        "v1": "0.34",
+        "v2": "0.88",
+        "v3": "0.72"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "n": 1,
+      "name": "Prepare and autoclave substrate",
+      "action": "autoclave substrate, fill 240 pots in 3 bench blocks and label codes",
+      "parameters": "EQ-AUTOCLAVE; substrate bags 30",
+      "duration_days": 5
+    },
+    {
+      "n": 2,
+      "name": "Sow and raise seedlings",
+      "action": "sow uniform wheat seeds, thin to one seedling per pot, 14 h light / 22 °C",
+      "parameters": "light_hours=14; chamber_temp_C=22",
+      "duration_days": 10
+    },
+    {
+      "n": 3,
+      "name": "Inoculate",
+      "action": "apply endophyte inoculant to inoculated pots; apply blank carrier to controls; keep assessor blind",
+      "parameters": "inoculum_concentration_cfu_ml=5e6; 4 d",
+      "duration_days": 4
+    },
+    {
+      "n": 4,
+      "name": "Salt treatment",
+      "action": "irrigate with 0/100/200 mM NaCl solution for 3 d; randomize positions each block",
+      "parameters": "salt_mM ∈ {0,100,200}; 3 d",
+      "duration_days": 3
+    },
+    {
+      "n": 5,
+      "name": "Sample and assay",
+      "action": "harvest at day 21, record shoot dry biomass and SPAD, send coded samples to assay",
+      "parameters": "sampling_day=21; EQ-READER booking",
+      "duration_days": 2
+    }
+  ],
+  "decision_criteria": [
+    {
+      "metric": "shoot dry biomass difference (inoculated - control)",
+      "threshold": ">= 0.45 g/plant with 95% CI excluding 0",
+      "timepoint": "day 21",
+      "action_if_met": "support H1 and proceed to dose-response follow-up",
+      "action_if_not_met": "do not claim benefit; inspect block/contamination controls and re-power"
+    },
+    {
+      "metric": "contamination in blank substrate (negative control)",
+      "threshold": "0 contaminated pots",
+      "timepoint": "every 7 days",
+      "action_if_met": "continue",
+      "action_if_not_met": "discard affected block and repeat"
+    }
+  ],
+  "risks": [
+    {
+      "plan_id": "v2",
+      "risk": "biosafety approval delayed beyond 10 d",
+      "severity": "high",
+      "trigger": "approval not received by the planned inoculation date",
+      "mitigation": "submit paperwork before sowing",
+      "fallback": "run batch-1 subset only and extend timeline",
+      "escalation": "PI -> biosafety office",
+      "source_ref": "case.json#ethics"
+    },
+    {
+      "plan_id": "v2",
+      "risk": "contamination in one bench block",
+      "severity": "medium",
+      "trigger": "blank-substrate pots show growth or plates turn turbid",
+      "mitigation": "sterile technique, blank controls per block",
+      "fallback": "drop affected block and repeat with spare pots",
+      "escalation": "greenhouse manager"
+    },
+    {
+      "plan_id": "v2",
+      "risk": "external spectrophotometer unavailable",
+      "severity": "medium",
+      "trigger": "booking queue longer than 5 d",
+      "mitigation": "book early and confirm slot",
+      "fallback": "use backup lab or extend sampling within day 21-24",
+      "escalation": "facility manager"
+    }
+  ],
+  "confirmations": [
+    {
+      "item": "Biosafety / ethics approval",
+      "why": "required before inoculation; status pending with 10 d review",
+      "who": "institutional biosafety committee (PI submits)",
+      "status": "pending",
+      "condition_code": "C_ETHICS",
+      "source_ref": "case.json#ethics"
+    },
+    {
+      "item": "Spectrophotometer booking",
+      "why": "external shared instrument with 5 d booking wait",
+      "who": "facility manager",
+      "status": "needed",
+      "condition_code": "C_EQUIPMENT_EXTERNAL",
+      "source_ref": "case.json#resources[1]"
+    },
+    {
+      "item": "Greenhouse bench allocation",
+      "why": "3 blocks need bench space for ~30 d; not stated in contract",
+      "who": "greenhouse manager",
+      "status": "needed"
+    },
+    {
+      "item": "Seed lot germination check",
+      "why": "protocol assumes germination >= 80%",
+      "who": "research assistant",
+      "status": "needed",
+      "source_ref": "b0001"
+    }
+  ],
+  "safety": {
+    "hazards": [
+      "200 mM NaCl runoff (hypersaline waste)",
+      "biosafety level 1 live inoculant handling"
+    ],
+    "safety_measures": [
+      "collect salt runoff for disposal",
+      "gloves/lab coat, autoclave waste",
+      "label pots by code"
+    ],
+    "requires_training": [
+      "biosafety level 1 training",
+      "autoclave operation"
+    ],
+    "expert_confirmation": [
+      "biosafety officer for inoculant",
+      "greenhouse manager for bench safety"
+    ]
+  },
+  "custom_validation": [
+    {
+      "rule_id": "V10",
+      "pass": true,
+      "actual": "pots coded; assessor has no access to treatment key",
+      "note": "blinding implemented by coding; unblinding only after assay export",
+      "source_ref": "b0001"
+    }
+  ],
+  "missing_info": [
+    "greenhouse bench availability not stated in the contract",
+    "germination rate of the seed lot is assumed >= 80% (protocol)"
+  ],
+  "limitations": [
+    "effect-size assumption (delta 0.45, sd 0.5) comes from the supplied protocol; a pilot may be needed",
+    "timeline uses conservative parallel-wait assumptions; actual booking may differ",
+    "biosafety status is pending at analysis time; recommendation is conditional"
+  ],
+  "run_notes": {
+    "partial": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "SELF-READ-01",
+  "translations": [
+    {
+      "question_id": "Q4",
+      "source_quotes": [
+        "Seedlings were exposed to chilling stress at 10 °C for 7 d (n = 12 per group)."
+      ],
+      "translation": "幼苗在 10 °C 下经历 7 天低温胁迫（每组 n = 12）。",
+      "glossary": [
+        {
+          "source_term": "chilling stress",
+          "target_term": "低温胁迫"
+        },
+        {
+          "source_term": "alpha diversity",
+          "target_term": "α多样性"
+        }
+      ],
+      "status": "ok"
+    }
+  ]
+}

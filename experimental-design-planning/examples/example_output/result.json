@@ -1,0 +1,1079 @@
+{
+  "case_id": "SELF-DESIGN-01",
+  "status": "ok",
+  "generated_at": "2026-12-19T01:20:24Z",
+  "summary": "recommended v2 (conditionally_feasible); 3 candidates; 4 confirmations; 3 risks; validation_ok=True",
+  "recommended_plan": "v2",
+  "recommended_verdict": "conditionally_feasible",
+  "objective": "评估内生菌接种（2 水平）× 盐浓度（3 水平）对小麦幼苗地上部干重与叶绿素含量的影响，并在 90 天、60,000 CNY 约束内完成。",
+  "testable_question": "在盐浓度为 0/100/200 mM 时，与不接种相比，内生菌接种能否提高小麦地上部干重 0.45 g 以上？",
+  "hypothesis": {
+    "statement": "接种内生菌在不加盐与盐胁迫条件下均能提高小麦地上部干重，且效应量至少为 0.45 g/株。",
+    "null": "接种与不接种的地上部干重均值差为 0。",
+    "alternative": "接种组地上部干重均值高于未接种组 0.45 g/株以上。",
+    "falsification": "若接种组相对未接种组的干重差 < 0.45 g 且 95% CI 跨 0，则假设被证否。"
+  },
+  "variables": {
+    "independent": [
+      {
+        "name": "inoculation",
+        "levels": [
+          "control",
+          "inoculated"
+        ],
+        "source_ref": "case.json#candidate_plans[1].factors[0]"
+      },
+      {
+        "name": "salt_mM",
+        "levels": [
+          0,
+          100,
+          200
+        ],
+        "unit": "mM",
+        "source_ref": "case.json#candidate_plans[1].factors[1]"
+      }
+    ],
+    "dependent": [
+      {
+        "name": "shoot_dry_biomass",
+        "metric": "shoot dry biomass per plant (g), day 21"
+      },
+      {
+        "name": "leaf_chlorophyll",
+        "metric": "SPAD reading, day 21"
+      }
+    ],
+    "controlled": [
+      {
+        "name": "genotype",
+        "how": "single cultivar (same seed lot)"
+      },
+      {
+        "name": "light_hours",
+        "how": "14 h/day in climate chamber"
+      },
+      {
+        "name": "chamber_temp_C",
+        "how": "22 °C"
+      }
+    ],
+    "randomization": "stratified by block (bench position), randomized within block with a fixed seed",
+    "blinding": "assay assessor blind to treatment labels; pots coded",
+    "blocking": "3 blocks control greenhouse bench position"
+  },
+  "controls": [
+    {
+      "name": "blank substrate (negative control)",
+      "role": "negative",
+      "n_per_group": 12,
+      "description": "pots with substrate only, no seedlings: checks contamination"
+    },
+    {
+      "name": "salt-free baseline",
+      "role": "baseline",
+      "n_per_group": 8,
+      "description": "0 mM NaCl with the same inoculation scheme: reference for salt effect"
+    }
+  ],
+  "plan_verdicts": [
+    {
+      "plan_id": "v1",
+      "verdict": "infeasible",
+      "blocking_reasons": [
+        "samples required 42 < 48 (V3 samples_ge fails)",
+        "planned n=6 per group gives ~0.34 power < 0.80 (V4 power_ge fails)"
+      ]
+    },
+    {
+      "plan_id": "v2",
+      "verdict": "conditionally_feasible",
+      "conditions": [
+        "biosafety approval pending (10 d) must be obtained before inoculation",
+        "external spectrophotometer booking (5 d wait) must be reserved"
+      ]
+    },
+    {
+      "plan_id": "v3",
+      "verdict": "infeasible",
+      "blocking_reasons": [
+        "cost 87270 CNY exceeds 60000 limit (budget)",
+        "light_hours=18 outside domain [12,16]",
+        "biosafety approval not started",
+        "120 samples available < 144 required",
+        "only 1 control group < 2 required",
+        "randomization not specified (V9)"
+      ]
+    }
+  ],
+  "candidate_summary": [
+    {
+      "plan_id": "v1",
+      "label": "最小规模（2×3，6 重复，1 区组）",
+      "verdict": "infeasible",
+      "blockers": [
+        {
+          "code": "B_VALIDATION",
+          "msg": "required validation V3 (samples_ge) failed: actual=42.0 target=48.0"
+        },
+        {
+          "code": "B_VALIDATION",
+          "msg": "required validation V4 (power_ge) failed: actual=0.3444 target=0.8"
+        }
+      ],
+      "conditions": [
+        {
+          "code": "C_EQUIPMENT_EXTERNAL",
+          "msg": "equipment eq-reader is external: wait/procurement 5 d must be booked"
+        },
+        {
+          "code": "C_ETHICS",
+          "msg": "ethics approval required and status is pending: budget 10 d approval"
+        }
+      ],
+      "budget": {
+        "total": 11361.0,
+        "limit": 60000.0,
+        "within": true,
+        "currency": "CNY",
+        "delta": 48639.0
+      },
+      "timeline": {
+        "critical_path_days": 21.0,
+        "procurement_wait_days": 7.0,
+        "booking_wait_days_used": 5.0,
+        "ethics_approval_days": 10.0,
+        "total_days": 43.0,
+        "allowed_days": 90,
+        "within": true,
+        "slack_days": 47.0
+      },
+      "samples": {
+        "required": 42.0,
+        "available": 48.0,
+        "sufficient": true
+      },
+      "power": {
+        "required_n_per_group": 20,
+        "required_total": 46,
+        "achieved_power": 0.3444,
+        "adequate": false,
+        "target_power": 0.8
+      },
+      "parameters": {
+        "domains": [
+          {
+            "parameter": "inoculum_concentration_cfu_ml",
+            "value": 10000000.0,
+            "min": 1000000.0,
+            "max": 100000000.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[0]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "salt_mM",
+            "value": 200,
+            "min": null,
+            "max": null,
+            "allowed": [
+              0,
+              100,
+              200
+            ],
+            "source_ref": "case.json#parameter_domains[1]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "chamber_temp_C",
+            "value": 24,
+            "min": 20.0,
+            "max": 26.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[2]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "light_hours",
+            "value": 14,
+            "min": 12.0,
+            "max": 16.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[3]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "sampling_day",
+            "value": 21,
+            "min": 7.0,
+            "max": 30.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[4]",
+            "status": "pass",
+            "pass": true
+          }
+        ],
+        "all_pass": true,
+        "failed": [],
+        "not_specified": []
+      },
+      "validations": [
+        {
+          "rule_id": "V1",
+          "kind": "budget_le",
+          "text": "total cost must stay within the budget limit",
+          "target": 60000.0,
+          "source_ref": "case.json#required_validation[0]",
+          "actual": 11361.0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V2",
+          "kind": "timeline_le",
+          "text": "total duration must fit the 90-day window",
+          "target": 90,
+          "source_ref": "case.json#required_validation[1]",
+          "actual": 43.0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V3",
+          "kind": "samples_ge",
+          "text": "at least 48 samples are needed for the assay",
+          "target": 48.0,
+          "source_ref": "case.json#required_validation[2]",
+          "actual": 42.0,
+          "pass": false,
+          "status": "fail"
+        },
+        {
+          "rule_id": "V4",
+          "kind": "power_ge",
+          "text": "planned design must reach 80% power",
+          "target": 0.8,
+          "source_ref": "case.json#required_validation[3]",
+          "actual": 0.3444,
+          "pass": false,
+          "status": "fail"
+        },
+        {
+          "rule_id": "V5",
+          "kind": "param_in_domain",
+          "text": "every parameter must stay in its finite domain",
+          "target": null,
+          "source_ref": "case.json#required_validation[4]",
+          "actual": 0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V6",
+          "kind": "params_covered",
+          "text": "every finite-domain parameter must be set",
+          "target": null,
+          "source_ref": "case.json#required_validation[5]",
+          "actual": 0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V7",
+          "kind": "replicates_ge",
+          "text": "at least 6 replicates per group",
+          "target": 6.0,
+          "source_ref": "case.json#required_validation[6]",
+          "actual": 6.0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V8",
+          "kind": "controls_ge",
+          "text": "at least 2 control groups",
+          "target": 2.0,
+          "source_ref": "case.json#required_validation[7]",
+          "actual": 2,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V9",
+          "kind": "randomization_present",
+          "text": "randomization must be specified",
+          "target": null,
+          "source_ref": "case.json#required_validation[8]",
+          "actual": "randomized within bench",
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V10",
+          "kind": "assessor_blinding",
+          "text": "assay assessor must be blinded to treatment labels (custom local rule)",
+          "target": null,
+          "source_ref": "case.json#required_validation[9]",
+          "status": "manual",
+          "note": "kind not evaluated by design_calc; provide design_review.custom_validation for this rule_id"
+        }
+      ],
+      "controls": {
+        "count": 2,
+        "roles": [
+          "negative",
+          "baseline"
+        ],
+        "has_negative_control": true,
+        "min_controls_required": 2.0
+      },
+      "ethics": {
+        "required": true,
+        "status": "pending",
+        "approval_days": 10.0
+      }
+    },
+    {
+      "plan_id": "v2",
+      "label": "中等规模（2×3，8 重复，3 区组）",
+      "verdict": "conditionally_feasible",
+      "blockers": [],
+      "conditions": [
+        {
+          "code": "C_EQUIPMENT_EXTERNAL",
+          "msg": "equipment eq-reader is external: wait/procurement 5 d must be booked"
+        },
+        {
+          "code": "C_ETHICS",
+          "msg": "ethics approval required and status is pending: budget 10 d approval"
+        }
+      ],
+      "budget": {
+        "total": 23394.0,
+        "limit": 60000.0,
+        "within": true,
+        "currency": "CNY",
+        "delta": 36606.0
+      },
+      "timeline": {
+        "critical_path_days": 24.0,
+        "procurement_wait_days": 7.0,
+        "booking_wait_days_used": 5.0,
+        "ethics_approval_days": 10.0,
+        "total_days": 46.0,
+        "allowed_days": 90,
+        "within": true,
+        "slack_days": 44.0
+      },
+      "samples": {
+        "required": 156.0,
+        "available": 200.0,
+        "sufficient": true
+      },
+      "power": {
+        "required_n_per_group": 20,
+        "required_total": 46,
+        "achieved_power": 0.8765,
+        "adequate": true,
+        "target_power": 0.8
+      },
+      "parameters": {
+        "domains": [
+          {
+            "parameter": "inoculum_concentration_cfu_ml",
+            "value": 5000000.0,
+            "min": 1000000.0,
+            "max": 100000000.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[0]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "salt_mM",
+            "value": 200,
+            "min": null,
+            "max": null,
+            "allowed": [
+              0,
+              100,
+              200
+            ],
+            "source_ref": "case.json#parameter_domains[1]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "chamber_temp_C",
+            "value": 22,
+            "min": 20.0,
+            "max": 26.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[2]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "light_hours",
+            "value": 14,
+            "min": 12.0,
+            "max": 16.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[3]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "sampling_day",
+            "value": 21,
+            "min": 7.0,
+            "max": 30.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[4]",
+            "status": "pass",
+            "pass": true
+          }
+        ],
+        "all_pass": true,
+        "failed": [],
+        "not_specified": []
+      },
+      "validations": [
+        {
+          "rule_id": "V1",
+          "kind": "budget_le",
+          "text": "total cost must stay within the budget limit",
+          "target": 60000.0,
+          "source_ref": "case.json#required_validation[0]",
+          "actual": 23394.0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V2",
+          "kind": "timeline_le",
+          "text": "total duration must fit the 90-day window",
+          "target": 90,
+          "source_ref": "case.json#required_validation[1]",
+          "actual": 46.0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V3",
+          "kind": "samples_ge",
+          "text": "at least 48 samples are needed for the assay",
+          "target": 48.0,
+          "source_ref": "case.json#required_validation[2]",
+          "actual": 156.0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V4",
+          "kind": "power_ge",
+          "text": "planned design must reach 80% power",
+          "target": 0.8,
+          "source_ref": "case.json#required_validation[3]",
+          "actual": 0.8765,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V5",
+          "kind": "param_in_domain",
+          "text": "every parameter must stay in its finite domain",
+          "target": null,
+          "source_ref": "case.json#required_validation[4]",
+          "actual": 0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V6",
+          "kind": "params_covered",
+          "text": "every finite-domain parameter must be set",
+          "target": null,
+          "source_ref": "case.json#required_validation[5]",
+          "actual": 0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V7",
+          "kind": "replicates_ge",
+          "text": "at least 6 replicates per group",
+          "target": 6.0,
+          "source_ref": "case.json#required_validation[6]",
+          "actual": 24.0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V8",
+          "kind": "controls_ge",
+          "text": "at least 2 control groups",
+          "target": 2.0,
+          "source_ref": "case.json#required_validation[7]",
+          "actual": 2,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V9",
+          "kind": "randomization_present",
+          "text": "randomization must be specified",
+          "target": null,
+          "source_ref": "case.json#required_validation[8]",
+          "actual": "stratified by block, randomized within block (R seed 2027)",
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V10",
+          "kind": "assessor_blinding",
+          "text": "assay assessor must be blinded to treatment labels (custom local rule)",
+          "target": null,
+          "source_ref": "case.json#required_validation[9]",
+          "status": "manual",
+          "note": "kind not evaluated by design_calc; provide design_review.custom_validation for this rule_id"
+        }
+      ],
+      "controls": {
+        "count": 2,
+        "roles": [
+          "negative",
+          "baseline"
+        ],
+        "has_negative_control": true,
+        "min_controls_required": 2.0
+      },
+      "ethics": {
+        "required": true,
+        "status": "pending",
+        "approval_days": 10.0
+      }
+    },
+    {
+      "plan_id": "v3",
+      "label": "田间扩展（2×3，6 重复，4 区组，含田间许可）",
+      "verdict": "infeasible",
+      "blockers": [
+        {
+          "code": "B_BUDGET",
+          "msg": "budget total 96306.00 CNY exceeds limit 60000.00"
+        },
+        {
+          "code": "B_ETHICS",
+          "msg": "ethics approval required and status is not_started"
+        },
+        {
+          "code": "B_SAMPLES",
+          "msg": "samples required 144 > available 120"
+        },
+        {
+          "code": "B_PARAM",
+          "msg": "parameter light_hours=18 outside domain (min=12.0, max=16.0, allowed=None)"
+        },
+        {
+          "code": "B_CONTROLS",
+          "msg": "controls required >= 2, plan specifies 1"
+        },
+        {
+          "code": "B_RISK",
+          "msg": "high-severity risk without fallback: ['field permit rejected']"
+        },
+        {
+          "code": "B_VALIDATION",
+          "msg": "required validation V1 (budget_le) failed: actual=96306.0 target=60000.0"
+        },
+        {
+          "code": "B_VALIDATION",
+          "msg": "required validation V5 (param_in_domain) failed: actual=1 target=None"
+        },
+        {
+          "code": "B_VALIDATION",
+          "msg": "required validation V8 (controls_ge) failed: actual=1 target=2.0"
+        },
+        {
+          "code": "B_VALIDATION",
+          "msg": "required validation V9 (randomization_present) failed: actual=none target=None"
+        }
+      ],
+      "conditions": [
+        {
+          "code": "C_EQUIPMENT_EXTERNAL",
+          "msg": "equipment eq-reader is external: wait/procurement 5 d must be booked"
+        }
+      ],
+      "budget": {
+        "total": 96306.0,
+        "limit": 60000.0,
+        "within": false,
+        "currency": "CNY",
+        "delta": -36306.0
+      },
+      "timeline": {
+        "critical_path_days": 30.0,
+        "procurement_wait_days": 20.0,
+        "booking_wait_days_used": 5.0,
+        "ethics_approval_days": 14.0,
+        "total_days": 69.0,
+        "allowed_days": 90,
+        "within": true,
+        "slack_days": 21.0
+      },
+      "samples": {
+        "required": 144.0,
+        "available": 120.0,
+        "sufficient": false
+      },
+      "power": {
+        "required_n_per_group": 20,
+        "required_total": 46,
+        "achieved_power": 0.8765,
+        "adequate": true,
+        "target_power": 0.8
+      },
+      "parameters": {
+        "domains": [
+          {
+            "parameter": "inoculum_concentration_cfu_ml",
+            "value": 5000000.0,
+            "min": 1000000.0,
+            "max": 100000000.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[0]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "salt_mM",
+            "value": 200,
+            "min": null,
+            "max": null,
+            "allowed": [
+              0,
+              100,
+              200
+            ],
+            "source_ref": "case.json#parameter_domains[1]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "chamber_temp_C",
+            "value": 24,
+            "min": 20.0,
+            "max": 26.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[2]",
+            "status": "pass",
+            "pass": true
+          },
+          {
+            "parameter": "light_hours",
+            "value": 18,
+            "min": 12.0,
+            "max": 16.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[3]",
+            "status": "fail",
+            "pass": false
+          },
+          {
+            "parameter": "sampling_day",
+            "value": 21,
+            "min": 7.0,
+            "max": 30.0,
+            "allowed": null,
+            "source_ref": "case.json#parameter_domains[4]",
+            "status": "pass",
+            "pass": true
+          }
+        ],
+        "all_pass": false,
+        "failed": [
+          "light_hours"
+        ],
+        "not_specified": []
+      },
+      "validations": [
+        {
+          "rule_id": "V1",
+          "kind": "budget_le",
+          "text": "total cost must stay within the budget limit",
+          "target": 60000.0,
+          "source_ref": "case.json#required_validation[0]",
+          "actual": 96306.0,
+          "pass": false,
+          "status": "fail"
+        },
+        {
+          "rule_id": "V2",
+          "kind": "timeline_le",
+          "text": "total duration must fit the 90-day window",
+          "target": 90,
+          "source_ref": "case.json#required_validation[1]",
+          "actual": 69.0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V3",
+          "kind": "samples_ge",
+          "text": "at least 48 samples are needed for the assay",
+          "target": 48.0,
+          "source_ref": "case.json#required_validation[2]",
+          "actual": 144.0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V4",
+          "kind": "power_ge",
+          "text": "planned design must reach 80% power",
+          "target": 0.8,
+          "source_ref": "case.json#required_validation[3]",
+          "actual": 0.8765,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V5",
+          "kind": "param_in_domain",
+          "text": "every parameter must stay in its finite domain",
+          "target": null,
+          "source_ref": "case.json#required_validation[4]",
+          "actual": 1,
+          "pass": false,
+          "status": "fail"
+        },
+        {
+          "rule_id": "V6",
+          "kind": "params_covered",
+          "text": "every finite-domain parameter must be set",
+          "target": null,
+          "source_ref": "case.json#required_validation[5]",
+          "actual": 0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V7",
+          "kind": "replicates_ge",
+          "text": "at least 6 replicates per group",
+          "target": 6.0,
+          "source_ref": "case.json#required_validation[6]",
+          "actual": 24.0,
+          "pass": true,
+          "status": "pass"
+        },
+        {
+          "rule_id": "V8",
+          "kind": "controls_ge",
+          "text": "at least 2 control groups",
+          "target": 2.0,
+          "source_ref": "case.json#required_validation[7]",
+          "actual": 1,
+          "pass": false,
+          "status": "fail"
+        },
+        {
+          "rule_id": "V9",
+          "kind": "randomization_present",
+          "text": "randomization must be specified",
+          "target": null,
+          "source_ref": "case.json#required_validation[8]",
+          "actual": "none",
+          "pass": false,
+          "status": "fail"
+        },
+        {
+          "rule_id": "V10",
+          "kind": "assessor_blinding",
+          "text": "assay assessor must be blinded to treatment labels (custom local rule)",
+          "target": null,
+          "source_ref": "case.json#required_validation[9]",
+          "status": "manual",
+          "note": "kind not evaluated by design_calc; provide design_review.custom_validation for this rule_id"
+        }
+      ],
+      "controls": {
+        "count": 1,
+        "roles": [
+          "baseline"
+        ],
+        "has_negative_control": true,
+        "min_controls_required": 2.0
+      },
+      "ethics": {
+        "required": true,
+        "status": "not_started",
+        "approval_days": 14.0
+      }
+    }
+  ],
+  "key_calculations": {
+    "budget": {
+      "total": 23394.0,
+      "limit": 60000.0,
+      "within": true,
+      "currency": "CNY",
+      "delta": 36606.0
+    },
+    "timeline": {
+      "total_days": 46.0,
+      "allowed_days": 90,
+      "within": true,
+      "slack_days": 44.0,
+      "critical_path_days": 24.0,
+      "procurement_wait_days": 7.0,
+      "booking_wait_days_used": 5.0,
+      "ethics_approval_days": 10.0
+    },
+    "samples": {
+      "required": 156.0,
+      "available": 200.0,
+      "sufficient": true
+    },
+    "power": {
+      "required_n_per_group": 20,
+      "required_n_per_group_dropout_adjusted": 23,
+      "required_total": 46,
+      "achieved_power": 0.8765,
+      "adequate": true
+    },
+    "validations": [
+      {
+        "rule_id": "V1",
+        "kind": "budget_le",
+        "text": "total cost must stay within the budget limit",
+        "target": 60000.0,
+        "source_ref": "case.json#required_validation[0]",
+        "actual": 23394.0,
+        "pass": true,
+        "status": "pass"
+      },
+      {
+        "rule_id": "V2",
+        "kind": "timeline_le",
+        "text": "total duration must fit the 90-day window",
+        "target": 90,
+        "source_ref": "case.json#required_validation[1]",
+        "actual": 46.0,
+        "pass": true,
+        "status": "pass"
+      },
+      {
+        "rule_id": "V3",
+        "kind": "samples_ge",
+        "text": "at least 48 samples are needed for the assay",
+        "target": 48.0,
+        "source_ref": "case.json#required_validation[2]",
+        "actual": 156.0,
+        "pass": true,
+        "status": "pass"
+      },
+      {
+        "rule_id": "V4",
+        "kind": "power_ge",
+        "text": "planned design must reach 80% power",
+        "target": 0.8,
+        "source_ref": "case.json#required_validation[3]",
+        "actual": 0.8765,
+        "pass": true,
+        "status": "pass"
+      },
+      {
+        "rule_id": "V5",
+        "kind": "param_in_domain",
+        "text": "every parameter must stay in its finite domain",
+        "target": null,
+        "source_ref": "case.json#required_validation[4]",
+        "actual": 0,
+        "pass": true,
+        "status": "pass"
+      },
+      {
+        "rule_id": "V6",
+        "kind": "params_covered",
+        "text": "every finite-domain parameter must be set",
+        "target": null,
+        "source_ref": "case.json#required_validation[5]",
+        "actual": 0,
+        "pass": true,
+        "status": "pass"
+      },
+      {
+        "rule_id": "V7",
+        "kind": "replicates_ge",
+        "text": "at least 6 replicates per group",
+        "target": 6.0,
+        "source_ref": "case.json#required_validation[6]",
+        "actual": 24.0,
+        "pass": true,
+        "status": "pass"
+      },
+      {
+        "rule_id": "V8",
+        "kind": "controls_ge",
+        "text": "at least 2 control groups",
+        "target": 2.0,
+        "source_ref": "case.json#required_validation[7]",
+        "actual": 2,
+        "pass": true,
+        "status": "pass"
+      },
+      {
+        "rule_id": "V9",
+        "kind": "randomization_present",
+        "text": "randomization must be specified",
+        "target": null,
+        "source_ref": "case.json#required_validation[8]",
+        "actual": "stratified by block, randomized within block (R seed 2027)",
+        "pass": true,
+        "status": "pass"
+      },
+      {
+        "rule_id": "V10",
+        "kind": "assessor_blinding",
+        "text": "assay assessor must be blinded to treatment labels (custom local rule)",
+        "target": null,
+        "source_ref": "case.json#required_validation[9]",
+        "status": "manual",
+        "note": "kind not evaluated by design_calc; provide design_review.custom_validation for this rule_id"
+      }
+    ]
+  },
+  "design_plan": {
+    "steps_count": 5,
+    "decision_criteria_count": 2
+  },
+  "risks": [
+    {
+      "plan_id": "v2",
+      "risk": "biosafety approval delayed beyond 10 d",
+      "severity": "high",
+      "trigger": "approval not received by the planned inoculation date",
+      "mitigation": "submit paperwork before sowing",
+      "fallback": "run batch-1 subset only and extend timeline",
+      "escalation": "PI -> biosafety office",
+      "source_ref": "case.json#ethics"
+    },
+    {
+      "plan_id": "v2",
+      "risk": "contamination in one bench block",
+      "severity": "medium",
+      "trigger": "blank-substrate pots show growth or plates turn turbid",
+      "mitigation": "sterile technique, blank controls per block",
+      "fallback": "drop affected block and repeat with spare pots",
+      "escalation": "greenhouse manager"
+    },
+    {
+      "plan_id": "v2",
+      "risk": "external spectrophotometer unavailable",
+      "severity": "medium",
+      "trigger": "booking queue longer than 5 d",
+      "mitigation": "book early and confirm slot",
+      "fallback": "use backup lab or extend sampling within day 21-24",
+      "escalation": "facility manager"
+    }
+  ],
+  "safety": {
+    "hazards": [
+      "200 mM NaCl runoff (hypersaline waste)",
+      "biosafety level 1 live inoculant handling"
+    ],
+    "safety_measures": [
+      "collect salt runoff for disposal",
+      "gloves/lab coat, autoclave waste",
+      "label pots by code"
+    ],
+    "requires_training": [
+      "biosafety level 1 training",
+      "autoclave operation"
+    ],
+    "expert_confirmation": [
+      "biosafety officer for inoculant",
+      "greenhouse manager for bench safety"
+    ]
+  },
+  "confirmations": [
+    {
+      "item": "Biosafety / ethics approval",
+      "why": "required before inoculation; status pending with 10 d review",
+      "who": "institutional biosafety committee (PI submits)",
+      "status": "pending",
+      "condition_code": "C_ETHICS",
+      "source_ref": "case.json#ethics"
+    },
+    {
+      "item": "Spectrophotometer booking",
+      "why": "external shared instrument with 5 d booking wait",
+      "who": "facility manager",
+      "status": "needed",
+      "condition_code": "C_EQUIPMENT_EXTERNAL",
+      "source_ref": "case.json#resources[1]"
+    },
+    {
+      "item": "Greenhouse bench allocation",
+      "why": "3 blocks need bench space for ~30 d; not stated in contract",
+      "who": "greenhouse manager",
+      "status": "needed"
+    },
+    {
+      "item": "Seed lot germination check",
+      "why": "protocol assumes germination >= 80%",
+      "who": "research assistant",
+      "status": "needed",
+      "source_ref": "b0001"
+    }
+  ],
+  "missing_info": [
+    "greenhouse bench availability not stated in the contract",
+    "germination rate of the seed lot is assumed >= 80% (protocol)"
+  ],
+  "limitations": [
+    "effect-size assumption (delta 0.45, sd 0.5) comes from the supplied protocol; a pilot may be needed",
+    "timeline uses conservative parallel-wait assumptions; actual booking may differ",
+    "biosafety status is pending at analysis time; recommendation is conditional"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "path": "protocol.txt",
+      "kind": null,
+      "blocks": null
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "n_errors": 0,
+    "n_warnings": 2,
+    "errors": []
+  },
+  "run": {
+    "case_id": "SELF-DESIGN-01",
+    "generated_at": "2026-12-19T01:20:24Z",
+    "n_candidates": 3,
+    "n_documents": 1,
+    "n_blocks": 2
+  },
+  "outputs": {
+    "case_id": "result.json",
+    "status": "result.json",
+    "result": "result.json",
+    "evidence": "evidence.json",
+    "uncertainties": "design_report.md",
+    "source_locations": "evidence.json"
+  },
+  "result": "result.json",
+  "evidence": "evidence.json",
+  "uncertainties": "design_report.md",
+  "source_locations": "evidence.json"
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "SELF-READ-01",
+  "items": [
+    {
+      "question_id": "Q3",
+      "status": "unanswerable",
+      "reason": "Paper A 明确写 The cost of the cold treatment was not reported，PDF 附录也写明 No cost data were reported；其余材料不含费用信息。",
+      "searched_scope": {
+        "files": [
+          "paper_a.txt",
+          "paper_b.txt",
+          "table_c.csv",
+          "appendix.pdf"
+        ],
+        "queries": [
+          "cost",
+          "price",
+          "budget",
+          "fee",
+          "费用"
+        ]
+      },
+      "caveats": []
+    }
+  ],
+  "uncertainties": [
+    "Paper A 与 Paper B 的试验设计不同，无法判断差异来源。"
+  ],
+  "conflicts": [],
+  "limitations": [],
+  "material_errors": [],
+  "run_notes": {
+    "partial": false
+  }
+}

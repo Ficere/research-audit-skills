@@ -1,0 +1,13 @@
+# Paper A (synthetic): Chilling stress and root microbiome of rice seedlings
+
+## Methods
+
+Rice (Oryza sativa cv. Nipponbare) seedlings were exposed to chilling stress at 10 °C for 7 d in a growth chamber; a field trial at two sites was conducted in 2021 and 2022.
+
+Seedlings were exposed to chilling stress at 10 °C for 7 d (n = 12 per group).
+
+## Results
+
+Alpha diversity (Shannon index) decreased from 4.21 ± 0.18 to 3.02 ± 0.21 (n = 12 per group, p = 0.003).
+
+The cost of the cold treatment was not reported.

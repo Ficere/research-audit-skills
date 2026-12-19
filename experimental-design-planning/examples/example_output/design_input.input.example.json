@@ -1,0 +1,606 @@
+{
+  "case_id": "SELF-DESIGN-01",
+  "objective": "评估内生菌接种（2 水平）× 盐浓度（3 水平）对小麦幼苗地上部干重与叶绿素含量的影响，并在 90 天、60,000 CNY 约束内完成。",
+  "research_question": "与不接种相比，内生菌接种能否在盐胁迫下提高小麦地上部干重，且效应量在计划样本量下可被检测？",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "protocol.txt",
+      "path": "protocol.txt",
+      "source_ref": "case.json#sources[0]"
+    }
+  ],
+  "contracts": {
+    "currency": "CNY",
+    "overhead_rate": 0.05,
+    "budget": {
+      "limit": 60000,
+      "currency": "CNY",
+      "overhead_rate": 0.05,
+      "source_ref": "case.json#budget"
+    },
+    "deadline": {
+      "start_date": "2027-01-04",
+      "end_date": "2027-04-03",
+      "source_ref": "case.json#deadline"
+    },
+    "resources": [
+      {
+        "equipment_id": "EQ-CHAMBER",
+        "name": "climate chamber",
+        "status": "available",
+        "booking_wait_days": 2,
+        "source_ref": "case.json#resources[0]"
+      },
+      {
+        "equipment_id": "EQ-READER",
+        "name": "spectrophotometer (shared)",
+        "status": "external",
+        "booking_wait_days": 5,
+        "source_ref": "case.json#resources[1]"
+      },
+      {
+        "equipment_id": "EQ-AUTOCLAVE",
+        "name": "autoclave",
+        "status": "available",
+        "booking_wait_days": 0,
+        "source_ref": "case.json#resources[2]"
+      }
+    ],
+    "ethics": {
+      "required": true,
+      "status": "pending",
+      "approval_days": 10,
+      "source_ref": "case.json#ethics"
+    }
+  },
+  "parameter_domains": [
+    {
+      "parameter": "inoculum_concentration_cfu_ml",
+      "min": 1000000,
+      "max": 100000000,
+      "source_ref": "case.json#parameter_domains[0]"
+    },
+    {
+      "parameter": "salt_mM",
+      "allowed": [
+        0,
+        100,
+        200
+      ],
+      "source_ref": "case.json#parameter_domains[1]"
+    },
+    {
+      "parameter": "chamber_temp_C",
+      "min": 20,
+      "max": 26,
+      "source_ref": "case.json#parameter_domains[2]"
+    },
+    {
+      "parameter": "light_hours",
+      "min": 12,
+      "max": 16,
+      "source_ref": "case.json#parameter_domains[3]"
+    },
+    {
+      "parameter": "sampling_day",
+      "min": 7,
+      "max": 30,
+      "source_ref": "case.json#parameter_domains[4]"
+    }
+  ],
+  "required_validation": [
+    {
+      "rule_id": "V1",
+      "kind": "budget_le",
+      "text": "total cost must stay within the budget limit",
+      "source_ref": "case.json#required_validation[0]"
+    },
+    {
+      "rule_id": "V2",
+      "kind": "timeline_le",
+      "text": "total duration must fit the 90-day window",
+      "source_ref": "case.json#required_validation[1]"
+    },
+    {
+      "rule_id": "V3",
+      "kind": "samples_ge",
+      "target": 48,
+      "text": "at least 48 samples are needed for the assay",
+      "source_ref": "case.json#required_validation[2]"
+    },
+    {
+      "rule_id": "V4",
+      "kind": "power_ge",
+      "target": 0.8,
+      "text": "planned design must reach 80% power",
+      "source_ref": "case.json#required_validation[3]"
+    },
+    {
+      "rule_id": "V5",
+      "kind": "param_in_domain",
+      "text": "every parameter must stay in its finite domain",
+      "source_ref": "case.json#required_validation[4]"
+    },
+    {
+      "rule_id": "V6",
+      "kind": "params_covered",
+      "text": "every finite-domain parameter must be set",
+      "source_ref": "case.json#required_validation[5]"
+    },
+    {
+      "rule_id": "V7",
+      "kind": "replicates_ge",
+      "target": 6,
+      "text": "at least 6 replicates per group",
+      "source_ref": "case.json#required_validation[6]"
+    },
+    {
+      "rule_id": "V8",
+      "kind": "controls_ge",
+      "target": 2,
+      "text": "at least 2 control groups",
+      "source_ref": "case.json#required_validation[7]"
+    },
+    {
+      "rule_id": "V9",
+      "kind": "randomization_present",
+      "text": "randomization must be specified",
+      "source_ref": "case.json#required_validation[8]"
+    },
+    {
+      "rule_id": "V10",
+      "kind": "assessor_blinding",
+      "text": "assay assessor must be blinded to treatment labels (custom local rule)",
+      "source_ref": "case.json#required_validation[9]"
+    }
+  ],
+  "design_requirements": {
+    "effect_size": {
+      "type": "two_group_mean",
+      "delta": 0.45,
+      "sd": 0.5,
+      "groups": 2
+    },
+    "alpha": 0.05,
+    "power": 0.8,
+    "dropout_rate": 0.1,
+    "min_controls": 2
+  },
+  "assumptions": [
+    "procurement and equipment booking waits are assumed parallel to ethics review; the conservative max of booking waits is used",
+    "overhead 5% applies to priced line items only"
+  ],
+  "missing_info": [
+    "greenhouse bench availability must be confirmed with the facility manager"
+  ],
+  "candidates": [
+    {
+      "plan_id": "v1",
+      "label": "最小规模（2×3，6 重复，1 区组）",
+      "factors": [
+        {
+          "name": "inoculation",
+          "levels": [
+            "control",
+            "inoculated"
+          ]
+        },
+        {
+          "name": "salt_mM",
+          "levels": [
+            0,
+            100,
+            200
+          ]
+        }
+      ],
+      "replicates_per_group": 6,
+      "blocks": 1,
+      "parameters": {
+        "inoculum_concentration_cfu_ml": 10000000.0,
+        "salt_mM": 200,
+        "chamber_temp_C": 24,
+        "light_hours": 14,
+        "sampling_day": 21
+      },
+      "sample_availability": {
+        "available": 48,
+        "unit": "pots"
+      },
+      "line_items": [
+        {
+          "item": "wheat seeds (bag)",
+          "qty": 10,
+          "unit_price": 500,
+          "lead_time_days": 3
+        },
+        {
+          "item": "pots",
+          "qty": 60,
+          "unit_price": 2,
+          "lead_time_days": 2
+        },
+        {
+          "item": "endophyte inoculant",
+          "qty": 1,
+          "unit_price": 300,
+          "lead_time_days": 5
+        },
+        {
+          "item": "substrate (bag)",
+          "qty": 10,
+          "unit_price": 40,
+          "lead_time_days": 4
+        },
+        {
+          "item": "chlorophyll assay kit",
+          "qty": 2,
+          "unit_price": 2500,
+          "lead_time_days": 7,
+          "equipment_id": "EQ-READER"
+        }
+      ],
+      "steps": [
+        {
+          "name": "prepare substrate",
+          "duration_days": 5,
+          "equipment_id": "EQ-AUTOCLAVE"
+        },
+        {
+          "name": "sow and raise seedlings",
+          "duration_days": 10,
+          "depends_on": [
+            "prepare substrate"
+          ]
+        },
+        {
+          "name": "inoculate",
+          "duration_days": 3,
+          "depends_on": [
+            "sow and raise seedlings"
+          ],
+          "equipment_id": "EQ-CHAMBER"
+        },
+        {
+          "name": "salt treatment",
+          "duration_days": 2,
+          "depends_on": [
+            "inoculate"
+          ],
+          "equipment_id": "EQ-CHAMBER"
+        },
+        {
+          "name": "sample and assay",
+          "duration_days": 1,
+          "depends_on": [
+            "salt treatment"
+          ],
+          "equipment_id": "EQ-READER"
+        }
+      ],
+      "control_groups": [
+        {
+          "name": "blank substrate",
+          "role": "negative",
+          "n": 6,
+          "separate": true
+        },
+        {
+          "name": "salt-free baseline",
+          "role": "baseline",
+          "n": 6,
+          "included_in_conditions": true
+        }
+      ],
+      "variables": {
+        "randomization": "randomized within bench",
+        "blinding": "not implemented"
+      },
+      "risks": [
+        {
+          "risk": "contamination in one batch",
+          "severity": "medium",
+          "fallback": "repeat the affected batch"
+        },
+        {
+          "risk": "seed germination below 80%",
+          "severity": "low",
+          "fallback": "resow from spare seed"
+        }
+      ],
+      "ethics": {
+        "required": true,
+        "status": "pending",
+        "approval_days": 10
+      },
+      "source_ref": "case.json#candidate_plans[0]"
+    },
+    {
+      "plan_id": "v2",
+      "label": "中等规模（2×3，8 重复，3 区组）",
+      "factors": [
+        {
+          "name": "inoculation",
+          "levels": [
+            "control",
+            "inoculated"
+          ]
+        },
+        {
+          "name": "salt_mM",
+          "levels": [
+            0,
+            100,
+            200
+          ]
+        }
+      ],
+      "replicates_per_group": 8,
+      "blocks": 3,
+      "parameters": {
+        "inoculum_concentration_cfu_ml": 5000000.0,
+        "salt_mM": 200,
+        "chamber_temp_C": 22,
+        "light_hours": 14,
+        "sampling_day": 21
+      },
+      "sample_availability": {
+        "available": 200,
+        "unit": "pots"
+      },
+      "line_items": [
+        {
+          "item": "wheat seeds (bag)",
+          "qty": 20,
+          "unit_price": 500,
+          "lead_time_days": 3
+        },
+        {
+          "item": "pots",
+          "qty": 240,
+          "unit_price": 2,
+          "lead_time_days": 2
+        },
+        {
+          "item": "endophyte inoculant",
+          "qty": 2,
+          "unit_price": 300,
+          "lead_time_days": 5
+        },
+        {
+          "item": "substrate (bag)",
+          "qty": 30,
+          "unit_price": 40,
+          "lead_time_days": 4
+        },
+        {
+          "item": "chlorophyll assay kit",
+          "qty": 4,
+          "unit_price": 2500,
+          "lead_time_days": 7,
+          "equipment_id": "EQ-READER"
+        }
+      ],
+      "steps": [
+        {
+          "name": "prepare substrate",
+          "duration_days": 5,
+          "equipment_id": "EQ-AUTOCLAVE"
+        },
+        {
+          "name": "sow and raise seedlings",
+          "duration_days": 10,
+          "depends_on": [
+            "prepare substrate"
+          ]
+        },
+        {
+          "name": "inoculate",
+          "duration_days": 4,
+          "depends_on": [
+            "sow and raise seedlings"
+          ],
+          "equipment_id": "EQ-CHAMBER"
+        },
+        {
+          "name": "salt treatment",
+          "duration_days": 3,
+          "depends_on": [
+            "inoculate"
+          ],
+          "equipment_id": "EQ-CHAMBER"
+        },
+        {
+          "name": "sample and assay",
+          "duration_days": 2,
+          "depends_on": [
+            "salt treatment"
+          ],
+          "equipment_id": "EQ-READER"
+        }
+      ],
+      "control_groups": [
+        {
+          "name": "blank substrate",
+          "role": "negative",
+          "n": 12,
+          "separate": true
+        },
+        {
+          "name": "salt-free baseline",
+          "role": "baseline",
+          "n": 8,
+          "included_in_conditions": true
+        }
+      ],
+      "variables": {
+        "randomization": "stratified by block, randomized within block (R seed 2027)",
+        "blinding": "assessor blind to treatment codes"
+      },
+      "risks": [
+        {
+          "risk": "biosafety approval delayed",
+          "severity": "high",
+          "fallback": "start with approved batch-1 subset",
+          "escalation": "PI + biosafety office"
+        },
+        {
+          "risk": "contamination in one block",
+          "severity": "medium",
+          "fallback": "drop affected block and re-run with spare pots"
+        },
+        {
+          "risk": "external spectrophotometer queue",
+          "severity": "medium",
+          "fallback": "book backup slot or use backup lab"
+        }
+      ],
+      "ethics": {
+        "required": true,
+        "status": "pending",
+        "approval_days": 10
+      },
+      "source_ref": "case.json#candidate_plans[1]"
+    },
+    {
+      "plan_id": "v3",
+      "label": "田间扩展（2×3，6 重复，4 区组，含田间许可）",
+      "factors": [
+        {
+          "name": "inoculation",
+          "levels": [
+            "control",
+            "inoculated"
+          ]
+        },
+        {
+          "name": "salt_mM",
+          "levels": [
+            0,
+            100,
+            200
+          ]
+        }
+      ],
+      "replicates_per_group": 6,
+      "blocks": 4,
+      "parameters": {
+        "inoculum_concentration_cfu_ml": 5000000.0,
+        "salt_mM": 200,
+        "chamber_temp_C": 24,
+        "light_hours": 18,
+        "sampling_day": 21
+      },
+      "sample_availability": {
+        "available": 120,
+        "unit": "pots"
+      },
+      "line_items": [
+        {
+          "item": "wheat seeds (bag)",
+          "qty": 20,
+          "unit_price": 500,
+          "lead_time_days": 3
+        },
+        {
+          "item": "pots",
+          "qty": 160,
+          "unit_price": 2,
+          "lead_time_days": 2
+        },
+        {
+          "item": "endophyte inoculant",
+          "qty": 2,
+          "unit_price": 300,
+          "lead_time_days": 5
+        },
+        {
+          "item": "substrate (bag)",
+          "qty": 20,
+          "unit_price": 40,
+          "lead_time_days": 4
+        },
+        {
+          "item": "field permit and land fee",
+          "qty": 1,
+          "unit_price": 70000,
+          "lead_time_days": 20
+        },
+        {
+          "item": "chlorophyll assay kit",
+          "qty": 4,
+          "unit_price": 2500,
+          "lead_time_days": 7,
+          "equipment_id": "EQ-READER"
+        }
+      ],
+      "steps": [
+        {
+          "name": "obtain field permit",
+          "duration_days": 20,
+          "wait_days": 10
+        },
+        {
+          "name": "prepare substrate",
+          "duration_days": 5,
+          "equipment_id": "EQ-AUTOCLAVE"
+        },
+        {
+          "name": "sow and raise seedlings",
+          "duration_days": 10,
+          "depends_on": [
+            "prepare substrate"
+          ]
+        },
+        {
+          "name": "inoculate",
+          "duration_days": 4,
+          "depends_on": [
+            "sow and raise seedlings"
+          ],
+          "equipment_id": "EQ-CHAMBER"
+        },
+        {
+          "name": "salt treatment",
+          "duration_days": 3,
+          "depends_on": [
+            "inoculate"
+          ]
+        },
+        {
+          "name": "sample and assay",
+          "duration_days": 2,
+          "depends_on": [
+            "salt treatment"
+          ],
+          "equipment_id": "EQ-READER"
+        }
+      ],
+      "control_groups": [
+        {
+          "name": "salt-free baseline",
+          "role": "baseline",
+          "n": 6,
+          "included_in_conditions": true
+        }
+      ],
+      "variables": {
+        "randomization": "none",
+        "blinding": "none"
+      },
+      "risks": [
+        {
+          "risk": "field permit rejected",
+          "severity": "high"
+        }
+      ],
+      "ethics": {
+        "required": true,
+        "status": "not_started",
+        "approval_days": 14
+      },
+      "source_ref": "case.json#candidate_plans[2]"
+    }
+  ]
+}

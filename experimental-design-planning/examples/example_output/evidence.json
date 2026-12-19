@@ -1,0 +1,159 @@
+{
+  "case_id": "SELF-DESIGN-01",
+  "sources": [
+    {
+      "id": "S1",
+      "path": "protocol.txt",
+      "kind": null,
+      "blocks": null
+    }
+  ],
+  "documents": [
+    {
+      "file": "protocol.txt",
+      "kind": "txt",
+      "blocks": [
+        "b0001",
+        "b0002"
+      ],
+      "locators": [
+        "L1-1",
+        "L3-9"
+      ],
+      "chars": 740,
+      "route": "text"
+    }
+  ],
+  "material_errors": [],
+  "refs": [
+    {
+      "where": "design_input.sources[0].source_ref",
+      "ref": "case.json#sources[0]"
+    },
+    {
+      "where": "design_input.contracts.budget.source_ref",
+      "ref": "case.json#budget"
+    },
+    {
+      "where": "design_input.contracts.deadline.source_ref",
+      "ref": "case.json#deadline"
+    },
+    {
+      "where": "design_input.contracts.resources[0].source_ref",
+      "ref": "case.json#resources[0]"
+    },
+    {
+      "where": "design_input.contracts.resources[1].source_ref",
+      "ref": "case.json#resources[1]"
+    },
+    {
+      "where": "design_input.contracts.resources[2].source_ref",
+      "ref": "case.json#resources[2]"
+    },
+    {
+      "where": "design_input.contracts.ethics.source_ref",
+      "ref": "case.json#ethics"
+    },
+    {
+      "where": "design_input.parameter_domains[0].source_ref",
+      "ref": "case.json#parameter_domains[0]"
+    },
+    {
+      "where": "design_input.parameter_domains[1].source_ref",
+      "ref": "case.json#parameter_domains[1]"
+    },
+    {
+      "where": "design_input.parameter_domains[2].source_ref",
+      "ref": "case.json#parameter_domains[2]"
+    },
+    {
+      "where": "design_input.parameter_domains[3].source_ref",
+      "ref": "case.json#parameter_domains[3]"
+    },
+    {
+      "where": "design_input.parameter_domains[4].source_ref",
+      "ref": "case.json#parameter_domains[4]"
+    },
+    {
+      "where": "design_input.required_validation[0].source_ref",
+      "ref": "case.json#required_validation[0]"
+    },
+    {
+      "where": "design_input.required_validation[1].source_ref",
+      "ref": "case.json#required_validation[1]"
+    },
+    {
+      "where": "design_input.required_validation[2].source_ref",
+      "ref": "case.json#required_validation[2]"
+    },
+    {
+      "where": "design_input.required_validation[3].source_ref",
+      "ref": "case.json#required_validation[3]"
+    },
+    {
+      "where": "design_input.required_validation[4].source_ref",
+      "ref": "case.json#required_validation[4]"
+    },
+    {
+      "where": "design_input.required_validation[5].source_ref",
+      "ref": "case.json#required_validation[5]"
+    },
+    {
+      "where": "design_input.required_validation[6].source_ref",
+      "ref": "case.json#required_validation[6]"
+    },
+    {
+      "where": "design_input.required_validation[7].source_ref",
+      "ref": "case.json#required_validation[7]"
+    },
+    {
+      "where": "design_input.required_validation[8].source_ref",
+      "ref": "case.json#required_validation[8]"
+    },
+    {
+      "where": "design_input.required_validation[9].source_ref",
+      "ref": "case.json#required_validation[9]"
+    },
+    {
+      "where": "design_input.candidates[0].source_ref",
+      "ref": "case.json#candidate_plans[0]"
+    },
+    {
+      "where": "design_input.candidates[1].source_ref",
+      "ref": "case.json#candidate_plans[1]"
+    },
+    {
+      "where": "design_input.candidates[2].source_ref",
+      "ref": "case.json#candidate_plans[2]"
+    },
+    {
+      "where": "design_review.variables.independent[0].source_ref",
+      "ref": "case.json#candidate_plans[1].factors[0]"
+    },
+    {
+      "where": "design_review.variables.independent[1].source_ref",
+      "ref": "case.json#candidate_plans[1].factors[1]"
+    },
+    {
+      "where": "design_review.risks[0].source_ref",
+      "ref": "case.json#ethics"
+    },
+    {
+      "where": "design_review.confirmations[0].source_ref",
+      "ref": "case.json#ethics"
+    },
+    {
+      "where": "design_review.confirmations[1].source_ref",
+      "ref": "case.json#resources[1]"
+    },
+    {
+      "where": "design_review.confirmations[3].source_ref",
+      "ref": "b0001"
+    },
+    {
+      "where": "design_review.custom_validation[0].source_ref",
+      "ref": "b0001"
+    }
+  ],
+  "n_refs": 32
+}

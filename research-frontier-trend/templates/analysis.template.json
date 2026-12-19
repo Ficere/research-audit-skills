@@ -1,0 +1,99 @@
+{
+  "case_id": "<must equal input_manifest.json case_id>",
+  "research_question": "<specific, answerable question, >=10 chars>",
+  "scope": {
+    "sources": "<databases / files the supplied records come from; cite case.json#...>",
+    "date_range": "<e.g. 2016-2024>",
+    "search_note": "<how the supplied records were obtained; do NOT claim searches you did not run>",
+    "inclusion_rules": ["<rule 1>"],
+    "exclusion_rules": ["<rule 1>"]
+  },
+  "time_basis": {
+    "primary_field": "year",
+    "rationale": "<why this year field is the primary basis>",
+    "alternate_fields": ["online_year"],
+    "caveats": ["<how alternate fields / missing years / preprint vs print affect the counts>"]
+  },
+  "term_map": {
+    "<canonical topic>": ["<canonical topic>", "<synonym>", "<abbreviation>"]
+  },
+  "ignore_terms": [],
+  "excluded_records": [
+    {"record_id": "R00", "reason": "<why excluded under the rules>"}
+  ],
+  "record_annotations": {
+    "R00": {
+      "topics": ["<topic evident in the material>"],
+      "object": "<object / population>",
+      "scale": "<lab / field / multi-site>",
+      "open_question": "<question stated in the material>",
+      "evidence": {"topics": "b0001#<verbatim quote or block id>"}
+    }
+  },
+  "periods": [
+    {"id": "P1", "label": "<stage label>", "start": 2016, "end": 2019, "rationale": "<why these boundaries>"},
+    {"id": "P2", "label": "<stage label>", "start": 2020, "end": 2024, "rationale": "<why these boundaries>"}
+  ],
+  "representative_stages": [
+    {
+      "stage_id": "P1",
+      "label": "<same label>",
+      "years": [2016, 2019],
+      "representatives": [
+        {
+          "record_id": "R00",
+          "criteria": ["first_topic", "method_originality"],
+          "reasons": ["<concrete contribution, >=12 chars>"]
+        }
+      ],
+      "coverage_note": "<what this stage selection covers and does not cover>"
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "G1",
+      "type": "method_limitation",
+      "statement": "<bounded statement: within the supplied corpus / searched scope, X under condition Y is not covered>",
+      "scope": {
+        "sources": "<sources>",
+        "date_range": "<range>",
+        "query_or_selection": "<query / selection basis>"
+      },
+      "existing_work_checked": [
+        {"record_id": "R00", "covered": "<what this work covers>"}
+      ],
+      "why_not_covered": "<why the checked works do not answer the question>",
+      "search_exhaustiveness": "bounded",
+      "confidence": "medium",
+      "evidence_refs": ["b0001", "case.json#search_protocol.queries"],
+      "boundary_note": "<relative to which searched scope; not a global absence claim>"
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "<conflict topic>",
+      "claim_a": "<what record A reports>",
+      "claim_b": "<what record B reports>",
+      "records": ["R00", "R01"],
+      "evidence_refs": ["case.json#records[0]", "b0001"],
+      "resolution": "unresolved: <why it cannot be settled from the supplied material>"
+    }
+  ],
+  "claims": [
+    {"claim_id": "C1", "text": "<descriptive claim>", "kind": "year_count", "params": {"year": 2021}, "value": 0,
+     "evidence_refs": ["case.json#records[0]"], "boundary": "<scope of this number>"},
+    {"claim_id": "C2", "text": "<descriptive claim>", "kind": "topic_count", "params": {"topic": "<canonical topic>"}, "value": 0,
+     "evidence_refs": ["b0001"], "boundary": "<scope>"},
+    {"claim_id": "C3", "text": "<descriptive claim>", "kind": "growth_delta", "params": {"start_year": 2016, "end_year": 2024}, "value": 0,
+     "evidence_refs": ["case.json#records[0]"], "boundary": "<scope>"}
+  ],
+  "facts_vs_inference": {
+    "facts": ["<fact traceable to records/material>"],
+    "inferences": ["<inference labelled as inference, with basis>"],
+    "unknowns": ["<what cannot be determined from the supplied material>"]
+  },
+  "limitations": [
+    "<honest boundary: corpus size / year basis / coverage / no significance test>"
+  ],
+  "run_notes": {"partial": false, "reason": ""}
+}

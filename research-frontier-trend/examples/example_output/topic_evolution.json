@@ -1,0 +1,411 @@
+{
+  "case_id": "SELF-TREND-01",
+  "term_map": {
+    "cold tolerance": [
+      "cold tolerance",
+      "cold tolerance",
+      "chilling tolerance",
+      "low-temperature tolerance"
+    ],
+    "root microbiome": [
+      "root microbiome",
+      "root microbiome",
+      "rhizosphere microbiome",
+      "root microbiota"
+    ],
+    "marker-assisted selection": [
+      "marker-assisted selection",
+      "marker-assisted selection",
+      "MAS"
+    ]
+  },
+  "status_rule": "total<3 => sparse; with >=2 periods: first=0,last>0 => emerging; last=0,first>0 => declining; last>first => growing; last<0.6*first and total>=5 => declining; else stable. One period: compare halves of the year span with the same rule. Descriptive only, not significance.",
+  "topics": {
+    "cold tolerance": {
+      "total": 13,
+      "records": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "variants": [
+        "cold tolerance",
+        "cold tolerance",
+        "chilling tolerance",
+        "low-temperature tolerance"
+      ],
+      "first_year": 2016,
+      "last_year": 2024,
+      "counts_by_year": {
+        "2016": 1,
+        "2017": 1,
+        "2018": 1,
+        "2019": 1,
+        "2020": 1,
+        "2021": 2,
+        "2022": 3,
+        "2023": 1,
+        "2024": 2
+      },
+      "counts_per_period": {
+        "P1": 4,
+        "P2": 6,
+        "P3": 3
+      },
+      "status": "stable",
+      "status_reason": "first period 4 -> last period 3",
+      "first_appearance_period": "P1"
+    },
+    "root microbiome": {
+      "total": 10,
+      "records": [
+        "R1",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R9",
+        "R10",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "variants": [
+        "root microbiome",
+        "root microbiome",
+        "rhizosphere microbiome",
+        "root microbiota"
+      ],
+      "first_year": 2016,
+      "last_year": 2024,
+      "counts_by_year": {
+        "2016": 1,
+        "2018": 1,
+        "2019": 1,
+        "2020": 1,
+        "2022": 3,
+        "2023": 1,
+        "2024": 2
+      },
+      "counts_per_period": {
+        "P1": 3,
+        "P2": 4,
+        "P3": 3
+      },
+      "status": "stable",
+      "status_reason": "first period 3 -> last period 3",
+      "first_appearance_period": "P1"
+    },
+    "marker-assisted selection": {
+      "total": 2,
+      "records": [
+        "R2",
+        "R8"
+      ],
+      "variants": [
+        "marker-assisted selection",
+        "marker-assisted selection",
+        "MAS"
+      ],
+      "first_year": 2017,
+      "last_year": 2021,
+      "counts_by_year": {
+        "2017": 1,
+        "2021": 1
+      },
+      "counts_per_period": {
+        "P1": 1,
+        "P2": 1,
+        "P3": 0
+      },
+      "status": "sparse",
+      "status_reason": "total=2<3",
+      "first_appearance_period": "P1"
+    },
+    "transcriptomics": {
+      "total": 2,
+      "records": [
+        "R6",
+        "R7"
+      ],
+      "variants": [
+        "transcriptomics"
+      ],
+      "first_year": 2020,
+      "last_year": 2021,
+      "counts_by_year": {
+        "2020": 1,
+        "2021": 1
+      },
+      "counts_per_period": {
+        "P1": 0,
+        "P2": 2,
+        "P3": 0
+      },
+      "status": "sparse",
+      "status_reason": "total=2<3",
+      "first_appearance_period": "P2"
+    }
+  },
+  "cooccurrence": [
+    {
+      "a": "cold tolerance",
+      "b": "root microbiome",
+      "count": 10,
+      "records": [
+        "R1",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R9",
+        "R10",
+        "R11",
+        "R12",
+        "R13"
+      ]
+    },
+    {
+      "a": "cold tolerance",
+      "b": "marker-assisted selection",
+      "count": 2,
+      "records": [
+        "R2",
+        "R8"
+      ]
+    },
+    {
+      "a": "cold tolerance",
+      "b": "transcriptomics",
+      "count": 2,
+      "records": [
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "a": "root microbiome",
+      "b": "transcriptomics",
+      "count": 1,
+      "records": [
+        "R6"
+      ]
+    }
+  ],
+  "merge_candidates": [
+    {
+      "a": "cold tolerance",
+      "b": "root microbiome",
+      "cooccurrence": 10,
+      "jaccard": 0.77,
+      "records": [
+        "R1",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R9",
+        "R10",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "note": "candidate only: merge terms only with semantic evidence"
+    }
+  ],
+  "unmapped_terms": [
+    "transcriptomics"
+  ],
+  "open_questions": [],
+  "gap_matrix": {
+    "dimensions": [
+      "object",
+      "scale"
+    ],
+    "cells": [
+      {
+        "topic": "cold tolerance",
+        "object": "field",
+        "count": 3,
+        "records": [
+          "R4",
+          "R9",
+          "R11"
+        ]
+      },
+      {
+        "topic": "cold tolerance",
+        "object": "seedling",
+        "count": 4,
+        "records": [
+          "R1",
+          "R3",
+          "R7",
+          "R12"
+        ]
+      },
+      {
+        "topic": "root microbiome",
+        "object": "field",
+        "count": 3,
+        "records": [
+          "R4",
+          "R9",
+          "R11"
+        ]
+      },
+      {
+        "topic": "root microbiome",
+        "object": "seedling",
+        "count": 3,
+        "records": [
+          "R1",
+          "R3",
+          "R12"
+        ]
+      },
+      {
+        "topic": "marker-assisted selection",
+        "object": "field",
+        "count": 0,
+        "records": []
+      },
+      {
+        "topic": "marker-assisted selection",
+        "object": "seedling",
+        "count": 0,
+        "records": []
+      },
+      {
+        "topic": "transcriptomics",
+        "object": "field",
+        "count": 0,
+        "records": []
+      },
+      {
+        "topic": "transcriptomics",
+        "object": "seedling",
+        "count": 1,
+        "records": [
+          "R7"
+        ]
+      },
+      {
+        "topic": "cold tolerance",
+        "scale": "lab",
+        "count": 4,
+        "records": [
+          "R1",
+          "R3",
+          "R7",
+          "R12"
+        ]
+      },
+      {
+        "topic": "cold tolerance",
+        "scale": "trial",
+        "count": 3,
+        "records": [
+          "R4",
+          "R9",
+          "R11"
+        ]
+      },
+      {
+        "topic": "root microbiome",
+        "scale": "lab",
+        "count": 3,
+        "records": [
+          "R1",
+          "R3",
+          "R12"
+        ]
+      },
+      {
+        "topic": "root microbiome",
+        "scale": "trial",
+        "count": 3,
+        "records": [
+          "R4",
+          "R9",
+          "R11"
+        ]
+      },
+      {
+        "topic": "marker-assisted selection",
+        "scale": "lab",
+        "count": 0,
+        "records": []
+      },
+      {
+        "topic": "marker-assisted selection",
+        "scale": "trial",
+        "count": 0,
+        "records": []
+      },
+      {
+        "topic": "transcriptomics",
+        "scale": "lab",
+        "count": 1,
+        "records": [
+          "R7"
+        ]
+      },
+      {
+        "topic": "transcriptomics",
+        "scale": "trial",
+        "count": 0,
+        "records": []
+      }
+    ],
+    "empty_cells": [
+      {
+        "topic": "marker-assisted selection",
+        "object": "field",
+        "count": 0,
+        "records": []
+      },
+      {
+        "topic": "marker-assisted selection",
+        "object": "seedling",
+        "count": 0,
+        "records": []
+      },
+      {
+        "topic": "transcriptomics",
+        "object": "field",
+        "count": 0,
+        "records": []
+      },
+      {
+        "topic": "marker-assisted selection",
+        "scale": "lab",
+        "count": 0,
+        "records": []
+      },
+      {
+        "topic": "marker-assisted selection",
+        "scale": "trial",
+        "count": 0,
+        "records": []
+      },
+      {
+        "topic": "transcriptomics",
+        "scale": "trial",
+        "count": 0,
+        "records": []
+      }
+    ],
+    "note": "empty cells mean 'no record in the supplied corpus carries both labels'; they are NOT evidence of global absence without scope + exclusion evidence"
+  }
+}

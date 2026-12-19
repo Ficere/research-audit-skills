@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "W_STATS_NOTE",
+      "msg": "N=13 dated records: yearly counts are small integers; no significance test is run",
+      "where": "stats"
+    },
+    {
+      "code": "W_STATS_NOTE",
+      "msg": "year basis 'online_year' moves 1 records vs 'year'",
+      "where": "stats"
+    },
+    {
+      "code": "W_STATS_NOTE",
+      "msg": "1 raw topic labels are not in term_map; review synonyms",
+      "where": "stats"
+    },
+    {
+      "code": "W_STATS_NOTE",
+      "msg": "1 records lack a citation count; citation rank is partial",
+      "where": "stats"
+    }
+  ],
+  "n_claims": 7,
+  "n_claims_matched": 7,
+  "n_gaps": 2,
+  "n_stages": 3,
+  "stats_digest": {
+    "year_counts": {
+      "2016": 1,
+      "2017": 1,
+      "2018": 1,
+      "2019": 1,
+      "2020": 1,
+      "2021": 2,
+      "2022": 3,
+      "2023": 1,
+      "2024": 2
+    },
+    "periods": [
+      [
+        "P1",
+        4
+      ],
+      [
+        "P2",
+        6
+      ],
+      [
+        "P3",
+        3
+      ]
+    ],
+    "topics": {
+      "cold tolerance": {
+        "total": 13,
+        "status": "stable"
+      },
+      "root microbiome": {
+        "total": 10,
+        "status": "stable"
+      },
+      "marker-assisted selection": {
+        "total": 2,
+        "status": "sparse"
+      },
+      "transcriptomics": {
+        "total": 2,
+        "status": "sparse"
+      }
+    }
+  }
+}

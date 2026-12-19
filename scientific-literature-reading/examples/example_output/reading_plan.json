@@ -1,0 +1,67 @@
+{
+  "case_id": "SELF-READ-01",
+  "task_summary": "阅读 4 份合成材料（2 篇论文、1 个 CSV、1 个 PDF 附录），回答 6 个任务：QA、结构化抽取、不可回答识别、翻译、跨文核验与差值计算。",
+  "source_scope": {
+    "files": [
+      "paper_a.txt",
+      "paper_b.txt",
+      "table_c.csv",
+      "appendix.pdf"
+    ],
+    "notes": "全部材料均为虚构自检数据；未使用外部知识。"
+  },
+  "questions": [
+    {
+      "question_id": "Q1",
+      "type": "qa",
+      "text": "Paper A 使用了什么冷害处理与田间设计？报告了怎样的根系微生物组多样性效应（均值±SD、n）？",
+      "source_hint": "task.md#1",
+      "required_evidence": "verbatim quote + locator"
+    },
+    {
+      "question_id": "Q2",
+      "type": "extraction",
+      "text": "从 Paper A 提取结构化字段：物种、冷害温度、持续时间、样点数、年份、每组样本量、Shannon 前后值、p 值。",
+      "source_hint": "task.md#2",
+      "required_evidence": "structured fields + quotes"
+    },
+    {
+      "question_id": "Q3",
+      "type": "qa",
+      "text": "所给材料是否报告了冷害处理的费用？",
+      "source_hint": "task.md#3",
+      "required_evidence": "not-reported evidence or searched scope"
+    },
+    {
+      "question_id": "Q4",
+      "type": "translation",
+      "text": "将 Paper A 的句子 \"Seedlings were exposed to chilling stress at 10 °C for 7 d (n = 12 per group).\" 翻译为中文。",
+      "source_hint": "task.md#4",
+      "required_evidence": "source quote + glossary"
+    },
+    {
+      "question_id": "Q5",
+      "type": "verification",
+      "text": "Paper A 与 Paper B 对多样性变化方向的结论是否一致？给出双方证据。",
+      "source_hint": "task.md#5",
+      "required_evidence": "both sides quoted"
+    },
+    {
+      "question_id": "Q6",
+      "type": "calculation",
+      "text": "计算 Paper A 中 Shannon 指数处理前后之差（写出公式、输入与结果）。",
+      "source_hint": "task.md#6",
+      "required_evidence": "formula + inputs from quotes"
+    }
+  ],
+  "glossary": [
+    {
+      "source_term": "chilling stress",
+      "target_term": "低温胁迫"
+    },
+    {
+      "source_term": "alpha diversity",
+      "target_term": "α多样性"
+    }
+  ]
+}

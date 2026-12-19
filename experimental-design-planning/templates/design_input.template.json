@@ -1,0 +1,43 @@
+{
+  "case_id": "<must equal input_manifest.json case_id>",
+  "objective": "<research goal, >=10 chars, from case.json>",
+  "research_question": "<testable question draft>",
+  "sources": [{"id": "S1", "title": "<material>", "path": "<file>", "source_ref": "case.json#sources[0]"}],
+  "candidates": [
+    {
+      "plan_id": "v1", "label": "<label>", "source_ref": "case.json#candidate_plans[0]",
+      "factors": [{"name": "<factor>", "levels": ["<l1>", "<l2>"]}],
+      "replicates_per_group": 6, "blocks": 1,
+      "parameters": {"<param>": "<value>"},
+      "sample_availability": {"available": 48, "unit": "pots"},
+      "line_items": [{"item": "<item>", "qty": 10, "unit_price": 500, "lead_time_days": 3, "equipment_id": "EQ-1"}],
+      "steps": [{"name": "<step>", "duration_days": 5, "equipment_id": "EQ-1"}],
+      "control_groups": [{"name": "<control>", "role": "negative", "n": 6, "separate": true}],
+      "variables": {"randomization": "<scheme>", "blinding": "<scheme>"},
+      "risks": [{"risk": "<risk>", "severity": "medium", "fallback": "<fallback>"}],
+      "ethics": {"required": true, "status": "pending", "approval_days": 10}
+    }
+  ],
+  "contracts": {
+    "currency": "CNY", "overhead_rate": 0.05,
+    "budget": {"limit": 60000, "currency": "CNY", "overhead_rate": 0.05, "source_ref": "case.json#budget"},
+    "deadline": {"start_date": "2027-01-04", "end_date": "2027-04-03", "source_ref": "case.json#deadline"},
+    "resources": [{"equipment_id": "EQ-1", "name": "<equipment>", "status": "available", "booking_wait_days": 2, "source_ref": "case.json#resources[0]"}],
+    "ethics": {"required": true, "status": "pending", "approval_days": 10, "source_ref": "case.json#ethics"}
+  },
+  "parameter_domains": [
+    {"parameter": "<param>", "min": 1, "max": 10, "source_ref": "case.json#parameter_domains[0]"},
+    {"parameter": "<param2>", "allowed": [0, 100, 200], "source_ref": "case.json#parameter_domains[1]"}
+  ],
+  "required_validation": [
+    {"rule_id": "V1", "kind": "budget_le", "text": "<rule text>", "source_ref": "case.json#required_validation[0]"},
+    {"rule_id": "V4", "kind": "power_ge", "target": 0.8, "text": "<...>", "source_ref": "case.json#required_validation[3]"},
+    {"rule_id": "V10", "kind": "<local custom kind>", "text": "<...>", "source_ref": "case.json#required_validation[9]"}
+  ],
+  "design_requirements": {
+    "effect_size": {"type": "two_group_mean", "delta": 0.45, "sd": 0.5, "groups": 2},
+    "alpha": 0.05, "power": 0.8, "dropout_rate": 0.1, "min_controls": 2
+  },
+  "assumptions": ["<explicit assumption>"],
+  "missing_info": ["<missing input that needs confirmation>"]
+}

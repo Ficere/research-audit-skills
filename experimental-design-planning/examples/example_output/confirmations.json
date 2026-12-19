@@ -1,0 +1,49 @@
+{
+  "case_id": "SELF-DESIGN-01",
+  "confirmations": [
+    {
+      "item": "Biosafety / ethics approval",
+      "why": "required before inoculation; status pending with 10 d review",
+      "who": "institutional biosafety committee (PI submits)",
+      "status": "pending",
+      "condition_code": "C_ETHICS",
+      "source_ref": "case.json#ethics"
+    },
+    {
+      "item": "Spectrophotometer booking",
+      "why": "external shared instrument with 5 d booking wait",
+      "who": "facility manager",
+      "status": "needed",
+      "condition_code": "C_EQUIPMENT_EXTERNAL",
+      "source_ref": "case.json#resources[1]"
+    },
+    {
+      "item": "Greenhouse bench allocation",
+      "why": "3 blocks need bench space for ~30 d; not stated in contract",
+      "who": "greenhouse manager",
+      "status": "needed"
+    },
+    {
+      "item": "Seed lot germination check",
+      "why": "protocol assumes germination >= 80%",
+      "who": "research assistant",
+      "status": "needed",
+      "source_ref": "b0001"
+    }
+  ],
+  "missing_info": [
+    "greenhouse bench availability not stated in the contract",
+    "germination rate of the seed lot is assumed >= 80% (protocol)"
+  ],
+  "recommended_conditions": [
+    {
+      "code": "C_EQUIPMENT_EXTERNAL",
+      "msg": "equipment eq-reader is external: wait/procurement 5 d must be booked"
+    },
+    {
+      "code": "C_ETHICS",
+      "msg": "ethics approval required and status is pending: budget 10 d approval"
+    }
+  ],
+  "recommended_blockers": []
+}

@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "W_CONTROLS_POS",
+      "msg": "no positive/reference control: justify in controls or caveats",
+      "where": "design_review"
+    },
+    {
+      "code": "W_BLOCKER_MENTION",
+      "msg": "v3: recomputed blocker B_RISK (high-severity risk without fallback: ['field permit rejected']) not clearly mentioned in blocking_reasons",
+      "where": "design_review"
+    }
+  ],
+  "n_candidates": 3,
+  "n_verdicts": 3,
+  "recommended": "v2",
+  "recommended_verdict": "conditionally_feasible",
+  "n_rules": 10,
+  "n_custom_validation": 1
+}

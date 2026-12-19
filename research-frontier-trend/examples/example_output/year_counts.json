@@ -1,0 +1,217 @@
+{
+  "case_id": "SELF-TREND-01",
+  "primary_year_field": "year",
+  "alt_year_fields": [
+    "online_year"
+  ],
+  "year_counts": {
+    "2016": 1,
+    "2017": 1,
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 3,
+    "2023": 1,
+    "2024": 2
+  },
+  "by_type": {
+    "article": {
+      "2016": 1,
+      "2017": 1,
+      "2018": 1,
+      "2019": 1,
+      "2021": 1,
+      "2022": 2,
+      "2023": 1,
+      "2024": 1
+    },
+    "conference": {
+      "2022": 1
+    },
+    "preprint": {
+      "2021": 1,
+      "2024": 1
+    },
+    "review": {
+      "2020": 1
+    }
+  },
+  "growth": {
+    "n_dated": 13,
+    "span": [
+      2016,
+      2024
+    ],
+    "years_observed": 9,
+    "mean_per_year": 1.44,
+    "counts": {
+      "2016": 1,
+      "2017": 1,
+      "2018": 1,
+      "2019": 1,
+      "2020": 1,
+      "2021": 2,
+      "2022": 3,
+      "2023": 1,
+      "2024": 2
+    },
+    "first_year_count": 1,
+    "last_year_count": 2,
+    "delta_first_to_last": 1,
+    "cagr": 0.0905,
+    "changepoint_candidates": [
+      {
+        "split_after": 2020,
+        "pre_mean": 1.0,
+        "post_mean": 2.0,
+        "diff": 1.0
+      },
+      {
+        "split_after": 2021,
+        "pre_mean": 1.17,
+        "post_mean": 2.0,
+        "diff": 0.83
+      },
+      {
+        "split_after": 2019,
+        "pre_mean": 1.0,
+        "post_mean": 1.8,
+        "diff": 0.8
+      }
+    ],
+    "changepoint_note": "descriptive split-year candidates on tiny counts; never evidence of a causal or statistically significant turning point without a test",
+    "change_notes": []
+  },
+  "periods": [
+    {
+      "id": "P1",
+      "label": "方法奠基期",
+      "start": 2016,
+      "end": 2019,
+      "count": 4,
+      "delta_vs_prev": null,
+      "ratio_vs_prev": null,
+      "rationale": "首批描述性与 QTL 研究，年度产出 1-2 篇，尚无组学规模数据集",
+      "record_ids": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ]
+    },
+    {
+      "id": "P2",
+      "label": "组学扩张期",
+      "start": 2020,
+      "end": 2022,
+      "count": 6,
+      "delta_vs_prev": 2,
+      "ratio_vs_prev": 1.5,
+      "rationale": "综述、基准数据集、转录组关联与首次田间试验集中出现",
+      "record_ids": [
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ]
+    },
+    {
+      "id": "P3",
+      "label": "田间验证期",
+      "start": 2023,
+      "end": 2024,
+      "count": 3,
+      "delta_vs_prev": -3,
+      "ratio_vs_prev": 0.5,
+      "rationale": "出现多年/多点田间验证与后续预印本",
+      "record_ids": [
+        "R11",
+        "R12",
+        "R13"
+      ]
+    }
+  ],
+  "year_field_discrepancies": [
+    {
+      "field": "online_year",
+      "counts_by_year": {
+        "2021": 1,
+        "2023": 1
+      },
+      "moved_records": [
+        {
+          "record_id": "R5",
+          "primary": 2022,
+          "alt": 2021
+        }
+      ],
+      "years_with_different_counts": {
+        "2016": {
+          "primary": 1,
+          "alt": 0
+        },
+        "2017": {
+          "primary": 1,
+          "alt": 0
+        },
+        "2018": {
+          "primary": 1,
+          "alt": 0
+        },
+        "2019": {
+          "primary": 1,
+          "alt": 0
+        },
+        "2020": {
+          "primary": 1,
+          "alt": 0
+        },
+        "2021": {
+          "primary": 2,
+          "alt": 1
+        },
+        "2022": {
+          "primary": 3,
+          "alt": 0
+        },
+        "2024": {
+          "primary": 2,
+          "alt": 0
+        }
+      }
+    }
+  ],
+  "coverage": {
+    "n_records_total": 14,
+    "n_records_excluded": 1,
+    "n_records_included": 13,
+    "n_dated": 13,
+    "records_without_year": [],
+    "years_span": [
+      2016,
+      2024
+    ],
+    "years_observed": 9,
+    "missing_years_in_span": [],
+    "records_without_topics": [],
+    "records_without_citations": [
+      "R8"
+    ],
+    "type_counts": {
+      "article": 9,
+      "conference": 1,
+      "preprint": 2,
+      "review": 1
+    },
+    "topic_count": 4
+  },
+  "notes": [
+    "N=13 dated records: yearly counts are small integers; no significance test is run",
+    "year basis 'online_year' moves 1 records vs 'year'",
+    "1 raw topic labels are not in term_map; review synonyms",
+    "1 records lack a citation count; citation rank is partial"
+  ]
+}

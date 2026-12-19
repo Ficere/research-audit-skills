@@ -1,0 +1,7 @@
+# Reading notes (synthetic self-check material)
+
+Open question (reported by R6): whether the root microbiome mediates chilling tolerance in rice remains untested under multi-year field conditions.
+
+R4 reports that chilling stress reduced root microbiome alpha diversity, whereas R9 reports no significant change under a single site.
+
+The supplied corpus covers 2016-2024 and mixes journal articles, preprints and reviews; citation counts are incomplete.

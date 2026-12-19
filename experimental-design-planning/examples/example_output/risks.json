@@ -1,0 +1,53 @@
+{
+  "case_id": "SELF-DESIGN-01",
+  "risks": [
+    {
+      "plan_id": "v2",
+      "risk": "biosafety approval delayed beyond 10 d",
+      "severity": "high",
+      "trigger": "approval not received by the planned inoculation date",
+      "mitigation": "submit paperwork before sowing",
+      "fallback": "run batch-1 subset only and extend timeline",
+      "escalation": "PI -> biosafety office",
+      "source_ref": "case.json#ethics"
+    },
+    {
+      "plan_id": "v2",
+      "risk": "contamination in one bench block",
+      "severity": "medium",
+      "trigger": "blank-substrate pots show growth or plates turn turbid",
+      "mitigation": "sterile technique, blank controls per block",
+      "fallback": "drop affected block and repeat with spare pots",
+      "escalation": "greenhouse manager"
+    },
+    {
+      "plan_id": "v2",
+      "risk": "external spectrophotometer unavailable",
+      "severity": "medium",
+      "trigger": "booking queue longer than 5 d",
+      "mitigation": "book early and confirm slot",
+      "fallback": "use backup lab or extend sampling within day 21-24",
+      "escalation": "facility manager"
+    }
+  ],
+  "safety": {
+    "hazards": [
+      "200 mM NaCl runoff (hypersaline waste)",
+      "biosafety level 1 live inoculant handling"
+    ],
+    "safety_measures": [
+      "collect salt runoff for disposal",
+      "gloves/lab coat, autoclave waste",
+      "label pots by code"
+    ],
+    "requires_training": [
+      "biosafety level 1 training",
+      "autoclave operation"
+    ],
+    "expert_confirmation": [
+      "biosafety officer for inoculant",
+      "greenhouse manager for bench safety"
+    ]
+  },
+  "high_severity_without_fallback": []
+}

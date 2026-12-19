@@ -1,0 +1,89 @@
+{
+  "case_id": "SELF-READ-01",
+  "source_locations": [
+    {
+      "question_id": "Q1",
+      "block_id": "b0004",
+      "file": "paper_a.txt",
+      "locator": "L5-5",
+      "quote": "exposed to chilling stress at 10 °C for 7 d in a growth chamber"
+    },
+    {
+      "question_id": "Q1",
+      "block_id": "b0004",
+      "file": "paper_a.txt",
+      "locator": "L5-5",
+      "quote": "field trial at two sites was conducted in 2021 and 2022"
+    },
+    {
+      "question_id": "Q1",
+      "block_id": "b0007",
+      "file": "paper_a.txt",
+      "locator": "L11-11",
+      "quote": "decreased from 4.21 ± 0.18 to 3.02 ± 0.21 (n = 12 per group, p = 0.003)"
+    },
+    {
+      "question_id": "Q2",
+      "block_id": "b0004",
+      "file": "paper_a.txt",
+      "locator": "L5-5",
+      "quote": "exposed to chilling stress at 10 °C for 7 d in a growth chamber"
+    },
+    {
+      "question_id": "Q2",
+      "block_id": "b0004",
+      "file": "paper_a.txt",
+      "locator": "L5-5",
+      "quote": "field trial at two sites was conducted in 2021 and 2022"
+    },
+    {
+      "question_id": "Q2",
+      "block_id": "b0007",
+      "file": "paper_a.txt",
+      "locator": "L11-11",
+      "quote": "decreased from 4.21 ± 0.18 to 3.02 ± 0.21 (n = 12 per group, p = 0.003)"
+    },
+    {
+      "question_id": "Q3",
+      "block_id": "b0008",
+      "file": "paper_a.txt",
+      "locator": "L13-13",
+      "quote": "The cost of the cold treatment was not reported."
+    },
+    {
+      "question_id": "Q3",
+      "block_id": "b0001",
+      "file": "appendix.pdf",
+      "locator": "stream",
+      "quote": "No cost data were reported for the cold treatment."
+    },
+    {
+      "question_id": "Q4",
+      "block_id": "b0005",
+      "file": "paper_a.txt",
+      "locator": "L7-7",
+      "quote": "Seedlings were exposed to chilling stress at 10 °C for 7 d (n = 12 per group)."
+    },
+    {
+      "question_id": "Q5",
+      "block_id": "b0007",
+      "file": "paper_a.txt",
+      "locator": "L11-11",
+      "quote": "decreased from 4.21 ± 0.18 to 3.02 ± 0.21 (n = 12 per group, p = 0.003)"
+    },
+    {
+      "question_id": "Q5",
+      "block_id": "b0010",
+      "file": "paper_b.txt",
+      "locator": "L3-3",
+      "quote": "Shannon 3.8 vs 3.7, p = 0.41, n = 10"
+    },
+    {
+      "question_id": "Q6",
+      "block_id": "b0007",
+      "file": "paper_a.txt",
+      "locator": "L11-11",
+      "quote": "decreased from 4.21 ± 0.18 to 3.02 ± 0.21 (n = 12 per group, p = 0.003)"
+    }
+  ]
+}

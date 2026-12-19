@@ -1,0 +1,28 @@
+{
+  "case_id": "SELF-READ-01",
+  "extractions": [
+    {
+      "question_id": "Q2",
+      "fields": {
+        "species": "Oryza sativa cv. Nipponbare",
+        "chilling_temp_C": 10,
+        "duration_days": 7,
+        "sites": "two",
+        "years": [
+          2021,
+          2022
+        ],
+        "n_per_group": 12,
+        "shannon_before": 4.21,
+        "shannon_after": 3.02,
+        "p_value": 0.003
+      },
+      "status": "ok",
+      "evidence": [
+        "b0004",
+        "b0004",
+        "b0007"
+      ]
+    }
+  ]
+}

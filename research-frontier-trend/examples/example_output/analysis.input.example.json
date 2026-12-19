@@ -1,0 +1,403 @@
+{
+  "case_id": "SELF-TREND-01",
+  "research_question": "2016-2024 年水稻冷害胁迫与根系微生物组研究的时间趋势、主题演化、各阶段代表作与研究空白是什么？",
+  "scope": {
+    "sources": "OpenAlex + Europe PMC（case.json#search_protocol.sources）",
+    "date_range": "2016-2024",
+    "search_note": "使用 case.json 声明的检索式一次性检索，得到 14 条记录；未做补充检索",
+    "inclusion_rules": [
+      "研究论文/预印本/综述/会议论文",
+      "对象为水稻冷害胁迫或根系微生物组"
+    ],
+    "exclusion_rules": [
+      "社论/非研究性文本",
+      "非水稻研究",
+      "无可判定年份"
+    ]
+  },
+  "time_basis": {
+    "primary_field": "year",
+    "rationale": "以期刊发表年（预印本为首次上线年）为主口径；online_year 仅用于口径敏感性检查",
+    "alternate_fields": [
+      "online_year"
+    ],
+    "caveats": [
+      "online_year 会把 R5 从 2022 提前到 2021；2021/2022 的年度边界对口径敏感",
+      "14 条记录中 13 条纳入，计数很小，年度变化仅为描述"
+    ]
+  },
+  "term_map": {
+    "cold tolerance": [
+      "cold tolerance",
+      "chilling tolerance",
+      "low-temperature tolerance"
+    ],
+    "root microbiome": [
+      "root microbiome",
+      "rhizosphere microbiome",
+      "root microbiota"
+    ],
+    "marker-assisted selection": [
+      "marker-assisted selection",
+      "MAS"
+    ]
+  },
+  "ignore_terms": [],
+  "excluded_records": [
+    {
+      "record_id": "R14",
+      "reason": "社论（editorial），非研究论文，符合排除规则"
+    }
+  ],
+  "record_annotations": {
+    "R1": {
+      "object": "seedling",
+      "scale": "lab"
+    },
+    "R3": {
+      "object": "seedling",
+      "scale": "lab"
+    },
+    "R4": {
+      "object": "field",
+      "scale": "trial"
+    },
+    "R7": {
+      "object": "seedling",
+      "scale": "lab"
+    },
+    "R9": {
+      "object": "field",
+      "scale": "trial"
+    },
+    "R11": {
+      "object": "field",
+      "scale": "trial"
+    },
+    "R12": {
+      "object": "seedling",
+      "scale": "lab"
+    }
+  },
+  "periods": [
+    {
+      "id": "P1",
+      "label": "方法奠基期",
+      "start": 2016,
+      "end": 2019,
+      "rationale": "首批描述性与 QTL 研究，年度产出 1-2 篇，尚无组学规模数据集"
+    },
+    {
+      "id": "P2",
+      "label": "组学扩张期",
+      "start": 2020,
+      "end": 2022,
+      "rationale": "综述、基准数据集、转录组关联与首次田间试验集中出现"
+    },
+    {
+      "id": "P3",
+      "label": "田间验证期",
+      "start": 2023,
+      "end": 2024,
+      "rationale": "出现多年/多点田间验证与后续预印本"
+    }
+  ],
+  "facts_vs_inference": {
+    "facts": [
+      "14 条记录中 13 条纳入统计（R14 为社论被排除）",
+      "纳入记录年份跨度 2016-2024，其中 1 条有 online_year 且与 year 不同"
+    ],
+    "inferences": [
+      "2020-2022 年产出抬升可能与组学测序成本下降有关（推断，输入未提供直接证据）"
+    ],
+    "unknowns": [
+      "检索是否穷尽未知（仅使用 case.json 声明的检索协议）",
+      "有 2 条记录缺被引数据，阶段内被引序不完整",
+      "部分结论仅基于摘要，未读全文"
+    ]
+  },
+  "limitations": [
+    "仅 13 条纳入记录，年度计数离散，不做显著性或因果推断",
+    "主题标签来自输入关键词，未归并的同义标签可能造成主题计数偏差",
+    "空白判断限于所给检索范围与材料，不代表全球研究空白"
+  ],
+  "run_notes": {
+    "partial": false
+  },
+  "representative_stages": [
+    {
+      "stage_id": "P1",
+      "label": "方法奠基期",
+      "years": [
+        2016,
+        2019
+      ],
+      "representatives": [
+        {
+          "record_id": "R1",
+          "criteria": [
+            "first_topic",
+            "method_originality"
+          ],
+          "reasons": [
+            "首批把冷害表型与根际微生物组放进同一研究的工作（首个相关主题记录）"
+          ]
+        },
+        {
+          "record_id": "R2",
+          "criteria": [
+            "long_tail",
+            "first_topic"
+          ],
+          "reasons": [
+            "小样本 QTL 复检，被引低但最早补充遗传定位线索（长尾方法工作）"
+          ]
+        }
+      ],
+      "coverage_note": "覆盖 2016-2019 的研究论文、综述与预印本；长尾/低被引工作已单列"
+    },
+    {
+      "stage_id": "P2",
+      "label": "组学扩张期",
+      "years": [
+        2020,
+        2022
+      ],
+      "representatives": [
+        {
+          "record_id": "R5",
+          "criteria": [
+            "dataset_or_benchmark",
+            "high_citation"
+          ],
+          "reasons": [
+            "公开的冷胁迫根系微生物组基准数据集，为后续复用提供数据基础"
+          ]
+        },
+        {
+          "record_id": "R6",
+          "criteria": [
+            "review_of_stage",
+            "high_citation"
+          ],
+          "reasons": [
+            "阶段综述，系统列出微生物介导冷害耐受的假设与未解问题"
+          ]
+        },
+        {
+          "record_id": "R9",
+          "criteria": [
+            "long_tail",
+            "boundary_shift"
+          ],
+          "reasons": [
+            "首个单点田间报告且报告“无显著变化”，与室内结果形成边界冲突"
+          ]
+        }
+      ],
+      "coverage_note": "覆盖 2020-2022 的研究论文、综述与预印本；长尾/低被引工作已单列"
+    },
+    {
+      "stage_id": "P3",
+      "label": "田间验证期",
+      "years": [
+        2023,
+        2024
+      ],
+      "representatives": [
+        {
+          "record_id": "R11",
+          "criteria": [
+            "first_topic",
+            "boundary_shift"
+          ],
+          "reasons": [
+            "首个多年田间验证，把结论从控制条件推进到多年田间尺度"
+          ]
+        },
+        {
+          "record_id": "R13",
+          "criteria": [
+            "long_tail",
+            "boundary_shift"
+          ],
+          "reasons": [
+            "低被引预印本但报告多点田间结果，属于易被总被引排序遗漏的长尾证据"
+          ]
+        }
+      ],
+      "coverage_note": "覆盖 2023-2024 的研究论文、综述与预印本；长尾/低被引工作已单列"
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "冷害对根系微生物组多样性的影响方向",
+      "claim_a": "R4 报告两季试验中根系微生物组 alpha 多样性下降",
+      "claim_b": "R9 报告单点田间条件下多样性无显著变化",
+      "records": [
+        "R4",
+        "R9"
+      ],
+      "evidence_refs": [
+        "case.json#records[3]",
+        "case.json#records[8]"
+      ],
+      "resolution": "unresolved：样本量、测序深度与冷害强度口径不同，输入未给出可裁决的统一测量"
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "G1",
+      "type": "method_limitation",
+      "statement": "在所给文献集内，冷害胁迫对根系微生物组的多年多点田间验证覆盖不足（仅单点或单季）",
+      "scope": {
+        "sources": "OpenAlex + Europe PMC（case.json#search_protocol.sources）",
+        "date_range": "2016-2024",
+        "query_or_selection": "case.json#search_protocol.queries 的检索式 + 纳入/排除规则"
+      },
+      "existing_work_checked": [
+        {
+          "record_id": "R1",
+          "covered": "室内苗期冷害表型与根际微生物组调查"
+        },
+        {
+          "record_id": "R5",
+          "covered": "公开基准数据集（控制条件）"
+        },
+        {
+          "record_id": "R9",
+          "covered": "单点单季田间报告"
+        }
+      ],
+      "why_not_covered": "R1/R5 为控制条件，R9 仅单点单季且未检验多年冷害处理；均未回答多年多点田间条件下的效应与稳定性。",
+      "search_exhaustiveness": "bounded",
+      "confidence": "medium",
+      "evidence_refs": [
+        "b0001",
+        "case.json#search_protocol.queries"
+      ],
+      "boundary_note": "结论仅相对于 case.json 声明的检索范围与所给 14 条记录，不代表全球研究空白。"
+    },
+    {
+      "gap_id": "G2",
+      "type": "unanswered_question",
+      "statement": "在所给文献集内，根系微生物组是否中介水稻冷害耐受仍缺少可检验的中介证据",
+      "scope": {
+        "sources": "OpenAlex + Europe PMC",
+        "date_range": "2016-2024",
+        "query_or_selection": "检索式含 microbiome + chilling tolerance；纳入与排除规则同 G1"
+      },
+      "existing_work_checked": [
+        {
+          "record_id": "R6",
+          "covered": "综述列出中介机制假设与待验证问题"
+        },
+        {
+          "record_id": "R7",
+          "covered": "转录组与微生物组的相关分析"
+        }
+      ],
+      "why_not_covered": "R6 只提出假设未检验；R7 仅做相关分析，未设计中介/因果实验，无法确认中介路径。",
+      "search_exhaustiveness": "bounded",
+      "confidence": "low",
+      "evidence_refs": [
+        "b0001",
+        "case.json#records[5]"
+      ],
+      "boundary_note": "仅相对于所给文献集的检索范围；未做全文阅读，可能遗漏材料未收录的验证工作。"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "kind": "year_count",
+      "params": {
+        "year": 2021
+      },
+      "value": 2,
+      "text": "2021 年所给文献集中有若干纳入记录（按发表年计）",
+      "evidence_refs": [
+        "case.json#records[8]"
+      ],
+      "boundary": "仅统计所给文献集"
+    },
+    {
+      "claim_id": "C2",
+      "kind": "total_records",
+      "params": {},
+      "value": 13,
+      "text": "纳入统计的记录总数",
+      "evidence_refs": [
+        "case.json#search_protocol.inclusion"
+      ],
+      "boundary": "存在 1 条被排除的社论"
+    },
+    {
+      "claim_id": "C3",
+      "kind": "topic_count",
+      "params": {
+        "topic": "cold tolerance"
+      },
+      "value": 13,
+      "text": "归并后使用 cold tolerance 主题的记录数",
+      "evidence_refs": [
+        "case.json#records[0]"
+      ],
+      "boundary": "主题来自输入关键词并归并同义变体"
+    },
+    {
+      "claim_id": "C4",
+      "kind": "topic_first_year",
+      "params": {
+        "topic": "root microbiome"
+      },
+      "value": 2016,
+      "text": "root microbiome 主题在语料中的首次出现年份",
+      "evidence_refs": [
+        "case.json#records[0]"
+      ],
+      "boundary": "以所给文献集为限"
+    },
+    {
+      "claim_id": "C5",
+      "kind": "growth_delta",
+      "params": {
+        "start_year": 2016,
+        "end_year": 2024
+      },
+      "value": 1,
+      "text": "末年与首年记录数之差（描述性）",
+      "evidence_refs": [
+        "case.json#records[11]"
+      ],
+      "boundary": "不是显著性检验"
+    },
+    {
+      "claim_id": "C6",
+      "kind": "topic_period_count",
+      "params": {
+        "topic": "cold tolerance",
+        "period_id": "P2"
+      },
+      "value": 6,
+      "text": "组学扩张期（P2, 2020-2022）cold tolerance 主题记录数",
+      "evidence_refs": [
+        "case.json#records[6]"
+      ],
+      "boundary": "阶段边界由分析者定义并给出依据"
+    },
+    {
+      "claim_id": "C7",
+      "kind": "type_count",
+      "params": {
+        "type": "preprint"
+      },
+      "value": 2,
+      "text": "纳入记录中预印本数量（提示检索口径含预印本）",
+      "evidence_refs": [
+        "case.json#records[7]"
+      ],
+      "boundary": "预印本可能后续正式发表"
+    }
+  ]
+}

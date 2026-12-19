@@ -1,0 +1,150 @@
+{
+  "case_id": "SELF-TREND-01",
+  "criteria_vocabulary": [
+    "first_topic",
+    "method_originality",
+    "dataset_or_benchmark",
+    "review_of_stage",
+    "long_tail",
+    "high_citation",
+    "boundary_shift",
+    "other_non_citation"
+  ],
+  "stages": [
+    {
+      "stage_id": "P1",
+      "label": "方法奠基期",
+      "start": 2016,
+      "end": 2019,
+      "n_records": 4,
+      "representatives": [
+        {
+          "record_id": "R1",
+          "title": "Chilling tolerance and rhizosphere microbiome of rice seedlings: a first survey",
+          "year": 2016,
+          "type": "article",
+          "citations": 12,
+          "citation_rank_in_stage": 3,
+          "criteria": [
+            "first_topic",
+            "method_originality"
+          ],
+          "reasons": [
+            "首批把冷害表型与根际微生物组放进同一研究的工作（首个相关主题记录）"
+          ]
+        },
+        {
+          "record_id": "R2",
+          "title": "Low-temperature tolerance QTL revisited in a minor rice panel",
+          "year": 2017,
+          "type": "article",
+          "citations": 3,
+          "citation_rank_in_stage": 4,
+          "criteria": [
+            "long_tail",
+            "first_topic"
+          ],
+          "reasons": [
+            "小样本 QTL 复检，被引低但最早补充遗传定位线索（长尾方法工作）"
+          ]
+        }
+      ],
+      "coverage_note": "覆盖 2016-2019 的研究论文、综述与预印本；长尾/低被引工作已单列"
+    },
+    {
+      "stage_id": "P2",
+      "label": "组学扩张期",
+      "start": 2020,
+      "end": 2022,
+      "n_records": 6,
+      "representatives": [
+        {
+          "record_id": "R5",
+          "title": "A benchmark dataset for rice root microbiome under cold stress",
+          "year": 2022,
+          "type": "article",
+          "citations": 44,
+          "citation_rank_in_stage": 2,
+          "criteria": [
+            "dataset_or_benchmark",
+            "high_citation"
+          ],
+          "reasons": [
+            "公开的冷胁迫根系微生物组基准数据集，为后续复用提供数据基础"
+          ]
+        },
+        {
+          "record_id": "R6",
+          "title": "Microbiome-mediated chilling tolerance: a review of hypotheses",
+          "year": 2020,
+          "type": "review",
+          "citations": 58,
+          "citation_rank_in_stage": 1,
+          "criteria": [
+            "review_of_stage",
+            "high_citation"
+          ],
+          "reasons": [
+            "阶段综述，系统列出微生物介导冷害耐受的假设与未解问题"
+          ]
+        },
+        {
+          "record_id": "R9",
+          "title": "No significant change in root microbiome diversity under field chilling: a single-site study",
+          "year": 2022,
+          "type": "article",
+          "citations": 8,
+          "citation_rank_in_stage": 4,
+          "criteria": [
+            "long_tail",
+            "boundary_shift"
+          ],
+          "reasons": [
+            "首个单点田间报告且报告“无显著变化”，与室内结果形成边界冲突"
+          ]
+        }
+      ],
+      "coverage_note": "覆盖 2020-2022 的研究论文、综述与预印本；长尾/低被引工作已单列"
+    },
+    {
+      "stage_id": "P3",
+      "label": "田间验证期",
+      "start": 2023,
+      "end": 2024,
+      "n_records": 3,
+      "representatives": [
+        {
+          "record_id": "R11",
+          "title": "Multi-year field validation of chilling tolerance and root microbiome",
+          "year": 2023,
+          "type": "article",
+          "citations": 27,
+          "citation_rank_in_stage": 1,
+          "criteria": [
+            "first_topic",
+            "boundary_shift"
+          ],
+          "reasons": [
+            "首个多年田间验证，把结论从控制条件推进到多年田间尺度"
+          ]
+        },
+        {
+          "record_id": "R13",
+          "title": "Preprint: field chilling and rhizosphere microbiome, a multi-site report",
+          "year": 2024,
+          "type": "preprint",
+          "citations": 2,
+          "citation_rank_in_stage": 3,
+          "criteria": [
+            "long_tail",
+            "boundary_shift"
+          ],
+          "reasons": [
+            "低被引预印本但报告多点田间结果，属于易被总被引排序遗漏的长尾证据"
+          ]
+        }
+      ],
+      "coverage_note": "覆盖 2023-2024 的研究论文、综述与预印本；长尾/低被引工作已单列"
+    }
+  ]
+}

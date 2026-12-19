@@ -1,0 +1,264 @@
+{
+  "case_id": "SELF-DESIGN-01",
+  "objective": "评估内生菌接种（2 水平）× 盐浓度（3 水平）对小麦幼苗地上部干重与叶绿素含量的影响，并在 90 天、60,000 CNY 约束内完成。",
+  "testable_question": "在盐浓度为 0/100/200 mM 时，与不接种相比，内生菌接种能否提高小麦地上部干重 0.45 g 以上？",
+  "hypothesis": {
+    "statement": "接种内生菌在不加盐与盐胁迫条件下均能提高小麦地上部干重，且效应量至少为 0.45 g/株。",
+    "null": "接种与不接种的地上部干重均值差为 0。",
+    "alternative": "接种组地上部干重均值高于未接种组 0.45 g/株以上。",
+    "falsification": "若接种组相对未接种组的干重差 < 0.45 g 且 95% CI 跨 0，则假设被证否。"
+  },
+  "variables": {
+    "independent": [
+      {
+        "name": "inoculation",
+        "levels": [
+          "control",
+          "inoculated"
+        ],
+        "source_ref": "case.json#candidate_plans[1].factors[0]"
+      },
+      {
+        "name": "salt_mM",
+        "levels": [
+          0,
+          100,
+          200
+        ],
+        "unit": "mM",
+        "source_ref": "case.json#candidate_plans[1].factors[1]"
+      }
+    ],
+    "dependent": [
+      {
+        "name": "shoot_dry_biomass",
+        "metric": "shoot dry biomass per plant (g), day 21"
+      },
+      {
+        "name": "leaf_chlorophyll",
+        "metric": "SPAD reading, day 21"
+      }
+    ],
+    "controlled": [
+      {
+        "name": "genotype",
+        "how": "single cultivar (same seed lot)"
+      },
+      {
+        "name": "light_hours",
+        "how": "14 h/day in climate chamber"
+      },
+      {
+        "name": "chamber_temp_C",
+        "how": "22 °C"
+      }
+    ],
+    "randomization": "stratified by block (bench position), randomized within block with a fixed seed",
+    "blinding": "assay assessor blind to treatment labels; pots coded",
+    "blocking": "3 blocks control greenhouse bench position"
+  },
+  "controls": [
+    {
+      "name": "blank substrate (negative control)",
+      "role": "negative",
+      "n_per_group": 12,
+      "description": "pots with substrate only, no seedlings: checks contamination"
+    },
+    {
+      "name": "salt-free baseline",
+      "role": "baseline",
+      "n_per_group": 8,
+      "description": "0 mM NaCl with the same inoculation scheme: reference for salt effect"
+    }
+  ],
+  "recommended_plan": "v2",
+  "recommended_label": "中等规模（2×3，8 重复，3 区组）",
+  "recommended_verdict": "conditionally_feasible",
+  "steps": [
+    {
+      "n": 1,
+      "name": "Prepare and autoclave substrate",
+      "action": "autoclave substrate, fill 240 pots in 3 bench blocks and label codes",
+      "parameters": "EQ-AUTOCLAVE; substrate bags 30",
+      "duration_days": 5
+    },
+    {
+      "n": 2,
+      "name": "Sow and raise seedlings",
+      "action": "sow uniform wheat seeds, thin to one seedling per pot, 14 h light / 22 °C",
+      "parameters": "light_hours=14; chamber_temp_C=22",
+      "duration_days": 10
+    },
+    {
+      "n": 3,
+      "name": "Inoculate",
+      "action": "apply endophyte inoculant to inoculated pots; apply blank carrier to controls; keep assessor blind",
+      "parameters": "inoculum_concentration_cfu_ml=5e6; 4 d",
+      "duration_days": 4
+    },
+    {
+      "n": 4,
+      "name": "Salt treatment",
+      "action": "irrigate with 0/100/200 mM NaCl solution for 3 d; randomize positions each block",
+      "parameters": "salt_mM ∈ {0,100,200}; 3 d",
+      "duration_days": 3
+    },
+    {
+      "n": 5,
+      "name": "Sample and assay",
+      "action": "harvest at day 21, record shoot dry biomass and SPAD, send coded samples to assay",
+      "parameters": "sampling_day=21; EQ-READER booking",
+      "duration_days": 2
+    }
+  ],
+  "decision_criteria": [
+    {
+      "metric": "shoot dry biomass difference (inoculated - control)",
+      "threshold": ">= 0.45 g/plant with 95% CI excluding 0",
+      "timepoint": "day 21",
+      "action_if_met": "support H1 and proceed to dose-response follow-up",
+      "action_if_not_met": "do not claim benefit; inspect block/contamination controls and re-power"
+    },
+    {
+      "metric": "contamination in blank substrate (negative control)",
+      "threshold": "0 contaminated pots",
+      "timepoint": "every 7 days",
+      "action_if_met": "continue",
+      "action_if_not_met": "discard affected block and repeat"
+    }
+  ],
+  "parameters": [
+    {
+      "parameter": "inoculum_concentration_cfu_ml",
+      "value": 5000000.0,
+      "min": 1000000.0,
+      "max": 100000000.0,
+      "allowed": null,
+      "source_ref": "case.json#parameter_domains[0]",
+      "status": "pass",
+      "pass": true
+    },
+    {
+      "parameter": "salt_mM",
+      "value": 200,
+      "min": null,
+      "max": null,
+      "allowed": [
+        0,
+        100,
+        200
+      ],
+      "source_ref": "case.json#parameter_domains[1]",
+      "status": "pass",
+      "pass": true
+    },
+    {
+      "parameter": "chamber_temp_C",
+      "value": 22,
+      "min": 20.0,
+      "max": 26.0,
+      "allowed": null,
+      "source_ref": "case.json#parameter_domains[2]",
+      "status": "pass",
+      "pass": true
+    },
+    {
+      "parameter": "light_hours",
+      "value": 14,
+      "min": 12.0,
+      "max": 16.0,
+      "allowed": null,
+      "source_ref": "case.json#parameter_domains[3]",
+      "status": "pass",
+      "pass": true
+    },
+    {
+      "parameter": "sampling_day",
+      "value": 21,
+      "min": 7.0,
+      "max": 30.0,
+      "allowed": null,
+      "source_ref": "case.json#parameter_domains[4]",
+      "status": "pass",
+      "pass": true
+    }
+  ],
+  "resources": [
+    {
+      "equipment_id": "eq-autoclave",
+      "name": "autoclave",
+      "status": "available",
+      "booking_wait_days": 0.0,
+      "lead_time_days": 0.0,
+      "wait_used": 0.0
+    },
+    {
+      "equipment_id": "eq-chamber",
+      "name": "climate chamber",
+      "status": "available",
+      "booking_wait_days": 2.0,
+      "lead_time_days": 0.0,
+      "wait_used": 2.0
+    },
+    {
+      "equipment_id": "eq-reader",
+      "name": "spectrophotometer (shared)",
+      "status": "external",
+      "booking_wait_days": 5.0,
+      "lead_time_days": 0.0,
+      "wait_used": 5.0
+    }
+  ],
+  "design_structure": {
+    "conditions": 6,
+    "factors": [
+      {
+        "name": "inoculation",
+        "levels": [
+          "control",
+          "inoculated"
+        ]
+      },
+      {
+        "name": "salt_mM",
+        "levels": [
+          0,
+          100,
+          200
+        ]
+      }
+    ],
+    "replicates_per_group": 8.0,
+    "blocks": 3.0,
+    "n_per_group": 24.0,
+    "samples_required": 156.0,
+    "controls_separate_extra": 12.0,
+    "control_groups": [
+      {
+        "name": "blank substrate",
+        "role": "negative",
+        "n": 12,
+        "separate": true
+      },
+      {
+        "name": "salt-free baseline",
+        "role": "baseline",
+        "n": 8,
+        "included_in_conditions": true
+      }
+    ]
+  },
+  "assumptions": [
+    "procurement and equipment booking waits are assumed parallel to ethics review; the conservative max of booking waits is used",
+    "overhead 5% applies to priced line items only"
+  ],
+  "missing_info": [
+    "greenhouse bench availability not stated in the contract",
+    "germination rate of the seed lot is assumed >= 80% (protocol)"
+  ],
+  "limitations": [
+    "effect-size assumption (delta 0.45, sd 0.5) comes from the supplied protocol; a pilot may be needed",
+    "timeline uses conservative parallel-wait assumptions; actual booking may differ",
+    "biosafety status is pending at analysis time; recommendation is conditional"
+  ]
+}

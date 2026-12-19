@@ -1,0 +1,82 @@
+{
+  "case_id": "<must equal input_manifest.json case_id>",
+  "answers": [
+    {
+      "question_id": "Q1",
+      "task_type": "qa",
+      "status": "ok",
+      "confidence": "high",
+      "question": "<task text>",
+      "answer": "<answer grounded in the quotes below; every number must appear in a quote, the question, or derivation>",
+      "evidence": [
+        {"block_id": "b0001", "file": "<file>", "locator": "<p.N | Lx-y | para N | row N | stream>",
+         "quote": "<verbatim text from that block>", "note": "<what this quote supports>"}
+      ],
+      "caveats": ["<boundary / uncertainty>"],
+      "limits": "<required when status=partial>"
+    },
+    {
+      "question_id": "Q2",
+      "task_type": "extraction",
+      "status": "ok",
+      "confidence": "high",
+      "answer": {"field_a": "<value with original unit>", "field_b": null},
+      "evidence": [
+        {"block_id": "b0002", "file": "<file>", "locator": "<locator>", "quote": "<verbatim>", "note": "<fields>"}
+      ],
+      "caveats": ["<field_b not reported -> null>"]
+    },
+    {
+      "question_id": "Q3",
+      "task_type": "qa",
+      "status": "unanswerable",
+      "confidence": "high",
+      "answer": "未报告：<what was looked for>",
+      "why_unanswerable": "<where you looked and why the material does not report it>",
+      "searched_scope": {"files": ["<files checked>"], "queries": ["<terms/sections checked>"]},
+      "evidence": [
+        {"block_id": "b0003", "file": "<file>", "locator": "<locator>", "quote": "<verbatim 'not reported' sentence if any>", "note": "explicitly not reported"}
+      ],
+      "limits": "<what remains unchecked>"
+    },
+    {
+      "question_id": "Q4",
+      "task_type": "translation",
+      "status": "ok",
+      "confidence": "high",
+      "answer": "<translation keeping every number/unit and glossary target terms>",
+      "evidence": [
+        {"block_id": "b0004", "file": "<file>", "locator": "<locator>", "quote": "<source sentence verbatim>", "note": "source sentence"}
+      ],
+      "caveats": ["<terminology/style notes>"]
+    },
+    {
+      "question_id": "Q5",
+      "task_type": "verification",
+      "status": "ok",
+      "confidence": "high",
+      "answer": "<agree / disagree / not comparable + both sides>",
+      "evidence": [
+        {"block_id": "b0005", "file": "<file>", "locator": "<locator>", "quote": "<side A verbatim>", "note": "side A"},
+        {"block_id": "b0006", "file": "<file>", "locator": "<locator>", "quote": "<side B verbatim>", "note": "side B"}
+      ],
+      "caveats": ["<design differences; do not adjudicate beyond the material>"]
+    },
+    {
+      "question_id": "Q6",
+      "task_type": "calculation",
+      "status": "ok",
+      "confidence": "high",
+      "answer": "<result, with the new number explained by derivation>",
+      "derivation": {"formula": "<e.g. 4.21 - 3.02 = 1.19>", "inputs": ["<input1 = 4.21>", "<input2 = 3.02>"], "result": "1.19"},
+      "evidence": [
+        {"block_id": "b0007", "file": "<file>", "locator": "<locator>", "quote": "<verbatim with input numbers>", "note": "inputs source"}
+      ],
+      "caveats": ["<e.g. computed from reported means only>"]
+    }
+  ],
+  "uncertainties": ["<unresolved uncertainties>"],
+  "limitations": ["<what could not be read / verified>"],
+  "conflicts": ["<conflicting findings across materials, if not already a task>"],
+  "run_notes": {"partial": false, "reason": ""}
+}

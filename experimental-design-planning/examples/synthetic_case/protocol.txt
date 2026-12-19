@@ -1,0 +1,9 @@
+# Synthetic protocol excerpt (fictional self-check material)
+
+Study: wheat seedling salt stress x endophyte inoculation, greenhouse factorial design.
+Independent factors: inoculation (control / inoculated) and salt concentration (0, 100, 200 mM NaCl).
+Primary outcome: shoot dry biomass (g/plant) at day 21; secondary outcome: leaf chlorophyll content (SPAD).
+Each treatment combination is replicated; blocks control for greenhouse bench position.
+A negative control (blank substrate, no plant) and a salt-free baseline are required.
+Biosafety approval is required before inoculation; the spectrophotometer is an external shared instrument.
+Effect-size planning assumption: delta = 0.45 g, sd = 0.5 g, alpha = 0.05, power = 0.80, dropout 10%.

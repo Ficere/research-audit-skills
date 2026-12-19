@@ -1,0 +1,70 @@
+{
+  "case_id": "<must equal input_manifest.json case_id>",
+  "objective": "<research goal, >=10 chars>",
+  "testable_question": "<comparison + condition + outcome, >=10 chars>",
+  "hypothesis": {
+    "statement": "<H1: directional claim that can be falsified>",
+    "null": "<H0>",
+    "alternative": "<Ha>",
+    "falsification": "<what result would falsify H1 (threshold / CI / direction)>"
+  },
+  "variables": {
+    "independent": [{"name": "<factor>", "levels": ["<l1>", "<l2>"], "unit": "", "source_ref": "case.json#..."}],
+    "dependent": [{"name": "<outcome>", "metric": "<metric + timepoint>"}],
+    "controlled": [{"name": "<variable>", "how": "<how held constant>"}],
+    "randomization": "<scheme, or 'not applicable: <reason>'>",
+    "blinding": "<scheme, or 'not applicable: <reason>'>",
+    "blocking": "<optional block structure>"
+  },
+  "controls": [
+    {"name": "<negative control>", "role": "negative", "n_per_group": 12, "description": "<what it controls for, >=8 chars>"},
+    {"name": "<baseline>", "role": "baseline", "n_per_group": 8, "description": "<...>"}
+  ],
+  "recommended_plan": "v2",
+  "plan_verdicts": [
+    {"plan_id": "v1", "verdict": "infeasible", "blocking_reasons": ["<recomputed blocker>"]},
+    {"plan_id": "v2", "verdict": "conditionally_feasible", "conditions": ["<condition to confirm>"]},
+    {"plan_id": "v3", "verdict": "infeasible", "blocking_reasons": ["<recomputed blocker>"]}
+  ],
+  "justification": {
+    "why": "<>=20 chars: why this plan, citing recomputed numbers>",
+    "tradeoffs": ["<tradeoff>"],
+    "comparison_matrix": [
+      {"criterion": "cost (CNY)", "v1": "<>", "v2": "<>", "v3": "<>"},
+      {"criterion": "total duration (d)", "v1": "<>", "v2": "<>", "v3": "<>"}
+    ]
+  },
+  "steps": [
+    {"n": 1, "name": "<step>", "action": "<executable action, >=8 chars>", "parameters": "<values>", "duration_days": 5},
+    {"n": 2, "name": "<step>", "action": "<...>", "parameters": "<...>", "duration_days": 10},
+    {"n": 3, "name": "<step>", "action": "<...>", "parameters": "<...>", "duration_days": 3}
+  ],
+  "decision_criteria": [
+    {"metric": "<metric>", "threshold": "<threshold>", "timepoint": "<time>",
+     "action_if_met": "<what to do if met>", "action_if_not_met": "<what to do if not met>"}
+  ],
+  "risks": [
+    {"plan_id": "v2", "risk": "<risk>", "severity": "high", "trigger": "<trigger>", "mitigation": "<mitigation>",
+     "fallback": "<fallback>", "escalation": "<who to escalate to>", "source_ref": "case.json#..."},
+    {"plan_id": "v2", "risk": "<risk2>", "severity": "medium", "trigger": "<...>", "mitigation": "<...>",
+     "fallback": "<...>", "escalation": "<...>"}
+  ],
+  "safety": {
+    "hazards": ["<hazard>"],
+    "safety_measures": ["<measure>"],
+    "requires_training": ["<training / license>"],
+    "expert_confirmation": ["<who must sign off>"]
+  },
+  "confirmations": [
+    {"item": "<Biosafety / ethics approval>", "why": "<...>", "who": "<committee / PI>", "status": "pending",
+     "condition_code": "C_ETHICS", "source_ref": "case.json#ethics"},
+    {"item": "<External equipment booking>", "why": "<...>", "who": "<facility manager>", "status": "needed",
+     "condition_code": "C_EQUIPMENT_EXTERNAL", "source_ref": "case.json#resources[1]"}
+  ],
+  "custom_validation": [
+    {"rule_id": "V10", "pass": true, "actual": "<actual>", "note": "<how it was checked>", "source_ref": "b0001"}
+  ],
+  "missing_info": ["<what is missing in the input and must be confirmed>"],
+  "limitations": ["<honest limits of this design/analysis>"],
+  "run_notes": {"partial": false, "reason": ""}
+}

@@ -1,0 +1,111 @@
+{
+  "case_id": "SELF-TREND-01",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "kind": "year_count",
+      "params": {
+        "year": 2021
+      },
+      "value": 2,
+      "text": "2021 年所给文献集中有若干纳入记录（按发表年计）",
+      "evidence_refs": [
+        "case.json#records[8]"
+      ],
+      "boundary": "仅统计所给文献集",
+      "computed": 2,
+      "match": true
+    },
+    {
+      "claim_id": "C2",
+      "kind": "total_records",
+      "params": {},
+      "value": 13,
+      "text": "纳入统计的记录总数",
+      "evidence_refs": [
+        "case.json#search_protocol.inclusion"
+      ],
+      "boundary": "存在 1 条被排除的社论",
+      "computed": 13,
+      "match": true
+    },
+    {
+      "claim_id": "C3",
+      "kind": "topic_count",
+      "params": {
+        "topic": "cold tolerance"
+      },
+      "value": 13,
+      "text": "归并后使用 cold tolerance 主题的记录数",
+      "evidence_refs": [
+        "case.json#records[0]"
+      ],
+      "boundary": "主题来自输入关键词并归并同义变体",
+      "computed": 13,
+      "match": true
+    },
+    {
+      "claim_id": "C4",
+      "kind": "topic_first_year",
+      "params": {
+        "topic": "root microbiome"
+      },
+      "value": 2016,
+      "text": "root microbiome 主题在语料中的首次出现年份",
+      "evidence_refs": [
+        "case.json#records[0]"
+      ],
+      "boundary": "以所给文献集为限",
+      "computed": 2016,
+      "match": true
+    },
+    {
+      "claim_id": "C5",
+      "kind": "growth_delta",
+      "params": {
+        "start_year": 2016,
+        "end_year": 2024
+      },
+      "value": 1,
+      "text": "末年与首年记录数之差（描述性）",
+      "evidence_refs": [
+        "case.json#records[11]"
+      ],
+      "boundary": "不是显著性检验",
+      "computed": 1,
+      "match": true
+    },
+    {
+      "claim_id": "C6",
+      "kind": "topic_period_count",
+      "params": {
+        "topic": "cold tolerance",
+        "period_id": "P2"
+      },
+      "value": 6,
+      "text": "组学扩张期（P2, 2020-2022）cold tolerance 主题记录数",
+      "evidence_refs": [
+        "case.json#records[6]"
+      ],
+      "boundary": "阶段边界由分析者定义并给出依据",
+      "computed": 6,
+      "match": true
+    },
+    {
+      "claim_id": "C7",
+      "kind": "type_count",
+      "params": {
+        "type": "preprint"
+      },
+      "value": 2,
+      "text": "纳入记录中预印本数量（提示检索口径含预印本）",
+      "evidence_refs": [
+        "case.json#records[7]"
+      ],
+      "boundary": "预印本可能后续正式发表",
+      "computed": 2,
+      "match": true
+    }
+  ],
+  "all_matched": true
+}

@@ -1,0 +1,80 @@
+{
+  "case_id": "SELF-TREND-01",
+  "scope": {
+    "sources": "OpenAlex + Europe PMC（case.json#search_protocol.sources）",
+    "date_range": "2016-2024",
+    "search_note": "使用 case.json 声明的检索式一次性检索，得到 14 条记录；未做补充检索",
+    "inclusion_rules": [
+      "研究论文/预印本/综述/会议论文",
+      "对象为水稻冷害胁迫或根系微生物组"
+    ],
+    "exclusion_rules": [
+      "社论/非研究性文本",
+      "非水稻研究",
+      "无可判定年份"
+    ]
+  },
+  "gaps": [
+    {
+      "gap_id": "G1",
+      "type": "method_limitation",
+      "statement": "在所给文献集内，冷害胁迫对根系微生物组的多年多点田间验证覆盖不足（仅单点或单季）",
+      "scope": {
+        "sources": "OpenAlex + Europe PMC（case.json#search_protocol.sources）",
+        "date_range": "2016-2024",
+        "query_or_selection": "case.json#search_protocol.queries 的检索式 + 纳入/排除规则"
+      },
+      "existing_work_checked": [
+        {
+          "record_id": "R1",
+          "covered": "室内苗期冷害表型与根际微生物组调查"
+        },
+        {
+          "record_id": "R5",
+          "covered": "公开基准数据集（控制条件）"
+        },
+        {
+          "record_id": "R9",
+          "covered": "单点单季田间报告"
+        }
+      ],
+      "why_not_covered": "R1/R5 为控制条件，R9 仅单点单季且未检验多年冷害处理；均未回答多年多点田间条件下的效应与稳定性。",
+      "search_exhaustiveness": "bounded",
+      "confidence": "medium",
+      "evidence_refs": [
+        "b0001",
+        "case.json#search_protocol.queries"
+      ],
+      "boundary_note": "结论仅相对于 case.json 声明的检索范围与所给 14 条记录，不代表全球研究空白。"
+    },
+    {
+      "gap_id": "G2",
+      "type": "unanswered_question",
+      "statement": "在所给文献集内，根系微生物组是否中介水稻冷害耐受仍缺少可检验的中介证据",
+      "scope": {
+        "sources": "OpenAlex + Europe PMC",
+        "date_range": "2016-2024",
+        "query_or_selection": "检索式含 microbiome + chilling tolerance；纳入与排除规则同 G1"
+      },
+      "existing_work_checked": [
+        {
+          "record_id": "R6",
+          "covered": "综述列出中介机制假设与待验证问题"
+        },
+        {
+          "record_id": "R7",
+          "covered": "转录组与微生物组的相关分析"
+        }
+      ],
+      "why_not_covered": "R6 只提出假设未检验；R7 仅做相关分析，未设计中介/因果实验，无法确认中介路径。",
+      "search_exhaustiveness": "bounded",
+      "confidence": "low",
+      "evidence_refs": [
+        "b0001",
+        "case.json#records[5]"
+      ],
+      "boundary_note": "仅相对于所给文献集的检索范围；未做全文阅读，可能遗漏材料未收录的验证工作。"
+    }
+  ],
+  "rule": "gap claims are bounded to the searched scope; exclusion evidence is mandatory"
+}

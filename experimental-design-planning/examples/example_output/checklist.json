@@ -1,0 +1,50 @@
+{
+  "case_id": "SELF-DESIGN-01",
+  "constraints": [
+    {
+      "constraint": "假设与变量",
+      "status": "covered",
+      "summary": "hypothesis + independent/dependent/controlled variables; randomization/blinding recorded"
+    },
+    {
+      "constraint": "对照",
+      "status": "covered",
+      "summary": "2 control groups: ['negative', 'baseline']"
+    },
+    {
+      "constraint": "设备与材料",
+      "status": "covered",
+      "summary": "equipment statuses: [('eq-autoclave', 'available'), ('eq-chamber', 'available'), ('eq-reader', 'external')]; items priced=5, incomplete=0"
+    },
+    {
+      "constraint": "时间与成本",
+      "status": "covered",
+      "summary": "timeline 46.0/90 d; budget 23394.0/60000.0"
+    },
+    {
+      "constraint": "参数范围",
+      "status": "covered",
+      "summary": "failed=[], not_specified=[]"
+    },
+    {
+      "constraint": "风险与异常",
+      "status": "covered",
+      "summary": "3 risks registered; fallback/trigger/mitigation fields"
+    },
+    {
+      "constraint": "伦理与安全",
+      "status": "covered",
+      "summary": "ethics required=True, status=pending; safety keys=['hazards', 'safety_measures', 'requires_training', 'expert_confirmation']"
+    },
+    {
+      "constraint": "必需验证",
+      "status": "covered",
+      "summary": "9/10 pass"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "n_errors": 0,
+    "n_warnings": 2
+  }
+}

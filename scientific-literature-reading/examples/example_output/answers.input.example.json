@@ -1,0 +1,208 @@
+{
+  "case_id": "SELF-READ-01",
+  "answers": [
+    {
+      "question_id": "Q1",
+      "task_type": "qa",
+      "status": "ok",
+      "confidence": "high",
+      "question": "Paper A 使用了什么冷害处理与田间设计？报告了怎样的根系微生物组多样性效应（均值±SD、n）？",
+      "answer": "Paper A 在生长箱中用 10 °C、7 d 的冷害处理水稻幼苗，并在 2021、2022 年于两个样点开展田间试验；报告 Shannon 指数由 4.21 ± 0.18 降至 3.02 ± 0.21（每组 n = 12，p = 0.003）。",
+      "evidence": [
+        {
+          "block_id": "b0004",
+          "file": "paper_a.txt",
+          "locator": "L5-5",
+          "quote": "exposed to chilling stress at 10 °C for 7 d in a growth chamber",
+          "note": "冷害处理条件"
+        },
+        {
+          "block_id": "b0004",
+          "file": "paper_a.txt",
+          "locator": "L5-5",
+          "quote": "field trial at two sites was conducted in 2021 and 2022",
+          "note": "田间设计"
+        },
+        {
+          "block_id": "b0007",
+          "file": "paper_a.txt",
+          "locator": "L11-11",
+          "quote": "decreased from 4.21 ± 0.18 to 3.02 ± 0.21 (n = 12 per group, p = 0.003)",
+          "note": "多样性效应"
+        }
+      ],
+      "caveats": [
+        "Shannon 指数为 alpha 多样性指标；未报告 beta 多样性。"
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "task_type": "extraction",
+      "status": "ok",
+      "confidence": "high",
+      "question": "从 Paper A 提取结构化字段：物种、冷害温度、持续时间、样点数、年份、每组样本量、Shannon 前后值、p 值。",
+      "answer": {
+        "species": "Oryza sativa cv. Nipponbare",
+        "chilling_temp_C": 10,
+        "duration_days": 7,
+        "sites": "two",
+        "years": [
+          2021,
+          2022
+        ],
+        "n_per_group": 12,
+        "shannon_before": 4.21,
+        "shannon_after": 3.02,
+        "p_value": 0.003
+      },
+      "evidence": [
+        {
+          "block_id": "b0004",
+          "file": "paper_a.txt",
+          "locator": "L5-5",
+          "quote": "exposed to chilling stress at 10 °C for 7 d in a growth chamber",
+          "note": "物种/温度/时长"
+        },
+        {
+          "block_id": "b0004",
+          "file": "paper_a.txt",
+          "locator": "L5-5",
+          "quote": "field trial at two sites was conducted in 2021 and 2022",
+          "note": "样点/年份"
+        },
+        {
+          "block_id": "b0007",
+          "file": "paper_a.txt",
+          "locator": "L11-11",
+          "quote": "decreased from 4.21 ± 0.18 to 3.02 ± 0.21 (n = 12 per group, p = 0.003)",
+          "note": "n/Shannon/p"
+        }
+      ],
+      "caveats": [
+        "sites 在原文中写作 two，未给出具体名称。"
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "task_type": "qa",
+      "status": "unanswerable",
+      "confidence": "high",
+      "question": "所给材料是否报告了冷害处理的费用？",
+      "answer": "未报告：所给材料没有给出冷害处理的费用。",
+      "why_unanswerable": "Paper A 明确写 The cost of the cold treatment was not reported，PDF 附录也写明 No cost data were reported；其余材料不含费用信息。",
+      "searched_scope": {
+        "files": [
+          "paper_a.txt",
+          "paper_b.txt",
+          "table_c.csv",
+          "appendix.pdf"
+        ],
+        "queries": [
+          "cost",
+          "price",
+          "budget",
+          "fee",
+          "费用"
+        ]
+      },
+      "evidence": [
+        {
+          "block_id": "b0008",
+          "file": "paper_a.txt",
+          "locator": "L13-13",
+          "quote": "The cost of the cold treatment was not reported.",
+          "note": "原文明确未报告"
+        },
+        {
+          "block_id": "b0001",
+          "file": "appendix.pdf",
+          "locator": "stream",
+          "quote": "No cost data were reported for the cold treatment.",
+          "note": "附录同样未报告"
+        }
+      ],
+      "limits": "未获取材料之外的补充信息或作者数据。"
+    },
+    {
+      "question_id": "Q4",
+      "task_type": "translation",
+      "status": "ok",
+      "confidence": "high",
+      "question": "将 Paper A 的句子 \"Seedlings were exposed to chilling stress at 10 °C for 7 d (n = 12 per group).\" 翻译为中文。",
+      "answer": "幼苗在 10 °C 下经历 7 天低温胁迫（每组 n = 12）。",
+      "evidence": [
+        {
+          "block_id": "b0005",
+          "file": "paper_a.txt",
+          "locator": "L7-7",
+          "quote": "Seedlings were exposed to chilling stress at 10 °C for 7 d (n = 12 per group).",
+          "note": "待译原句"
+        }
+      ],
+      "caveats": [
+        "n = 12 保留原写法；低温胁迫为 chilling stress 的术语表译名。"
+      ]
+    },
+    {
+      "question_id": "Q5",
+      "task_type": "verification",
+      "status": "ok",
+      "confidence": "high",
+      "question": "Paper A 与 Paper B 对多样性变化方向的结论是否一致？给出双方证据。",
+      "answer": "不一致。Paper A 报告 Shannon 指数显著下降（4.21 ± 0.18 降至 3.02 ± 0.21，p = 0.003，n = 12），Paper B 报告单点田间无显著变化（3.8 vs 3.7，p = 0.41，n = 10）。",
+      "evidence": [
+        {
+          "block_id": "b0007",
+          "file": "paper_a.txt",
+          "locator": "L11-11",
+          "quote": "decreased from 4.21 ± 0.18 to 3.02 ± 0.21 (n = 12 per group, p = 0.003)",
+          "note": "Paper A 结论"
+        },
+        {
+          "block_id": "b0010",
+          "file": "paper_b.txt",
+          "locator": "L3-3",
+          "quote": "Shannon 3.8 vs 3.7, p = 0.41, n = 10",
+          "note": "Paper B 结论"
+        }
+      ],
+      "caveats": [
+        "两者试验设计不同（多点多年 vs 单点单年），不能据此裁决真实效应。"
+      ]
+    },
+    {
+      "question_id": "Q6",
+      "task_type": "calculation",
+      "status": "ok",
+      "confidence": "high",
+      "question": "计算 Paper A 中 Shannon 指数处理前后之差（写出公式、输入与结果）。",
+      "answer": "差值为 1.19（4.21 − 3.02）。",
+      "derivation": {
+        "formula": "shannon_before - shannon_after = 4.21 - 3.02 = 1.19",
+        "inputs": [
+          "shannon_before = 4.21",
+          "shannon_after = 3.02"
+        ],
+        "result": "1.19"
+      },
+      "evidence": [
+        {
+          "block_id": "b0007",
+          "file": "paper_a.txt",
+          "locator": "L11-11",
+          "quote": "decreased from 4.21 ± 0.18 to 3.02 ± 0.21 (n = 12 per group, p = 0.003)",
+          "note": "前后值来源"
+        }
+      ],
+      "caveats": [
+        "仅按报告均值相减，未考虑 SD。"
+      ]
+    }
+  ],
+  "uncertainties": [
+    "Paper A 与 Paper B 的试验设计不同，无法判断差异来源。"
+  ],
+  "run_notes": {
+    "partial": false
+  }
+}
