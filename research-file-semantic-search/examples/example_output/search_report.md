@@ -2,7 +2,7 @@
 
 - **case_id**: `EXAMPLE-139745c7`
 - **status**: `partial`
-- **generated_at (UTC)**: 2026-12-19T00:48:08Z
+- **generated_at (UTC)**: 2026-12-19T01:02:37Z
 - **输入目录**: `outputs/examples/synthetic_case/input`
 - **问题数**: 4；**文件数**: 5
 
@@ -231,22 +231,22 @@
 
 | time | step | action | target | status | detail |
 |---|---|---|---|---|---|
-| 2026-12-19T00:48:05Z | extract | start | 5 files | ok | input=outputs/examples/synthetic_case/input prefer_sidecar=False |
-| 2026-12-19T00:48:05Z | extract | index_document | library/buffer_recipe_v1.md | ok | doc_id=D001 type=markdown status=indexed blocks=5 chars=146 route=stdlib-text |
-| 2026-12-19T00:48:05Z | extract | index_document | library/buffer_recipe_v2.md | ok | doc_id=D002 type=markdown status=indexed blocks=7 chars=192 route=stdlib-text |
-| 2026-12-19T00:48:05Z | extract | index_document | library/buffer_recipe_v2_copy.md | ok | doc_id=D003 type=markdown status=indexed blocks=7 chars=192 route=stdlib-text |
-| 2026-12-19T00:48:05Z | extract | index_document | library/culture_log.json | ok | doc_id=D004 type=json status=indexed blocks=5 chars=138 route=stdlib-json |
-| 2026-12-19T00:48:05Z | extract | index_document | library/version_notes.md | ok | doc_id=D005 type=markdown status=indexed blocks=3 chars=151 route=stdlib-text |
-| 2026-12-19T00:48:05Z | extract | finish | library | ok | {"files": 5, "indexed": 5, "needs_ocr": 0, "inaccessible": 0, "parse_failed": 0, "empty_text": 0, "unsupported": 0, "blocks": 27, "text_chars": 819, "by_type":  |
-| 2026-12-19T00:48:05Z | organize | work_group | W001 | ok | canonical=D002 members=[D001=version (not independent), D002=canonical, D003=alias (not independent)] |
-| 2026-12-19T00:48:05Z | organize | work_group | W002 | ok | canonical=D004 members=[D004=canonical] |
-| 2026-12-19T00:48:05Z | organize | work_group | W003 | ok | canonical=D005 members=[D005=canonical] |
-| 2026-12-19T00:48:05Z | organize | alias | buffer_recipe_v2_copy.md | ok | target=buffer_recipe_v2.md alias_doc=D003 target_doc=D002 |
-| 2026-12-19T00:48:05Z | organize | version_note | D003,D002 | ok | copy: - buffer_recipe_v2_copy.md is a duplicate copy of buffer_recipe_v2.md. |
-| 2026-12-19T00:48:05Z | search | question | Q1 | answered | filters={"project": "PRJ-A", "version": "latest"} passed=2 hits=5 distinct_works=2 |
-| 2026-12-19T00:48:05Z | search | question | Q2 | answered | filters={"project": "PRJ-B", "year": 2022} passed=1 hits=3 distinct_works=1 |
-| 2026-12-19T00:48:05Z | search | question | Q3 | not_found | filters={"project": "PRJ-C", "year": 2024} passed=0 hits=0 distinct_works=0 |
-| 2026-12-19T00:48:05Z | search | question | Q4 | answered | filters={"project": "PRJ-A", "version": "old"} passed=2 hits=4 distinct_works=0 |
+| 2026-12-19T01:02:37Z | extract | start | 5 files | ok | input=outputs/examples/synthetic_case/input prefer_sidecar=False |
+| 2026-12-19T01:02:37Z | extract | index_document | library/buffer_recipe_v1.md | ok | doc_id=D001 type=markdown status=indexed blocks=5 chars=146 route=stdlib-text |
+| 2026-12-19T01:02:37Z | extract | index_document | library/buffer_recipe_v2.md | ok | doc_id=D002 type=markdown status=indexed blocks=7 chars=192 route=stdlib-text |
+| 2026-12-19T01:02:37Z | extract | index_document | library/buffer_recipe_v2_copy.md | ok | doc_id=D003 type=markdown status=indexed blocks=7 chars=192 route=stdlib-text |
+| 2026-12-19T01:02:37Z | extract | index_document | library/culture_log.json | ok | doc_id=D004 type=json status=indexed blocks=5 chars=138 route=stdlib-json |
+| 2026-12-19T01:02:37Z | extract | index_document | library/version_notes.md | ok | doc_id=D005 type=markdown status=indexed blocks=3 chars=151 route=stdlib-text |
+| 2026-12-19T01:02:37Z | extract | finish | library | ok | {"files": 5, "indexed": 5, "needs_ocr": 0, "inaccessible": 0, "parse_failed": 0, "empty_text": 0, "unsupported": 0, "blocks": 27, "text_chars": 819, "by_type":  |
+| 2026-12-19T01:02:37Z | organize | work_group | W001 | ok | canonical=D002 members=[D001=version (not independent), D002=canonical, D003=alias (not independent)] |
+| 2026-12-19T01:02:37Z | organize | work_group | W002 | ok | canonical=D004 members=[D004=canonical] |
+| 2026-12-19T01:02:37Z | organize | work_group | W003 | ok | canonical=D005 members=[D005=canonical] |
+| 2026-12-19T01:02:37Z | organize | alias | buffer_recipe_v2_copy.md | ok | target=buffer_recipe_v2.md alias_doc=D003 target_doc=D002 |
+| 2026-12-19T01:02:37Z | organize | version_note | D003,D002 | ok | copy: - buffer_recipe_v2_copy.md is a duplicate copy of buffer_recipe_v2.md. |
+| 2026-12-19T01:02:37Z | search | question | Q1 | answered | filters={"project": "PRJ-A", "version": "latest"} passed=2 hits=5 distinct_works=2 |
+| 2026-12-19T01:02:37Z | search | question | Q2 | answered | filters={"project": "PRJ-B", "year": 2022} passed=1 hits=3 distinct_works=1 |
+| 2026-12-19T01:02:37Z | search | question | Q3 | not_found | filters={"project": "PRJ-C", "year": 2024} passed=0 hits=0 distinct_works=0 |
+| 2026-12-19T01:02:37Z | search | question | Q4 | answered | filters={"project": "PRJ-A", "version": "old"} passed=2 hits=4 distinct_works=0 |
 
 ## 7. 复核方法
 

@@ -1,6 +1,6 @@
 {
   "case_id": "EXAMPLE-139745c7",
-  "generated_at": "2026-12-19T00:48:08Z",
+  "generated_at": "2026-12-19T01:02:37Z",
   "status": "partial",
   "questions": [
     {
@@ -94,9 +94,9 @@
             "aspect": "Tris and NaCl composition",
             "covered_ratio": 0.75,
             "matched_terms": [
+              "nacl",
               "tris",
-              "tri",
-              "nacl"
+              "tri"
             ],
             "evidence_hits": [
               "Q1-H2"
@@ -971,9 +971,9 @@
             "aspect": "HEPES and KCl composition",
             "covered_ratio": 0.75,
             "matched_terms": [
-              "hepe",
               "hepes",
-              "kcl"
+              "kcl",
+              "hepe"
             ],
             "evidence_hits": [
               "Q4-H1"

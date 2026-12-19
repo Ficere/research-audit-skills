@@ -1,7 +1,7 @@
 {
   "case_id": "EXAMPLE-139745c7",
   "status": "partial",
-  "generated_at": "2026-12-19T00:48:08Z",
+  "generated_at": "2026-12-19T01:02:37Z",
   "summary": {
     "documents": 5,
     "indexed": 5,
@@ -34,7 +34,7 @@
     "Q3": "not_found",
     "Q4": "answered"
   },
-  "library": {
+  "library_summary": {
     "documents": 5,
     "works": 3,
     "duplicates": 1,
@@ -55,8 +55,56 @@
       }
     }
   },
-  "evidence": "evidence.json",
-  "issues": "issues.json",
+  "evidence_summary": {
+    "hits": 12,
+    "independent_sources": [
+      "W001",
+      "W002",
+      "W003"
+    ]
+  },
+  "issue_items": [
+    {
+      "id": "IS001",
+      "severity": "medium",
+      "type": "metadata_conflict",
+      "target": "W001",
+      "detail": "field year differs across versions: {\"D001\": \"2022\", \"D002\": \"2023\", \"D003\": \"2023\"}",
+      "action": "work-level metadata prefers canonical document; document-level values retained"
+    },
+    {
+      "id": "IS002",
+      "severity": "medium",
+      "type": "metadata_conflict",
+      "target": "W001",
+      "detail": "field batch differs across versions: {\"D001\": \"B1\", \"D002\": \"B2\", \"D003\": \"B2\"}",
+      "action": "work-level metadata prefers canonical document; document-level values retained"
+    },
+    {
+      "id": "IS003",
+      "severity": "medium",
+      "type": "metadata_conflict",
+      "target": "W001",
+      "detail": "field version differs across versions: {\"D001\": \"1\", \"D002\": \"2\", \"D003\": \"2\"}",
+      "action": "work-level metadata prefers canonical document; document-level values retained"
+    },
+    {
+      "id": "IS004",
+      "severity": "low",
+      "type": "question_not_found",
+      "target": "Q3",
+      "detail": "status=not_found reason=filters_excluded_all_documents blockers={\"project:value_mismatch\": 5, \"year:value_mismatch\": 5}",
+      "action": "inspect filters/query plan/unsearchable files; never relax hard filters silently"
+    },
+    {
+      "id": "IS005",
+      "severity": "low",
+      "type": "relaxation_preview_generated",
+      "target": "Q3",
+      "detail": "candidates exist only if hard filters are ignored; they are NOT answers",
+      "action": "do not cite; user may relax filters explicitly"
+    }
+  ],
   "limitations": [
     "Retrieval is lexical (phrase + token BM25 + concept coverage) with agent-supplied concept expansions; no embedding model is available. Recall depends on the variants listed in query_plan.json.",
     "Metadata inferred from filenames is marked in metadata_provenance; missing filter fields exclude documents rather than assuming a match."
@@ -97,11 +145,13 @@
     "skill": "research-file-semantic-search",
     "skill_version": "1.0.0",
     "work_dir": "/tmp/ex139",
-    "generated_at": "2026-12-19T00:48:08Z",
+    "generated_at": "2026-12-19T01:02:37Z",
     "python": "3.14.6"
   },
   "answers": "answers.json",
   "report": "search_report.md",
   "library_index": "library_index.json",
+  "evidence": "evidence.json",
+  "issues": "issues.json",
   "operations_log": "operations_log.json"
 }
