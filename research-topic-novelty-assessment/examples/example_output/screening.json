@@ -1,0 +1,81 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "generated_at": "2026-12-19T00:44:47Z",
+  "protocol_source": "case.json#screening_protocol",
+  "criteria": {
+    "include": [
+      "evaluated retrieval/screening component on title/abstract screening",
+      "reports method, data and an evaluation metric"
+    ],
+    "exclude": [
+      "no screening evaluation",
+      "non-research opinion",
+      "different task (e.g. QA over full texts without screening)"
+    ]
+  },
+  "protocol_as_provided": {
+    "path": "screening_protocol",
+    "raw": {
+      "protocol_source": "case.json#screening_protocol",
+      "include": [
+        "peer-reviewed or preprint work with an evaluated retrieval or screening component on title/abstract screening",
+        "reports method, data and an evaluation metric"
+      ],
+      "exclude": [
+        "no screening evaluation",
+        "non-research opinion or blog post",
+        "different task (e.g. question answering over full texts without screening)"
+      ]
+    }
+  },
+  "decisions": [
+    {
+      "record_id": "R1",
+      "decision": "include",
+      "reasons": [
+        "BM25 baseline for title/abstract screening with recall@20 and WSS@95 evaluation"
+      ],
+      "locator": "case.json#records[0].conclusion"
+    },
+    {
+      "record_id": "R2",
+      "decision": "include",
+      "reasons": [
+        "cross-encoder reranking on title/abstract screening with F1 and recall evaluation"
+      ],
+      "locator": "case.json#records[1].conclusion"
+    },
+    {
+      "record_id": "R3",
+      "decision": "include",
+      "reasons": [
+        "hybrid BM25+dense retrieval on title/abstract screening with recall/nDCG evaluation"
+      ],
+      "locator": "case.json#records[2].conclusion"
+    },
+    {
+      "record_id": "R4",
+      "decision": "include",
+      "reasons": [
+        "labeled screening dataset release; included for the data-novelty claim, no method evaluation"
+      ],
+      "locator": "case.json#records[3].conclusion"
+    },
+    {
+      "record_id": "R5",
+      "decision": "maybe",
+      "reasons": [
+        "screening-adjacent but outcome is workload (labels to 95% recall), not fixed-pipeline accuracy; kept as adjacent"
+      ],
+      "locator": "case.json#records[4].conclusion"
+    },
+    {
+      "record_id": "R6",
+      "decision": "exclude",
+      "reasons": [
+        "full-text question answering, not title/abstract screening (exclusion rule: different task)"
+      ],
+      "locator": "case.json#records[5].conclusion"
+    }
+  ]
+}

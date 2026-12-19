@@ -1,0 +1,39 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "generated_at": "2026-12-19T00:44:47Z",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "statement": "A hybrid BM25+dense pipeline with cross-encoder reranking improves small-corpus screening accuracy over BM25.",
+      "type": "method",
+      "status": "partially_covered",
+      "covered_by": [
+        "R2",
+        "R3"
+      ],
+      "rationale": "Both components are individually covered in screening (R2 reranking; R3 hybrid first stage), but no provided record evaluates their combination on a small materials-science corpus.",
+      "locator": "sources/R2_reranker.md#b0003"
+    },
+    {
+      "claim_id": "C2",
+      "statement": "A labeled screening dataset of about 1,200 abstracts is released.",
+      "type": "data",
+      "status": "covered",
+      "covered_by": [
+        "R4"
+      ],
+      "rationale": "R4 already releases a 1,200-abstract labeled screening dataset (English-only).",
+      "locator": "case.json#records[3].conclusion"
+    },
+    {
+      "claim_id": "C3",
+      "statement": "No provided record evaluates hybrid screening deployment in materials science (within the provided records).",
+      "type": "application_transfer",
+      "status": "not_covered_in_scope",
+      "covered_by": [],
+      "rationale": "Within the provided records, R1-R4 are not materials-science deployments; this is a gap in the provided evidence, not a global novelty claim.",
+      "locator": "case.json#records[5].conclusion"
+    }
+  ],
+  "scope_note": "Novelty is judged only against the provided records; not-found is not evidence of global novelty."
+}

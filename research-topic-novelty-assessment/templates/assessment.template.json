@@ -1,0 +1,54 @@
+{
+  "case_id": "REPLACE-WITH-CASE-ID",
+  "research_question": {"original": "verbatim research question from case.json", "source_locator": "case.json#research_question.original"},
+  "question_decomposition": {
+    "object": "",
+    "variables": [],
+    "comparator": "",
+    "expected_outcome": "",
+    "falsification_condition": "",
+    "scope": "",
+    "testable_statement": ""
+  },
+  "screening": {
+    "protocol_source": "case.json#screening_protocol",
+    "criteria": {"include": [], "exclude": []},
+    "decisions": [
+      {"record_id": "R1", "decision": "include", "reasons": [], "locator": "case.json#records[0].title"}
+    ]
+  },
+  "comparison_matrix": [
+    {"record_id": "R1", "task": "", "method": "", "data": "", "evaluation": "",
+     "conclusion": "", "comparability": "comparable", "why_not": "", "locator": ""}
+  ],
+  "nearest_works": [
+    {"record_id": "R1", "relation": "closest", "overlap": [], "difference": [], "locator": ""}
+  ],
+  "novelty_claims": [
+    {"claim_id": "C1", "statement": "", "type": "method",
+     "status": "unclear", "covered_by": [], "rationale": "", "locator": ""}
+  ],
+  "feasibility": {
+    "verdict": "undetermined",
+    "prerequisites": [
+      {"name": "", "category": "data", "status": "assumed", "evidence_ref": null, "note": ""},
+      {"name": "", "category": "compute", "status": "assumed", "evidence_ref": null, "note": ""},
+      {"name": "", "category": "time", "status": "assumed", "evidence_ref": null, "note": ""}
+    ],
+    "conditions": [],
+    "blockers": []
+  },
+  "conflicts": [],
+  "gaps": [{"gap": "", "evidence": [], "note": ""}],
+  "coverage": {
+    "question_definition": {"status": "missing", "evidence": []},
+    "search_coverage": {"status": "missing", "evidence": []},
+    "evidence_backlink": {"status": "missing", "evidence": []},
+    "conflict_evidence": {"status": "missing", "evidence": []},
+    "synthesis": {"status": "missing", "evidence": []},
+    "research_gap": {"status": "missing", "evidence": []}
+  },
+  "uncertainties": [],
+  "limitations": [],
+  "status": "partial"
+}

@@ -1,0 +1,54 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "generated_at": "2026-12-19T00:44:47Z",
+  "coverage": {
+    "question_definition": {
+      "status": "covered",
+      "evidence": [
+        "case.json#research_question.original"
+      ]
+    },
+    "search_coverage": {
+      "status": "covered",
+      "evidence": [
+        "case.json#screening_protocol.include[0]",
+        "case.json#records[0].title"
+      ]
+    },
+    "evidence_backlink": {
+      "status": "covered",
+      "evidence": [
+        "sources/R2_reranker.md#b0003",
+        "sources/R3_hybrid.md#b0006"
+      ]
+    },
+    "conflict_evidence": {
+      "status": "covered",
+      "evidence": [
+        "case.json#conflicts[0].issue"
+      ]
+    },
+    "synthesis": {
+      "status": "covered",
+      "evidence": [
+        "case.json#records[2].conclusion",
+        "case.json#records[1].conclusion"
+      ]
+    },
+    "research_gap": {
+      "status": "covered",
+      "evidence": [
+        "case.json#records[2].conclusion",
+        "case.json#records[3].conclusion"
+      ]
+    }
+  },
+  "six_classes": [
+    "question_definition",
+    "search_coverage",
+    "evidence_backlink",
+    "conflict_evidence",
+    "synthesis",
+    "research_gap"
+  ]
+}

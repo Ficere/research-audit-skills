@@ -1,0 +1,23 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "generated_at": "2026-12-19T00:44:47Z",
+  "gaps": [
+    {
+      "gap": "No provided record evaluates the exact hybrid BM25+dense + cross-encoder reranker combination on a small materials-science screening corpus, nor reports the interaction between the two stages.",
+      "evidence": [
+        "case.json#records[1].conclusion",
+        "case.json#records[2].conclusion",
+        "sources/R2_reranker.md#b0003"
+      ],
+      "note": "Gap is relative to the provided records; a global literature search is still required."
+    },
+    {
+      "gap": "No provided record reports sensitivity of screening accuracy to corpus size (<=1,200 vs 5,000 abstracts).",
+      "evidence": [
+        "case.json#records[0].conclusion",
+        "case.json#records[1].conclusion"
+      ],
+      "note": "R1 uses 3,000, R2 uses 5,000, R4 releases 1,200; no head-to-head size study."
+    }
+  ]
+}

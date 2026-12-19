@@ -1,0 +1,116 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "generated_at": "2026-12-19T00:44:47Z",
+  "matrix": [
+    {
+      "record_id": "R1",
+      "task": "title/abstract screening prioritization",
+      "method": "BM25",
+      "data": "3,000 English abstracts",
+      "evaluation": "recall@20, WSS@95",
+      "conclusion": "BM25 strong baseline, recall@20 0.62",
+      "comparability": "comparable",
+      "why_not": "",
+      "locator": "case.json#records[0].conclusion"
+    },
+    {
+      "record_id": "R2",
+      "task": "title/abstract screening prioritization",
+      "method": "BM25 first stage + cross-encoder reranker",
+      "data": "5,000 English abstracts",
+      "evaluation": "F1, recall@20",
+      "conclusion": "reranking +12 F1 over BM25",
+      "comparability": "comparable",
+      "why_not": "",
+      "locator": "sources/R2_reranker.md#b0003"
+    },
+    {
+      "record_id": "R3",
+      "task": "title/abstract screening prioritization",
+      "method": "hybrid BM25+dense retrieval",
+      "data": "2,500 biomedical abstracts",
+      "evaluation": "recall@20, nDCG@10",
+      "conclusion": "no recall gain over dense alone; reranking not tested",
+      "comparability": "partially_comparable",
+      "why_not": "hybrid first stage without reranking; different corpus and metric set",
+      "locator": "sources/R3_hybrid.md#b0006"
+    },
+    {
+      "record_id": "R4",
+      "task": "labeled dataset release for screening",
+      "method": "manual dual annotation",
+      "data": "1,200 English abstracts",
+      "evaluation": "inter-annotator agreement 0.82",
+      "conclusion": "small English-only labeled screening dataset",
+      "comparability": "partially_comparable",
+      "why_not": "data contribution only; no method accuracy comparison",
+      "locator": "case.json#records[3].conclusion"
+    },
+    {
+      "record_id": "R5",
+      "task": "reducing screening workload under annotation budget",
+      "method": "active learning",
+      "data": "4,000 abstracts across two reviews",
+      "evaluation": "labels to 95% recall",
+      "conclusion": "30% fewer labels; fixed-pipeline accuracy not evaluated",
+      "comparability": "not_comparable",
+      "why_not": "outcome is annotation cost, not screening accuracy of a fixed retrieval pipeline",
+      "locator": "case.json#records[4].conclusion"
+    }
+  ],
+  "nearest_works": [
+    {
+      "record_id": "R2",
+      "relation": "closest",
+      "overlap": [
+        "title/abstract screening",
+        "BM25 first stage",
+        "reranking evaluated"
+      ],
+      "difference": [
+        "no dense retrieval stage",
+        "different corpus; does not release labels"
+      ],
+      "locator": "sources/R2_reranker.md#b0003"
+    },
+    {
+      "record_id": "R3",
+      "relation": "closest",
+      "overlap": [
+        "title/abstract screening",
+        "hybrid BM25+dense retrieval"
+      ],
+      "difference": [
+        "reranker not evaluated",
+        "biomedical corpus",
+        "no labeled dataset release"
+      ],
+      "locator": "sources/R3_hybrid.md#b0006"
+    },
+    {
+      "record_id": "R1",
+      "relation": "adjacent",
+      "overlap": [
+        "BM25 baseline",
+        "screening metrics"
+      ],
+      "difference": [
+        "no reranking or hybrid retrieval",
+        "not materials science"
+      ],
+      "locator": "case.json#records[0].conclusion"
+    },
+    {
+      "record_id": "R4",
+      "relation": "adjacent",
+      "overlap": [
+        "labeled screening data"
+      ],
+      "difference": [
+        "data-only contribution",
+        "no retrieval or reranking evaluation"
+      ],
+      "locator": "case.json#records[3].conclusion"
+    }
+  ]
+}

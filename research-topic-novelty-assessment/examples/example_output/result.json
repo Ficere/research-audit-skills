@@ -1,0 +1,164 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "status": "ok",
+  "generated_at": "2026-12-19T00:44:47Z",
+  "summary": {
+    "research_question": "Does a hybrid sparse+dense retrieval pipeline with a cross-encoder reranker improve small-corpus title/abstract screening accuracy over BM25 in materials science?",
+    "testable_statement": "On the provided 1,200-abstract materials-science corpus with fixed splits, hybrid BM25+dense + cross-encoder reranking achieves higher recall@20 and F1 than BM25 alone by at least the pre-specified margin.",
+    "feasibility_verdict": "conditionally_feasible",
+    "novelty": {
+      "covered": 1,
+      "partially_covered": 1,
+      "not_covered_in_scope": 1,
+      "unclear": 0
+    },
+    "screening": {
+      "include": 4,
+      "exclude": 1,
+      "maybe": 1,
+      "unclear": 0
+    },
+    "records": 6,
+    "compared": 5,
+    "nearest_works": 4,
+    "prerequisites": {
+      "supported": 3,
+      "assumed": 2,
+      "missing": 0,
+      "blocked": 0
+    },
+    "conflicts": 1,
+    "gaps": 2,
+    "coverage": {
+      "question_definition": "covered",
+      "search_coverage": "covered",
+      "evidence_backlink": "covered",
+      "conflict_evidence": "covered",
+      "synthesis": "covered",
+      "research_gap": "covered"
+    }
+  },
+  "contract_fields": {
+    "novelty_assessment": "novelty_assessment_report.md",
+    "question_definition": "question_definition.json",
+    "screening": "screening.json",
+    "comparison_matrix": "comparison_matrix.json",
+    "novelty_claims": "novelty_claims.json",
+    "feasibility": "feasibility.json",
+    "conflicts": "conflicts.json",
+    "evidence_matrix": "evidence_matrix.json",
+    "result": "result.json"
+  },
+  "outputs": {
+    "comparison_matrix.json": {
+      "bytes": 3646,
+      "sha256": "ea691f4009289cc2cc9247dbab9895abfa5f8324e481944e78d578d1171c40fd"
+    },
+    "conflicts.json": {
+      "bytes": 689,
+      "sha256": "0d8a4672d8303c4f0d39c5429f48d98d26146c4a4d215a49e977a4370729160f"
+    },
+    "coverage.json": {
+      "bytes": 1196,
+      "sha256": "f95d5f9d001198464dcadc9c44d36065db93477a3c112dd7907b9a7a5cce52e5"
+    },
+    "evidence_matrix.json": {
+      "bytes": 8201,
+      "sha256": "e37d5fbefa7a3bb0d576a3a7f0e8247055cd795fcab0502add59ecfdd940b0a2"
+    },
+    "feasibility.json": {
+      "bytes": 1713,
+      "sha256": "b779b23bb465af707765bc816a00b138cfa3cf2d72a865a970a2e8adc13750ea"
+    },
+    "gaps.json": {
+      "bytes": 911,
+      "sha256": "7950e80207f9ef20a69d5b32ca0d1b116e686a5ec0bb93e25018ad23baf2bc44"
+    },
+    "novelty_assessment_report.md": {
+      "bytes": 12354,
+      "sha256": "5f24e1215354eca21ba69d441ec5493d7332c6d0b60936ff6b5e9a74facdf5c7"
+    },
+    "novelty_claims.json": {
+      "bytes": 1603,
+      "sha256": "55f005ff7269dcb84b4c75e36c3f876c78dd48184e4646c116835ca564ea84fb"
+    },
+    "question_definition.json": {
+      "bytes": 1321,
+      "sha256": "08048b5fe95b4625ba9562581f3d9dbff8704fa5b9dcfb79027e1f6108862fce"
+    },
+    "screening.json": {
+      "bytes": 2495,
+      "sha256": "fa28b4a772af567ecf961352686325f1ab2944d52fd2e96484b861cbbf486e38"
+    }
+  },
+  "feasibility": {
+    "verdict": "conditionally_feasible",
+    "prerequisites": [
+      {
+        "name": "labeled screening corpus",
+        "category": "data",
+        "status": "supported",
+        "evidence_ref": "case.json#records[3].data",
+        "note": "1,200 labeled English abstracts available (R4/constraint); materials-science labels must be checked"
+      },
+      {
+        "name": "single GPU for 2 weeks",
+        "category": "compute",
+        "status": "assumed",
+        "evidence_ref": null,
+        "note": "no GPU reservation yet; schedule must be confirmed before comparing rerankers"
+      },
+      {
+        "name": "one research assistant for 3 months",
+        "category": "personnel",
+        "status": "supported",
+        "evidence_ref": "case.json#constraints[2].status",
+        "note": "RA time confirmed for annotation support"
+      },
+      {
+        "name": "annotation time for 200 calibration abstracts",
+        "category": "time",
+        "status": "assumed",
+        "evidence_ref": null,
+        "note": "estimated at 2 weeks; to be confirmed with the RA"
+      },
+      {
+        "name": "BM25 baseline implementation",
+        "category": "experiment",
+        "status": "supported",
+        "evidence_ref": "case.json#records[0].method",
+        "note": "BM25 baseline evaluated in R1; can be re-run locally"
+      }
+    ],
+    "conditions": [
+      "Confirm the single-GPU reservation before starting reranker experiments (assumed compute).",
+      "Confirm RA availability and the two-week annotation estimate for 200 calibration abstracts (assumed time).",
+      "Pre-register the inclusion/exclusion protocol and the primary metric (recall@20 or F1) before running."
+    ],
+    "blockers": []
+  },
+  "uncertainties": [
+    "The effect of the exact hybrid+reranker combination is not measured in the provided records; R2 and R3 test different components.",
+    "Global literature coverage is not established; only the provided records were screened.",
+    "Materials-science labels in a 1,200-abstract corpus are not confirmed in the constraints; the dataset constraint may refer to a general corpus."
+  ],
+  "limitations": [
+    "Synthetic self-check case (6 records); organizer cases contain real source records and are not represented here.",
+    "No live database search was performed; screening decisions rely on the provided protocol and records.",
+    "No experiments were run; feasibility is a judgement from stated constraints, not a completed pilot."
+  ],
+  "sources": [],
+  "environment": {
+    "python": {
+      "version": "3.14.6",
+      "executable": "/Users/dp/.pixi/envs/python/bin/python3",
+      "implementation": "CPython"
+    },
+    "platform": {
+      "system": "Darwin",
+      "release": "27.2.0",
+      "machine": "arm64"
+    },
+    "captured_at": "2026-12-19T00:44:47Z"
+  }
+}

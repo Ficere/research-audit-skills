@@ -1,0 +1,111 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "research_question": {
+    "original": "Does a hybrid sparse+dense retrieval pipeline with a cross-encoder reranker improve small-corpus title/abstract screening accuracy over BM25 in materials science?",
+    "source_locator": "case.json#research_question.original"
+  },
+  "proposal": {
+    "title": "Hybrid retrieval + cross-encoder reranking for small-corpus screening",
+    "claimed_novelty": [
+      "We propose a hybrid BM25+dense retrieval pipeline with cross-encoder reranking that improves small-corpus screening accuracy over BM25.",
+      "We release a new labeled screening dataset of about 1,200 materials-science abstracts.",
+      "We are the first to deploy hybrid screening in materials science."
+    ]
+  },
+  "screening_protocol": {
+    "protocol_source": "case.json#screening_protocol",
+    "include": [
+      "peer-reviewed or preprint work with an evaluated retrieval or screening component on title/abstract screening",
+      "reports method, data and an evaluation metric"
+    ],
+    "exclude": [
+      "no screening evaluation",
+      "non-research opinion or blog post",
+      "different task (e.g. question answering over full texts without screening)"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R1", "source_id": "S1",
+      "title": "BM25 baselines for title and abstract screening: a reproducibility study",
+      "year": 2021, "venue": "Synthetic Screening Workshop",
+      "task": "title/abstract screening prioritization",
+      "method": "BM25", "data": "3,000 English abstracts", "evaluation": "recall@20 and WSS@95",
+      "conclusion": "BM25 is a strong baseline with recall@20 0.62; simple lexical retrieval is hard to beat in small corpora.",
+      "limitation": "no neural reranking"
+    },
+    {
+      "record_id": "R2", "source_id": "S2",
+      "title": "Cross-encoder reranking improves screening accuracy",
+      "year": 2022, "venue": "Synthetic IR Conference",
+      "task": "title/abstract screening prioritization",
+      "method": "BM25 first stage + cross-encoder reranker", "data": "5,000 English abstracts",
+      "evaluation": "F1 and recall@20",
+      "conclusion": "cross-encoder reranking improves screening F1 over BM25 by 12 points on the same corpus.",
+      "limitation": "single domain, English only"
+    },
+    {
+      "record_id": "R3", "source_id": "S3",
+      "title": "Hybrid sparse-dense retrieval for biomedical screening",
+      "year": 2023, "venue": "Synthetic Biomedical NLP",
+      "task": "title/abstract screening prioritization",
+      "method": "hybrid BM25+dense retrieval", "data": "2,500 biomedical abstracts",
+      "evaluation": "recall@20 and nDCG@10",
+      "conclusion": "hybrid BM25+dense retrieval yields no recall gain over dense alone; reranking was not evaluated.",
+      "limitation": "fusion weights tuned on dev set"
+    },
+    {
+      "record_id": "R4", "source_id": "S4",
+      "title": "A small labeled screening dataset of 1,200 abstracts",
+      "year": 2023, "venue": "Synthetic Data Journal",
+      "task": "dataset release for title/abstract screening",
+      "method": "manual dual annotation with adjudication", "data": "1,200 English abstracts, 1,200 labels",
+      "evaluation": "inter-annotator agreement 0.82",
+      "conclusion": "releases a 1,200-abstract labeled screening dataset, English-only and small.",
+      "limitation": "small size, English only, no method evaluation"
+    },
+    {
+      "record_id": "R5", "source_id": "S5",
+      "title": "Active learning reduces screening effort by 30 percent",
+      "year": 2022, "venue": "Synthetic Systematic Review Methods",
+      "task": "reducing screening workload under an annotation budget",
+      "method": "active learning acquisition functions", "data": "4,000 abstracts across two reviews",
+      "evaluation": "number of labels to reach 95% recall",
+      "conclusion": "active learning reduces labels needed by 30 percent; accuracy of a fixed retrieval pipeline is not evaluated.",
+      "limitation": "workload outcome, not accuracy"
+    },
+    {
+      "record_id": "R6", "source_id": "S6",
+      "title": "Reranking for question answering over scientific full texts",
+      "year": 2021, "venue": "Synthetic QA Workshop",
+      "task": "question answering over full-text papers",
+      "method": "dense retriever + reranker", "data": "10,000 QA pairs",
+      "evaluation": "answer EM and F1",
+      "conclusion": "reranking improves QA answer F1; screening labels are not used.",
+      "limitation": "full-text QA, not title/abstract screening"
+    }
+  ],
+  "constraints": [
+    {"name": "labeled screening corpus", "category": "data", "status": "available",
+     "note": "public labeled corpus of 1,200 English abstracts available"},
+    {"name": "single GPU for 2 weeks", "category": "compute", "status": "limited",
+     "note": "GPU allocation not yet reserved"},
+    {"name": "one research assistant for 3 months", "category": "personnel", "status": "available",
+     "note": "RA time confirmed for annotation support"}
+  ],
+  "conflicts": [
+    {"between": ["R2", "R3"],
+     "issue": "R2 reports cross-encoder reranking improves screening F1 over BM25; R3 reports hybrid retrieval gives no recall gain over dense alone and did not evaluate reranking."}
+  ],
+  "output_contract": {
+    "novelty_assessment": "novelty_assessment_report.md",
+    "question_definition": "question_definition.json",
+    "screening": "screening.json",
+    "comparison_matrix": "comparison_matrix.json",
+    "novelty_claims": "novelty_claims.json",
+    "feasibility": "feasibility.json",
+    "conflicts": "conflicts.json",
+    "evidence_matrix": "evidence_matrix.json",
+    "result": "result.json"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "generated_at": "2026-12-19T00:44:47Z",
+  "conflicts": [
+    {
+      "id": "CF1",
+      "claim_or_record_ids": [
+        "R2",
+        "R3"
+      ],
+      "conflict": "R2 reports cross-encoder reranking +12 F1 over BM25; R3 reports hybrid BM25+dense gives no recall gain over dense alone and did not evaluate reranking.",
+      "resolution": "kept_as_conflict",
+      "rationale": "Different pipelines, corpora and metrics (F1 vs recall@20); cannot be combined into a single conclusion; keep both and test the exact combination.",
+      "locators": [
+        "case.json#records[1].conclusion",
+        "case.json#records[2].conclusion"
+      ]
+    }
+  ]
+}

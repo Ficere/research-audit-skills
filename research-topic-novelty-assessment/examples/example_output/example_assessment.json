@@ -1,0 +1,363 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "research_question": {
+    "original": "Does a hybrid sparse+dense retrieval pipeline with a cross-encoder reranker improve small-corpus title/abstract screening accuracy over BM25 in materials science?",
+    "source_locator": "case.json#research_question.original"
+  },
+  "question_decomposition": {
+    "object": "title/abstract screening of small materials-science corpora (<= 5,000 abstracts)",
+    "variables": [
+      "retrieval pipeline: BM25 vs hybrid BM25+dense with cross-encoder reranking",
+      "evaluation metric: recall@20 and F1"
+    ],
+    "comparator": "BM25 baseline (R1) under the same corpus and metric",
+    "expected_outcome": "hybrid+reranker increases recall@20/F1 over BM25 by a pre-specified margin",
+    "falsification_condition": "if hybrid+reranker does not exceed BM25 by the pre-specified margin on held-out labels, the claim is false",
+    "scope": "materials-science title/abstract screening, English, provided records only; not full-text QA or annotation-cost outcomes",
+    "testable_statement": "On the provided 1,200-abstract materials-science corpus with fixed splits, hybrid BM25+dense + cross-encoder reranking achieves higher recall@20 and F1 than BM25 alone by at least the pre-specified margin."
+  },
+  "screening": {
+    "protocol_source": "case.json#screening_protocol",
+    "criteria": {
+      "include": [
+        "evaluated retrieval/screening component on title/abstract screening",
+        "reports method, data and an evaluation metric"
+      ],
+      "exclude": [
+        "no screening evaluation",
+        "non-research opinion",
+        "different task (e.g. QA over full texts without screening)"
+      ]
+    },
+    "decisions": [
+      {
+        "record_id": "R1",
+        "decision": "include",
+        "reasons": [
+          "BM25 baseline for title/abstract screening with recall@20 and WSS@95 evaluation"
+        ],
+        "locator": "case.json#records[0].conclusion"
+      },
+      {
+        "record_id": "R2",
+        "decision": "include",
+        "reasons": [
+          "cross-encoder reranking on title/abstract screening with F1 and recall evaluation"
+        ],
+        "locator": "case.json#records[1].conclusion"
+      },
+      {
+        "record_id": "R3",
+        "decision": "include",
+        "reasons": [
+          "hybrid BM25+dense retrieval on title/abstract screening with recall/nDCG evaluation"
+        ],
+        "locator": "case.json#records[2].conclusion"
+      },
+      {
+        "record_id": "R4",
+        "decision": "include",
+        "reasons": [
+          "labeled screening dataset release; included for the data-novelty claim, no method evaluation"
+        ],
+        "locator": "case.json#records[3].conclusion"
+      },
+      {
+        "record_id": "R5",
+        "decision": "maybe",
+        "reasons": [
+          "screening-adjacent but outcome is workload (labels to 95% recall), not fixed-pipeline accuracy; kept as adjacent"
+        ],
+        "locator": "case.json#records[4].conclusion"
+      },
+      {
+        "record_id": "R6",
+        "decision": "exclude",
+        "reasons": [
+          "full-text question answering, not title/abstract screening (exclusion rule: different task)"
+        ],
+        "locator": "case.json#records[5].conclusion"
+      }
+    ]
+  },
+  "comparison_matrix": [
+    {
+      "record_id": "R1",
+      "task": "title/abstract screening prioritization",
+      "method": "BM25",
+      "data": "3,000 English abstracts",
+      "evaluation": "recall@20, WSS@95",
+      "conclusion": "BM25 strong baseline, recall@20 0.62",
+      "comparability": "comparable",
+      "why_not": "",
+      "locator": "case.json#records[0].conclusion"
+    },
+    {
+      "record_id": "R2",
+      "task": "title/abstract screening prioritization",
+      "method": "BM25 first stage + cross-encoder reranker",
+      "data": "5,000 English abstracts",
+      "evaluation": "F1, recall@20",
+      "conclusion": "reranking +12 F1 over BM25",
+      "comparability": "comparable",
+      "why_not": "",
+      "locator": "sources/R2_reranker.md#b0003"
+    },
+    {
+      "record_id": "R3",
+      "task": "title/abstract screening prioritization",
+      "method": "hybrid BM25+dense retrieval",
+      "data": "2,500 biomedical abstracts",
+      "evaluation": "recall@20, nDCG@10",
+      "conclusion": "no recall gain over dense alone; reranking not tested",
+      "comparability": "partially_comparable",
+      "why_not": "hybrid first stage without reranking; different corpus and metric set",
+      "locator": "sources/R3_hybrid.md#b0006"
+    },
+    {
+      "record_id": "R4",
+      "task": "labeled dataset release for screening",
+      "method": "manual dual annotation",
+      "data": "1,200 English abstracts",
+      "evaluation": "inter-annotator agreement 0.82",
+      "conclusion": "small English-only labeled screening dataset",
+      "comparability": "partially_comparable",
+      "why_not": "data contribution only; no method accuracy comparison",
+      "locator": "case.json#records[3].conclusion"
+    },
+    {
+      "record_id": "R5",
+      "task": "reducing screening workload under annotation budget",
+      "method": "active learning",
+      "data": "4,000 abstracts across two reviews",
+      "evaluation": "labels to 95% recall",
+      "conclusion": "30% fewer labels; fixed-pipeline accuracy not evaluated",
+      "comparability": "not_comparable",
+      "why_not": "outcome is annotation cost, not screening accuracy of a fixed retrieval pipeline",
+      "locator": "case.json#records[4].conclusion"
+    }
+  ],
+  "nearest_works": [
+    {
+      "record_id": "R2",
+      "relation": "closest",
+      "overlap": [
+        "title/abstract screening",
+        "BM25 first stage",
+        "reranking evaluated"
+      ],
+      "difference": [
+        "no dense retrieval stage",
+        "different corpus; does not release labels"
+      ],
+      "locator": "sources/R2_reranker.md#b0003"
+    },
+    {
+      "record_id": "R3",
+      "relation": "closest",
+      "overlap": [
+        "title/abstract screening",
+        "hybrid BM25+dense retrieval"
+      ],
+      "difference": [
+        "reranker not evaluated",
+        "biomedical corpus",
+        "no labeled dataset release"
+      ],
+      "locator": "sources/R3_hybrid.md#b0006"
+    },
+    {
+      "record_id": "R1",
+      "relation": "adjacent",
+      "overlap": [
+        "BM25 baseline",
+        "screening metrics"
+      ],
+      "difference": [
+        "no reranking or hybrid retrieval",
+        "not materials science"
+      ],
+      "locator": "case.json#records[0].conclusion"
+    },
+    {
+      "record_id": "R4",
+      "relation": "adjacent",
+      "overlap": [
+        "labeled screening data"
+      ],
+      "difference": [
+        "data-only contribution",
+        "no retrieval or reranking evaluation"
+      ],
+      "locator": "case.json#records[3].conclusion"
+    }
+  ],
+  "novelty_claims": [
+    {
+      "claim_id": "C1",
+      "statement": "A hybrid BM25+dense pipeline with cross-encoder reranking improves small-corpus screening accuracy over BM25.",
+      "type": "method",
+      "status": "partially_covered",
+      "covered_by": [
+        "R2",
+        "R3"
+      ],
+      "rationale": "Both components are individually covered in screening (R2 reranking; R3 hybrid first stage), but no provided record evaluates their combination on a small materials-science corpus.",
+      "locator": "sources/R2_reranker.md#b0003"
+    },
+    {
+      "claim_id": "C2",
+      "statement": "A labeled screening dataset of about 1,200 abstracts is released.",
+      "type": "data",
+      "status": "covered",
+      "covered_by": [
+        "R4"
+      ],
+      "rationale": "R4 already releases a 1,200-abstract labeled screening dataset (English-only).",
+      "locator": "case.json#records[3].conclusion"
+    },
+    {
+      "claim_id": "C3",
+      "statement": "No provided record evaluates hybrid screening deployment in materials science (within the provided records).",
+      "type": "application_transfer",
+      "status": "not_covered_in_scope",
+      "covered_by": [],
+      "rationale": "Within the provided records, R1-R4 are not materials-science deployments; this is a gap in the provided evidence, not a global novelty claim.",
+      "locator": "case.json#records[5].conclusion"
+    }
+  ],
+  "feasibility": {
+    "verdict": "conditionally_feasible",
+    "prerequisites": [
+      {
+        "name": "labeled screening corpus",
+        "category": "data",
+        "status": "supported",
+        "evidence_ref": "case.json#records[3].data",
+        "note": "1,200 labeled English abstracts available (R4/constraint); materials-science labels must be checked"
+      },
+      {
+        "name": "single GPU for 2 weeks",
+        "category": "compute",
+        "status": "assumed",
+        "evidence_ref": null,
+        "note": "no GPU reservation yet; schedule must be confirmed before comparing rerankers"
+      },
+      {
+        "name": "one research assistant for 3 months",
+        "category": "personnel",
+        "status": "supported",
+        "evidence_ref": "case.json#constraints[2].status",
+        "note": "RA time confirmed for annotation support"
+      },
+      {
+        "name": "annotation time for 200 calibration abstracts",
+        "category": "time",
+        "status": "assumed",
+        "evidence_ref": null,
+        "note": "estimated at 2 weeks; to be confirmed with the RA"
+      },
+      {
+        "name": "BM25 baseline implementation",
+        "category": "experiment",
+        "status": "supported",
+        "evidence_ref": "case.json#records[0].method",
+        "note": "BM25 baseline evaluated in R1; can be re-run locally"
+      }
+    ],
+    "conditions": [
+      "Confirm the single-GPU reservation before starting reranker experiments (assumed compute).",
+      "Confirm RA availability and the two-week annotation estimate for 200 calibration abstracts (assumed time).",
+      "Pre-register the inclusion/exclusion protocol and the primary metric (recall@20 or F1) before running."
+    ],
+    "blockers": []
+  },
+  "conflicts": [
+    {
+      "id": "CF1",
+      "claim_or_record_ids": [
+        "R2",
+        "R3"
+      ],
+      "conflict": "R2 reports cross-encoder reranking +12 F1 over BM25; R3 reports hybrid BM25+dense gives no recall gain over dense alone and did not evaluate reranking.",
+      "resolution": "kept_as_conflict",
+      "rationale": "Different pipelines, corpora and metrics (F1 vs recall@20); cannot be combined into a single conclusion; keep both and test the exact combination.",
+      "locators": [
+        "case.json#records[1].conclusion",
+        "case.json#records[2].conclusion"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "No provided record evaluates the exact hybrid BM25+dense + cross-encoder reranker combination on a small materials-science screening corpus, nor reports the interaction between the two stages.",
+      "evidence": [
+        "case.json#records[1].conclusion",
+        "case.json#records[2].conclusion",
+        "sources/R2_reranker.md#b0003"
+      ],
+      "note": "Gap is relative to the provided records; a global literature search is still required."
+    },
+    {
+      "gap": "No provided record reports sensitivity of screening accuracy to corpus size (<=1,200 vs 5,000 abstracts).",
+      "evidence": [
+        "case.json#records[0].conclusion",
+        "case.json#records[1].conclusion"
+      ],
+      "note": "R1 uses 3,000, R2 uses 5,000, R4 releases 1,200; no head-to-head size study."
+    }
+  ],
+  "coverage": {
+    "question_definition": {
+      "status": "covered",
+      "evidence": [
+        "case.json#research_question.original"
+      ]
+    },
+    "search_coverage": {
+      "status": "covered",
+      "evidence": [
+        "case.json#screening_protocol.include[0]",
+        "case.json#records[0].title"
+      ]
+    },
+    "evidence_backlink": {
+      "status": "covered",
+      "evidence": [
+        "sources/R2_reranker.md#b0003",
+        "sources/R3_hybrid.md#b0006"
+      ]
+    },
+    "conflict_evidence": {
+      "status": "covered",
+      "evidence": [
+        "case.json#conflicts[0].issue"
+      ]
+    },
+    "synthesis": {
+      "status": "covered",
+      "evidence": [
+        "case.json#records[2].conclusion",
+        "case.json#records[1].conclusion"
+      ]
+    },
+    "research_gap": {
+      "status": "covered",
+      "evidence": [
+        "case.json#records[2].conclusion",
+        "case.json#records[3].conclusion"
+      ]
+    }
+  },
+  "uncertainties": [
+    "The effect of the exact hybrid+reranker combination is not measured in the provided records; R2 and R3 test different components.",
+    "Global literature coverage is not established; only the provided records were screened.",
+    "Materials-science labels in a 1,200-abstract corpus are not confirmed in the constraints; the dataset constraint may refer to a general corpus."
+  ],
+  "limitations": [
+    "Synthetic self-check case (6 records); organizer cases contain real source records and are not represented here.",
+    "No live database search was performed; screening decisions rely on the provided protocol and records.",
+    "No experiments were run; feasibility is a judgement from stated constraints, not a completed pilot."
+  ],
+  "status": "ok"
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "generated_at": "2026-12-19T00:44:47Z",
+  "verdict": "conditionally_feasible",
+  "prerequisites": [
+    {
+      "name": "labeled screening corpus",
+      "category": "data",
+      "status": "supported",
+      "evidence_ref": "case.json#records[3].data",
+      "note": "1,200 labeled English abstracts available (R4/constraint); materials-science labels must be checked"
+    },
+    {
+      "name": "single GPU for 2 weeks",
+      "category": "compute",
+      "status": "assumed",
+      "evidence_ref": null,
+      "note": "no GPU reservation yet; schedule must be confirmed before comparing rerankers"
+    },
+    {
+      "name": "one research assistant for 3 months",
+      "category": "personnel",
+      "status": "supported",
+      "evidence_ref": "case.json#constraints[2].status",
+      "note": "RA time confirmed for annotation support"
+    },
+    {
+      "name": "annotation time for 200 calibration abstracts",
+      "category": "time",
+      "status": "assumed",
+      "evidence_ref": null,
+      "note": "estimated at 2 weeks; to be confirmed with the RA"
+    },
+    {
+      "name": "BM25 baseline implementation",
+      "category": "experiment",
+      "status": "supported",
+      "evidence_ref": "case.json#records[0].method",
+      "note": "BM25 baseline evaluated in R1; can be re-run locally"
+    }
+  ],
+  "conditions": [
+    "Confirm the single-GPU reservation before starting reranker experiments (assumed compute).",
+    "Confirm RA availability and the two-week annotation estimate for 200 calibration abstracts (assumed time).",
+    "Pre-register the inclusion/exclusion protocol and the primary metric (recall@20 or F1) before running."
+  ],
+  "blockers": []
+}

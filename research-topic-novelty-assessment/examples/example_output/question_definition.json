@@ -1,0 +1,20 @@
+{
+  "case_id": "SYN-TOPIC-01",
+  "generated_at": "2026-12-19T00:44:47Z",
+  "research_question": {
+    "original": "Does a hybrid sparse+dense retrieval pipeline with a cross-encoder reranker improve small-corpus title/abstract screening accuracy over BM25 in materials science?",
+    "source_locator": "case.json#research_question.original"
+  },
+  "question_decomposition": {
+    "object": "title/abstract screening of small materials-science corpora (<= 5,000 abstracts)",
+    "variables": [
+      "retrieval pipeline: BM25 vs hybrid BM25+dense with cross-encoder reranking",
+      "evaluation metric: recall@20 and F1"
+    ],
+    "comparator": "BM25 baseline (R1) under the same corpus and metric",
+    "expected_outcome": "hybrid+reranker increases recall@20/F1 over BM25 by a pre-specified margin",
+    "falsification_condition": "if hybrid+reranker does not exceed BM25 by the pre-specified margin on held-out labels, the claim is false",
+    "scope": "materials-science title/abstract screening, English, provided records only; not full-text QA or annotation-cost outcomes",
+    "testable_statement": "On the provided 1,200-abstract materials-science corpus with fixed splits, hybrid BM25+dense + cross-encoder reranking achieves higher recall@20 and F1 than BM25 alone by at least the pre-specified margin."
+  }
+}
