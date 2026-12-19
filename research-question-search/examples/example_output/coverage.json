@@ -1,0 +1,309 @@
+{
+  "schema": "research-coverage/1.0",
+  "case_id": "SYN-SEARCH-01",
+  "constraints": {
+    "year_from": 2018,
+    "year_to": 2024,
+    "evidence_requirement": "each must-have subquestion needs at least 2 independent included records",
+    "required_designs": []
+  },
+  "subquestions": [
+    {
+      "subquestion_id": "S1",
+      "question": "What does the available evidence show about: Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "facet": "core",
+      "priority": "must",
+      "status": "covered",
+      "min_records": 2,
+      "assigned": 7,
+      "included": 7,
+      "maybe": 0,
+      "direct_evidence": 2,
+      "counter_evidence": 3,
+      "reviews": 1,
+      "method_evidence": 1,
+      "records": [
+        {
+          "record_id": "rec_149c66fdd3",
+          "decision": "include",
+          "evidence_role": "review_or_background",
+          "title": "Systematic Review of Pretraining Strategies for Molecular Property Prediction with Graph Neural Networks",
+          "year": 2024
+        },
+        {
+          "record_id": "rec_3550c9f93d",
+          "decision": "include",
+          "evidence_role": "counter_evidence",
+          "title": "Limitations of Pretraining in Graph Neural Networks for Molecular Property Prediction",
+          "year": 2023
+        },
+        {
+          "record_id": "rec_8079a8a7eb",
+          "decision": "include",
+          "evidence_role": "direct_evidence",
+          "title": "Mechanisms of Graph Neural Network Pretraining: Transfer of Atom Representations",
+          "year": 2022
+        },
+        {
+          "record_id": "rec_844448bb70",
+          "decision": "include",
+          "evidence_role": "counter_evidence",
+          "title": "Pretraining Does Not Improve Molecular Property Prediction Generalization",
+          "year": 2023
+        },
+        {
+          "record_id": "rec_c128c10eed",
+          "decision": "include",
+          "evidence_role": "method_or_data_evidence",
+          "title": "Pretraining Graph Neural Networks for Molecular Property Prediction",
+          "year": 2021
+        },
+        {
+          "record_id": "rec_c4eb083f7a",
+          "decision": "include",
+          "evidence_role": "counter_evidence",
+          "title": "Opinion: Graph Neural Network Pretraining Does Not Help Molecular Property Prediction",
+          "year": 2024
+        },
+        {
+          "record_id": "rec_d2c0bf917c",
+          "decision": "include",
+          "evidence_role": "direct_evidence",
+          "title": "Self-Supervised Pretraining of Graph Neural Networks for Molecular Property Prediction",
+          "year": 2022
+        }
+      ],
+      "concepts_covered": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "missing_concepts": [],
+      "designs_covered": [
+        "analysis",
+        "benchmark",
+        "opinion",
+        "systematic_review"
+      ],
+      "design_gap": false,
+      "satisfied": true,
+      "gaps": [],
+      "next_queries": []
+    },
+    {
+      "subquestion_id": "S2",
+      "question": "What mechanisms or pathways explain the effect described in: Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "facet": "mechanism",
+      "priority": "must",
+      "status": "covered",
+      "min_records": 2,
+      "assigned": 3,
+      "included": 3,
+      "maybe": 0,
+      "direct_evidence": 2,
+      "counter_evidence": 0,
+      "reviews": 0,
+      "method_evidence": 1,
+      "records": [
+        {
+          "record_id": "rec_8079a8a7eb",
+          "decision": "include",
+          "evidence_role": "direct_evidence",
+          "title": "Mechanisms of Graph Neural Network Pretraining: Transfer of Atom Representations",
+          "year": 2022
+        },
+        {
+          "record_id": "rec_c128c10eed",
+          "decision": "include",
+          "evidence_role": "method_or_data_evidence",
+          "title": "Pretraining Graph Neural Networks for Molecular Property Prediction",
+          "year": 2021
+        },
+        {
+          "record_id": "rec_d2c0bf917c",
+          "decision": "include",
+          "evidence_role": "direct_evidence",
+          "title": "Self-Supervised Pretraining of Graph Neural Networks for Molecular Property Prediction",
+          "year": 2022
+        }
+      ],
+      "concepts_covered": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "missing_concepts": [],
+      "designs_covered": [
+        "analysis",
+        "benchmark"
+      ],
+      "design_gap": false,
+      "satisfied": true,
+      "gaps": [],
+      "next_queries": [
+        "search negative results / null findings: S2 AND (no effect OR negative OR limitation)"
+      ]
+    },
+    {
+      "subquestion_id": "S3",
+      "question": "What is the direction and size of the comparison/effect in: Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "facet": "comparison",
+      "priority": "must",
+      "status": "covered",
+      "min_records": 2,
+      "assigned": 2,
+      "included": 2,
+      "maybe": 0,
+      "direct_evidence": 0,
+      "counter_evidence": 1,
+      "reviews": 1,
+      "method_evidence": 0,
+      "records": [
+        {
+          "record_id": "rec_149c66fdd3",
+          "decision": "include",
+          "evidence_role": "review_or_background",
+          "title": "Systematic Review of Pretraining Strategies for Molecular Property Prediction with Graph Neural Networks",
+          "year": 2024
+        },
+        {
+          "record_id": "rec_3550c9f93d",
+          "decision": "include",
+          "evidence_role": "counter_evidence",
+          "title": "Limitations of Pretraining in Graph Neural Networks for Molecular Property Prediction",
+          "year": 2023
+        }
+      ],
+      "concepts_covered": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "missing_concepts": [],
+      "designs_covered": [
+        "benchmark",
+        "systematic_review"
+      ],
+      "design_gap": false,
+      "satisfied": true,
+      "gaps": [],
+      "next_queries": []
+    },
+    {
+      "subquestion_id": "S4",
+      "question": "Which methods, datasets or measurement choices are used to study this, and how are outcomes measured? Question: Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "facet": "methods",
+      "priority": "should",
+      "status": "covered",
+      "min_records": 1,
+      "assigned": 3,
+      "included": 3,
+      "maybe": 0,
+      "direct_evidence": 0,
+      "counter_evidence": 1,
+      "reviews": 0,
+      "method_evidence": 2,
+      "records": [
+        {
+          "record_id": "rec_4600e41976",
+          "decision": "include",
+          "evidence_role": "method_or_data_evidence",
+          "title": "A Benchmark of Molecular Property Prediction Datasets",
+          "year": 2020
+        },
+        {
+          "record_id": "rec_844448bb70",
+          "decision": "include",
+          "evidence_role": "counter_evidence",
+          "title": "Pretraining Does Not Improve Molecular Property Prediction Generalization",
+          "year": 2023
+        },
+        {
+          "record_id": "rec_c128c10eed",
+          "decision": "include",
+          "evidence_role": "method_or_data_evidence",
+          "title": "Pretraining Graph Neural Networks for Molecular Property Prediction",
+          "year": 2021
+        }
+      ],
+      "concepts_covered": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "missing_concepts": [],
+      "designs_covered": [
+        "benchmark"
+      ],
+      "design_gap": false,
+      "satisfied": true,
+      "gaps": [],
+      "next_queries": []
+    },
+    {
+      "subquestion_id": "S5",
+      "question": "What counter-evidence, negative results, conflicts or limitations exist for: Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "facet": "counter",
+      "priority": "should",
+      "status": "covered",
+      "min_records": 1,
+      "assigned": 3,
+      "included": 3,
+      "maybe": 0,
+      "direct_evidence": 0,
+      "counter_evidence": 3,
+      "reviews": 0,
+      "method_evidence": 0,
+      "records": [
+        {
+          "record_id": "rec_3550c9f93d",
+          "decision": "include",
+          "evidence_role": "counter_evidence",
+          "title": "Limitations of Pretraining in Graph Neural Networks for Molecular Property Prediction",
+          "year": 2023
+        },
+        {
+          "record_id": "rec_844448bb70",
+          "decision": "include",
+          "evidence_role": "counter_evidence",
+          "title": "Pretraining Does Not Improve Molecular Property Prediction Generalization",
+          "year": 2023
+        },
+        {
+          "record_id": "rec_c4eb083f7a",
+          "decision": "include",
+          "evidence_role": "counter_evidence",
+          "title": "Opinion: Graph Neural Network Pretraining Does Not Help Molecular Property Prediction",
+          "year": 2024
+        }
+      ],
+      "concepts_covered": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "missing_concepts": [],
+      "designs_covered": [
+        "benchmark",
+        "opinion"
+      ],
+      "design_gap": false,
+      "satisfied": true,
+      "gaps": [],
+      "next_queries": []
+    }
+  ],
+  "totals": {
+    "subquestions": 5,
+    "must": 3,
+    "covered": 5,
+    "partially_covered": 0,
+    "gap": 0,
+    "must_gaps": [],
+    "must_uncovered": [],
+    "records_screened": 10,
+    "included_records": 8,
+    "maybe_records": 0
+  },
+  "gaps": []
+}

@@ -1,0 +1,137 @@
+{
+  "schema": "research-stopping/1.0",
+  "case_id": "SYN-SEARCH-01",
+  "criteria": {
+    "coverage": "a subquestion is satisfied when included records >= min_records and no required design gap",
+    "marginal_yield": "continue next round only if a must/should subquestion is uncovered and query budget remains; stop when marginal_yield (new unique records / records hit) falls below 0.2 after coverage is met",
+    "conflict": "any unresolved conflict for a covered subquestion stops automatic search for it and escalates to human review",
+    "budget": "queries already provided/executed count against max_queries; gaps with exhausted budget are escalated, not hidden"
+  },
+  "budget": {
+    "max_queries": 24,
+    "provided_queries": 3,
+    "remaining": 21,
+    "rounds": [
+      1,
+      2
+    ]
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "query_ids": [
+        "q1",
+        "q2",
+        "q3",
+        "P1-01",
+        "P1-02",
+        "P1-03",
+        "P1-04",
+        "P1-05",
+        "P1-06",
+        "P1-07",
+        "P1-08",
+        "P1-09",
+        "P1-10",
+        "P1-11",
+        "P1-12",
+        "P1-13",
+        "P1-14",
+        "P1-15"
+      ],
+      "provided": 3,
+      "planned": 15,
+      "records_hit": 10,
+      "new_unique_records": 10,
+      "new_included_records": 8,
+      "marginal_yield_new_of_hit": 1.0,
+      "executed": true
+    },
+    {
+      "round": 2,
+      "query_ids": [
+        "P2-16",
+        "P2-17",
+        "P2-18",
+        "P2-19",
+        "P2-20",
+        "P2-21"
+      ],
+      "provided": 0,
+      "planned": 6,
+      "records_hit": 0,
+      "new_unique_records": 0,
+      "new_included_records": 0,
+      "marginal_yield_new_of_hit": 0.0,
+      "executed": false
+    }
+  ],
+  "subquestions": [
+    {
+      "subquestion_id": "S1",
+      "status": "covered",
+      "decision": "escalate_conflict_review",
+      "conflicts": 2,
+      "planned_queries_remaining": 0,
+      "rationale": "unresolved conflict requires human review"
+    },
+    {
+      "subquestion_id": "S2",
+      "status": "covered",
+      "decision": "stop_evidence_sufficient",
+      "conflicts": 0,
+      "planned_queries_remaining": 0,
+      "rationale": "evidence requirement met and no unresolved must-gap"
+    },
+    {
+      "subquestion_id": "S3",
+      "status": "covered",
+      "decision": "stop_evidence_sufficient",
+      "conflicts": 0,
+      "planned_queries_remaining": 0,
+      "rationale": "evidence requirement met and no unresolved must-gap"
+    },
+    {
+      "subquestion_id": "S4",
+      "status": "covered",
+      "decision": "escalate_conflict_review",
+      "conflicts": 1,
+      "planned_queries_remaining": 0,
+      "rationale": "unresolved conflict requires human review"
+    },
+    {
+      "subquestion_id": "S5",
+      "status": "covered",
+      "decision": "stop_evidence_sufficient",
+      "conflicts": 0,
+      "planned_queries_remaining": 0,
+      "rationale": "evidence requirement met and no unresolved must-gap"
+    }
+  ],
+  "global": {
+    "decision": "stop_with_human_review",
+    "human_review_required": true,
+    "reasons": [
+      "covered=5/5",
+      "unresolved_conflicts=3",
+      "remaining_query_budget=21",
+      "gap_or_partial_subquestions=0"
+    ]
+  },
+  "iterations": [
+    {
+      "round": 1,
+      "queries": 18,
+      "new_unique_records": 10,
+      "new_included_records": 8,
+      "marginal_yield": 1.0
+    },
+    {
+      "round": 2,
+      "queries": 6,
+      "new_unique_records": 0,
+      "new_included_records": 0,
+      "marginal_yield": 0.0
+    }
+  ]
+}

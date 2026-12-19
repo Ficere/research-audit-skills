@@ -1,0 +1,197 @@
+{
+  "schema": "research-conflicts/1.0",
+  "case_id": "SYN-SEARCH-01",
+  "n_conflicts": 3,
+  "conflicts": [
+    {
+      "conflict_id": "cf_3b8a808fad",
+      "subquestion_ids": [
+        "S1"
+      ],
+      "type": "directional",
+      "source": "detected from explicit stance/claim fields",
+      "fixture": false,
+      "why_conflict": "positive finding vs negative/null finding on the same subquestion; stances were classified from explicit stance fields or claim/title text",
+      "sides": {
+        "a": {
+          "record_id": "rec_d2c0bf917c",
+          "primary_id": "doi:10.5555/r4.2022",
+          "title": "Self-Supervised Pretraining of Graph Neural Networks for Molecular Property Prediction",
+          "year": 2022,
+          "study_type": "benchmark",
+          "study_type_class": "benchmark",
+          "sample_size": 4500,
+          "stance": "positive",
+          "claim": "Self-supervised pretraining improves molecular property prediction by 7% over training from scratch.",
+          "fixture": false,
+          "locator": {
+            "file": "case.json",
+            "pointer": "/queries/0/results/2",
+            "database": "openalex",
+            "query_id": "q1",
+            "rank": 3
+          }
+        },
+        "b": {
+          "record_id": "rec_3550c9f93d",
+          "primary_id": "doi:10.5555/r8.2023",
+          "title": "Limitations of Pretraining in Graph Neural Networks for Molecular Property Prediction",
+          "year": 2023,
+          "study_type": "benchmark",
+          "study_type_class": "benchmark",
+          "sample_size": 800,
+          "stance": "negative",
+          "claim": "We report limitations of graph neural network pretraining for molecular property prediction: pretraining can fail to generalize and yields no consistent improvement under distribution shift.",
+          "fixture": false,
+          "locator": {
+            "file": "case.json",
+            "pointer": "/queries/2/results/0",
+            "database": "pubmed",
+            "query_id": "q3",
+            "rank": 1
+          }
+        }
+      },
+      "status": "unresolved",
+      "auto_resolution": "none (both sides retained; human review required)",
+      "what_would_resolve": [
+        "pre-registered replication with a harmonized outcome definition",
+        "head-to-head comparison on the same datasets/population and evaluation metric",
+        "full-text/methods check for sample size, confounding and analysis choices",
+        "subgroup analysis testing whether the disagreement is explained by population, dose or design",
+        "systematic review / meta-analysis quantifying heterogeneity"
+      ],
+      "detection": {
+        "positive_record": "rec_d2c0bf917c",
+        "opposing_record": "rec_3550c9f93d",
+        "rule": "stance_class in {positive} vs {negative,null}"
+      }
+    },
+    {
+      "conflict_id": "cf_bbd66e9c40",
+      "subquestion_ids": [
+        "S4"
+      ],
+      "type": "directional",
+      "source": "detected from explicit stance/claim fields",
+      "fixture": false,
+      "why_conflict": "positive finding vs negative/null finding on the same subquestion; stances were classified from explicit stance fields or claim/title text",
+      "sides": {
+        "a": {
+          "record_id": "rec_c128c10eed",
+          "primary_id": "doi:10.5555/r1.2021",
+          "title": "Pretraining Graph Neural Networks for Molecular Property Prediction",
+          "year": 2021,
+          "study_type": "benchmark",
+          "study_type_class": "benchmark",
+          "sample_size": 1200,
+          "stance": "positive",
+          "claim": "We study self-supervised pretraining of graph neural networks for molecular property prediction; pretraining improves accuracy.",
+          "fixture": false,
+          "locator": {
+            "file": "case.json",
+            "pointer": "/known_papers/0",
+            "database": "case",
+            "query_id": "",
+            "rank": null
+          }
+        },
+        "b": {
+          "record_id": "rec_844448bb70",
+          "primary_id": "doi:10.5555/r5.2023",
+          "title": "Pretraining Does Not Improve Molecular Property Prediction Generalization",
+          "year": 2023,
+          "study_type": "benchmark",
+          "study_type_class": "benchmark",
+          "sample_size": 600,
+          "stance": "null",
+          "claim": "No significant improvement from pretraining.",
+          "fixture": false,
+          "locator": {
+            "file": "case.json",
+            "pointer": "/queries/1/results/1",
+            "database": "europepmc",
+            "query_id": "q2",
+            "rank": 2
+          }
+        }
+      },
+      "status": "unresolved",
+      "auto_resolution": "none (both sides retained; human review required)",
+      "what_would_resolve": [
+        "pre-registered replication with a harmonized outcome definition",
+        "head-to-head comparison on the same datasets/population and evaluation metric",
+        "full-text/methods check for sample size, confounding and analysis choices",
+        "subgroup analysis testing whether the disagreement is explained by population, dose or design",
+        "systematic review / meta-analysis quantifying heterogeneity"
+      ],
+      "detection": {
+        "positive_record": "rec_c128c10eed",
+        "opposing_record": "rec_844448bb70",
+        "rule": "stance_class in {positive} vs {negative,null}"
+      }
+    },
+    {
+      "conflict_id": "cf_8a64954914",
+      "subquestion_ids": [
+        "S1"
+      ],
+      "type": "case_provided",
+      "source": "case-provided input fixture",
+      "fixture": true,
+      "why_conflict": "does GNN pretraining improve molecular property prediction",
+      "sides": {
+        "a": {
+          "record_id": "rec_c128c10eed",
+          "primary_id": "doi:10.5555/r1.2021",
+          "title": "Pretraining Graph Neural Networks for Molecular Property Prediction",
+          "year": 2021,
+          "study_type": "benchmark",
+          "study_type_class": "benchmark",
+          "sample_size": 1200,
+          "stance": "positive",
+          "claim": "We study self-supervised pretraining of graph neural networks for molecular property prediction; pretraining improves accuracy.",
+          "fixture": false,
+          "locator": {
+            "file": "case.json",
+            "pointer": "/known_papers/0",
+            "database": "case",
+            "query_id": "",
+            "rank": null
+          }
+        },
+        "b": {
+          "record_id": "rec_c4eb083f7a",
+          "primary_id": "doi:10.5555/fixture.op.2024",
+          "title": "Opinion: Graph Neural Network Pretraining Does Not Help Molecular Property Prediction",
+          "year": 2024,
+          "study_type": "opinion",
+          "study_type_class": "opinion",
+          "sample_size": null,
+          "stance": "negative",
+          "claim": "This opinion argues that graph neural network pretraining is not worth the cost and does not help molecular property prediction.",
+          "fixture": true,
+          "locator": {
+            "file": "case.json",
+            "pointer": "/conflicts/0/sides/1",
+            "database": "case",
+            "query_id": "",
+            "rank": null
+          }
+        }
+      },
+      "status": "unresolved",
+      "auto_resolution": "none (both sides retained; human review required)",
+      "what_would_resolve": [
+        "pre-registered replication with a harmonized outcome definition",
+        "head-to-head comparison on the same datasets/population and evaluation metric",
+        "full-text/methods check for sample size, confounding and analysis choices",
+        "subgroup analysis testing whether the disagreement is explained by population, dose or design",
+        "systematic review / meta-analysis quantifying heterogeneity"
+      ],
+      "note": "input fixture illustrating conflicting opinions; not ground truth"
+    }
+  ],
+  "policy": "conflicting sides are both retained; no automatic winner is chosen; each conflict is escalated to human review with what evidence would resolve it. `fixture=true` means the side came from a labelled input fixture and is not ground truth.",
+  "note": "an empty list means no explicit opposing stances were detected in the retained snapshot; it is not evidence of consistency"
+}

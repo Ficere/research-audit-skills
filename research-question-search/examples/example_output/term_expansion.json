@@ -1,0 +1,157 @@
+{
+  "concepts": [
+    {
+      "concept_id": "C1",
+      "name": "graph neural network",
+      "variants": [
+        {
+          "term": "graph neural network",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "GNN",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "graph neural networks",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "graph-neural-network",
+          "source": "rule:hyphen",
+          "verified": false
+        },
+        {
+          "term": "GNNs",
+          "source": "rule:plural",
+          "verified": false
+        },
+        {
+          "term": "graph-neural-networks",
+          "source": "rule:hyphen",
+          "verified": false
+        }
+      ],
+      "n_variants": 6
+    },
+    {
+      "concept_id": "C2",
+      "name": "pretraining",
+      "variants": [
+        {
+          "term": "pretraining",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "pre-training",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "self-supervised pretraining",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "PT",
+          "source": "rule:acronym",
+          "verified": false
+        },
+        {
+          "term": "pre training",
+          "source": "rule:hyphen",
+          "verified": false
+        },
+        {
+          "term": "SSP",
+          "source": "rule:acronym",
+          "verified": false
+        },
+        {
+          "term": "self-supervized pretraining",
+          "source": "rule:spelling",
+          "verified": false
+        },
+        {
+          "term": "self supervised pretraining",
+          "source": "rule:hyphen",
+          "verified": false
+        }
+      ],
+      "n_variants": 8
+    },
+    {
+      "concept_id": "C3",
+      "name": "molecular property prediction",
+      "variants": [
+        {
+          "term": "molecular property prediction",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "molecular property",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "property prediction",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "MPP",
+          "source": "rule:acronym",
+          "verified": false
+        },
+        {
+          "term": "molecular-property-prediction",
+          "source": "rule:hyphen",
+          "verified": false
+        },
+        {
+          "term": "MP",
+          "source": "rule:acronym",
+          "verified": false
+        },
+        {
+          "term": "molecular properties",
+          "source": "rule:plural",
+          "verified": false
+        },
+        {
+          "term": "molecular-property",
+          "source": "rule:hyphen",
+          "verified": false
+        },
+        {
+          "term": "PP",
+          "source": "rule:acronym",
+          "verified": false
+        },
+        {
+          "term": "property-prediction",
+          "source": "rule:hyphen",
+          "verified": false
+        }
+      ],
+      "n_variants": 10
+    }
+  ],
+  "n_concepts": 3,
+  "n_terms": 24,
+  "collisions": [],
+  "rules": [
+    "acronym (multiword initials)",
+    "plural/singular",
+    "British/American spelling",
+    "hyphen/space variants"
+  ],
+  "limitations": [
+    "rule-generated variants are marked verified=false; cross-language variants only when provided in the case lexicon; no query expansion outside the case + rules"
+  ]
+}

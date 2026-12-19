@@ -1,0 +1,275 @@
+{
+  "schema": "research-question-breakdown/1.0",
+  "case_id": "SYN-SEARCH-01",
+  "questions": [
+    "Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?"
+  ],
+  "concepts": [
+    {
+      "concept_id": "C1",
+      "name": "graph neural network",
+      "variants": [
+        {
+          "term": "graph neural network",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "GNN",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "graph neural networks",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "graph-neural-network",
+          "source": "rule:hyphen",
+          "verified": false
+        },
+        {
+          "term": "GNNs",
+          "source": "rule:plural",
+          "verified": false
+        },
+        {
+          "term": "graph-neural-networks",
+          "source": "rule:hyphen",
+          "verified": false
+        }
+      ],
+      "n_variants": 6
+    },
+    {
+      "concept_id": "C2",
+      "name": "pretraining",
+      "variants": [
+        {
+          "term": "pretraining",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "pre-training",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "self-supervised pretraining",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "PT",
+          "source": "rule:acronym",
+          "verified": false
+        },
+        {
+          "term": "pre training",
+          "source": "rule:hyphen",
+          "verified": false
+        },
+        {
+          "term": "SSP",
+          "source": "rule:acronym",
+          "verified": false
+        },
+        {
+          "term": "self-supervized pretraining",
+          "source": "rule:spelling",
+          "verified": false
+        },
+        {
+          "term": "self supervised pretraining",
+          "source": "rule:hyphen",
+          "verified": false
+        }
+      ],
+      "n_variants": 8
+    },
+    {
+      "concept_id": "C3",
+      "name": "molecular property prediction",
+      "variants": [
+        {
+          "term": "molecular property prediction",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "molecular property",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "property prediction",
+          "source": "case",
+          "verified": true
+        },
+        {
+          "term": "MPP",
+          "source": "rule:acronym",
+          "verified": false
+        },
+        {
+          "term": "molecular-property-prediction",
+          "source": "rule:hyphen",
+          "verified": false
+        },
+        {
+          "term": "MP",
+          "source": "rule:acronym",
+          "verified": false
+        },
+        {
+          "term": "molecular properties",
+          "source": "rule:plural",
+          "verified": false
+        },
+        {
+          "term": "molecular-property",
+          "source": "rule:hyphen",
+          "verified": false
+        },
+        {
+          "term": "PP",
+          "source": "rule:acronym",
+          "verified": false
+        },
+        {
+          "term": "property-prediction",
+          "source": "rule:hyphen",
+          "verified": false
+        }
+      ],
+      "n_variants": 10
+    }
+  ],
+  "constraints": {
+    "year_from": 2018,
+    "year_to": 2024,
+    "evidence_requirement": "each must-have subquestion needs at least 2 independent included records",
+    "required_designs": []
+  },
+  "subquestions": [
+    {
+      "subquestion_id": "S1",
+      "question_index": 0,
+      "parent_question": "Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "facet": "core",
+      "text": "What does the available evidence show about: Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "priority": "must",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "facet_terms": [],
+      "evidence_requirement": "at least 2 independent included records covering the main concepts",
+      "min_records": 2,
+      "source": "derived"
+    },
+    {
+      "subquestion_id": "S2",
+      "question_index": 0,
+      "parent_question": "Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "facet": "mechanism",
+      "text": "What mechanisms or pathways explain the effect described in: Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "priority": "must",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "facet_terms": [
+        "mechanism",
+        "pathway",
+        "transfer",
+        "representation",
+        "mediate",
+        "explanation"
+      ],
+      "evidence_requirement": "at least 2 independent included records covering the main concepts",
+      "min_records": 2,
+      "source": "derived"
+    },
+    {
+      "subquestion_id": "S3",
+      "question_index": 0,
+      "parent_question": "Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "facet": "comparison",
+      "text": "What is the direction and size of the comparison/effect in: Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "priority": "must",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "facet_terms": [
+        "compare",
+        "versus",
+        "effect",
+        "impact",
+        "outcome",
+        "improvement"
+      ],
+      "evidence_requirement": "at least 2 independent included records covering the main concepts",
+      "min_records": 2,
+      "source": "derived"
+    },
+    {
+      "subquestion_id": "S4",
+      "question_index": 0,
+      "parent_question": "Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "facet": "methods",
+      "text": "Which methods, datasets or measurement choices are used to study this, and how are outcomes measured? Question: Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "priority": "should",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "facet_terms": [
+        "method",
+        "benchmark",
+        "dataset",
+        "measurement",
+        "evaluation",
+        "metric"
+      ],
+      "evidence_requirement": "at least 1 included record",
+      "min_records": 1,
+      "source": "derived"
+    },
+    {
+      "subquestion_id": "S5",
+      "question_index": 0,
+      "parent_question": "Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "facet": "counter",
+      "text": "What counter-evidence, negative results, conflicts or limitations exist for: Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?",
+      "priority": "should",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "facet_terms": [
+        "limitation",
+        "negative result",
+        "no effect",
+        "contradict",
+        "conflict",
+        "failure"
+      ],
+      "evidence_requirement": "at least 1 included record",
+      "min_records": 1,
+      "source": "derived"
+    }
+  ],
+  "assumptions": [
+    "subquestions derived by deterministic facet rules from the question text; review/edit question_breakdown.json or pass case subquestions"
+  ],
+  "source": "derived"
+}

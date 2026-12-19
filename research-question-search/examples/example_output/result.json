@@ -1,0 +1,82 @@
+{
+  "case_id": "SYN-SEARCH-01",
+  "status": "ok",
+  "summary": "Question decomposed into 5 subquestion(s); 10 unique records screened (8 include / 0 maybe / 2 exclude) from 3 provided query input(s); 5/5 subquestions covered; 3 unresolved conflict(s); stopping=stop_with_human_review.",
+  "counts": {
+    "records": 10,
+    "include": 8,
+    "maybe": 0,
+    "exclude": 2,
+    "subquestions": 5,
+    "covered": 5,
+    "conflicts": 3
+  },
+  "stopping": {
+    "decision": "stop_with_human_review",
+    "human_review_required": true,
+    "reasons": [
+      "covered=5/5",
+      "unresolved_conflicts=3",
+      "remaining_query_budget=21",
+      "gap_or_partial_subquestions=0"
+    ]
+  },
+  "contract": {
+    "question_breakdown": "plan/question_breakdown.json",
+    "query_plan": "plan/query_plan.json",
+    "screening_table": "plan/screening.csv",
+    "evidence_map": "plan/evidence.json",
+    "coverage": "plan/coverage.json",
+    "conflicts": "plan/conflicts.json",
+    "report": "plan/report.md"
+  },
+  "files": [
+    "conflicts.json",
+    "coverage.json",
+    "evidence.json",
+    "plan/conflicts.json",
+    "plan/coverage.json",
+    "plan/evidence.json",
+    "plan/query_plan.json",
+    "plan/question_breakdown.json",
+    "plan/report.md",
+    "plan/screening.csv",
+    "query_plan.json",
+    "records.json",
+    "research_question.json",
+    "result.json",
+    "screening.csv",
+    "screening.json",
+    "search_report.md",
+    "stopping.json",
+    "term_expansion.json"
+  ],
+  "limitations": [
+    "Only the retained /input snapshot and provided query inputs were evaluated; no live database search.",
+    "Subquestion decomposition and concept extraction are deterministic heuristics unless provided by the case; review them.",
+    "Rule-generated term variants are marked verified=false; ambiguous abbreviations may add noise.",
+    "Screening is an abstract-level screening proxy; maybe records need full-text confirmation.",
+    "Conflict detection depends on explicit stance/claim fields; absence of detected conflict is not consistency."
+  ],
+  "run": {
+    "skill": "research-question-search",
+    "generated_at": "2026-12-19T00:19:07Z",
+    "workflow": [
+      "probe_env.py",
+      "read_case.py",
+      "decompose_question.py",
+      "collect_results.py",
+      "screen_records.py",
+      "assess_results.py",
+      "assemble_outputs.py",
+      "validate_output.py"
+    ]
+  },
+  "question_breakdown": "plan/question_breakdown.json",
+  "query_plan": "plan/query_plan.json",
+  "screening_table": "plan/screening.csv",
+  "evidence_map": "plan/evidence.json",
+  "coverage": "plan/coverage.json",
+  "conflicts": "plan/conflicts.json",
+  "report": "plan/report.md"
+}

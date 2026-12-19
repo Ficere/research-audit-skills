@@ -1,0 +1,50 @@
+{
+  "_note": "Template for the input hints this skill reads from /input/case.json. Copy/adapt into case.json or use it as a review checklist when the case uses different field names. Do not submit prepared answers.",
+  "case_id": "replace-with-case-id",
+  "research_question": "Does <intervention> improve <outcome> compared with <comparison>, and what mechanisms explain any effect?",
+  "concepts": [
+    {"name": "graph neural network", "variants": ["GNN", "graph neural networks"]},
+    {"name": "pretraining", "variants": ["pre-training", "self-supervised pretraining"]}
+  ],
+  "term_expansion": {
+    "GNN": ["graph neural network", "graph neural networks"],
+    "pre-training": ["pretraining"]
+  },
+  "time_range": {"from": 2018, "to": 2024},
+  "evidence_requirement": "each must-have subquestion needs at least 2 independent included records",
+  "required_designs": ["benchmark"],
+  "databases": ["openalex", "europepmc", "pubmed"],
+  "known_papers": [
+    {"title": "Pretraining Graph Neural Networks for Molecular Property Prediction", "doi": "10.5555/r1.2021"}
+  ],
+  "subquestions": [
+    {"subquestion_id": "S1", "facet": "core", "priority": "must", "min_records": 2,
+     "question": "What does the evidence show about the main effect?", "evidence_requirement": ">=2 independent records"},
+    {"subquestion_id": "S2", "facet": "mechanism", "priority": "must", "min_records": 2,
+     "question": "What mechanisms explain the effect?", "facet_terms": ["mechanism", "pathway", "transfer"]}
+  ],
+  "queries": [
+    {"query_id": "q1", "query": "graph neural network pretraining molecular property prediction",
+     "database": "openalex", "round": 1, "purpose": "core concepts",
+     "results": [
+       {"doi": "10.5555/r1.2021", "title": "…", "authors": ["A. Lee"], "year": 2021, "venue": "…",
+        "study_type": "benchmark", "sample_size": 1200, "stance": "positive", "abstract": "…"}
+     ]}
+  ],
+  "conflicts": [
+    {"conflict_id": "case-c1", "type": "case_provided", "fixture": true,
+     "topic": "does pretraining improve the outcome",
+     "sides": [{"doi": "10.5555/r1.2021", "stance": "positive"}, {"doi": "10.5555/fixture.op.2024", "stance": "negative"}],
+     "note": "input fixture illustrating conflicting opinions; not ground truth"}
+  ],
+  "max_queries": 24,
+  "output_contract": {
+    "question_breakdown": "question_breakdown.json",
+    "query_plan": "query_plan.json",
+    "screening_table": "screening.csv",
+    "evidence_map": "evidence.json",
+    "coverage": "coverage.json",
+    "conflicts": "conflicts.json",
+    "report": "search_report.md"
+  }
+}

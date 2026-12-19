@@ -1,0 +1,710 @@
+{
+  "schema": "research-query-plan/1.0",
+  "case_id": "SYN-SEARCH-01",
+  "questions": [
+    "Does graph neural network (GNN) pretraining improve molecular property prediction compared with training from scratch, and what mechanisms explain any gain?"
+  ],
+  "databases": [
+    "openalex",
+    "europepmc",
+    "pubmed"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "objective": "core-concept queries for every subquestion",
+      "query_ids": [
+        "q1",
+        "q2",
+        "q3",
+        "P1-01",
+        "P1-02",
+        "P1-03",
+        "P1-04",
+        "P1-05",
+        "P1-06",
+        "P1-07",
+        "P1-08",
+        "P1-09",
+        "P1-10",
+        "P1-11",
+        "P1-12",
+        "P1-13",
+        "P1-14",
+        "P1-15"
+      ],
+      "planned": 15,
+      "provided": 3,
+      "stop_rule": "stop this round's expansion when every must-have subquestion has >=2 independent included records AND new unique included records / new records < 0.2; escalate when a subquestion stays uncovered after its budget"
+    },
+    {
+      "round": 2,
+      "objective": "facet-specific gap queries (mechanism/method/counter-evidence/limitation)",
+      "query_ids": [
+        "P2-16",
+        "P2-17",
+        "P2-18",
+        "P2-19",
+        "P2-20",
+        "P2-21"
+      ],
+      "planned": 6,
+      "provided": 0,
+      "stop_rule": "stop this round's expansion when every must-have subquestion has >=2 independent included records AND new unique included records / new records < 0.2; escalate when a subquestion stays uncovered after its budget"
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "q1",
+      "planned": false,
+      "provided": true,
+      "round": 1,
+      "subquestion_id": "S1",
+      "database": "openalex",
+      "query_string": "graph neural network pretraining molecular property prediction",
+      "concepts": [],
+      "purpose": "provided query input (search engine: openalex)",
+      "status": "provided",
+      "mapping_basis": "lexical",
+      "results_reported": 4,
+      "raw_hits": 4,
+      "unique_records": 3,
+      "include": 2,
+      "maybe": 0,
+      "exclude": 1,
+      "precision": 0.667,
+      "produced_no_records": false
+    },
+    {
+      "query_id": "q2",
+      "planned": false,
+      "provided": true,
+      "round": 1,
+      "subquestion_id": "S1",
+      "database": "europepmc",
+      "query_string": "GNN self-supervised pretraining molecular property",
+      "concepts": [],
+      "purpose": "provided query input (search engine: europepmc)",
+      "status": "provided",
+      "mapping_basis": "lexical",
+      "results_reported": 5,
+      "raw_hits": 5,
+      "unique_records": 5,
+      "include": 5,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 1.0,
+      "produced_no_records": false
+    },
+    {
+      "query_id": "q3",
+      "planned": false,
+      "provided": true,
+      "round": 1,
+      "subquestion_id": "S1",
+      "database": "pubmed",
+      "query_string": "graph neural network pretraining limitations negative results",
+      "concepts": [],
+      "purpose": "provided query input (search engine: pubmed)",
+      "status": "provided",
+      "mapping_basis": "lexical",
+      "results_reported": 4,
+      "raw_hits": 4,
+      "unique_records": 4,
+      "include": 3,
+      "maybe": 0,
+      "exclude": 1,
+      "precision": 0.75,
+      "produced_no_records": false
+    },
+    {
+      "query_id": "P1-01",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S1",
+      "database": "openalex",
+      "query_string": "(graph neural network OR GNN OR graph neural networks) AND (pretraining OR pre-training OR self-supervised pretraining) AND (molecular property prediction OR molecular property OR property prediction)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S1",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-02",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S1",
+      "database": "europepmc",
+      "query_string": "(graph neural network OR GNN OR graph neural networks) AND (pretraining OR pre-training OR self-supervised pretraining) AND (molecular property prediction OR molecular property OR property prediction)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S1",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-03",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S1",
+      "database": "pubmed",
+      "query_string": "(\"graph neural network\"[tiab] OR \"GNN\"[tiab] OR \"graph neural networks\"[tiab]) AND (\"pretraining\"[tiab] OR \"pre-training\"[tiab] OR \"self-supervised pretraining\"[tiab]) AND (\"molecular property prediction\"[tiab] OR \"molecular property\"[tiab] OR \"property prediction\"[tiab])",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S1",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-04",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S2",
+      "database": "openalex",
+      "query_string": "(graph neural network OR GNN OR graph neural networks) AND (pretraining OR pre-training OR self-supervised pretraining) AND (molecular property prediction OR molecular property OR property prediction)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S2",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-05",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S2",
+      "database": "europepmc",
+      "query_string": "(graph neural network OR GNN OR graph neural networks) AND (pretraining OR pre-training OR self-supervised pretraining) AND (molecular property prediction OR molecular property OR property prediction)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S2",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-06",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S2",
+      "database": "pubmed",
+      "query_string": "(\"graph neural network\"[tiab] OR \"GNN\"[tiab] OR \"graph neural networks\"[tiab]) AND (\"pretraining\"[tiab] OR \"pre-training\"[tiab] OR \"self-supervised pretraining\"[tiab]) AND (\"molecular property prediction\"[tiab] OR \"molecular property\"[tiab] OR \"property prediction\"[tiab])",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S2",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-07",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S3",
+      "database": "openalex",
+      "query_string": "(graph neural network OR GNN OR graph neural networks) AND (pretraining OR pre-training OR self-supervised pretraining) AND (molecular property prediction OR molecular property OR property prediction)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S3",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-08",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S3",
+      "database": "europepmc",
+      "query_string": "(graph neural network OR GNN OR graph neural networks) AND (pretraining OR pre-training OR self-supervised pretraining) AND (molecular property prediction OR molecular property OR property prediction)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S3",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-09",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S3",
+      "database": "pubmed",
+      "query_string": "(\"graph neural network\"[tiab] OR \"GNN\"[tiab] OR \"graph neural networks\"[tiab]) AND (\"pretraining\"[tiab] OR \"pre-training\"[tiab] OR \"self-supervised pretraining\"[tiab]) AND (\"molecular property prediction\"[tiab] OR \"molecular property\"[tiab] OR \"property prediction\"[tiab])",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S3",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-10",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S4",
+      "database": "openalex",
+      "query_string": "(graph neural network OR GNN OR graph neural networks) AND (pretraining OR pre-training OR self-supervised pretraining) AND (molecular property prediction OR molecular property OR property prediction)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S4",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-11",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S4",
+      "database": "europepmc",
+      "query_string": "(graph neural network OR GNN OR graph neural networks) AND (pretraining OR pre-training OR self-supervised pretraining) AND (molecular property prediction OR molecular property OR property prediction)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S4",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-12",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S4",
+      "database": "pubmed",
+      "query_string": "(\"graph neural network\"[tiab] OR \"GNN\"[tiab] OR \"graph neural networks\"[tiab]) AND (\"pretraining\"[tiab] OR \"pre-training\"[tiab] OR \"self-supervised pretraining\"[tiab]) AND (\"molecular property prediction\"[tiab] OR \"molecular property\"[tiab] OR \"property prediction\"[tiab])",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S4",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-13",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S5",
+      "database": "openalex",
+      "query_string": "(graph neural network OR GNN OR graph neural networks) AND (pretraining OR pre-training OR self-supervised pretraining) AND (molecular property prediction OR molecular property OR property prediction)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S5",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-14",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S5",
+      "database": "europepmc",
+      "query_string": "(graph neural network OR GNN OR graph neural networks) AND (pretraining OR pre-training OR self-supervised pretraining) AND (molecular property prediction OR molecular property OR property prediction)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S5",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P1-15",
+      "planned": true,
+      "provided": false,
+      "round": 1,
+      "subquestion_id": "S5",
+      "database": "pubmed",
+      "query_string": "(\"graph neural network\"[tiab] OR \"GNN\"[tiab] OR \"graph neural networks\"[tiab]) AND (\"pretraining\"[tiab] OR \"pre-training\"[tiab] OR \"self-supervised pretraining\"[tiab]) AND (\"molecular property prediction\"[tiab] OR \"molecular property\"[tiab] OR \"property prediction\"[tiab])",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "core concepts for S5",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P2-16",
+      "planned": true,
+      "provided": false,
+      "round": 2,
+      "subquestion_id": "S2",
+      "database": "openalex",
+      "query_string": "(graph neural network OR GNN) AND (pretraining OR pre-training) AND (mechanism OR pathway OR transfer OR representation OR mediate)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "mechanism-specific facet terms for S2",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P2-17",
+      "planned": true,
+      "provided": false,
+      "round": 2,
+      "subquestion_id": "S2",
+      "database": "europepmc",
+      "query_string": "(graph neural network OR GNN) AND (pretraining OR pre-training) AND (mechanism OR pathway OR transfer OR representation OR mediate)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "mechanism-specific facet terms for S2",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P2-18",
+      "planned": true,
+      "provided": false,
+      "round": 2,
+      "subquestion_id": "S3",
+      "database": "openalex",
+      "query_string": "(graph neural network OR GNN) AND (pretraining OR pre-training) AND (compare OR versus OR effect OR impact OR outcome)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "comparison-specific facet terms for S3",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P2-19",
+      "planned": true,
+      "provided": false,
+      "round": 2,
+      "subquestion_id": "S3",
+      "database": "europepmc",
+      "query_string": "(graph neural network OR GNN) AND (pretraining OR pre-training) AND (compare OR versus OR effect OR impact OR outcome)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "comparison-specific facet terms for S3",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P2-20",
+      "planned": true,
+      "provided": false,
+      "round": 2,
+      "subquestion_id": "S4",
+      "database": "openalex",
+      "query_string": "(graph neural network OR GNN) AND (pretraining OR pre-training) AND (method OR benchmark OR dataset OR measurement OR evaluation)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "methods-specific facet terms for S4",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    },
+    {
+      "query_id": "P2-21",
+      "planned": true,
+      "provided": false,
+      "round": 2,
+      "subquestion_id": "S4",
+      "database": "europepmc",
+      "query_string": "(graph neural network OR GNN) AND (pretraining OR pre-training) AND (method OR benchmark OR dataset OR measurement OR evaluation)",
+      "concepts": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "purpose": "methods-specific facet terms for S4",
+      "status": "planned",
+      "raw_hits": 0,
+      "unique_records": 0,
+      "include": 0,
+      "maybe": 0,
+      "exclude": 0,
+      "precision": 0.0,
+      "produced_no_records": true
+    }
+  ],
+  "budget": {
+    "max_queries": 24,
+    "max_rounds": 3,
+    "planned_queries": 21,
+    "provided_queries": 3,
+    "per_subquestion_min_records": {
+      "S1": 2,
+      "S2": 2,
+      "S3": 2,
+      "S4": 1,
+      "S5": 1
+    }
+  },
+  "known_papers": [
+    {
+      "title": "Pretraining Graph Neural Networks for Molecular Property Prediction",
+      "doi": "10.5555/r1.2021",
+      "subquestion_id": ""
+    }
+  ],
+  "notes": [
+    "provided queries are actual query inputs from the case and are never rewritten",
+    "planned query strings are deterministic boolean templates per database syntax; edit query_plan_draft.json or the case lexicon to refine",
+    "no live search is executed by this skill; only stored responses are evaluated"
+  ],
+  "performance": {
+    "by_database": {
+      "europepmc": {
+        "queries": 9,
+        "unique_records": 5,
+        "included_hits": 5
+      },
+      "openalex": {
+        "queries": 9,
+        "unique_records": 3,
+        "included_hits": 2
+      },
+      "pubmed": {
+        "queries": 6,
+        "unique_records": 4,
+        "included_hits": 3
+      }
+    },
+    "by_round": [
+      {
+        "round": 1,
+        "query_ids": [
+          "q1",
+          "q2",
+          "q3",
+          "P1-01",
+          "P1-02",
+          "P1-03",
+          "P1-04",
+          "P1-05",
+          "P1-06",
+          "P1-07",
+          "P1-08",
+          "P1-09",
+          "P1-10",
+          "P1-11",
+          "P1-12",
+          "P1-13",
+          "P1-14",
+          "P1-15"
+        ],
+        "provided": 3,
+        "planned": 15,
+        "records_hit": 10,
+        "new_unique_records": 10,
+        "new_included_records": 8,
+        "marginal_yield_new_of_hit": 1.0,
+        "executed": true
+      },
+      {
+        "round": 2,
+        "query_ids": [
+          "P2-16",
+          "P2-17",
+          "P2-18",
+          "P2-19",
+          "P2-20",
+          "P2-21"
+        ],
+        "provided": 0,
+        "planned": 6,
+        "records_hit": 0,
+        "new_unique_records": 0,
+        "new_included_records": 0,
+        "marginal_yield_new_of_hit": 0.0,
+        "executed": false
+      }
+    ],
+    "totals": {
+      "queries": 24,
+      "provided": 3,
+      "planned": 21,
+      "queries_without_records": 21,
+      "unique_records": 10,
+      "records_with_provenance": 10
+    },
+    "notes": [
+      "precision = (include+maybe)/unique_records hit by the query; it is a screening proxy, not ground truth",
+      "marginal_yield_new_of_hit = new unique records in a round / all records hit in that round"
+    ]
+  }
+}

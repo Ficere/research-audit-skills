@@ -1,0 +1,1931 @@
+{
+  "schema": "research-screening/1.0",
+  "case_id": "SYN-SEARCH-01",
+  "counts": {
+    "total_records": 10,
+    "include": 8,
+    "maybe": 0,
+    "exclude": 2,
+    "by_role": {
+      "review_or_background": 1,
+      "excluded": 2,
+      "counter_evidence": 3,
+      "method_or_data_evidence": 2,
+      "direct_evidence": 2
+    }
+  },
+  "by_subquestion": {
+    "S1": {
+      "include": 7,
+      "maybe": 0,
+      "exclude": 0
+    },
+    "S2": {
+      "include": 3,
+      "maybe": 0,
+      "exclude": 0
+    },
+    "S3": {
+      "include": 2,
+      "maybe": 0,
+      "exclude": 0
+    },
+    "S4": {
+      "include": 3,
+      "maybe": 0,
+      "exclude": 0
+    },
+    "S5": {
+      "include": 3,
+      "maybe": 0,
+      "exclude": 0
+    }
+  },
+  "rules": {
+    "include": "concept_coverage>=0.5 AND score>=2.2 (and not retracted/wrong timeframe)",
+    "maybe": "concept_coverage>=0.25 AND score>=1.0, or include with thin metadata",
+    "exclude": "retracted, wrong timeframe (concept coverage<0.9), off_topic (concept coverage<0.25), or low relevance",
+    "score": "3*concept_coverage + 2*title_coverage + 0.5 abstract - 0.25 no-abstract + 0.25 in-time + 0.75 design-match + 0.25 claim + 1.5 known-paper + 0.25 explicit stance",
+    "all_records_screened": true
+  },
+  "duplicates": [
+    {
+      "record_id": "rec_c128c10eed",
+      "primary_id": "doi:10.5555/r1.2021",
+      "title": "Pretraining Graph Neural Networks for Molecular Property Prediction",
+      "n_raw": 6,
+      "raw_ids": [
+        "r_02623a37bc",
+        "r_1b34bffda1",
+        "r_413c5e3607",
+        "r_44a7916066",
+        "r_5b42f484a2",
+        "r_db92edca8d"
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_02623a37bc",
+            "r_413c5e3607"
+          ],
+          "reason": "shared strong identifier doi:10.5555/r1.2021"
+        },
+        {
+          "raw_ids": [
+            "r_02623a37bc",
+            "r_5b42f484a2"
+          ],
+          "reason": "shared strong identifier doi:10.5555/r1.2021"
+        },
+        {
+          "raw_ids": [
+            "r_02623a37bc",
+            "r_44a7916066"
+          ],
+          "reason": "shared strong identifier doi:10.5555/r1.2021"
+        },
+        {
+          "raw_ids": [
+            "r_02623a37bc",
+            "r_db92edca8d"
+          ],
+          "reason": "shared strong identifier doi:10.5555/r1.2021"
+        },
+        {
+          "raw_ids": [
+            "r_1b34bffda1",
+            "r_413c5e3607"
+          ],
+          "reason": "same title core + first author 'lee' + compatible years (2022/2021)"
+        }
+      ],
+      "hits": [
+        {
+          "file": "case.json",
+          "pointer": "/known_papers/0",
+          "query_id": "",
+          "database": "case",
+          "rank": null
+        },
+        {
+          "file": "case.json",
+          "pointer": "/queries/1/results/0",
+          "query_id": "q2",
+          "database": "europepmc",
+          "rank": 1
+        },
+        {
+          "file": "case.json",
+          "pointer": "/queries/0/results/0",
+          "query_id": "q1",
+          "database": "openalex",
+          "rank": 1
+        },
+        {
+          "file": "case.json",
+          "pointer": "/queries/2/results/1",
+          "query_id": "q3",
+          "database": "pubmed",
+          "rank": 2
+        },
+        {
+          "file": "case.json",
+          "pointer": "/queries/0/results/1",
+          "query_id": "q1",
+          "database": "openalex",
+          "rank": 2
+        },
+        {
+          "file": "case.json",
+          "pointer": "/conflicts/0/sides/0",
+          "query_id": "",
+          "database": "case",
+          "rank": null
+        }
+      ]
+    },
+    {
+      "record_id": "rec_c4eb083f7a",
+      "primary_id": "doi:10.5555/fixture.op.2024",
+      "title": "Opinion: Graph Neural Network Pretraining Does Not Help Molecular Property Prediction",
+      "n_raw": 2,
+      "raw_ids": [
+        "r_c226902b14",
+        "r_c730722908"
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_c226902b14",
+            "r_c730722908"
+          ],
+          "reason": "shared strong identifier doi:10.5555/fixture.op.2024"
+        }
+      ],
+      "hits": [
+        {
+          "file": "case.json",
+          "pointer": "/conflicts/0/sides/1",
+          "query_id": "",
+          "database": "case",
+          "rank": null
+        },
+        {
+          "file": "case.json",
+          "pointer": "/queries/2/results/3",
+          "query_id": "q3",
+          "database": "pubmed",
+          "rank": 4
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "record_id": "rec_149c66fdd3",
+      "primary_id": "doi:10.5555/r12.2024",
+      "ids": {
+        "doi": [
+          "10.5555/r12.2024"
+        ]
+      },
+      "title": "Systematic Review of Pretraining Strategies for Molecular Property Prediction with Graph Neural Networks",
+      "authors": [
+        "H. Sato"
+      ],
+      "year": 2024,
+      "year_min": 2024,
+      "year_max": 2024,
+      "venue": "Reviews in Molecular ML",
+      "type": "",
+      "study_type": "systematic review",
+      "study_type_class": "systematic_review",
+      "study_rank": 4,
+      "abstract": "We systematically review pretraining strategies for graph neural networks in molecular property prediction. Evidence is mixed: most studies report gains from pretraining, while several report no significant improvement.",
+      "keywords": [],
+      "claims": [
+        {
+          "text": "We systematically review pretraining strategies for graph neural networks in molecular property prediction.",
+          "source": "q2",
+          "file": "case.json",
+          "pointer": "/queries/1/results/4"
+        }
+      ],
+      "claim": "We systematically review pretraining strategies for graph neural networks in molecular property prediction.",
+      "stance": "mixed",
+      "stance_text": "mixed",
+      "stance_source": "stance",
+      "stance_explicit": true,
+      "sample_size": null,
+      "sample_size_source": "none",
+      "fields": {},
+      "population": "",
+      "outcome": "",
+      "retracted": false,
+      "fixture": false,
+      "fixture_notes": [],
+      "raw_ids": [
+        "r_a5cec3fb29"
+      ],
+      "merge_evidence": [],
+      "flags": [],
+      "provenance": [
+        {
+          "file": "case.json",
+          "pointer": "/queries/1/results/4",
+          "database": "europepmc",
+          "query_id": "q2",
+          "query": "GNN self-supervised pretraining molecular property",
+          "rank": 5
+        }
+      ],
+      "query_ids": [
+        "q2"
+      ],
+      "databases": [
+        "europepmc"
+      ],
+      "best_rank": 5,
+      "n_hits": 1,
+      "concept_hits": {
+        "C1": [
+          "graph neural network",
+          "graph neural networks"
+        ],
+        "C2": [
+          "pretraining"
+        ],
+        "C3": [
+          "molecular property prediction",
+          "molecular property",
+          "property prediction"
+        ]
+      },
+      "concept_coverage": 1.0,
+      "title_coverage": 1.0,
+      "matched_terms": [
+        "graph neural network",
+        "graph neural networks",
+        "molecular property",
+        "molecular property prediction",
+        "pretraining",
+        "property prediction"
+      ],
+      "score": 6.0,
+      "decision": "include",
+      "decision_code": "relevance_threshold_met",
+      "reasons": [
+        {
+          "code": "matched_concepts",
+          "detail": "matched 3/3 concepts: C1(graph neural network/graph neural networks), C2(pretraining), C3(molecular property prediction/molecular property/property prediction)"
+        },
+        {
+          "code": "relevance_threshold_met",
+          "detail": "decision=include score=6.00 concept_cov=1.00 title_cov=1.00"
+        }
+      ],
+      "subquestions": [
+        "S1",
+        "S3"
+      ],
+      "subquestion_scores": [
+        {
+          "subquestion_id": "S3",
+          "score": 3.0,
+          "facet": "comparison",
+          "facet_hits": [
+            "improvement"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S1",
+          "score": 2.75,
+          "facet": "core",
+          "facet_hits": [],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S2",
+          "score": 2.25,
+          "facet": "mechanism",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S4",
+          "score": 2.25,
+          "facet": "methods",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S5",
+          "score": 2.25,
+          "facet": "counter",
+          "facet_hits": [],
+          "signal": false
+        }
+      ],
+      "evidence_role": "review_or_background",
+      "evidence_span": "We systematically review pretraining strategies for graph neural networks in molecular property prediction.",
+      "extracted": {
+        "study_type": "systematic review",
+        "study_type_class": "systematic_review",
+        "sample_size": null,
+        "sample_size_source": "none",
+        "year": 2024,
+        "stance": "mixed",
+        "stance_text": "mixed",
+        "claim": "We systematically review pretraining strategies for graph neural networks in molecular property prediction.",
+        "outcome": "",
+        "population": "",
+        "extraction": "fields_or_abstract"
+      }
+    },
+    {
+      "record_id": "rec_15dbd810e3",
+      "primary_id": "doi:10.5555/r3.2015",
+      "ids": {
+        "doi": [
+          "10.5555/r3.2015"
+        ]
+      },
+      "title": "Graph Neural Networks for Molecular Property Prediction",
+      "authors": [
+        "I. Novak"
+      ],
+      "year": 2015,
+      "year_min": 2015,
+      "year_max": 2015,
+      "venue": "Early ML Workshop",
+      "type": "",
+      "study_type": "benchmark",
+      "study_type_class": "benchmark",
+      "study_rank": 3,
+      "abstract": "An early study of graph neural networks for molecular property prediction. N = 300 molecules.",
+      "keywords": [],
+      "claims": [
+        {
+          "text": "An early study of graph neural networks for molecular property prediction.",
+          "source": "q1",
+          "file": "case.json",
+          "pointer": "/queries/0/results/3"
+        }
+      ],
+      "claim": "An early study of graph neural networks for molecular property prediction.",
+      "stance": "unknown",
+      "stance_text": "Graph Neural Networks for Molecular Property Prediction An early study of graph neural networks for molecular property prediction.",
+      "stance_source": "title+abstract",
+      "stance_explicit": false,
+      "sample_size": 300,
+      "sample_size_source": "abstract-regex",
+      "fields": {},
+      "population": "",
+      "outcome": "",
+      "retracted": false,
+      "fixture": false,
+      "fixture_notes": [],
+      "raw_ids": [
+        "r_bd541a80a2"
+      ],
+      "merge_evidence": [],
+      "flags": [
+        "wrong_timeframe"
+      ],
+      "provenance": [
+        {
+          "file": "case.json",
+          "pointer": "/queries/0/results/3",
+          "database": "openalex",
+          "query_id": "q1",
+          "query": "graph neural network pretraining molecular property prediction",
+          "rank": 4
+        }
+      ],
+      "query_ids": [
+        "q1"
+      ],
+      "databases": [
+        "openalex"
+      ],
+      "best_rank": 4,
+      "n_hits": 1,
+      "concept_hits": {
+        "C1": [
+          "graph neural network",
+          "graph neural networks"
+        ],
+        "C3": [
+          "molecular property prediction",
+          "molecular property",
+          "property prediction"
+        ]
+      },
+      "concept_coverage": 0.667,
+      "title_coverage": 0.667,
+      "matched_terms": [
+        "graph neural network",
+        "graph neural networks",
+        "molecular property",
+        "molecular property prediction",
+        "property prediction"
+      ],
+      "score": 4.083,
+      "decision": "exclude",
+      "decision_code": "wrong_timeframe",
+      "reasons": [
+        {
+          "code": "matched_concepts",
+          "detail": "matched 2/3 concepts: C1(graph neural network/graph neural networks), C3(molecular property prediction/molecular property/property prediction)"
+        },
+        {
+          "code": "wrong_timeframe",
+          "detail": "year 2015 outside requested window 2018-2024"
+        },
+        {
+          "code": "wrong_timeframe",
+          "detail": "decision=exclude score=4.08 concept_cov=0.67 title_cov=0.67"
+        }
+      ],
+      "subquestions": [],
+      "subquestion_scores": [
+        {
+          "subquestion_id": "S1",
+          "score": 1.833,
+          "facet": "core",
+          "facet_hits": [],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S2",
+          "score": 1.333,
+          "facet": "mechanism",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S3",
+          "score": 1.333,
+          "facet": "comparison",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S4",
+          "score": 1.333,
+          "facet": "methods",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S5",
+          "score": 1.333,
+          "facet": "counter",
+          "facet_hits": [],
+          "signal": false
+        }
+      ],
+      "evidence_role": "excluded",
+      "evidence_span": "An early study of graph neural networks for molecular property prediction.",
+      "extracted": {
+        "study_type": "benchmark",
+        "study_type_class": "benchmark",
+        "sample_size": 300,
+        "sample_size_source": "abstract-regex",
+        "year": 2015,
+        "stance": "unknown",
+        "stance_text": "Graph Neural Networks for Molecular Property Prediction An early study of graph neural networks for molecular property prediction.",
+        "claim": "An early study of graph neural networks for molecular property prediction.",
+        "outcome": "",
+        "population": "",
+        "extraction": "explicit_fields+regex"
+      }
+    },
+    {
+      "record_id": "rec_3550c9f93d",
+      "primary_id": "doi:10.5555/r8.2023",
+      "ids": {
+        "doi": [
+          "10.5555/r8.2023"
+        ]
+      },
+      "title": "Limitations of Pretraining in Graph Neural Networks for Molecular Property Prediction",
+      "authors": [
+        "E. Wang"
+      ],
+      "year": 2023,
+      "year_min": 2023,
+      "year_max": 2023,
+      "venue": "Journal of Molecular ML",
+      "type": "",
+      "study_type": "benchmark",
+      "study_type_class": "benchmark",
+      "study_rank": 3,
+      "abstract": "We report limitations of graph neural network pretraining for molecular property prediction: pretraining can fail to generalize and yields no consistent improvement under distribution shift. N = 800 molecules.",
+      "keywords": [],
+      "claims": [
+        {
+          "text": "We report limitations of graph neural network pretraining for molecular property prediction: pretraining can fail to generalize and yields no consistent improvement under distribution shift.",
+          "source": "q3",
+          "file": "case.json",
+          "pointer": "/queries/2/results/0"
+        }
+      ],
+      "claim": "We report limitations of graph neural network pretraining for molecular property prediction: pretraining can fail to generalize and yields no consistent improvement under distribution shift.",
+      "stance": "negative",
+      "stance_text": "negative",
+      "stance_source": "stance",
+      "stance_explicit": true,
+      "sample_size": 800,
+      "sample_size_source": "abstract-regex",
+      "fields": {
+        "sample_size": 800
+      },
+      "population": "",
+      "outcome": "",
+      "retracted": false,
+      "fixture": false,
+      "fixture_notes": [],
+      "raw_ids": [
+        "r_53a83ab2a6"
+      ],
+      "merge_evidence": [],
+      "flags": [],
+      "provenance": [
+        {
+          "file": "case.json",
+          "pointer": "/queries/2/results/0",
+          "database": "pubmed",
+          "query_id": "q3",
+          "query": "graph neural network pretraining limitations negative results",
+          "rank": 1
+        }
+      ],
+      "query_ids": [
+        "q3"
+      ],
+      "databases": [
+        "pubmed"
+      ],
+      "best_rank": 1,
+      "n_hits": 1,
+      "concept_hits": {
+        "C1": [
+          "graph neural network",
+          "graph neural networks"
+        ],
+        "C2": [
+          "pretraining"
+        ],
+        "C3": [
+          "molecular property prediction",
+          "molecular property",
+          "property prediction"
+        ]
+      },
+      "concept_coverage": 1.0,
+      "title_coverage": 1.0,
+      "matched_terms": [
+        "graph neural network",
+        "graph neural networks",
+        "molecular property",
+        "molecular property prediction",
+        "pretraining",
+        "property prediction"
+      ],
+      "score": 6.25,
+      "decision": "include",
+      "decision_code": "relevance_threshold_met",
+      "reasons": [
+        {
+          "code": "matched_concepts",
+          "detail": "matched 3/3 concepts: C1(graph neural network/graph neural networks), C2(pretraining), C3(molecular property prediction/molecular property/property prediction)"
+        },
+        {
+          "code": "relevance_threshold_met",
+          "detail": "decision=include score=6.25 concept_cov=1.00 title_cov=1.00"
+        }
+      ],
+      "subquestions": [
+        "S1",
+        "S5",
+        "S3"
+      ],
+      "subquestion_scores": [
+        {
+          "subquestion_id": "S5",
+          "score": 4.0,
+          "facet": "counter",
+          "facet_hits": [
+            "limitation"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S3",
+          "score": 3.0,
+          "facet": "comparison",
+          "facet_hits": [
+            "improvement"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S1",
+          "score": 2.75,
+          "facet": "core",
+          "facet_hits": [],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S2",
+          "score": 2.25,
+          "facet": "mechanism",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S4",
+          "score": 2.25,
+          "facet": "methods",
+          "facet_hits": [],
+          "signal": false
+        }
+      ],
+      "evidence_role": "counter_evidence",
+      "evidence_span": "We report limitations of graph neural network pretraining for molecular property prediction: pretraining can fail to generalize and yields no consistent improvement under distribution shift.",
+      "extracted": {
+        "study_type": "benchmark",
+        "study_type_class": "benchmark",
+        "sample_size": 800,
+        "sample_size_source": "abstract-regex",
+        "year": 2023,
+        "stance": "negative",
+        "stance_text": "negative",
+        "claim": "We report limitations of graph neural network pretraining for molecular property prediction: pretraining can fail to generalize and yields no consistent improvement under distribution shift.",
+        "outcome": "",
+        "population": "",
+        "extraction": "explicit_fields+regex"
+      }
+    },
+    {
+      "record_id": "rec_4600e41976",
+      "primary_id": "doi:10.5555/r7.2020",
+      "ids": {
+        "doi": [
+          "10.5555/r7.2020"
+        ]
+      },
+      "title": "A Benchmark of Molecular Property Prediction Datasets",
+      "authors": [
+        "E. Ito"
+      ],
+      "year": 2020,
+      "year_min": 2020,
+      "year_max": 2020,
+      "venue": "Benchmark Letters",
+      "type": "",
+      "study_type": "benchmark",
+      "study_type_class": "benchmark",
+      "study_rank": 3,
+      "abstract": "We benchmark molecular property prediction datasets and evaluation metrics for graph neural networks, with recommendations for dataset splits. N = 14 datasets.",
+      "keywords": [],
+      "claims": [
+        {
+          "text": "We benchmark molecular property prediction datasets and evaluation metrics for graph neural networks, with recommendations for dataset splits.",
+          "source": "q2",
+          "file": "case.json",
+          "pointer": "/queries/1/results/3"
+        }
+      ],
+      "claim": "We benchmark molecular property prediction datasets and evaluation metrics for graph neural networks, with recommendations for dataset splits.",
+      "stance": "unknown",
+      "stance_text": "A Benchmark of Molecular Property Prediction Datasets We benchmark molecular property prediction datasets and evaluation metrics for graph neural networks, with recommendations for dataset splits.",
+      "stance_source": "title+abstract",
+      "stance_explicit": false,
+      "sample_size": 14,
+      "sample_size_source": "abstract-regex",
+      "fields": {},
+      "population": "",
+      "outcome": "",
+      "retracted": false,
+      "fixture": false,
+      "fixture_notes": [],
+      "raw_ids": [
+        "r_26a7b95e00"
+      ],
+      "merge_evidence": [],
+      "flags": [],
+      "provenance": [
+        {
+          "file": "case.json",
+          "pointer": "/queries/1/results/3",
+          "database": "europepmc",
+          "query_id": "q2",
+          "query": "GNN self-supervised pretraining molecular property",
+          "rank": 4
+        }
+      ],
+      "query_ids": [
+        "q2"
+      ],
+      "databases": [
+        "europepmc"
+      ],
+      "best_rank": 4,
+      "n_hits": 1,
+      "concept_hits": {
+        "C1": [
+          "graph neural network",
+          "graph neural networks"
+        ],
+        "C3": [
+          "molecular property prediction",
+          "molecular property",
+          "property prediction"
+        ]
+      },
+      "concept_coverage": 0.667,
+      "title_coverage": 0.333,
+      "matched_terms": [
+        "graph neural network",
+        "graph neural networks",
+        "molecular property",
+        "molecular property prediction",
+        "property prediction"
+      ],
+      "score": 3.667,
+      "decision": "include",
+      "decision_code": "relevance_threshold_met",
+      "reasons": [
+        {
+          "code": "matched_concepts",
+          "detail": "matched 2/3 concepts: C1(graph neural network/graph neural networks), C3(molecular property prediction/molecular property/property prediction)"
+        },
+        {
+          "code": "relevance_threshold_met",
+          "detail": "decision=include score=3.67 concept_cov=0.67 title_cov=0.33"
+        }
+      ],
+      "subquestions": [
+        "S4"
+      ],
+      "subquestion_scores": [
+        {
+          "subquestion_id": "S4",
+          "score": 5.083,
+          "facet": "methods",
+          "facet_hits": [
+            "benchmark",
+            "dataset",
+            "evaluation",
+            "metric"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S1",
+          "score": 2.083,
+          "facet": "core",
+          "facet_hits": [],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S2",
+          "score": 1.583,
+          "facet": "mechanism",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S3",
+          "score": 1.583,
+          "facet": "comparison",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S5",
+          "score": 1.583,
+          "facet": "counter",
+          "facet_hits": [],
+          "signal": false
+        }
+      ],
+      "evidence_role": "method_or_data_evidence",
+      "evidence_span": "We benchmark molecular property prediction datasets and evaluation metrics for graph neural networks, with recommendations for dataset splits.",
+      "extracted": {
+        "study_type": "benchmark",
+        "study_type_class": "benchmark",
+        "sample_size": 14,
+        "sample_size_source": "abstract-regex",
+        "year": 2020,
+        "stance": "unknown",
+        "stance_text": "A Benchmark of Molecular Property Prediction Datasets We benchmark molecular property prediction datasets and evaluation metrics for graph neural networks, with recommendations for dataset splits.",
+        "claim": "We benchmark molecular property prediction datasets and evaluation metrics for graph neural networks, with recommendations for dataset splits.",
+        "outcome": "",
+        "population": "",
+        "extraction": "explicit_fields+regex"
+      }
+    },
+    {
+      "record_id": "rec_6e34f4a05a",
+      "primary_id": "doi:10.5555/r10.2019",
+      "ids": {
+        "doi": [
+          "10.5555/r10.2019"
+        ]
+      },
+      "title": "Causal Inference for Epidemiological Cohort Studies",
+      "authors": [
+        "F. Gomez"
+      ],
+      "year": 2019,
+      "year_min": 2019,
+      "year_max": 2019,
+      "venue": "Epidemiology Journal",
+      "type": "",
+      "study_type": "cohort",
+      "study_type_class": "cohort",
+      "study_rank": 4,
+      "abstract": "We review causal inference methods for confounding adjustment in epidemiological cohort studies of cardiovascular disease. N = 12000 participants.",
+      "keywords": [],
+      "claims": [
+        {
+          "text": "We review causal inference methods for confounding adjustment in epidemiological cohort studies of cardiovascular disease.",
+          "source": "q3",
+          "file": "case.json",
+          "pointer": "/queries/2/results/2"
+        }
+      ],
+      "claim": "We review causal inference methods for confounding adjustment in epidemiological cohort studies of cardiovascular disease.",
+      "stance": "unknown",
+      "stance_text": "Causal Inference for Epidemiological Cohort Studies We review causal inference methods for confounding adjustment in epidemiological cohort studies of cardiovascular disease.",
+      "stance_source": "title+abstract",
+      "stance_explicit": false,
+      "sample_size": 12000,
+      "sample_size_source": "abstract-regex",
+      "fields": {},
+      "population": "",
+      "outcome": "",
+      "retracted": false,
+      "fixture": false,
+      "fixture_notes": [],
+      "raw_ids": [
+        "r_3d323a8dbc"
+      ],
+      "merge_evidence": [],
+      "flags": [],
+      "provenance": [
+        {
+          "file": "case.json",
+          "pointer": "/queries/2/results/2",
+          "database": "pubmed",
+          "query_id": "q3",
+          "query": "graph neural network pretraining limitations negative results",
+          "rank": 3
+        }
+      ],
+      "query_ids": [
+        "q3"
+      ],
+      "databases": [
+        "pubmed"
+      ],
+      "best_rank": 3,
+      "n_hits": 1,
+      "concept_hits": {},
+      "concept_coverage": 0.0,
+      "title_coverage": 0.0,
+      "matched_terms": [],
+      "score": 1.0,
+      "decision": "exclude",
+      "decision_code": "off_topic",
+      "reasons": [
+        {
+          "code": "off_topic",
+          "detail": "decision=exclude score=1.00 concept_cov=0.00 title_cov=0.00"
+        }
+      ],
+      "subquestions": [],
+      "subquestion_scores": [
+        {
+          "subquestion_id": "S4",
+          "score": 1.5,
+          "facet": "methods",
+          "facet_hits": [
+            "method"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S1",
+          "score": 0.25,
+          "facet": "core",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S2",
+          "score": 0.25,
+          "facet": "mechanism",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S3",
+          "score": 0.25,
+          "facet": "comparison",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S5",
+          "score": 0.25,
+          "facet": "counter",
+          "facet_hits": [],
+          "signal": false
+        }
+      ],
+      "evidence_role": "excluded",
+      "evidence_span": "",
+      "extracted": {
+        "study_type": "cohort",
+        "study_type_class": "cohort",
+        "sample_size": 12000,
+        "sample_size_source": "abstract-regex",
+        "year": 2019,
+        "stance": "unknown",
+        "stance_text": "Causal Inference for Epidemiological Cohort Studies We review causal inference methods for confounding adjustment in epidemiological cohort studies of cardiovascular disease.",
+        "claim": "We review causal inference methods for confounding adjustment in epidemiological cohort studies of cardiovascular disease.",
+        "outcome": "",
+        "population": "",
+        "extraction": "explicit_fields+regex"
+      }
+    },
+    {
+      "record_id": "rec_8079a8a7eb",
+      "primary_id": "doi:10.5555/r6.2022",
+      "ids": {
+        "doi": [
+          "10.5555/r6.2022"
+        ]
+      },
+      "title": "Mechanisms of Graph Neural Network Pretraining: Transfer of Atom Representations",
+      "authors": [
+        "D. Kim"
+      ],
+      "year": 2022,
+      "year_min": 2022,
+      "year_max": 2022,
+      "venue": "ICML Workshop",
+      "type": "",
+      "study_type": "analysis",
+      "study_type_class": "analysis",
+      "study_rank": 3,
+      "abstract": "We analyze the mechanism of graph neural network pretraining: learned atom-level representations transfer across molecular property prediction tasks and explain the gain. N = 900 molecules.",
+      "keywords": [],
+      "claims": [
+        {
+          "text": "We analyze the mechanism of graph neural network pretraining: learned atom-level representations transfer across molecular property prediction tasks and explain the gain.",
+          "source": "q2",
+          "file": "case.json",
+          "pointer": "/queries/1/results/2"
+        }
+      ],
+      "claim": "We analyze the mechanism of graph neural network pretraining: learned atom-level representations transfer across molecular property prediction tasks and explain the gain.",
+      "stance": "positive",
+      "stance_text": "positive",
+      "stance_source": "stance",
+      "stance_explicit": true,
+      "sample_size": 900,
+      "sample_size_source": "abstract-regex",
+      "fields": {
+        "sample_size": 900
+      },
+      "population": "",
+      "outcome": "",
+      "retracted": false,
+      "fixture": false,
+      "fixture_notes": [],
+      "raw_ids": [
+        "r_ccd4fbafd7"
+      ],
+      "merge_evidence": [],
+      "flags": [],
+      "provenance": [
+        {
+          "file": "case.json",
+          "pointer": "/queries/1/results/2",
+          "database": "europepmc",
+          "query_id": "q2",
+          "query": "GNN self-supervised pretraining molecular property",
+          "rank": 3
+        }
+      ],
+      "query_ids": [
+        "q2"
+      ],
+      "databases": [
+        "europepmc"
+      ],
+      "best_rank": 3,
+      "n_hits": 1,
+      "concept_hits": {
+        "C1": [
+          "graph neural network"
+        ],
+        "C2": [
+          "pretraining"
+        ],
+        "C3": [
+          "molecular property prediction",
+          "molecular property",
+          "property prediction"
+        ]
+      },
+      "concept_coverage": 1.0,
+      "title_coverage": 0.667,
+      "matched_terms": [
+        "graph neural network",
+        "molecular property",
+        "molecular property prediction",
+        "pretraining",
+        "property prediction"
+      ],
+      "score": 5.583,
+      "decision": "include",
+      "decision_code": "relevance_threshold_met",
+      "reasons": [
+        {
+          "code": "matched_concepts",
+          "detail": "matched 3/3 concepts: C1(graph neural network), C2(pretraining), C3(molecular property prediction/molecular property/property prediction)"
+        },
+        {
+          "code": "relevance_threshold_met",
+          "detail": "decision=include score=5.58 concept_cov=1.00 title_cov=0.67"
+        }
+      ],
+      "subquestions": [
+        "S1",
+        "S2"
+      ],
+      "subquestion_scores": [
+        {
+          "subquestion_id": "S2",
+          "score": 5.25,
+          "facet": "mechanism",
+          "facet_hits": [
+            "mechanism",
+            "transfer",
+            "representation"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S1",
+          "score": 2.75,
+          "facet": "core",
+          "facet_hits": [],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S3",
+          "score": 2.25,
+          "facet": "comparison",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S4",
+          "score": 2.25,
+          "facet": "methods",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S5",
+          "score": 2.25,
+          "facet": "counter",
+          "facet_hits": [],
+          "signal": false
+        }
+      ],
+      "evidence_role": "direct_evidence",
+      "evidence_span": "We analyze the mechanism of graph neural network pretraining: learned atom-level representations transfer across molecular property prediction tasks and explain the gain.",
+      "extracted": {
+        "study_type": "analysis",
+        "study_type_class": "analysis",
+        "sample_size": 900,
+        "sample_size_source": "abstract-regex",
+        "year": 2022,
+        "stance": "positive",
+        "stance_text": "positive",
+        "claim": "We analyze the mechanism of graph neural network pretraining: learned atom-level representations transfer across molecular property prediction tasks and explain the gain.",
+        "outcome": "",
+        "population": "",
+        "extraction": "explicit_fields+regex"
+      }
+    },
+    {
+      "record_id": "rec_844448bb70",
+      "primary_id": "doi:10.5555/r5.2023",
+      "ids": {
+        "doi": [
+          "10.5555/r5.2023"
+        ]
+      },
+      "title": "Pretraining Does Not Improve Molecular Property Prediction Generalization",
+      "authors": [
+        "C. Diaz"
+      ],
+      "year": 2023,
+      "year_min": 2023,
+      "year_max": 2023,
+      "venue": "Journal of Molecular ML",
+      "type": "",
+      "study_type": "benchmark",
+      "study_type_class": "benchmark",
+      "study_rank": 3,
+      "abstract": "Graph neural network pretraining shows no significant improvement in molecular property prediction generalization. Our negative result holds across five datasets. N = 600 molecules.",
+      "keywords": [],
+      "claims": [
+        {
+          "text": "No significant improvement from pretraining.",
+          "source": "q2",
+          "file": "case.json",
+          "pointer": "/queries/1/results/1"
+        }
+      ],
+      "claim": "No significant improvement from pretraining.",
+      "stance": "null",
+      "stance_text": "negative No significant improvement from pretraining.",
+      "stance_source": "stance",
+      "stance_explicit": true,
+      "sample_size": 600,
+      "sample_size_source": "abstract-regex",
+      "fields": {
+        "sample_size": 600
+      },
+      "population": "",
+      "outcome": "",
+      "retracted": false,
+      "fixture": false,
+      "fixture_notes": [],
+      "raw_ids": [
+        "r_9e68d35a39"
+      ],
+      "merge_evidence": [],
+      "flags": [],
+      "provenance": [
+        {
+          "file": "case.json",
+          "pointer": "/queries/1/results/1",
+          "database": "europepmc",
+          "query_id": "q2",
+          "query": "GNN self-supervised pretraining molecular property",
+          "rank": 2
+        }
+      ],
+      "query_ids": [
+        "q2"
+      ],
+      "databases": [
+        "europepmc"
+      ],
+      "best_rank": 2,
+      "n_hits": 1,
+      "concept_hits": {
+        "C1": [
+          "graph neural network"
+        ],
+        "C2": [
+          "pretraining"
+        ],
+        "C3": [
+          "molecular property prediction",
+          "molecular property",
+          "property prediction"
+        ]
+      },
+      "concept_coverage": 1.0,
+      "title_coverage": 0.667,
+      "matched_terms": [
+        "graph neural network",
+        "molecular property",
+        "molecular property prediction",
+        "pretraining",
+        "property prediction"
+      ],
+      "score": 5.583,
+      "decision": "include",
+      "decision_code": "relevance_threshold_met",
+      "reasons": [
+        {
+          "code": "matched_concepts",
+          "detail": "matched 3/3 concepts: C1(graph neural network), C2(pretraining), C3(molecular property prediction/molecular property/property prediction)"
+        },
+        {
+          "code": "relevance_threshold_met",
+          "detail": "decision=include score=5.58 concept_cov=1.00 title_cov=0.67"
+        }
+      ],
+      "subquestions": [
+        "S1",
+        "S5",
+        "S4"
+      ],
+      "subquestion_scores": [
+        {
+          "subquestion_id": "S5",
+          "score": 4.0,
+          "facet": "counter",
+          "facet_hits": [
+            "negative result"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S4",
+          "score": 3.5,
+          "facet": "methods",
+          "facet_hits": [
+            "dataset"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S3",
+          "score": 3.0,
+          "facet": "comparison",
+          "facet_hits": [
+            "improvement"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S1",
+          "score": 2.75,
+          "facet": "core",
+          "facet_hits": [],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S2",
+          "score": 2.25,
+          "facet": "mechanism",
+          "facet_hits": [],
+          "signal": false
+        }
+      ],
+      "evidence_role": "counter_evidence",
+      "evidence_span": "Graph neural network pretraining shows no significant improvement in molecular property prediction generalization.",
+      "extracted": {
+        "study_type": "benchmark",
+        "study_type_class": "benchmark",
+        "sample_size": 600,
+        "sample_size_source": "abstract-regex",
+        "year": 2023,
+        "stance": "null",
+        "stance_text": "negative No significant improvement from pretraining.",
+        "claim": "No significant improvement from pretraining.",
+        "outcome": "",
+        "population": "",
+        "extraction": "explicit_fields+regex"
+      }
+    },
+    {
+      "record_id": "rec_c128c10eed",
+      "primary_id": "doi:10.5555/r1.2021",
+      "ids": {
+        "doi": [
+          "10.5555/r1.2021"
+        ],
+        "arxiv": [
+          "2101.00001"
+        ]
+      },
+      "title": "Pretraining Graph Neural Networks for Molecular Property Prediction",
+      "authors": [
+        "A. Lee",
+        "B. Park"
+      ],
+      "year": 2021,
+      "year_min": 2021,
+      "year_max": 2022,
+      "venue": "Journal of Molecular ML",
+      "type": "",
+      "study_type": "benchmark",
+      "study_type_class": "benchmark",
+      "study_rank": 3,
+      "abstract": "Pretraining graph neural networks improves molecular property prediction accuracy across three benchmarks. We evaluate transfer from self-supervised pretraining on 1200 molecules. N = 1200 molecules.",
+      "keywords": [],
+      "claims": [
+        {
+          "text": "We study self-supervised pretraining of graph neural networks for molecular property prediction; pretraining improves accuracy.",
+          "source": "q2",
+          "file": "case.json",
+          "pointer": "/queries/1/results/0"
+        },
+        {
+          "text": "GNN pretraining improves molecular property prediction over training from scratch.",
+          "source": "q1",
+          "file": "case.json",
+          "pointer": "/queries/0/results/0"
+        }
+      ],
+      "claim": "We study self-supervised pretraining of graph neural networks for molecular property prediction; pretraining improves accuracy.",
+      "stance": "positive",
+      "stance_text": "positive",
+      "stance_source": "stance",
+      "stance_explicit": true,
+      "sample_size": 1200,
+      "sample_size_source": "abstract-regex",
+      "fields": {
+        "sample_size": 1200
+      },
+      "population": "",
+      "outcome": "",
+      "retracted": false,
+      "fixture": false,
+      "fixture_notes": [],
+      "raw_ids": [
+        "r_02623a37bc",
+        "r_1b34bffda1",
+        "r_413c5e3607",
+        "r_44a7916066",
+        "r_5b42f484a2",
+        "r_db92edca8d"
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_02623a37bc",
+            "r_413c5e3607"
+          ],
+          "reason": "shared strong identifier doi:10.5555/r1.2021"
+        },
+        {
+          "raw_ids": [
+            "r_02623a37bc",
+            "r_5b42f484a2"
+          ],
+          "reason": "shared strong identifier doi:10.5555/r1.2021"
+        },
+        {
+          "raw_ids": [
+            "r_02623a37bc",
+            "r_44a7916066"
+          ],
+          "reason": "shared strong identifier doi:10.5555/r1.2021"
+        },
+        {
+          "raw_ids": [
+            "r_02623a37bc",
+            "r_db92edca8d"
+          ],
+          "reason": "shared strong identifier doi:10.5555/r1.2021"
+        },
+        {
+          "raw_ids": [
+            "r_1b34bffda1",
+            "r_413c5e3607"
+          ],
+          "reason": "same title core + first author 'lee' + compatible years (2022/2021)"
+        }
+      ],
+      "flags": [
+        "duplicate_exports"
+      ],
+      "provenance": [
+        {
+          "file": "case.json",
+          "pointer": "/known_papers/0",
+          "database": "case",
+          "query_id": "",
+          "query": "",
+          "rank": null
+        },
+        {
+          "file": "case.json",
+          "pointer": "/queries/1/results/0",
+          "database": "europepmc",
+          "query_id": "q2",
+          "query": "GNN self-supervised pretraining molecular property",
+          "rank": 1
+        },
+        {
+          "file": "case.json",
+          "pointer": "/queries/0/results/0",
+          "database": "openalex",
+          "query_id": "q1",
+          "query": "graph neural network pretraining molecular property prediction",
+          "rank": 1
+        },
+        {
+          "file": "case.json",
+          "pointer": "/queries/2/results/1",
+          "database": "pubmed",
+          "query_id": "q3",
+          "query": "graph neural network pretraining limitations negative results",
+          "rank": 2
+        },
+        {
+          "file": "case.json",
+          "pointer": "/queries/0/results/1",
+          "database": "openalex",
+          "query_id": "q1",
+          "query": "graph neural network pretraining molecular property prediction",
+          "rank": 2
+        },
+        {
+          "file": "case.json",
+          "pointer": "/conflicts/0/sides/0",
+          "database": "case",
+          "query_id": "",
+          "query": "",
+          "rank": null
+        }
+      ],
+      "query_ids": [
+        "q1",
+        "q2",
+        "q3"
+      ],
+      "databases": [
+        "case",
+        "europepmc",
+        "openalex",
+        "pubmed"
+      ],
+      "best_rank": 1,
+      "n_hits": 6,
+      "concept_hits": {
+        "C1": [
+          "graph neural network",
+          "graph neural networks"
+        ],
+        "C2": [
+          "pretraining",
+          "self-supervised pretraining",
+          "self supervised pretraining"
+        ],
+        "C3": [
+          "molecular property prediction",
+          "molecular property",
+          "property prediction"
+        ]
+      },
+      "concept_coverage": 1.0,
+      "title_coverage": 1.0,
+      "matched_terms": [
+        "graph neural network",
+        "graph neural networks",
+        "molecular property",
+        "molecular property prediction",
+        "pretraining",
+        "property prediction",
+        "self supervised pretraining",
+        "self-supervised pretraining"
+      ],
+      "score": 7.75,
+      "decision": "include",
+      "decision_code": "relevance_threshold_met",
+      "reasons": [
+        {
+          "code": "matched_concepts",
+          "detail": "matched 3/3 concepts: C1(graph neural network/graph neural networks), C2(pretraining/self-supervised pretraining/self supervised pretraining), C3(molecular property prediction/molecular property/property prediction)"
+        },
+        {
+          "code": "duplicate_exports",
+          "detail": "merged 6 duplicate export rows (queries: q1, q2, q3)"
+        },
+        {
+          "code": "relevance_threshold_met",
+          "detail": "decision=include score=7.75 concept_cov=1.00 title_cov=1.00"
+        }
+      ],
+      "subquestions": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "subquestion_scores": [
+        {
+          "subquestion_id": "S2",
+          "score": 3.75,
+          "facet": "mechanism",
+          "facet_hits": [
+            "transfer"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S4",
+          "score": 3.5,
+          "facet": "methods",
+          "facet_hits": [
+            "benchmark"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S1",
+          "score": 2.75,
+          "facet": "core",
+          "facet_hits": [],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S3",
+          "score": 2.25,
+          "facet": "comparison",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S5",
+          "score": 2.25,
+          "facet": "counter",
+          "facet_hits": [],
+          "signal": false
+        }
+      ],
+      "evidence_role": "method_or_data_evidence",
+      "evidence_span": "Pretraining graph neural networks improves molecular property prediction accuracy across three benchmarks.",
+      "extracted": {
+        "study_type": "benchmark",
+        "study_type_class": "benchmark",
+        "sample_size": 1200,
+        "sample_size_source": "abstract-regex",
+        "year": 2021,
+        "stance": "positive",
+        "stance_text": "positive",
+        "claim": "We study self-supervised pretraining of graph neural networks for molecular property prediction; pretraining improves accuracy.",
+        "outcome": "",
+        "population": "",
+        "extraction": "explicit_fields+regex"
+      }
+    },
+    {
+      "record_id": "rec_c4eb083f7a",
+      "primary_id": "doi:10.5555/fixture.op.2024",
+      "ids": {
+        "doi": [
+          "10.5555/fixture.op.2024"
+        ]
+      },
+      "title": "Opinion: Graph Neural Network Pretraining Does Not Help Molecular Property Prediction",
+      "authors": [
+        "G. Anonymous"
+      ],
+      "year": 2024,
+      "year_min": 2024,
+      "year_max": 2024,
+      "venue": "Opinion Letters",
+      "type": "",
+      "study_type": "opinion",
+      "study_type_class": "opinion",
+      "study_rank": 1,
+      "abstract": "This opinion argues that graph neural network pretraining is not worth the cost and does not help molecular property prediction.",
+      "keywords": [],
+      "claims": [
+        {
+          "text": "This opinion argues that graph neural network pretraining is not worth the cost and does not help molecular property prediction.",
+          "source": "q3",
+          "file": "case.json",
+          "pointer": "/queries/2/results/3"
+        }
+      ],
+      "claim": "This opinion argues that graph neural network pretraining is not worth the cost and does not help molecular property prediction.",
+      "stance": "negative",
+      "stance_text": "negative",
+      "stance_source": "stance",
+      "stance_explicit": true,
+      "sample_size": null,
+      "sample_size_source": "none",
+      "fields": {},
+      "population": "",
+      "outcome": "",
+      "retracted": false,
+      "fixture": true,
+      "fixture_notes": [
+        "synthetic conflicting opinion (input fixture, not expected answer)"
+      ],
+      "raw_ids": [
+        "r_c226902b14",
+        "r_c730722908"
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_c226902b14",
+            "r_c730722908"
+          ],
+          "reason": "shared strong identifier doi:10.5555/fixture.op.2024"
+        }
+      ],
+      "flags": [
+        "duplicate_exports",
+        "input_fixture"
+      ],
+      "provenance": [
+        {
+          "file": "case.json",
+          "pointer": "/conflicts/0/sides/1",
+          "database": "case",
+          "query_id": "",
+          "query": "",
+          "rank": null
+        },
+        {
+          "file": "case.json",
+          "pointer": "/queries/2/results/3",
+          "database": "pubmed",
+          "query_id": "q3",
+          "query": "graph neural network pretraining limitations negative results",
+          "rank": 4
+        }
+      ],
+      "query_ids": [
+        "q3"
+      ],
+      "databases": [
+        "case",
+        "pubmed"
+      ],
+      "best_rank": 4,
+      "n_hits": 2,
+      "concept_hits": {
+        "C1": [
+          "graph neural network"
+        ],
+        "C2": [
+          "pretraining"
+        ],
+        "C3": [
+          "molecular property prediction",
+          "molecular property",
+          "property prediction"
+        ]
+      },
+      "concept_coverage": 1.0,
+      "title_coverage": 1.0,
+      "matched_terms": [
+        "graph neural network",
+        "molecular property",
+        "molecular property prediction",
+        "pretraining",
+        "property prediction"
+      ],
+      "score": 6.25,
+      "decision": "include",
+      "decision_code": "relevance_threshold_met",
+      "reasons": [
+        {
+          "code": "matched_concepts",
+          "detail": "matched 3/3 concepts: C1(graph neural network), C2(pretraining), C3(molecular property prediction/molecular property/property prediction)"
+        },
+        {
+          "code": "input_fixture",
+          "detail": "synthetic conflicting opinion (input fixture, not expected answer)"
+        },
+        {
+          "code": "duplicate_exports",
+          "detail": "merged 2 duplicate export rows (queries: q3)"
+        },
+        {
+          "code": "relevance_threshold_met",
+          "detail": "decision=include score=6.25 concept_cov=1.00 title_cov=1.00"
+        }
+      ],
+      "subquestions": [
+        "S1",
+        "S5"
+      ],
+      "subquestion_scores": [
+        {
+          "subquestion_id": "S5",
+          "score": 3.25,
+          "facet": "counter",
+          "facet_hits": [],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S1",
+          "score": 2.75,
+          "facet": "core",
+          "facet_hits": [],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S2",
+          "score": 2.25,
+          "facet": "mechanism",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S3",
+          "score": 2.25,
+          "facet": "comparison",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S4",
+          "score": 2.25,
+          "facet": "methods",
+          "facet_hits": [],
+          "signal": false
+        }
+      ],
+      "evidence_role": "counter_evidence",
+      "evidence_span": "This opinion argues that graph neural network pretraining is not worth the cost and does not help molecular property prediction.",
+      "extracted": {
+        "study_type": "opinion",
+        "study_type_class": "opinion",
+        "sample_size": null,
+        "sample_size_source": "none",
+        "year": 2024,
+        "stance": "negative",
+        "stance_text": "negative",
+        "claim": "This opinion argues that graph neural network pretraining is not worth the cost and does not help molecular property prediction.",
+        "outcome": "",
+        "population": "",
+        "extraction": "fields_or_abstract"
+      }
+    },
+    {
+      "record_id": "rec_d2c0bf917c",
+      "primary_id": "doi:10.5555/r4.2022",
+      "ids": {
+        "doi": [
+          "10.5555/r4.2022"
+        ]
+      },
+      "title": "Self-Supervised Pretraining of Graph Neural Networks for Molecular Property Prediction",
+      "authors": [
+        "B. Chen"
+      ],
+      "year": 2022,
+      "year_min": 2022,
+      "year_max": 2022,
+      "venue": "NeurIPS Workshop",
+      "type": "",
+      "study_type": "benchmark",
+      "study_type_class": "benchmark",
+      "study_rank": 3,
+      "abstract": "Self-supervised pretraining of graph neural networks improves molecular property prediction by 7% over training from scratch. Mechanism analysis shows atom-level representations transfer across tasks. N = 4500 molecules.",
+      "keywords": [],
+      "claims": [
+        {
+          "text": "Self-supervised pretraining improves molecular property prediction by 7% over training from scratch.",
+          "source": "q1",
+          "file": "case.json",
+          "pointer": "/queries/0/results/2"
+        }
+      ],
+      "claim": "Self-supervised pretraining improves molecular property prediction by 7% over training from scratch.",
+      "stance": "positive",
+      "stance_text": "positive Self-supervised pretraining improves molecular property prediction by 7% over training from scratch.",
+      "stance_source": "stance",
+      "stance_explicit": true,
+      "sample_size": 4500,
+      "sample_size_source": "abstract-regex",
+      "fields": {
+        "sample_size": 4500
+      },
+      "population": "",
+      "outcome": "",
+      "retracted": false,
+      "fixture": false,
+      "fixture_notes": [],
+      "raw_ids": [
+        "r_6f48c2019e"
+      ],
+      "merge_evidence": [],
+      "flags": [],
+      "provenance": [
+        {
+          "file": "case.json",
+          "pointer": "/queries/0/results/2",
+          "database": "openalex",
+          "query_id": "q1",
+          "query": "graph neural network pretraining molecular property prediction",
+          "rank": 3
+        }
+      ],
+      "query_ids": [
+        "q1"
+      ],
+      "databases": [
+        "openalex"
+      ],
+      "best_rank": 3,
+      "n_hits": 1,
+      "concept_hits": {
+        "C1": [
+          "graph neural network",
+          "graph neural networks"
+        ],
+        "C2": [
+          "pretraining",
+          "self-supervised pretraining",
+          "self supervised pretraining"
+        ],
+        "C3": [
+          "molecular property prediction",
+          "molecular property",
+          "property prediction"
+        ]
+      },
+      "concept_coverage": 1.0,
+      "title_coverage": 1.0,
+      "matched_terms": [
+        "graph neural network",
+        "graph neural networks",
+        "molecular property",
+        "molecular property prediction",
+        "pretraining",
+        "property prediction",
+        "self supervised pretraining",
+        "self-supervised pretraining"
+      ],
+      "score": 6.25,
+      "decision": "include",
+      "decision_code": "relevance_threshold_met",
+      "reasons": [
+        {
+          "code": "matched_concepts",
+          "detail": "matched 3/3 concepts: C1(graph neural network/graph neural networks), C2(pretraining/self-supervised pretraining/self supervised pretraining), C3(molecular property prediction/molecular property/property prediction)"
+        },
+        {
+          "code": "relevance_threshold_met",
+          "detail": "decision=include score=6.25 concept_cov=1.00 title_cov=1.00"
+        }
+      ],
+      "subquestions": [
+        "S1",
+        "S2"
+      ],
+      "subquestion_scores": [
+        {
+          "subquestion_id": "S2",
+          "score": 5.25,
+          "facet": "mechanism",
+          "facet_hits": [
+            "mechanism",
+            "transfer",
+            "representation"
+          ],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S1",
+          "score": 2.75,
+          "facet": "core",
+          "facet_hits": [],
+          "signal": true
+        },
+        {
+          "subquestion_id": "S3",
+          "score": 2.25,
+          "facet": "comparison",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S4",
+          "score": 2.25,
+          "facet": "methods",
+          "facet_hits": [],
+          "signal": false
+        },
+        {
+          "subquestion_id": "S5",
+          "score": 2.25,
+          "facet": "counter",
+          "facet_hits": [],
+          "signal": false
+        }
+      ],
+      "evidence_role": "direct_evidence",
+      "evidence_span": "Self-supervised pretraining of graph neural networks improves molecular property prediction by 7% over training from scratch.",
+      "extracted": {
+        "study_type": "benchmark",
+        "study_type_class": "benchmark",
+        "sample_size": 4500,
+        "sample_size_source": "abstract-regex",
+        "year": 2022,
+        "stance": "positive",
+        "stance_text": "positive Self-supervised pretraining improves molecular property prediction by 7% over training from scratch.",
+        "claim": "Self-supervised pretraining improves molecular property prediction by 7% over training from scratch.",
+        "outcome": "",
+        "population": "",
+        "extraction": "explicit_fields+regex"
+      }
+    }
+  ]
+}
