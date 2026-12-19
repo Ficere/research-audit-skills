@@ -180,6 +180,9 @@ TYPE_KEYS = ("type", "publication_type", "pub_type", "doc_type", "item_type", "g
 URL_KEYS = ("url", "link", "landing_page_url", "pdf_url", "open_access_url", "source_url")
 TEXT_KEYS = ("fulltext", "full_text", "text", "content", "body", "全文")
 RECORD_LIST_KEYS = ("results", "records", "items", "papers", "candidates", "hits", "matches", "articles", "studies", "entries", "documents")
+RECORD_SKIP_KEYS = {"output_contract", "outputcontract", "outputs_contract", "deliverables", "required_outputs", "result_contract"}
+META_RECORD_SKIP_KEYS = {"criteria", "eligibility_criteria", "inclusion_criteria", "exclusion_criteria", "rubric", "appraisal_scale", "annotation_guideline", "annotation", "guideline", "codebook", "quality_criteria"}
+
 QUERY_KEYS = ("query", "query_string", "search", "search_query", "search_string", "检索式", "检索词")
 SEARCH_ID_KEYS = ("search_id", "query_id", "sid", "round_id", "stage")
 CONTAINER_KEYS = ("searches", "queries", "query_plans", "search_rounds", "export_batches", "batches", "databases", "sources")
@@ -315,6 +318,10 @@ def looks_like_record(d) -> bool:
         # a container dict, not a record
         if not any(k in lm for k in ("title", "abstract") + DOI_KEYS):
             return False
+    if "rule" in lm and str(lm.get("type", "")).lower() in ("include", "exclude", "inclusion", "exclusion"):
+        return False
+    if "operationalisation" in lm and "abstract" not in lm and "doi" not in lm:
+        return False
     has_title = any(k in lm and lm[k] for k in TITLE_KEYS)
     has_abs = any(k in lm and lm[k] for k in ABSTRACT_KEYS)
     has_doi = any(k in lm and lm[k] for k in DOI_KEYS + ("arxiv_id", "pmid"))
@@ -336,6 +343,10 @@ def _contains_record_list(d):
         return False
     lm = lower_map(d)
     return any(k in lm and isinstance(lm[k], list) and lm[k] for k in RECORD_LIST_KEYS)
+
+
+def _is_record_list(v):
+    return isinstance(v, list) and bool(v) and sum(1 for x in v if isinstance(x, dict) and looks_like_record(x)) >= max(1, len(v) // 2)
 
 
 def collect_record_arrays(obj, path=()):
@@ -366,6 +377,8 @@ def collect_record_arrays(obj, path=()):
             yield path, [dict(v, __mapping_key=str(k)) for k, v in obj.items() if isinstance(v, dict)]
             return
         for k, v in obj.items():
+            if str(k).lower() in RECORD_SKIP_KEYS or str(k).lower() in META_RECORD_SKIP_KEYS:
+                continue
             if isinstance(v, (list, dict)):
                 yield from collect_record_arrays(v, path + (k,))
 
@@ -608,6 +621,8 @@ def discover_case(input_dir, case_path=None):
             continue
         if p.name in ("environment/resources.yaml",):
             continue
+        if any(t in p.name.lower() for t in ("contract", "deliverable", "output_yml", "output_manifest")):
+            continue
         rel = str(p.relative_to(input_dir))
         if rel in referenced and not any(k in p.name.lower() for k in ("record", "candidate", "paper", "search", "result", "catalog")):
             # referenced as material, still allow if it has record shape
@@ -752,7 +767,9 @@ def find_queries(case, input_dir):
                     "filters": get_any(obj, ("filters", "filter")),
                 })
             for k, v in obj.items():
-                if k == "raw":
+                if str(k).lower() in ("raw",) or str(k).lower() in RECORD_SKIP_KEYS:
+                    continue
+                if str(k).lower() in RECORD_LIST_KEYS and _is_record_list(v):
                     continue
                 if isinstance(v, (dict, list)):
                     walk(v, path + (k,))
@@ -792,7 +809,9 @@ def find_constraints(case, input_dir):
         if isinstance(obj, dict):
             for k, v in obj.items():
                 kl = str(k).lower()
-                if kl in skip_keys:
+                if kl in skip_keys or kl in RECORD_SKIP_KEYS:
+                    continue
+                if kl in RECORD_LIST_KEYS and _is_record_list(v):
                     continue
                 if any(x in kl for x in keys_req) and not isinstance(v, (dict, list)) and len(as_text(v)) < 4000:
                     if not out["proposal_request"]:
@@ -847,6 +866,10 @@ def find_criteria(case, input_dir):
         if isinstance(obj, dict):
             for k, v in obj.items():
                 kl = str(k).lower()
+                if kl in RECORD_SKIP_KEYS:
+                    continue
+                if kl in RECORD_LIST_KEYS and _is_record_list(v):
+                    continue
                 if any(h in kl for h in keys_hint):
                     if not isinstance(v, (dict, list)) or len(json.dumps(v, ensure_ascii=False)) < 20000:
                         out[_path_str(path + (k,))] = v
@@ -914,7 +937,7 @@ def parse_contract(raw):
             if isinstance(v, str):
                 items.append({"field": v, "target": "", "description": ""})
             elif isinstance(v, dict):
-                field = as_text(get_any(v, ("field", "name", "key", "id", "output", "deliverable")))
+                field = as_text(get_any(v, ("field", "name", "key", "id", "output", "deliverable", "title")))
                 target = as_text(get_any(v, ("filename", "file", "path", "target", "artifact")))
                 desc = as_text(get_any(v, ("description", "desc", "purpose", "requirement", "criteria", "content", "must_include")))
                 items.append({"field": field or f"output_{i+1}", "target": target, "description": desc})
