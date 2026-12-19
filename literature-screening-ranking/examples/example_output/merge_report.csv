@@ -1,0 +1,9 @@
+group_id,canonical_record_id,member_record_id,role,title,type,year,merge_basis
+G001,bg-1,bg-1,primary,Global epidemiology of inflammatory bowel disease: a narrative review,review,2021,singleton
+G002,cite-1,cite-1,primary,"Diet, microbiota and mucosal immunity in ulcerative colitis: a review",review,2019,singleton
+G003,conflict-1,conflict-1,primary,Faecal microbiota transplantation in adults with ulcerative colitis: a second randomised trial,journal-article,2024,singleton
+G004,maybe-1,maybe-1,primary,Microbiota transfer in ulcerative colitis: a pilot randomised study,journal-article,2020,singleton
+G005,method-1,method-1,primary,Reporting standards and risk-of-bias appraisal for trials of microbiota-directed therapies,journal-article,2022,singleton
+G006,pub-1,pub-1,primary,Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial,journal-article,2024,metadata identifiers + title/author/year rule
+G006,pub-1,preprint-1,preprint_version,Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial,preprint,2023,metadata identifiers + title/author/year rule
+G007,trap-1,trap-1,primary,Microbiota transplantation and remission in colitis: evidence from a mouse model,journal-article,2023,singleton

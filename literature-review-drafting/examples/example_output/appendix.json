@@ -1,0 +1,21 @@
+{
+  "field": "appendix",
+  "description": "extra field with no canonical match",
+  "case_id": "SYN-LR-01",
+  "status": "produced_from_canonical_outputs",
+  "canonical_outputs": {
+    "criteria": "criteria.json",
+    "screening": "screening.json",
+    "themes": "themes.json",
+    "evidence_table": "evidence_table.json",
+    "claims": "claims.json",
+    "paragraph_map": "paragraph_map.json",
+    "conflicts": "conflicts.json",
+    "gaps": "gaps.json",
+    "uncertainty": "uncertainty.json",
+    "draft": "draft.md",
+    "audit_report": "audit_report.md",
+    "report": "report.md"
+  },
+  "note": "This contract field did not match a known canonical name; the complete result is in the listed canonical outputs and result.json."
+}

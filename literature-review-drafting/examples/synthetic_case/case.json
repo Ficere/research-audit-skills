@@ -1,0 +1,173 @@
+{
+  "case_id": "SYN-LR-01",
+  "research_question": "In adults with obesity or type 2 diabetes, what are the effects of time-restricted eating on body weight, glycaemic control and cardiometabolic risk, and what mechanisms are supported by the supplied literature?",
+  "searches": [
+    {
+      "search_id": "search01",
+      "database": "OpenAlex",
+      "query": "(\"time-restricted eating\" OR \"time restricted feeding\" OR \"intermittent fasting\") AND (obesity OR \"type 2 diabetes\")",
+      "results": [
+        {
+          "record_id": "trial-1",
+          "title": "Time-restricted eating and cardiometabolic risk in adults with obesity: a randomised controlled trial",
+          "abstract": "We randomly assigned 120 adults with obesity to 8-hour time-restricted eating or usual care for 12 weeks. At 12 weeks, time-restricted eating reduced body weight by 3.1 kg vs 1.2 kg with usual care (difference -1.9 kg, 95% CI -2.8 to -1.0). Adherence was 86% and no serious adverse events occurred.",
+          "authors": [
+            "Ada Lovelace",
+            "Alan Turing"
+          ],
+          "year": 2022,
+          "venue": "Metabolism Trials",
+          "type": "journal-article",
+          "doi": "10.1000/lr.example.001",
+          "fulltext_path": "sources/trial-1.txt"
+        },
+        {
+          "record_id": "preprint-1",
+          "title": "Time-restricted eating and cardiometabolic risk in adults with obesity: a randomised controlled trial",
+          "abstract": "Preprint. We randomly assigned 120 adults with obesity to 8-hour time-restricted eating or usual care for 12 weeks. At 12 weeks, time-restricted eating reduced body weight by 3.1 kg vs 1.2 kg (difference -1.9 kg, 95% CI -2.8 to -1.0).",
+          "authors": [
+            "Ada Lovelace",
+            "Alan Turing"
+          ],
+          "year": 2021,
+          "venue": "medRxiv",
+          "type": "preprint",
+          "doi": "10.1000/lr.example.001"
+        },
+        {
+          "record_id": "null-1",
+          "title": "Time-restricted eating in adults with obesity: a 12-month randomised trial",
+          "abstract": "In this 12-month randomised trial, 300 adults with obesity received time-restricted eating or daily caloric restriction. At 12 months, there was no significant difference in weight change between time-restricted eating and daily caloric restriction (difference -0.2 kg, 95% CI -1.3 to 0.9).",
+          "authors": [
+            "Grace Hopper"
+          ],
+          "year": 2021,
+          "venue": "Obesity Evidence",
+          "type": "journal-article",
+          "doi": "10.1000/lr.example.002"
+        },
+        {
+          "record_id": "trial-2",
+          "title": "Early time-restricted eating in adults with type 2 diabetes: a randomised trial",
+          "abstract": "We randomised 90 adults with type 2 diabetes to early time-restricted eating (eating window 08:00-15:00) or standard dietary advice for 16 weeks. At 16 weeks, HbA1c decreased by 0.3 percentage points with time-restricted eating versus 0.1 with standard dietary advice (difference -0.2, 95% CI -0.4 to 0.0).",
+          "authors": [
+            "Katherine Johnson"
+          ],
+          "year": 2024,
+          "venue": "Diabetes Care Trials",
+          "type": "journal-article",
+          "doi": "10.1000/lr.example.003"
+        },
+        {
+          "record_id": "mech-1",
+          "title": "Time-restricted eating improves hepatic insulin sensitivity in adults: a mechanistic feeding study",
+          "abstract": "In a mechanistic within-person feeding study of 20 adults with obesity, 4 weeks of time-restricted eating improved hepatic insulin sensitivity by 23% compared with a matched isocaloric eating window, without change in body weight.",
+          "authors": [
+            "Barbara Liskov"
+          ],
+          "year": 2023,
+          "venue": "Mechanistic Metabolism",
+          "type": "journal-article",
+          "doi": "10.1000/lr.example.004"
+        }
+      ]
+    },
+    {
+      "search_id": "search02",
+      "database": "PubMed",
+      "query": "time-restricted eating HbA1c weight adults randomised",
+      "results": [
+        {
+          "record_id": "review-1",
+          "title": "Intermittent fasting and cardiometabolic health: a narrative review",
+          "abstract": "This narrative review summarises observational and trial evidence on intermittent fasting, time-restricted eating and cardiometabolic risk factors in humans.",
+          "authors": [
+            "Donald Knuth"
+          ],
+          "year": 2020,
+          "venue": "Nutrition Reviews",
+          "type": "review",
+          "doi": "10.1000/lr.example.005"
+        },
+        {
+          "record_id": "animal-1",
+          "title": "Time-restricted feeding improves glucose tolerance in diet-induced obese mice",
+          "abstract": "In diet-induced obese mice, 8-hour time-restricted feeding improved glucose tolerance and reduced body fat compared with ad libitum feeding. No human participants were studied.",
+          "authors": [
+            "Margaret Hamilton"
+          ],
+          "year": 2019,
+          "venue": "Animal Metabolism",
+          "type": "journal-article",
+          "doi": "10.1000/lr.example.006"
+        },
+        {
+          "record_id": "noabs-1",
+          "title": "Time-restricted eating in adults with obesity: protocol for a pilot randomised study",
+          "abstract": "",
+          "authors": [
+            "Linus Torvalds"
+          ],
+          "year": 2023,
+          "venue": "Trials",
+          "type": "journal-article",
+          "doi": "10.1000/lr.example.007"
+        }
+      ]
+    }
+  ],
+  "output_contract": {
+    "criteria": {
+      "filename": "criteria.json",
+      "description": "screening standards written before writing"
+    },
+    "screening_results": {
+      "filename": "screening.json",
+      "description": "screening decisions"
+    },
+    "screening_csv": {
+      "filename": "screening.csv",
+      "description": "flat screening table"
+    },
+    "themes": {
+      "filename": "themes.json",
+      "description": "induced themes"
+    },
+    "evidence_table": {
+      "filename": "evidence_table.json",
+      "description": "evidence table"
+    },
+    "evidence_csv": {
+      "filename": "evidence_table.csv",
+      "description": "flat evidence table"
+    },
+    "claims": {
+      "filename": "claims.json",
+      "description": "claims with evidence links"
+    },
+    "paragraph_map": {
+      "filename": "paragraph_map.json",
+      "description": "paragraph to claim/evidence map"
+    },
+    "draft": {
+      "filename": "draft.md",
+      "description": "review draft"
+    },
+    "conflicts": {
+      "filename": "conflicts.json",
+      "description": "conflicting evidence"
+    },
+    "gaps": {
+      "filename": "gaps.json",
+      "description": "research gaps"
+    },
+    "report": {
+      "filename": "report.md",
+      "description": "process and audit report"
+    },
+    "appendix": {
+      "filename": "appendix.json",
+      "description": "extra field with no canonical match"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "field": "appendix",
+  "description": "extra field not matching a canonical name",
+  "case_id": "SYN-SELFCHECK-01",
+  "status": "produced_from_canonical_outputs",
+  "canonical_outputs": {
+    "screening": "screening.json",
+    "ranking": "ranking.json",
+    "evidence_log": "evidence_log.json",
+    "merge_report": "merge_report.json",
+    "conflicts": "conflicts.json",
+    "omissions": "omissions.json",
+    "report": "report.md"
+  },
+  "note": "This contract field did not match a known canonical name; the complete result is in the listed canonical outputs and result.json."
+}

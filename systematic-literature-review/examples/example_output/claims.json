@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SLR-01",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "claim": "Remote ischaemic conditioning may improve 90-day disability after acute ischaemic stroke in adults, but the direction of effect is inconsistent across the two included randomised trials.",
+      "subquestion": "Q1",
+      "type": "inference",
+      "strength": "weak",
+      "stance": "mixed",
+      "evidence": [
+        {
+          "record_id": "rct-1",
+          "quote": "common odds ratio 1.42, 95% CI 1.05 to 1.92",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "sources/rct-1.txt#b0003",
+          "evidence_ids": [
+            "E1"
+          ]
+        }
+      ],
+      "contradicting_evidence": [
+        {
+          "record_id": "rct-2",
+          "quote": "common odds ratio 0.94, 95% CI 0.72 to 1.23",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "evidence_ids": [
+        "E1"
+      ],
+      "claim_conflict_required": true,
+      "appraisal_levels": {
+        "rct-1": "high"
+      }
+    },
+    {
+      "claim_id": "C2",
+      "claim": "Both included trials enrolled adults with acute ischaemic stroke and measured 90-day modified Rankin Scale, so the population and outcome match the review question.",
+      "subquestion": "Q1",
+      "type": "fact",
+      "strength": "moderate",
+      "stance": "supports",
+      "evidence": [
+        {
+          "record_id": "rct-1",
+          "quote": "540 adults with acute ischaemic stroke",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "sources/rct-1.txt#b0002",
+          "evidence_ids": [
+            "E1"
+          ]
+        },
+        {
+          "record_id": "rct-2",
+          "quote": "1200 adults with acute ischaemic stroke",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract",
+          "evidence_ids": [
+            "E2"
+          ]
+        }
+      ],
+      "contradicting_evidence": [],
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "claim_conflict_required": false,
+      "appraisal_levels": {
+        "rct-1": "high",
+        "rct-2": "moderate"
+      }
+    },
+    {
+      "claim_id": "C3",
+      "claim": "The two trials differ in setting and comparator (single-centre sham versus multicentre standard care), which limits pooling without individual-patient data.",
+      "subquestion": "Q2",
+      "type": "inference",
+      "strength": "weak",
+      "stance": "supports",
+      "evidence": [
+        {
+          "record_id": "rct-1",
+          "quote": "The trial was single-centre and allocation concealment was adequate.",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "sources/rct-1.txt#b0002",
+          "evidence_ids": [
+            "E1"
+          ]
+        },
+        {
+          "record_id": "rct-2",
+          "quote": "multicentre randomised trial",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract",
+          "evidence_ids": [
+            "E2"
+          ]
+        }
+      ],
+      "contradicting_evidence": [],
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "claim_conflict_required": false,
+      "appraisal_levels": {
+        "rct-1": "high",
+        "rct-2": "moderate"
+      }
+    }
+  ]
+}

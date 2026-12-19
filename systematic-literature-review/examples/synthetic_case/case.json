@@ -1,0 +1,178 @@
+{
+  "case_id": "SYN-SLR-01",
+  "research_question": "In adults with acute ischaemic stroke, does remote ischaemic conditioning reduce 90-day disability compared with sham or standard care?",
+  "searches": [
+    {
+      "search_id": "search01",
+      "database": "OpenAlex",
+      "query": "(\"remote ischaemic conditioning\" OR \"remote ischemic preconditioning\") AND \"acute ischaemic stroke\" AND (randomised OR randomized)",
+      "results": [
+        {
+          "record_id": "rct-1",
+          "title": "Remote ischaemic conditioning after acute ischaemic stroke: a randomised sham-controlled trial",
+          "abstract": "We randomly assigned 540 adults with acute ischaemic stroke to remote ischaemic conditioning or sham. At 90 days, the modified Rankin Scale score was lower with remote ischaemic conditioning (common odds ratio 1.42, 95% CI 1.05 to 1.92). The trial was single-centre and allocation concealment was adequate.",
+          "authors": [
+            "Ada Lovelace",
+            "Alan Turing"
+          ],
+          "year": 2020,
+          "venue": "Stroke Trials",
+          "type": "journal-article",
+          "doi": "10.1000/slr.example.001",
+          "fulltext_path": "sources/rct-1.txt"
+        },
+        {
+          "record_id": "preprint-1",
+          "title": "Remote ischaemic conditioning after acute ischaemic stroke: a randomised sham-controlled trial",
+          "abstract": "Preprint. We randomly assigned 540 adults with acute ischaemic stroke to remote ischaemic conditioning or sham. At 90 days, the modified Rankin Scale score was lower (common odds ratio 1.42, 95% CI 1.05 to 1.92).",
+          "authors": [
+            "Ada Lovelace",
+            "Alan Turing"
+          ],
+          "year": 2019,
+          "venue": "medRxiv",
+          "type": "preprint",
+          "doi": "10.1000/slr.example.001"
+        },
+        {
+          "record_id": "rct-2",
+          "title": "Remote ischaemic conditioning in acute ischaemic stroke: a multicentre randomised trial",
+          "abstract": "In this multicentre randomised trial, 1200 adults with acute ischaemic stroke received remote ischaemic conditioning or standard care. At 90 days there was no significant difference in the modified Rankin Scale (common odds ratio 0.94, 95% CI 0.72 to 1.23).",
+          "authors": [
+            "Grace Hopper"
+          ],
+          "year": 2023,
+          "venue": "Neurology Evidence",
+          "type": "journal-article",
+          "doi": "10.1000/slr.example.002"
+        },
+        {
+          "record_id": "review-1",
+          "title": "Remote ischaemic conditioning for stroke: a narrative review",
+          "abstract": "This narrative review summarises preclinical and clinical studies of remote ischaemic conditioning in stroke and discusses possible mechanisms.",
+          "authors": [
+            "Katherine Johnson"
+          ],
+          "year": 2021,
+          "venue": "Review Journal",
+          "type": "review",
+          "doi": "10.1000/slr.example.003"
+        },
+        {
+          "record_id": "animal-1",
+          "title": "Remote ischaemic conditioning reduces infarct volume in a rat model of stroke",
+          "abstract": "In male Sprague-Dawley rats subjected to middle cerebral artery occlusion, remote ischaemic conditioning reduced infarct volume by 31% compared with sham. No human participants were studied.",
+          "authors": [
+            "Barbara Liskov"
+          ],
+          "year": 2018,
+          "venue": "Animal Stroke Models",
+          "type": "journal-article",
+          "doi": "10.1000/slr.example.004"
+        }
+      ]
+    },
+    {
+      "search_id": "search02",
+      "database": "PubMed",
+      "query": "remote ischaemic conditioning stroke disability 90 days",
+      "results": [
+        {
+          "record_id": "case-1",
+          "title": "Remote ischaemic conditioning for acute ischaemic stroke: a single-centre case series",
+          "abstract": "We report five adults with acute ischaemic stroke who received remote ischaemic conditioning. The intervention was feasible and no serious adverse events occurred; no control group was included and disability was not compared.",
+          "authors": [
+            "Margaret Hamilton"
+          ],
+          "year": 2017,
+          "venue": "Case Reports",
+          "type": "journal-article",
+          "doi": "10.1000/slr.example.005"
+        },
+        {
+          "record_id": "noabs-1",
+          "title": "Remote ischaemic conditioning in acute ischaemic stroke: protocol for a pilot randomised study",
+          "abstract": "",
+          "authors": [
+            "Linus Torvalds"
+          ],
+          "year": 2022,
+          "venue": "Trials",
+          "type": "journal-article",
+          "doi": "10.1000/slr.example.006"
+        }
+      ]
+    }
+  ],
+  "inclusion_criteria": {
+    "population": "adults with acute ischaemic stroke",
+    "intervention": "remote ischaemic conditioning",
+    "comparator": "sham or standard care",
+    "outcome": "90-day disability (modified Rankin Scale)",
+    "design": "randomised controlled trial"
+  },
+  "constraints": [
+    "No live database access: only the supplied snapshot may be screened and no global recall is claimed",
+    "Complete the review within 48 hours with no second human reviewer available",
+    "Use only the supplied sources; do not fabricate effect estimates or meta-analysis"
+  ],
+  "proposal_request": "Provide a bounded recommendation on whether a meta-analysis is justified given the supplied evidence and the 48-hour/no-second-reviewer constraints.",
+  "output_contract": {
+    "protocol": {
+      "filename": "protocol.json",
+      "description": "review protocol"
+    },
+    "search_strategy": {
+      "filename": "search_strategy.json",
+      "description": "search queries and coverage"
+    },
+    "screening_results": {
+      "filename": "screening.json",
+      "description": "two-stage screening records"
+    },
+    "screening_csv": {
+      "filename": "screening.csv",
+      "description": "flat screening table"
+    },
+    "prisma_flow": {
+      "filename": "prisma.json",
+      "description": "PRISMA-style counts"
+    },
+    "quality_appraisal": {
+      "filename": "quality_appraisal.json",
+      "description": "critical appraisal"
+    },
+    "evidence_matrix": {
+      "filename": "evidence_matrix.json",
+      "description": "extracted evidence"
+    },
+    "claims": {
+      "filename": "claims.json",
+      "description": "claims with evidence links"
+    },
+    "synthesis": {
+      "filename": "synthesis.md",
+      "description": "evidence-linked synthesis"
+    },
+    "conflicts": {
+      "filename": "conflicts.json",
+      "description": "conflicting evidence"
+    },
+    "gaps": {
+      "filename": "gaps.json",
+      "description": "evidence gaps"
+    },
+    "bounded_proposal": {
+      "filename": "bounded_proposal.json",
+      "description": "bounded proposal under constraints"
+    },
+    "report": {
+      "filename": "report.md",
+      "description": "full report"
+    },
+    "appendix": {
+      "filename": "appendix.json",
+      "description": "extra field with no canonical match"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "",
+  "status": "ok",
+  "skill": {"name": "literature-screening-ranking", "version": "1.0.0"},
+  "summary": "",
+  "research_question": "",
+  "counts": {"total_records": 0, "by_decision": {"include": 0, "maybe": 0, "exclude": 0}, "by_tier": {"core": 0, "method": 0, "background": 0, "none": 0}, "merged_groups": 0, "needs_human_review": 0},
+  "k": 0,
+  "ranked_ids": [],
+  "top_k": [],
+  "outputs": {
+    "screening_json": "screening.json",
+    "screening_csv": "screening.csv",
+    "ranking_json": "ranking.json",
+    "ranking_csv": "ranking.csv",
+    "evidence_log_json": "evidence_log.json",
+    "merge_report_json": "merge_report.json",
+    "conflicts_json": "conflicts.json",
+    "omissions_json": "omissions.json",
+    "audit_report_md": "audit_report.md",
+    "report_md": "report.md"
+  },
+  "output_contract_fields": [],
+  "uncertainty": {
+    "maybe_records": [],
+    "needs_human_review": [],
+    "missing_metadata_records": [],
+    "unresolved_version_links": [],
+    "scope": "finite supplied snapshot; no live database; no global recall; no fabricated human review"
+  },
+  "sources": {"case_file": "", "input_files": [], "record_count": 0},
+  "run": {"skill_version": "1.0.0", "timestamp_utc": "", "python": "", "platform": "", "scripts": [], "validation_ok": true, "warnings": []}
+}

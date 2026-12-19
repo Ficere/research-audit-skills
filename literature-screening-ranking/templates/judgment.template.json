@@ -1,0 +1,22 @@
+{
+  "record_id": "REPLACE_WITH_RECORD_ID",
+  "decision": "",
+  "tier": "",
+  "label": "",
+  "directness": null,
+  "object_match": null,
+  "method_fit": null,
+  "evidence_strength": null,
+  "recency_fit": null,
+  "confidence": null,
+  "reason": "",
+  "evidence_quotes": [],
+  "criteria_hits": [],
+  "reason_codes": [],
+  "version_of": "",
+  "duplicate_of": "",
+  "needs_human_review": false,
+  "override_reason": "",
+  "missing_metadata": [],
+  "notes": ""
+}

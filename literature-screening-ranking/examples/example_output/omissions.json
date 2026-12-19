@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SELFCHECK-01",
+  "scope_note": "Finite supplied snapshot only: every supplied record was screened; no live database queries, global recall, or fabricated human review is claimed.",
+  "missing_metadata": [
+    {
+      "record_id": "maybe-1",
+      "missing": [
+        "abstract"
+      ]
+    }
+  ],
+  "no_abstract": [
+    "maybe-1"
+  ],
+  "uncertain_maybe": [
+    "maybe-1",
+    "conflict-1"
+  ],
+  "exclude_reason_counts": {
+    "not_primary_study": 1,
+    "wrong_method": 1,
+    "wrong_outcome": 1,
+    "wrong_population": 1
+  },
+  "exclude_reason_records": {
+    "not_primary_study": [
+      "cite-1"
+    ],
+    "wrong_method": [
+      "cite-1"
+    ],
+    "wrong_outcome": [
+      "trap-1"
+    ],
+    "wrong_population": [
+      "trap-1"
+    ]
+  },
+  "unresolved_version_links": [],
+  "keyword_traps_excluded": [
+    {
+      "record_id": "trap-1",
+      "title_keyword_overlap": 4,
+      "decision": "exclude",
+      "tier": "none"
+    },
+    {
+      "record_id": "cite-1",
+      "title_keyword_overlap": 3,
+      "decision": "exclude",
+      "tier": "none"
+    }
+  ],
+  "included_without_title_keyword_overlap": [
+    {
+      "record_id": "bg-1",
+      "title_keyword_overlap": 0,
+      "decision": "include",
+      "tier": "background"
+    }
+  ],
+  "not_retrieved": "No records outside the supplied snapshot were retrieved; absence from this list is not evidence of absence in the literature.",
+  "fixtures": []
+}

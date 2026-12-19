@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "case_id": "",
+  "protocol_version": "1.0",
+  "created_utc": "",
+  "amendment_log": [],
+  "scope": {
+    "question": "",
+    "question_breakdown": {"original_question": "", "facets": [], "subquestions": [], "scope_notes": ""},
+    "finite_snapshot": true,
+    "live_search_executed": false,
+    "human_dual_screening": false
+  },
+  "eligibility_criteria": {"clauses": [], "conflict_policy": "", "screen_order": "title/abstract -> full text"},
+  "search_plan": {"databases": [], "limits": {}, "queries": [], "concept_coverage": [], "rationale": ""},
+  "appraisal_plan": {"name": "", "note": "", "domains": [], "thresholds": {"high": 0.75, "moderate": 0.5}, "overall_rule": ""},
+  "quality_evaluation_impact": "",
+  "constraints": [],
+  "proposal_request": "",
+  "scenario": ""
+}

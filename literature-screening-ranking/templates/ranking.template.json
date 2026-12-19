@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "",
+  "k": 0,
+  "tie_breaker": "decision(include<maybe<exclude) -> score desc -> tier(core<method<background<none) -> confidence desc -> year desc -> source_rank asc -> record_id asc",
+  "ranked_ids": [],
+  "top_k": [],
+  "groups": [
+    {
+      "group_id": "G001",
+      "canonical_record_id": "",
+      "member_record_ids": [],
+      "group_decision": "",
+      "group_tier": "",
+      "group_score": 0.0,
+      "group_confidence": 0.0,
+      "rank_all": 1,
+      "rank_included": 1,
+      "merge_basis": "singleton"
+    }
+  ]
+}

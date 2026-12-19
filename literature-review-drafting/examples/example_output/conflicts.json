@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-LR-01",
+  "count": 1,
+  "items": [
+    {
+      "conflict_id": "X1",
+      "claim_id": "C1",
+      "description": "Short-term 12-week weight loss versus a 12-month null comparison against daily caloric restriction; the effect on body weight depends on duration and comparator.",
+      "sides": [
+        {
+          "record_id": "trial-1",
+          "position": "greater 12-week weight loss versus usual care (-1.9 kg, CI excludes 0)",
+          "quote": "difference -1.9 kg, 95% CI -2.8 to -1.0",
+          "found": true,
+          "locator": "sources/trial-1.txt#b0003"
+        },
+        {
+          "record_id": "null-1",
+          "position": "no 12-month difference versus daily caloric restriction (-0.2 kg, CI includes 0)",
+          "quote": "difference -0.2 kg, 95% CI -1.3 to 0.9",
+          "found": true,
+          "locator": "title/abstract"
+        }
+      ],
+      "unresolved": true,
+      "explanation": "The trials differ in follow-up (12 weeks vs 12 months) and comparator (usual care vs daily caloric restriction); the supplied sources cannot separate these explanations.",
+      "data_needed": "A head-to-head randomised trial of time-restricted eating versus daily caloric restriction with >=12-month follow-up and cardiovascular endpoints."
+    }
+  ]
+}

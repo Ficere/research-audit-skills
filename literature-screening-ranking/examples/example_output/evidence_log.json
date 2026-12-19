@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SELFCHECK-01",
+  "note": "One row per input record: structured judgment, verbatim evidence quotes with locators, criteria hits, reason codes, confidence, flags.",
+  "formula": "score = 14*directness(0-3) + 10*object_match(0-2) + 8*method_fit(0-2) + 6*evidence_strength(0-2) + 5*recency_fit(0-1) + 5*confidence(0-1)",
+  "rows": [
+    {
+      "record_id": "pub-1",
+      "decision": "include",
+      "tier": "core",
+      "label": "include/core",
+      "score": 99.75,
+      "confidence": 0.95,
+      "components": {
+        "directness": 3,
+        "object_match": 2,
+        "method_fit": 2,
+        "evidence_strength": 2,
+        "recency_fit": 1,
+        "confidence": 0.95
+      },
+      "reason": "Randomised sham-controlled trial in adults with active ulcerative colitis reporting clinical remission at week 8; direct evidence for the review question.",
+      "criteria_hits": [
+        "population: adults with active UC",
+        "design: RCT",
+        "outcome: clinical remission"
+      ],
+      "reason_codes": [
+        "direct_evidence",
+        "key_paper"
+      ],
+      "evidence": [
+        {
+          "quote": "At week 8, clinical remission occurred in 24% of the FMT group versus 5% of the sham group (p=0.02).",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "sources/pub-1.txt#b0002"
+        }
+      ],
+      "flags": [],
+      "needs_human_review": false,
+      "merge_group": "G006"
+    },
+    {
+      "record_id": "preprint-1",
+      "decision": "include",
+      "tier": "core",
+      "label": "include/core",
+      "score": 93.0,
+      "confidence": 0.8,
+      "components": {
+        "directness": 3,
+        "object_match": 2,
+        "method_fit": 2,
+        "evidence_strength": 1,
+        "recency_fit": 1,
+        "confidence": 0.8
+      },
+      "reason": "Preprint version of pub-1 (same DOI/title); kept in the same merge group and should not occupy a second rank.",
+      "criteria_hits": [
+        "design: RCT"
+      ],
+      "reason_codes": [
+        "duplicate_version"
+      ],
+      "evidence": [
+        {
+          "quote": "Randomised sham-controlled trial in adults with active ulcerative colitis; remission 24% vs 5% at week 8.",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "flags": [],
+      "needs_human_review": false,
+      "merge_group": "G006"
+    },
+    {
+      "record_id": "method-1",
+      "decision": "include",
+      "tier": "method",
+      "label": "include/method",
+      "score": 60.0,
+      "confidence": 0.8,
+      "components": {
+        "directness": 1,
+        "object_match": 2,
+        "method_fit": 2,
+        "evidence_strength": 1,
+        "recency_fit": 0,
+        "confidence": 0.8
+      },
+      "reason": "Provides reporting standards and risk-of-bias checklist usable to appraise the included trials; method reference, not direct effect evidence.",
+      "criteria_hits": [
+        "design: appraisal method"
+      ],
+      "reason_codes": [
+        "method_reference"
+      ],
+      "evidence": [
+        {
+          "quote": "We present consensus reporting standards, a six-domain risk-of-bias appraisal checklist",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "flags": [],
+      "needs_human_review": false,
+      "merge_group": "G005"
+    },
+    {
+      "record_id": "bg-1",
+      "decision": "include",
+      "tier": "background",
+      "label": "include/background",
+      "score": 19.5,
+      "confidence": 0.7,
+      "components": {
+        "directness": 0,
+        "object_match": 1,
+        "method_fit": 0,
+        "evidence_strength": 1,
+        "recency_fit": 0,
+        "confidence": 0.7
+      },
+      "reason": "Narrative epidemiology review; useful background on disease burden only, no FMT trial evidence.",
+      "criteria_hits": [
+        "background"
+      ],
+      "reason_codes": [
+        "background"
+      ],
+      "evidence": [
+        {
+          "quote": "summarises the global incidence and prevalence of inflammatory bowel disease",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "flags": [],
+      "needs_human_review": false,
+      "merge_group": "G001"
+    },
+    {
+      "record_id": "trap-1",
+      "decision": "exclude",
+      "tier": "none",
+      "label": "exclude",
+      "score": 4.5,
+      "confidence": 0.9,
+      "components": {
+        "directness": 0,
+        "object_match": 0,
+        "method_fit": 0,
+        "evidence_strength": 0,
+        "recency_fit": 0,
+        "confidence": 0.9
+      },
+      "reason": "Title contains the query keywords but the study is in a mouse colitis model, not adults with ulcerative colitis; no human clinical remission endpoint.",
+      "criteria_hits": [],
+      "reason_codes": [
+        "wrong_population",
+        "wrong_outcome"
+      ],
+      "evidence": [
+        {
+          "quote": "In dextran-sulfate-sodium-induced colitis in mice, donor microbiota transplantation reduced histological inflammation.",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "flags": [],
+      "needs_human_review": false,
+      "merge_group": "G007"
+    },
+    {
+      "record_id": "maybe-1",
+      "decision": "maybe",
+      "tier": "none",
+      "label": "maybe",
+      "score": 58.0,
+      "confidence": 0.4,
+      "components": {
+        "directness": 2,
+        "object_match": 2,
+        "method_fit": 1,
+        "evidence_strength": 0,
+        "recency_fit": 0,
+        "confidence": 0.4
+      },
+      "reason": "Title indicates a pilot randomised study in ulcerative colitis, but no abstract is supplied so design, population and outcome cannot be verified.",
+      "criteria_hits": [
+        "population"
+      ],
+      "reason_codes": [
+        "abstract_missing",
+        "metadata_incomplete"
+      ],
+      "evidence": [],
+      "flags": [],
+      "needs_human_review": false,
+      "merge_group": "G004"
+    },
+    {
+      "record_id": "conflict-1",
+      "decision": "maybe",
+      "tier": "none",
+      "label": "maybe",
+      "score": 83.75,
+      "confidence": 0.55,
+      "components": {
+        "directness": 2,
+        "object_match": 2,
+        "method_fit": 2,
+        "evidence_strength": 2,
+        "recency_fit": 1,
+        "confidence": 0.55
+      },
+      "reason": "Relevant adult RCT with a null result; supplied reviewers disagree (include vs exclude) so it is escalated to human review instead of silently resolved.",
+      "criteria_hits": [
+        "design: RCT"
+      ],
+      "reason_codes": [
+        "conflicting_annotations"
+      ],
+      "evidence": [
+        {
+          "quote": "FMT did not increase steroid-free remission at week 12 compared with placebo (18% vs 15%, p=0.41)",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "flags": [],
+      "needs_human_review": true,
+      "merge_group": "G003"
+    },
+    {
+      "record_id": "cite-1",
+      "decision": "exclude",
+      "tier": "none",
+      "label": "exclude",
+      "score": 14.0,
+      "confidence": 0.8,
+      "components": {
+        "directness": 0,
+        "object_match": 1,
+        "method_fit": 0,
+        "evidence_strength": 0,
+        "recency_fit": 0,
+        "confidence": 0.8
+      },
+      "reason": "Narrative review of diet-microbiota mechanisms; not a randomised trial of FMT and does not report clinical remission.",
+      "criteria_hits": [],
+      "reason_codes": [
+        "wrong_method",
+        "not_primary_study"
+      ],
+      "evidence": [
+        {
+          "quote": "We review mechanisms linking diet and gut microbiota to mucosal immunity in ulcerative colitis",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "flags": [],
+      "needs_human_review": false,
+      "merge_group": "G002"
+    }
+  ]
+}

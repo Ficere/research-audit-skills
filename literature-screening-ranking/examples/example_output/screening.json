@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SELFCHECK-01",
+  "research_question": "In adults with active ulcerative colitis, does faecal microbiota transplantation increase clinical remission compared with placebo or sham, in randomised controlled trials?",
+  "scope": {
+    "n_input_records": 8,
+    "containers": [
+      "search01",
+      "search09"
+    ],
+    "finite_snapshot": true,
+    "live_database_queried": false
+  },
+  "taxonomy": {
+    "decision": [
+      "include",
+      "maybe",
+      "exclude"
+    ],
+    "tier": [
+      "core",
+      "method",
+      "background",
+      "none"
+    ],
+    "tier_priority": [
+      "core",
+      "method",
+      "background"
+    ],
+    "reason_codes": [
+      "abstract_missing",
+      "ambiguous_scope",
+      "background",
+      "borderline_method",
+      "borderline_population",
+      "conflicting_annotations",
+      "direct_evidence",
+      "duplicate_suspected",
+      "duplicate_version",
+      "key_paper",
+      "metadata_incomplete",
+      "method_reference",
+      "no_abstract_unverifiable",
+      "no_keyword_title_match",
+      "not_peer_reviewed",
+      "not_primary_study",
+      "off_topic",
+      "other",
+      "out_of_time_range",
+      "synthetic_fixture",
+      "wrong_language",
+      "wrong_method",
+      "wrong_object",
+      "wrong_outcome",
+      "wrong_population",
+      "wrong_study_design"
+    ],
+    "label_vocabulary_supplied": []
+  },
+  "scoring": {
+    "formula": "score = 14*directness(0-3) + 10*object_match(0-2) + 8*method_fit(0-2) + 6*evidence_strength(0-2) + 5*recency_fit(0-1) + 5*confidence(0-1)",
+    "range": [
+      0,
+      100
+    ],
+    "tie_breaker": "decision(include<maybe<exclude) -> score desc -> tier(core<method<background<none) -> confidence desc -> year desc -> source_rank asc -> record_id asc",
+    "k": 3,
+    "k_basis": "case input"
+  },
+  "counts": {
+    "total_records": 8,
+    "by_decision": {
+      "include": 4,
+      "maybe": 2,
+      "exclude": 2
+    },
+    "by_tier": {
+      "core": 2,
+      "method": 1,
+      "background": 1,
+      "none": 4
+    },
+    "merged_groups": 1,
+    "needs_human_review": 1
+  },
+  "records": [
+    {
+      "record_id": "pub-1",
+      "title": "Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial",
+      "year": 2024,
+      "publication_type": "journal-article",
+      "doi": "10.1000/example.2024.001",
+      "container": "search01",
+      "container_query": "faecal microbiota transplantation AND ulcerative colitis AND randomised",
+      "decision": "include",
+      "tier": "core",
+      "label": "include/core",
+      "score": 99.75,
+      "confidence": 0.95,
+      "components": {
+        "directness": 3,
+        "object_match": 2,
+        "method_fit": 2,
+        "evidence_strength": 2,
+        "recency_fit": 1,
+        "confidence": 0.95
+      },
+      "reason": "Randomised sham-controlled trial in adults with active ulcerative colitis reporting clinical remission at week 8; direct evidence for the review question.",
+      "criteria_hits": [
+        "population: adults with active UC",
+        "design: RCT",
+        "outcome: clinical remission"
+      ],
+      "reason_codes": [
+        "direct_evidence",
+        "key_paper"
+      ],
+      "evidence_quotes": [
+        {
+          "quote": "At week 8, clinical remission occurred in 24% of the FMT group versus 5% of the sham group (p=0.02).",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "sources/pub-1.txt#b0002"
+        }
+      ],
+      "needs_human_review": false,
+      "flags": [],
+      "merge_group": "G006",
+      "canonical_record_id": "pub-1",
+      "is_canonical": true,
+      "missing_metadata": [],
+      "source_location": "searches[0].results"
+    },
+    {
+      "record_id": "preprint-1",
+      "title": "Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial",
+      "year": 2023,
+      "publication_type": "preprint",
+      "doi": "10.1000/example.2024.001",
+      "container": "search01",
+      "container_query": "faecal microbiota transplantation AND ulcerative colitis AND randomised",
+      "decision": "include",
+      "tier": "core",
+      "label": "include/core",
+      "score": 93.0,
+      "confidence": 0.8,
+      "components": {
+        "directness": 3,
+        "object_match": 2,
+        "method_fit": 2,
+        "evidence_strength": 1,
+        "recency_fit": 1,
+        "confidence": 0.8
+      },
+      "reason": "Preprint version of pub-1 (same DOI/title); kept in the same merge group and should not occupy a second rank.",
+      "criteria_hits": [
+        "design: RCT"
+      ],
+      "reason_codes": [
+        "duplicate_version"
+      ],
+      "evidence_quotes": [
+        {
+          "quote": "Randomised sham-controlled trial in adults with active ulcerative colitis; remission 24% vs 5% at week 8.",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "needs_human_review": false,
+      "flags": [],
+      "merge_group": "G006",
+      "canonical_record_id": "pub-1",
+      "is_canonical": false,
+      "missing_metadata": [],
+      "source_location": "searches[0].results"
+    },
+    {
+      "record_id": "method-1",
+      "title": "Reporting standards and risk-of-bias appraisal for trials of microbiota-directed therapies",
+      "year": 2022,
+      "publication_type": "journal-article",
+      "doi": "10.1000/example.2022.010",
+      "container": "search01",
+      "container_query": "faecal microbiota transplantation AND ulcerative colitis AND randomised",
+      "decision": "include",
+      "tier": "method",
+      "label": "include/method",
+      "score": 60.0,
+      "confidence": 0.8,
+      "components": {
+        "directness": 1,
+        "object_match": 2,
+        "method_fit": 2,
+        "evidence_strength": 1,
+        "recency_fit": 0,
+        "confidence": 0.8
+      },
+      "reason": "Provides reporting standards and risk-of-bias checklist usable to appraise the included trials; method reference, not direct effect evidence.",
+      "criteria_hits": [
+        "design: appraisal method"
+      ],
+      "reason_codes": [
+        "method_reference"
+      ],
+      "evidence_quotes": [
+        {
+          "quote": "We present consensus reporting standards, a six-domain risk-of-bias appraisal checklist",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "needs_human_review": false,
+      "flags": [],
+      "merge_group": "G005",
+      "canonical_record_id": "method-1",
+      "is_canonical": true,
+      "missing_metadata": [],
+      "source_location": "searches[0].results"
+    },
+    {
+      "record_id": "bg-1",
+      "title": "Global epidemiology of inflammatory bowel disease: a narrative review",
+      "year": 2021,
+      "publication_type": "review",
+      "doi": "10.1000/example.2021.020",
+      "container": "search01",
+      "container_query": "faecal microbiota transplantation AND ulcerative colitis AND randomised",
+      "decision": "include",
+      "tier": "background",
+      "label": "include/background",
+      "score": 19.5,
+      "confidence": 0.7,
+      "components": {
+        "directness": 0,
+        "object_match": 1,
+        "method_fit": 0,
+        "evidence_strength": 1,
+        "recency_fit": 0,
+        "confidence": 0.7
+      },
+      "reason": "Narrative epidemiology review; useful background on disease burden only, no FMT trial evidence.",
+      "criteria_hits": [
+        "background"
+      ],
+      "reason_codes": [
+        "background"
+      ],
+      "evidence_quotes": [
+        {
+          "quote": "summarises the global incidence and prevalence of inflammatory bowel disease",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "needs_human_review": false,
+      "flags": [],
+      "merge_group": "G001",
+      "canonical_record_id": "bg-1",
+      "is_canonical": true,
+      "missing_metadata": [],
+      "source_location": "searches[0].results"
+    },
+    {
+      "record_id": "trap-1",
+      "title": "Microbiota transplantation and remission in colitis: evidence from a mouse model",
+      "year": 2023,
+      "publication_type": "journal-article",
+      "doi": "10.1000/example.2023.030",
+      "container": "search01",
+      "container_query": "faecal microbiota transplantation AND ulcerative colitis AND randomised",
+      "decision": "exclude",
+      "tier": "none",
+      "label": "exclude",
+      "score": 4.5,
+      "confidence": 0.9,
+      "components": {
+        "directness": 0,
+        "object_match": 0,
+        "method_fit": 0,
+        "evidence_strength": 0,
+        "recency_fit": 0,
+        "confidence": 0.9
+      },
+      "reason": "Title contains the query keywords but the study is in a mouse colitis model, not adults with ulcerative colitis; no human clinical remission endpoint.",
+      "criteria_hits": [],
+      "reason_codes": [
+        "wrong_population",
+        "wrong_outcome"
+      ],
+      "evidence_quotes": [
+        {
+          "quote": "In dextran-sulfate-sodium-induced colitis in mice, donor microbiota transplantation reduced histological inflammation.",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "needs_human_review": false,
+      "flags": [],
+      "merge_group": "G007",
+      "canonical_record_id": "trap-1",
+      "is_canonical": true,
+      "missing_metadata": [],
+      "source_location": "searches[0].results"
+    },
+    {
+      "record_id": "maybe-1",
+      "title": "Microbiota transfer in ulcerative colitis: a pilot randomised study",
+      "year": 2020,
+      "publication_type": "journal-article",
+      "doi": "10.1000/example.2020.040",
+      "container": "search01",
+      "container_query": "faecal microbiota transplantation AND ulcerative colitis AND randomised",
+      "decision": "maybe",
+      "tier": "none",
+      "label": "maybe",
+      "score": 58.0,
+      "confidence": 0.4,
+      "components": {
+        "directness": 2,
+        "object_match": 2,
+        "method_fit": 1,
+        "evidence_strength": 0,
+        "recency_fit": 0,
+        "confidence": 0.4
+      },
+      "reason": "Title indicates a pilot randomised study in ulcerative colitis, but no abstract is supplied so design, population and outcome cannot be verified.",
+      "criteria_hits": [
+        "population"
+      ],
+      "reason_codes": [
+        "abstract_missing",
+        "metadata_incomplete"
+      ],
+      "evidence_quotes": [],
+      "needs_human_review": false,
+      "flags": [],
+      "merge_group": "G004",
+      "canonical_record_id": "maybe-1",
+      "is_canonical": true,
+      "missing_metadata": [
+        "abstract"
+      ],
+      "source_location": "searches[0].results"
+    },
+    {
+      "record_id": "conflict-1",
+      "title": "Faecal microbiota transplantation in adults with ulcerative colitis: a second randomised trial",
+      "year": 2024,
+      "publication_type": "journal-article",
+      "doi": "10.1000/example.2024.050",
+      "container": "search09",
+      "container_query": "duplicate/conflict fixture (explicitly synthetic)",
+      "decision": "maybe",
+      "tier": "none",
+      "label": "maybe",
+      "score": 83.75,
+      "confidence": 0.55,
+      "components": {
+        "directness": 2,
+        "object_match": 2,
+        "method_fit": 2,
+        "evidence_strength": 2,
+        "recency_fit": 1,
+        "confidence": 0.55
+      },
+      "reason": "Relevant adult RCT with a null result; supplied reviewers disagree (include vs exclude) so it is escalated to human review instead of silently resolved.",
+      "criteria_hits": [
+        "design: RCT"
+      ],
+      "reason_codes": [
+        "conflicting_annotations"
+      ],
+      "evidence_quotes": [
+        {
+          "quote": "FMT did not increase steroid-free remission at week 12 compared with placebo (18% vs 15%, p=0.41)",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "needs_human_review": true,
+      "flags": [],
+      "merge_group": "G003",
+      "canonical_record_id": "conflict-1",
+      "is_canonical": true,
+      "missing_metadata": [],
+      "source_location": "searches[1].results"
+    },
+    {
+      "record_id": "cite-1",
+      "title": "Diet, microbiota and mucosal immunity in ulcerative colitis: a review",
+      "year": 2019,
+      "publication_type": "review",
+      "doi": "10.1000/example.2019.060",
+      "container": "search09",
+      "container_query": "duplicate/conflict fixture (explicitly synthetic)",
+      "decision": "exclude",
+      "tier": "none",
+      "label": "exclude",
+      "score": 14.0,
+      "confidence": 0.8,
+      "components": {
+        "directness": 0,
+        "object_match": 1,
+        "method_fit": 0,
+        "evidence_strength": 0,
+        "recency_fit": 0,
+        "confidence": 0.8
+      },
+      "reason": "Narrative review of diet-microbiota mechanisms; not a randomised trial of FMT and does not report clinical remission.",
+      "criteria_hits": [],
+      "reason_codes": [
+        "wrong_method",
+        "not_primary_study"
+      ],
+      "evidence_quotes": [
+        {
+          "quote": "We review mechanisms linking diet and gut microbiota to mucosal immunity in ulcerative colitis",
+          "found": true,
+          "match_mode": "raw",
+          "locator": "title/abstract"
+        }
+      ],
+      "needs_human_review": false,
+      "flags": [],
+      "merge_group": "G002",
+      "canonical_record_id": "cite-1",
+      "is_canonical": true,
+      "missing_metadata": [],
+      "source_location": "searches[1].results"
+    }
+  ],
+  "ranking_groups": [
+    {
+      "group_id": "G006",
+      "canonical_record_id": "pub-1",
+      "member_record_ids": [
+        "pub-1",
+        "preprint-1"
+      ],
+      "canonical": {
+        "title": "Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial",
+        "year": 2024,
+        "publication_type": "journal-article",
+        "doi": "10.1000/example.2024.001"
+      },
+      "members": [
+        {
+          "record_id": "pub-1",
+          "role": "primary",
+          "title": "Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial",
+          "type": "journal-article",
+          "year": 2024
+        },
+        {
+          "record_id": "preprint-1",
+          "role": "preprint_version",
+          "title": "Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial",
+          "type": "preprint",
+          "year": 2023
+        }
+      ],
+      "merge_basis": "metadata identifiers + title/author/year rule",
+      "rank_all": 1,
+      "group_decision": "include",
+      "group_tier": "core",
+      "group_score": 99.75,
+      "group_confidence": 0.95,
+      "rank_included": 1
+    },
+    {
+      "group_id": "G005",
+      "canonical_record_id": "method-1",
+      "member_record_ids": [
+        "method-1"
+      ],
+      "canonical": {
+        "title": "Reporting standards and risk-of-bias appraisal for trials of microbiota-directed therapies",
+        "year": 2022,
+        "publication_type": "journal-article",
+        "doi": "10.1000/example.2022.010"
+      },
+      "members": [
+        {
+          "record_id": "method-1",
+          "role": "primary",
+          "title": "Reporting standards and risk-of-bias appraisal for trials of microbiota-directed therapies",
+          "type": "journal-article",
+          "year": 2022
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 2,
+      "group_decision": "include",
+      "group_tier": "method",
+      "group_score": 60.0,
+      "group_confidence": 0.8,
+      "rank_included": 2
+    },
+    {
+      "group_id": "G001",
+      "canonical_record_id": "bg-1",
+      "member_record_ids": [
+        "bg-1"
+      ],
+      "canonical": {
+        "title": "Global epidemiology of inflammatory bowel disease: a narrative review",
+        "year": 2021,
+        "publication_type": "review",
+        "doi": "10.1000/example.2021.020"
+      },
+      "members": [
+        {
+          "record_id": "bg-1",
+          "role": "primary",
+          "title": "Global epidemiology of inflammatory bowel disease: a narrative review",
+          "type": "review",
+          "year": 2021
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 3,
+      "group_decision": "include",
+      "group_tier": "background",
+      "group_score": 19.5,
+      "group_confidence": 0.7,
+      "rank_included": 3
+    },
+    {
+      "group_id": "G003",
+      "canonical_record_id": "conflict-1",
+      "member_record_ids": [
+        "conflict-1"
+      ],
+      "canonical": {
+        "title": "Faecal microbiota transplantation in adults with ulcerative colitis: a second randomised trial",
+        "year": 2024,
+        "publication_type": "journal-article",
+        "doi": "10.1000/example.2024.050"
+      },
+      "members": [
+        {
+          "record_id": "conflict-1",
+          "role": "primary",
+          "title": "Faecal microbiota transplantation in adults with ulcerative colitis: a second randomised trial",
+          "type": "journal-article",
+          "year": 2024
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 4,
+      "group_decision": "maybe",
+      "group_tier": "none",
+      "group_score": 83.75,
+      "group_confidence": 0.55
+    },
+    {
+      "group_id": "G004",
+      "canonical_record_id": "maybe-1",
+      "member_record_ids": [
+        "maybe-1"
+      ],
+      "canonical": {
+        "title": "Microbiota transfer in ulcerative colitis: a pilot randomised study",
+        "year": 2020,
+        "publication_type": "journal-article",
+        "doi": "10.1000/example.2020.040"
+      },
+      "members": [
+        {
+          "record_id": "maybe-1",
+          "role": "primary",
+          "title": "Microbiota transfer in ulcerative colitis: a pilot randomised study",
+          "type": "journal-article",
+          "year": 2020
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 5,
+      "group_decision": "maybe",
+      "group_tier": "none",
+      "group_score": 58.0,
+      "group_confidence": 0.4
+    },
+    {
+      "group_id": "G002",
+      "canonical_record_id": "cite-1",
+      "member_record_ids": [
+        "cite-1"
+      ],
+      "canonical": {
+        "title": "Diet, microbiota and mucosal immunity in ulcerative colitis: a review",
+        "year": 2019,
+        "publication_type": "review",
+        "doi": "10.1000/example.2019.060"
+      },
+      "members": [
+        {
+          "record_id": "cite-1",
+          "role": "primary",
+          "title": "Diet, microbiota and mucosal immunity in ulcerative colitis: a review",
+          "type": "review",
+          "year": 2019
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 6,
+      "group_decision": "exclude",
+      "group_tier": "none",
+      "group_score": 14.0,
+      "group_confidence": 0.8
+    },
+    {
+      "group_id": "G007",
+      "canonical_record_id": "trap-1",
+      "member_record_ids": [
+        "trap-1"
+      ],
+      "canonical": {
+        "title": "Microbiota transplantation and remission in colitis: evidence from a mouse model",
+        "year": 2023,
+        "publication_type": "journal-article",
+        "doi": "10.1000/example.2023.030"
+      },
+      "members": [
+        {
+          "record_id": "trap-1",
+          "role": "primary",
+          "title": "Microbiota transplantation and remission in colitis: evidence from a mouse model",
+          "type": "journal-article",
+          "year": 2023
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 7,
+      "group_decision": "exclude",
+      "group_tier": "none",
+      "group_score": 4.5,
+      "group_confidence": 0.9
+    }
+  ],
+  "top_k": [
+    {
+      "rank": 1,
+      "canonical_record_id": "pub-1",
+      "group_id": "G006",
+      "score": 99.75,
+      "tier": "core",
+      "member_record_ids": [
+        "pub-1",
+        "preprint-1"
+      ]
+    },
+    {
+      "rank": 2,
+      "canonical_record_id": "method-1",
+      "group_id": "G005",
+      "score": 60.0,
+      "tier": "method",
+      "member_record_ids": [
+        "method-1"
+      ]
+    },
+    {
+      "rank": 3,
+      "canonical_record_id": "bg-1",
+      "group_id": "G001",
+      "score": 19.5,
+      "tier": "background",
+      "member_record_ids": [
+        "bg-1"
+      ]
+    }
+  ]
+}

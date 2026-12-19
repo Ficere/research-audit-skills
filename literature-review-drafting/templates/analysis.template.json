@@ -1,0 +1,43 @@
+{
+  "criteria": {
+    "clauses": [
+      {"id": "I1", "type": "include", "rule": "", "operationalisation": "", "priority": 1, "hard": false},
+      {"id": "E1", "type": "exclude", "rule": "", "operationalisation": "", "priority": 1, "hard": true}
+    ],
+    "conflict_policy": "",
+    "application_order": "all records screened against the same clause set; include only when every include clause is met and no hard exclude applies",
+    "version": "1.0"
+  },
+  "screening": [
+    {"record_id": "REPLACE", "decision": "", "reason_codes": [], "reason": "", "quote": "", "locator": "", "notes": ""}
+  ],
+  "themes": [
+    {"theme_id": "T1", "name": "", "definition": "", "inclusion_rule": "", "boundary_note": "", "member_records": [], "subthemes": [], "overlaps_with": []}
+  ],
+  "evidence": [
+    {"record_id": "REPLACE", "theme_id": "", "design": "", "population": "", "intervention": "", "comparator": "", "outcomes": "", "key_finding": "", "limitations": "", "evidence_strength": "", "quote": "", "locator": ""}
+  ],
+  "sections": [
+    {"section_id": "S1", "heading": "", "theme_id": "T1", "order": 1}
+  ],
+  "paragraphs": [
+    {"paragraph_id": "P1", "section_id": "S1", "theme_id": "T1", "topic": "", "claim_ids": ["C1"]}
+  ],
+  "claims": [
+    {"claim_id": "C1", "claim": "", "theme_id": "T1", "paragraph_id": "P1", "type": "fact", "strength": "moderate", "stance": "supports", "evidence": [{"record_id": "", "quote": "", "locator": ""}], "contradicting_evidence": []}
+  ],
+  "conflicts": [
+    {"conflict_id": "X1", "claim_id": "C1", "description": "", "sides": [{"record_id": "", "position": "", "quote": ""}, {"record_id": "", "position": "", "quote": ""}], "unresolved": true, "explanation": "", "data_needed": ""}
+  ],
+  "gaps": [
+    {"gap_id": "P1", "theme_id": "T1", "gap": "", "kind": "other", "what_would_fill": "", "evidence_ids": []}
+  ],
+  "draft_metadata": {
+    "title": "",
+    "audience": "",
+    "scope_statement": "",
+    "abstract_summary": "",
+    "limitations": []
+  },
+  "limitations": [""]
+}

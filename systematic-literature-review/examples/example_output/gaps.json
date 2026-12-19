@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SLR-01",
+  "count": 2,
+  "items": [
+    {
+      "gap_id": "P1",
+      "subquestion": "Q1",
+      "gap": "No consistent 90-day disability benefit across the two included trials; no trial reports data allowing pooling of common odds ratios from the supplied sources.",
+      "kind": "inconsistent",
+      "what_would_fill": "A larger multicentre sham-controlled randomised trial or individual-patient-data meta-analysis with prespecified subgroups.",
+      "evidence_ids": [
+        "rct-1",
+        "rct-2"
+      ]
+    },
+    {
+      "gap_id": "P2",
+      "subquestion": "Q2",
+      "gap": "Blinding and allocation concealment are not reported for the multicentre trial in the supplied abstract.",
+      "kind": "method_limited",
+      "what_would_fill": "The full protocol and CONSORT reporting for rct-2, or author contact to obtain bias-control details.",
+      "evidence_ids": [
+        "rct-2"
+      ]
+    }
+  ]
+}

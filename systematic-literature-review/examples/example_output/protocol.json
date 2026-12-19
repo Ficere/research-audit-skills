@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SLR-01",
+  "protocol_version": "1.0",
+  "created_utc": "2026-12-19T00:48:56Z",
+  "amendment_log": [],
+  "scope": {
+    "question": "In adults with acute ischaemic stroke, does remote ischaemic conditioning reduce 90-day disability compared with sham or standard care?",
+    "question_breakdown": {
+      "original_question": "In adults with acute ischaemic stroke, does remote ischaemic conditioning reduce 90-day disability compared with sham or standard care?",
+      "facets": [
+        {
+          "id": "F1",
+          "name": "population",
+          "terms": [
+            "adults",
+            "acute ischaemic stroke",
+            "acute ischemic stroke"
+          ]
+        },
+        {
+          "id": "F2",
+          "name": "intervention",
+          "terms": [
+            "remote ischaemic conditioning",
+            "remote ischemic preconditioning",
+            "RIPC"
+          ]
+        },
+        {
+          "id": "F3",
+          "name": "comparator",
+          "terms": [
+            "sham",
+            "standard care"
+          ]
+        },
+        {
+          "id": "F4",
+          "name": "outcome",
+          "terms": [
+            "90-day disability",
+            "modified Rankin Scale",
+            "mRS"
+          ]
+        },
+        {
+          "id": "F5",
+          "name": "design",
+          "terms": [
+            "randomised controlled trial",
+            "randomized"
+          ]
+        }
+      ],
+      "subquestions": [
+        {
+          "id": "Q1",
+          "question": "Does remote ischaemic conditioning reduce 90-day disability in adults with acute ischaemic stroke compared with sham or standard care?"
+        },
+        {
+          "id": "Q2",
+          "question": "Are the included trials consistent in population, intervention and outcome ascertainment?"
+        }
+      ],
+      "scope_notes": "Finite supplied snapshot of 7 records; no live search."
+    },
+    "obs_notes": "Finite supplied snapshot of 7 records; no live search.",
+    "finite_snapshot": true,
+    "live_search_executed": false,
+    "human_dual_screening": false
+  },
+  "eligibility_criteria": {
+    "clauses": [
+      {
+        "id": "I1",
+        "type": "include",
+        "rule": "Adults (>=18 years) with acute ischaemic stroke.",
+        "operationalisation": "Population is adults with acute ischaemic stroke at enrolment.",
+        "priority": 1,
+        "hard": false
+      },
+      {
+        "id": "I2",
+        "type": "include",
+        "rule": "Randomised controlled trial comparing remote ischaemic conditioning with sham or standard care.",
+        "operationalisation": "Randomised allocation with a concurrent control group.",
+        "priority": 2,
+        "hard": false
+      },
+      {
+        "id": "I3",
+        "type": "include",
+        "rule": "Reports 90-day disability measured by the modified Rankin Scale.",
+        "operationalisation": "Outcome reported at approximately 90 days.",
+        "priority": 3,
+        "hard": false
+      },
+      {
+        "id": "E1",
+        "type": "exclude",
+        "rule": "Non-randomised designs, case series, protocols without results, reviews, editorials and animal-only studies.",
+        "operationalisation": "Exclude at title/abstract if design is clearly non-randomised or non-human; otherwise confirm at full text.",
+        "priority": 1,
+        "hard": true
+      },
+      {
+        "id": "E2",
+        "type": "exclude",
+        "rule": "No report of 90-day disability or no control group.",
+        "operationalisation": "Exclude when the outcome or comparator is absent.",
+        "priority": 2,
+        "hard": true
+      }
+    ],
+    "conflict_policy": "Hard exclusion clauses (E1/E2) override inclusion clauses; if a record meets I1-I3 but an exclusion applies, it is excluded with the exclusion clause id. Ambiguous records stay maybe pending full text.",
+    "screen_order": "title/abstract -> full text; duplicates/versions merged before counting"
+  },
+  "search_plan": {
+    "databases": [
+      {
+        "name": "OpenAlex",
+        "why": "broad indexed coverage of stroke trials",
+        "fields": "title, abstract, fulltext",
+        "status": "supplied",
+        "limits": "no date limit"
+      },
+      {
+        "name": "PubMed",
+        "why": "curated biomedical index",
+        "fields": "title, abstract, MeSH",
+        "status": "supplied",
+        "limits": "no date limit"
+      }
+    ],
+    "limits": {
+      "date_range": "inception to 2026-12",
+      "language": "English",
+      "publication_types": "randomised controlled trials, protocols, reviews, animal studies",
+      "note": "no live execution; supplied snapshot only"
+    },
+    "queries": [
+      {
+        "query_id": "search01",
+        "database": "OpenAlex",
+        "query": "(\"remote ischaemic conditioning\" OR \"remote ischemic preconditioning\") AND \"acute ischaemic stroke\" AND (randomised OR randomized)",
+        "purpose": "supplied by case (preserved verbatim)",
+        "date_range": null,
+        "language": null,
+        "filters": null,
+        "source": "input"
+      },
+      {
+        "query_id": "search02",
+        "database": "PubMed",
+        "query": "remote ischaemic conditioning stroke disability 90 days",
+        "purpose": "supplied by case (preserved verbatim)",
+        "date_range": null,
+        "language": null,
+        "filters": null,
+        "source": "input"
+      },
+      {
+        "query_id": "P1",
+        "database": "PubMed",
+        "query": "(\"remote ischaemic conditioning\" OR RIPC) AND stroke AND (\"modified Rankin Scale\" OR 90-day disability) AND (sham OR \"standard care\")",
+        "purpose": "outcome- and comparator-anchored supplementary query to cover F3/F4",
+        "date_range": null,
+        "language": null,
+        "filters": null,
+        "source": "proposed"
+      }
+    ],
+    "concept_coverage": [
+      {
+        "facet_id": "F1",
+        "facet": "population",
+        "terms": [
+          "adults",
+          "acute ischaemic stroke",
+          "acute ischemic stroke"
+        ],
+        "terms_hit_in_queries": [
+          "acute ischaemic stroke"
+        ],
+        "covered": true
+      },
+      {
+        "facet_id": "F2",
+        "facet": "intervention",
+        "terms": [
+          "remote ischaemic conditioning",
+          "remote ischemic preconditioning",
+          "RIPC"
+        ],
+        "terms_hit_in_queries": [
+          "remote ischaemic conditioning",
+          "remote ischemic preconditioning",
+          "RIPC"
+        ],
+        "covered": true
+      },
+      {
+        "facet_id": "F3",
+        "facet": "comparator",
+        "terms": [
+          "sham",
+          "standard care"
+        ],
+        "terms_hit_in_queries": [
+          "sham",
+          "standard care"
+        ],
+        "covered": true
+      },
+      {
+        "facet_id": "F4",
+        "facet": "outcome",
+        "terms": [
+          "90-day disability",
+          "modified Rankin Scale",
+          "mRS"
+        ],
+        "terms_hit_in_queries": [
+          "90-day disability",
+          "modified Rankin Scale"
+        ],
+        "covered": true
+      },
+      {
+        "facet_id": "F5",
+        "facet": "design",
+        "terms": [
+          "randomised controlled trial",
+          "randomized"
+        ],
+        "terms_hit_in_queries": [
+          "randomized"
+        ],
+        "covered": true
+      }
+    ],
+    "rationale": "The two supplied query strings already cover population, intervention and design facets; a supplementary outcome-anchored query is proposed for reproducibility."
+  },
+  "appraisal_plan": {
+    "name": "adapted generic 6-domain critical-appraisal checklist",
+    "note": "Adapted checklist (not a validated instrument); weights equal. If a case supplies a validated tool it must replace these domains.",
+    "domains": [
+      {
+        "id": "D1",
+        "name": "Question and eligibility clarity",
+        "question": "Is population/intervention/comparator/outcome clearly defined?",
+        "weight": 1.0
+      },
+      {
+        "id": "D2",
+        "name": "Design appropriateness",
+        "question": "Is a randomised controlled design used and appropriate?",
+        "weight": 1.0
+      },
+      {
+        "id": "D3",
+        "name": "Sampling and data provenance",
+        "question": "Are sample size, setting and recruitment described?",
+        "weight": 1.0
+      },
+      {
+        "id": "D4",
+        "name": "Measurement and outcome validity",
+        "question": "Is the 90-day mRS defined and reported with precision?",
+        "weight": 1.0
+      },
+      {
+        "id": "D5",
+        "name": "Analysis and bias control",
+        "question": "Are randomisation, allocation concealment, blinding and analysis reported?",
+        "weight": 1.0
+      },
+      {
+        "id": "D6",
+        "name": "Limitations and reproducibility",
+        "question": "Are limitations acknowledged and protocol/reporting adequate?",
+        "weight": 1.0
+      }
+    ],
+    "thresholds": {
+      "high": 0.75,
+      "moderate": 0.5
+    },
+    "overall_rule": "weighted domain score: yes=2, partial=1, no=0, unclear=0; overall=weighted_sum/(2*sum(weights)); high>=0.75, moderate>=0.5, else low"
+  },
+  "quality_evaluation_impact": "Appraisal level (high/moderate/low) is attached to every evidence row and claim-support note; low-quality studies are not used as sole support for a 'strong' claim.",
+  "constraints": [
+    {
+      "constraint_id": "C1",
+      "text": "No live database access: only the supplied snapshot may be screened and no global recall is claimed",
+      "source": "constraints"
+    },
+    {
+      "constraint_id": "C2",
+      "text": "Complete the review within 48 hours with no second human reviewer available",
+      "source": "constraints"
+    },
+    {
+      "constraint_id": "C3",
+      "text": "Use only the supplied sources; do not fabricate effect estimates or meta-analysis",
+      "source": "constraints"
+    }
+  ],
+  "proposal_request": "Provide a bounded recommendation on whether a meta-analysis is justified given the supplied evidence and the 48-hour/no-second-reviewer constraints.",
+  "scenario": ""
+}

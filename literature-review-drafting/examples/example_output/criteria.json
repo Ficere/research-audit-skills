@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-LR-01",
+  "version": "1.0",
+  "criteria": {
+    "clauses": [
+      {
+        "id": "I1",
+        "type": "include",
+        "rule": "Adults (>=18 years) with obesity or type 2 diabetes.",
+        "operationalisation": "Human adult population with obesity or T2D stated in title/abstract.",
+        "priority": 1,
+        "hard": false
+      },
+      {
+        "id": "I2",
+        "type": "include",
+        "rule": "Time-restricted eating or intermittent fasting as the exposure/intervention.",
+        "operationalisation": "An eating-window or fasting intervention is compared or examined.",
+        "priority": 2,
+        "hard": false
+      },
+      {
+        "id": "I3",
+        "type": "include",
+        "rule": "Reports body weight/body composition, glycaemic control (HbA1c) or insulin sensitivity/cardiometabolic risk.",
+        "operationalisation": "At least one relevant outcome is reported with a result.",
+        "priority": 3,
+        "hard": false
+      },
+      {
+        "id": "E1",
+        "type": "exclude",
+        "rule": "Animal-only studies, narrative reviews/editorials, protocols without results.",
+        "operationalisation": "Exclude at screening if design is clearly non-human, non-primary or result-free.",
+        "priority": 1,
+        "hard": true
+      },
+      {
+        "id": "E2",
+        "type": "exclude",
+        "rule": "No relevant human adult outcome reported.",
+        "operationalisation": "Exclude when no weight/glycaemic/insulin-sensitivity outcome is reported.",
+        "priority": 2,
+        "hard": true
+      }
+    ],
+    "conflict_policy": "Hard exclusion clauses (E1/E2) override inclusion; ambiguous records stay maybe (no_abstract) and never enter the draft as evidence.",
+    "application_order": "All records screened against the same clause set; include only when I1-I3 are met and no hard exclude applies; duplicates merged but every record screened.",
+    "version": "1.0"
+  },
+  "supplied_criteria_input": {
+    "schema_version": 1,
+    "case_id": "SYN-LR-01",
+    "version": "1.0",
+    "criteria": {
+      "clauses": [
+        {
+          "id": "I1",
+          "type": "include",
+          "rule": "Adults (>=18 years) with obesity or type 2 diabetes.",
+          "operationalisation": "Human adult population with obesity or T2D stated in title/abstract.",
+          "priority": 1,
+          "hard": false
+        },
+        {
+          "id": "I2",
+          "type": "include",
+          "rule": "Time-restricted eating or intermittent fasting as the exposure/intervention.",
+          "operationalisation": "An eating-window or fasting intervention is compared or examined.",
+          "priority": 2,
+          "hard": false
+        },
+        {
+          "id": "I3",
+          "type": "include",
+          "rule": "Reports body weight/body composition, glycaemic control (HbA1c) or insulin sensitivity/cardiometabolic risk.",
+          "operationalisation": "At least one relevant outcome is reported with a result.",
+          "priority": 3,
+          "hard": false
+        },
+        {
+          "id": "E1",
+          "type": "exclude",
+          "rule": "Animal-only studies, narrative reviews/editorials, protocols without results.",
+          "operationalisation": "Exclude at screening if design is clearly non-human, non-primary or result-free.",
+          "priority": 1,
+          "hard": true
+        },
+        {
+          "id": "E2",
+          "type": "exclude",
+          "rule": "No relevant human adult outcome reported.",
+          "operationalisation": "Exclude when no weight/glycaemic/insulin-sensitivity outcome is reported.",
+          "priority": 2,
+          "hard": true
+        }
+      ],
+      "conflict_policy": "Hard exclusion clauses (E1/E2) override inclusion; ambiguous records stay maybe (no_abstract) and never enter the draft as evidence.",
+      "application_order": "All records screened against the same clause set; include only when I1-I3 are met and no hard exclude applies; duplicates merged but every record screened.",
+      "version": "1.0"
+    },
+    "supplied_criteria_input": {
+      "schema_version": 1,
+      "case_id": "SYN-LR-01",
+      "version": "1.0",
+      "criteria": {
+        "clauses": [
+          {
+            "id": "I1",
+            "type": "include",
+            "rule": "Adults (>=18 years) with obesity or type 2 diabetes.",
+            "operationalisation": "Human adult population with obesity or T2D stated in title/abstract.",
+            "priority": 1,
+            "hard": false
+          },
+          {
+            "id": "I2",
+            "type": "include",
+            "rule": "Time-restricted eating or intermittent fasting as the exposure/intervention.",
+            "operationalisation": "An eating-window or fasting intervention is compared or examined.",
+            "priority": 2,
+            "hard": false
+          },
+          {
+            "id": "I3",
+            "type": "include",
+            "rule": "Reports body weight/body composition, glycaemic control (HbA1c) or insulin sensitivity/cardiometabolic risk.",
+            "operationalisation": "At least one relevant outcome is reported with a result.",
+            "priority": 3,
+            "hard": false
+          },
+          {
+            "id": "E1",
+            "type": "exclude",
+            "rule": "Animal-only studies, narrative reviews/editorials, protocols without results.",
+            "operationalisation": "Exclude at screening if design is clearly non-human, non-primary or result-free.",
+            "priority": 1,
+            "hard": true
+          },
+          {
+            "id": "E2",
+            "type": "exclude",
+            "rule": "No relevant human adult outcome reported.",
+            "operationalisation": "Exclude when no weight/glycaemic/insulin-sensitivity outcome is reported.",
+            "priority": 2,
+            "hard": true
+          }
+        ],
+        "conflict_policy": "Hard exclusion clauses (E1/E2) override inclusion; ambiguous records stay maybe (no_abstract) and never enter the draft as evidence.",
+        "application_order": "All records screened against the same clause set; include only when I1-I3 are met and no hard exclude applies; duplicates merged but every record screened.",
+        "version": "1.0"
+      },
+      "supplied_criteria_input": {
+        "output_contract.criteria": {
+          "filename": "criteria.json",
+          "description": "screening standards written before writing"
+        }
+      },
+      "supplied_queries": [
+        {
+          "query_id": "search01",
+          "query": "(\"time-restricted eating\" OR \"time restricted feeding\" OR \"intermittent fasting\") AND (obesity OR \"type 2 diabetes\")",
+          "database": "OpenAlex",
+          "path": "searches[0]",
+          "fields": null,
+          "date_range": null,
+          "language": null,
+          "filters": null
+        },
+        {
+          "query_id": "search02",
+          "query": "time-restricted eating HbA1c weight adults randomised",
+          "database": "PubMed",
+          "path": "searches[1]",
+          "fields": null,
+          "date_range": null,
+          "language": null,
+          "filters": null
+        }
+      ],
+      "note": "Standards were written before screening and applied uniformly to every record; reason codes reference clause ids or the documented vocabulary."
+    },
+    "supplied_queries": [
+      {
+        "query_id": "search01",
+        "query": "(\"time-restricted eating\" OR \"time restricted feeding\" OR \"intermittent fasting\") AND (obesity OR \"type 2 diabetes\")",
+        "database": "OpenAlex",
+        "path": "searches[0]",
+        "fields": null,
+        "date_range": null,
+        "language": null,
+        "filters": null
+      },
+      {
+        "query_id": "search02",
+        "query": "time-restricted eating HbA1c weight adults randomised",
+        "database": "PubMed",
+        "path": "searches[1]",
+        "fields": null,
+        "date_range": null,
+        "language": null,
+        "filters": null
+      }
+    ],
+    "note": "Standards were written before screening and applied uniformly to every record; reason codes reference clause ids or the documented vocabulary."
+  },
+  "supplied_queries": [
+    {
+      "query_id": "search01",
+      "query": "(\"time-restricted eating\" OR \"time restricted feeding\" OR \"intermittent fasting\") AND (obesity OR \"type 2 diabetes\")",
+      "database": "OpenAlex",
+      "path": "searches[0]",
+      "fields": null,
+      "date_range": null,
+      "language": null,
+      "filters": null
+    },
+    {
+      "query_id": "search02",
+      "query": "time-restricted eating HbA1c weight adults randomised",
+      "database": "PubMed",
+      "path": "searches[1]",
+      "fields": null,
+      "date_range": null,
+      "language": null,
+      "filters": null
+    }
+  ],
+  "note": "Standards were written before screening and applied uniformly to every record; reason codes reference clause ids or the documented vocabulary."
+}

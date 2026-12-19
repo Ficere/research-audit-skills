@@ -1,0 +1,21 @@
+{
+  "records_maybe": [
+    "noabs-1"
+  ],
+  "unresolved_conflicts": [
+    "X1"
+  ],
+  "gaps": [
+    "P1",
+    "P2"
+  ],
+  "missing_metadata": [
+    {
+      "record_id": "noabs-1",
+      "missing": [
+        "abstract"
+      ]
+    }
+  ],
+  "scope": "Finite supplied snapshot only; no live database, no global recall, no human review, no fabricated evidence."
+}

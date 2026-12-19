@@ -1,0 +1,260 @@
+{
+  "protocol": "protocol.json",
+  "search_strategy": "search_strategy.json",
+  "screening_results": "screening.json",
+  "screening_csv": "screening.csv",
+  "prisma_flow": "prisma.json",
+  "quality_appraisal": "quality_appraisal.json",
+  "evidence_matrix": "evidence_matrix.json",
+  "claims": "claims.json",
+  "synthesis": "synthesis.md",
+  "conflicts": "conflicts.json",
+  "gaps": "gaps.json",
+  "bounded_proposal": "bounded_proposal.json",
+  "report": "report.md",
+  "appendix": "appendix.json",
+  "case_id": "SYN-SLR-01",
+  "skill": {
+    "name": "systematic-literature-review",
+    "version": "1.0.0"
+  },
+  "status": "ok",
+  "summary": "Screened 7 records in two stages: 3 included (2 works), 1 maybe, 2 excluded at title/abstract, 1 excluded at full text; appraised 2 studies ({'high': 1, 'moderate': 1}); 3 grounded claims, 1 conflicts, 2 gaps, 3 constraints addressed.",
+  "research_question": "In adults with acute ischaemic stroke, does remote ischaemic conditioning reduce 90-day disability compared with sham or standard care?",
+  "counts": {
+    "schema_version": 1,
+    "case_id": "SYN-SLR-01",
+    "note": "PRISMA-style flow over the supplied finite snapshot only; no live database search was executed by this skill and no human double-screening is claimed.",
+    "records_identified": 7,
+    "records_duplicate_or_version_merged": 1,
+    "records_screened_title_abstract": 7,
+    "records_excluded_title_abstract": 2,
+    "records_advanced_to_fulltext": 5,
+    "records_assessed_fulltext": 5,
+    "records_excluded_fulltext": 1,
+    "records_included": 3,
+    "records_maybe": 1,
+    "works_included": 2,
+    "included_groups": [
+      "G004",
+      "G005"
+    ],
+    "title_abstract_exclusion_reasons": {
+      "E1": 2,
+      "not_primary": 1,
+      "wrong_population": 1
+    },
+    "fulltext_exclusion_reasons": {
+      "E1": 1,
+      "E2": 1,
+      "wrong_design": 1
+    },
+    "fulltext_decisions": {
+      "exclude": 1,
+      "include": 3,
+      "maybe": 1
+    },
+    "final_decisions": {
+      "exclude": 3,
+      "include": 3,
+      "maybe": 1
+    },
+    "merge_groups": 6,
+    "merged_groups": [
+      {
+        "group_id": "G004",
+        "canonical_record_id": "rct-1",
+        "member_record_ids": [
+          "rct-1",
+          "preprint-1"
+        ],
+        "members": [
+          {
+            "record_id": "rct-1",
+            "role": "primary",
+            "title": "Remote ischaemic conditioning after acute ischaemic stroke: a randomised sham-controlled trial",
+            "type": "journal-article",
+            "year": 2020
+          },
+          {
+            "record_id": "preprint-1",
+            "role": "preprint_version",
+            "title": "Remote ischaemic conditioning after acute ischaemic stroke: a randomised sham-controlled trial",
+            "type": "preprint",
+            "year": 2019
+          }
+        ],
+        "merge_basis": "identifiers + title/author/year rule"
+      }
+    ],
+    "ambiguities": []
+  },
+  "included_records": [
+    "rct-1",
+    "preprint-1",
+    "rct-2"
+  ],
+  "maybe_records": [
+    "noabs-1"
+  ],
+  "claim_ids": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "conflict_ids": [
+    "X1"
+  ],
+  "gap_ids": [
+    "P1",
+    "P2"
+  ],
+  "outputs": {
+    "protocol_json": "protocol.json",
+    "search_strategy_json": "search_strategy.json",
+    "screening_json": "screening.json",
+    "screening_csv": "screening.csv",
+    "prisma_json": "prisma.json",
+    "prisma_csv": "prisma.csv",
+    "quality_appraisal_json": "quality_appraisal.json",
+    "quality_appraisal_csv": "quality_appraisal.csv",
+    "evidence_matrix_json": "evidence_matrix.json",
+    "evidence_matrix_csv": "evidence_matrix.csv",
+    "claims_json": "claims.json",
+    "claims_csv": "claims.csv",
+    "synthesis_json": "synthesis.json",
+    "synthesis_md": "synthesis.md",
+    "conflicts_json": "conflicts.json",
+    "gaps_json": "gaps.json",
+    "bounded_proposal_json": "bounded_proposal.json",
+    "uncertainty_json": "uncertainty.json",
+    "audit_report_md": "audit_report.md",
+    "report_md": "report.md"
+  },
+  "output_contract_fields": [
+    {
+      "field": "protocol",
+      "target": "protocol.json",
+      "canonical": "protocol"
+    },
+    {
+      "field": "search_strategy",
+      "target": "search_strategy.json",
+      "canonical": "search_strategy"
+    },
+    {
+      "field": "screening_results",
+      "target": "screening.json",
+      "canonical": "screening"
+    },
+    {
+      "field": "screening_csv",
+      "target": "screening.csv",
+      "canonical": "screening"
+    },
+    {
+      "field": "prisma_flow",
+      "target": "prisma.json",
+      "canonical": "prisma"
+    },
+    {
+      "field": "quality_appraisal",
+      "target": "quality_appraisal.json",
+      "canonical": "quality_appraisal"
+    },
+    {
+      "field": "evidence_matrix",
+      "target": "evidence_matrix.json",
+      "canonical": "evidence_matrix"
+    },
+    {
+      "field": "claims",
+      "target": "claims.json",
+      "canonical": "claims"
+    },
+    {
+      "field": "synthesis",
+      "target": "synthesis.md",
+      "canonical": "synthesis"
+    },
+    {
+      "field": "conflicts",
+      "target": "conflicts.json",
+      "canonical": "conflicts"
+    },
+    {
+      "field": "gaps",
+      "target": "gaps.json",
+      "canonical": "gaps"
+    },
+    {
+      "field": "bounded_proposal",
+      "target": "bounded_proposal.json",
+      "canonical": "bounded_proposal"
+    },
+    {
+      "field": "report",
+      "target": "report.md",
+      "canonical": "audit_report"
+    },
+    {
+      "field": "appendix",
+      "target": "appendix.json",
+      "canonical": "(pointer)"
+    }
+  ],
+  "uncertainty": {
+    "records_maybe": [
+      "noabs-1"
+    ],
+    "unresolved_conflicts": [
+      "X1"
+    ],
+    "gaps": [
+      "P1",
+      "P2"
+    ],
+    "missing_metadata": [
+      {
+        "record_id": "noabs-1",
+        "missing": [
+          "abstract"
+        ]
+      }
+    ],
+    "scope": "Finite supplied snapshot only; no live database, no global recall, no human review, no fabricated evidence."
+  },
+  "sources": {
+    "case_file": "work/_selfcheck/input/case.json",
+    "input_files": [
+      {
+        "path": "case.json",
+        "sha256": "e3998b5f4309e62ddf35693dcd05693083c8af70852b84b8cedecc5a61625a88",
+        "blocks": 10
+      },
+      {
+        "path": "sources/rct-1.txt",
+        "sha256": "4a2cca2ae0e6761e50592d64b84598db928f15d71e550b43e7ba2080f5843462",
+        "blocks": 4
+      }
+    ],
+    "record_count": 7
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "protocol_version": "1.0",
+    "timestamp_utc": "2026-12-19T00:48:56Z",
+    "python": "3.14.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "scripts": [
+      "discover_input.py",
+      "extract_sources.py",
+      "make_analysis.py",
+      "build_slr.py",
+      "assemble_outputs.py"
+    ],
+    "analysis_file": "work/analysis.json",
+    "validation_ok": true,
+    "warnings": []
+  }
+}

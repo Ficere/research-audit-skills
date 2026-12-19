@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-LR-01",
+  "count": 2,
+  "items": [
+    {
+      "gap_id": "P1",
+      "theme_id": "T1",
+      "gap": "Long-term (>=12 months) head-to-head trials are inconsistent and no trial reports cardiovascular events, so the effect of time-restricted eating on cardiometabolic hard outcomes cannot be determined.",
+      "kind": "inconsistent",
+      "what_would_fill": "A >=12-month randomised trial comparing time-restricted eating with daily caloric restriction and reporting cardiovascular events and adherence.",
+      "evidence_ids": [
+        "trial-1",
+        "null-1"
+      ]
+    },
+    {
+      "gap_id": "P2",
+      "theme_id": "T2",
+      "gap": "The HbA1c confidence interval reaches zero and continuous glucose monitoring/hypoglycaemia data are missing in adults with type 2 diabetes.",
+      "kind": "measurement_gap",
+      "what_would_fill": "A larger, longer randomised trial reporting continuous glucose monitoring metrics and hypoglycaemia events.",
+      "evidence_ids": [
+        "trial-2"
+      ]
+    }
+  ]
+}

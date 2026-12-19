@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SLR-01",
+  "execution": {
+    "live_search_executed": false,
+    "execution_status": "prospective protocol over supplied finite snapshot",
+    "candidate_sources": [
+      "search01",
+      "search02"
+    ],
+    "container_queries": [
+      {
+        "container": "search01",
+        "query": "(\"remote ischaemic conditioning\" OR \"remote ischemic preconditioning\") AND \"acute ischaemic stroke\" AND (randomised OR randomized)"
+      },
+      {
+        "container": "search02",
+        "query": "remote ischaemic conditioning stroke disability 90 days"
+      }
+    ],
+    "note": "Supplied query inputs were preserved verbatim; any query marked source=proposed is a protocol proposal, not an executed database query. No hit counts beyond the supplied records are claimed."
+  },
+  "supplied_queries": [
+    {
+      "query_id": "search01",
+      "query": "(\"remote ischaemic conditioning\" OR \"remote ischemic preconditioning\") AND \"acute ischaemic stroke\" AND (randomised OR randomized)",
+      "database": "OpenAlex",
+      "path": "searches[0]",
+      "fields": null,
+      "date_range": null,
+      "language": null,
+      "filters": null
+    },
+    {
+      "query_id": "search02",
+      "query": "remote ischaemic conditioning stroke disability 90 days",
+      "database": "PubMed",
+      "path": "searches[1]",
+      "fields": null,
+      "date_range": null,
+      "language": null,
+      "filters": null
+    }
+  ],
+  "protocol_queries": [
+    {
+      "query_id": "search01",
+      "database": "OpenAlex",
+      "query": "(\"remote ischaemic conditioning\" OR \"remote ischemic preconditioning\") AND \"acute ischaemic stroke\" AND (randomised OR randomized)",
+      "purpose": "supplied by case (preserved verbatim)",
+      "date_range": null,
+      "language": null,
+      "filters": null,
+      "source": "input"
+    },
+    {
+      "query_id": "search02",
+      "database": "PubMed",
+      "query": "remote ischaemic conditioning stroke disability 90 days",
+      "purpose": "supplied by case (preserved verbatim)",
+      "date_range": null,
+      "language": null,
+      "filters": null,
+      "source": "input"
+    },
+    {
+      "query_id": "P1",
+      "database": "PubMed",
+      "query": "(\"remote ischaemic conditioning\" OR RIPC) AND stroke AND (\"modified Rankin Scale\" OR 90-day disability) AND (sham OR \"standard care\")",
+      "purpose": "outcome- and comparator-anchored supplementary query to cover F3/F4",
+      "date_range": null,
+      "language": null,
+      "filters": null,
+      "source": "proposed"
+    }
+  ],
+  "databases": [
+    {
+      "name": "OpenAlex",
+      "why": "broad indexed coverage of stroke trials",
+      "fields": "title, abstract, fulltext",
+      "status": "supplied",
+      "limits": "no date limit"
+    },
+    {
+      "name": "PubMed",
+      "why": "curated biomedical index",
+      "fields": "title, abstract, MeSH",
+      "status": "supplied",
+      "limits": "no date limit"
+    }
+  ],
+  "limits": {
+    "date_range": "inception to 2026-12",
+    "language": "English",
+    "publication_types": "randomised controlled trials, protocols, reviews, animal studies",
+    "note": "no live execution; supplied snapshot only"
+  },
+  "concept_coverage": [
+    {
+      "facet_id": "F1",
+      "facet": "population",
+      "terms": [
+        "adults",
+        "acute ischaemic stroke",
+        "acute ischemic stroke"
+      ],
+      "terms_hit_in_queries": [
+        "acute ischaemic stroke"
+      ],
+      "covered": true
+    },
+    {
+      "facet_id": "F2",
+      "facet": "intervention",
+      "terms": [
+        "remote ischaemic conditioning",
+        "remote ischemic preconditioning",
+        "RIPC"
+      ],
+      "terms_hit_in_queries": [
+        "remote ischaemic conditioning",
+        "remote ischemic preconditioning",
+        "RIPC"
+      ],
+      "covered": true
+    },
+    {
+      "facet_id": "F3",
+      "facet": "comparator",
+      "terms": [
+        "sham",
+        "standard care"
+      ],
+      "terms_hit_in_queries": [
+        "sham",
+        "standard care"
+      ],
+      "covered": true
+    },
+    {
+      "facet_id": "F4",
+      "facet": "outcome",
+      "terms": [
+        "90-day disability",
+        "modified Rankin Scale",
+        "mRS"
+      ],
+      "terms_hit_in_queries": [
+        "90-day disability",
+        "modified Rankin Scale"
+      ],
+      "covered": true
+    },
+    {
+      "facet_id": "F5",
+      "facet": "design",
+      "terms": [
+        "randomised controlled trial",
+        "randomized"
+      ],
+      "terms_hit_in_queries": [
+        "randomized"
+      ],
+      "covered": true
+    }
+  ],
+  "gaps": [],
+  "rationale": "The two supplied query strings already cover population, intervention and design facets; a supplementary outcome-anchored query is proposed for reproducibility."
+}

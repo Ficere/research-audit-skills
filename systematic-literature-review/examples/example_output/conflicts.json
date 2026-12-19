@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SLR-01",
+  "count": 1,
+  "items": [
+    {
+      "conflict_id": "X1",
+      "claim_id": "C1",
+      "description": "The two randomised trials report opposite directions of effect on 90-day disability after remote ischaemic conditioning.",
+      "sides": [
+        {
+          "record_id": "rct-1",
+          "position": "benefit (common OR 1.42, CI excludes 1)",
+          "quote": "common odds ratio 1.42, 95% CI 1.05 to 1.92",
+          "found": true,
+          "locator": "sources/rct-1.txt#b0003"
+        },
+        {
+          "record_id": "rct-2",
+          "position": "no benefit (common OR 0.94, CI includes 1)",
+          "quote": "common odds ratio 0.94, 95% CI 0.72 to 1.23",
+          "found": true,
+          "locator": "title/abstract"
+        }
+      ],
+      "unresolved": true,
+      "explanation": "Differences in setting (single-centre sham vs multicentre standard care), sample size and comparator may explain part of the discrepancy, but the supplied sources cannot test this.",
+      "data_needed": "Individual patient data or a larger multicentre trial with a sham control and prespecified subgroup analysis."
+    }
+  ]
+}

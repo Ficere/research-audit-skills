@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SLR-01",
+  "research_question": "In adults with acute ischaemic stroke, does remote ischaemic conditioning reduce 90-day disability compared with sham or standard care?",
+  "schema": {
+    "ta_decision": [
+      "include",
+      "maybe",
+      "exclude"
+    ],
+    "ft_decision": [
+      "",
+      "include",
+      "maybe",
+      "exclude"
+    ],
+    "reason_codes": [
+      "abstract_only_unverifiable",
+      "conflict",
+      "date",
+      "duplicate",
+      "in_scope",
+      "included_via_ft",
+      "language",
+      "no_abstract",
+      "no_fulltext",
+      "no_outcome",
+      "not_primary",
+      "not_retrieved",
+      "other",
+      "out_of_scope",
+      "superseded_version",
+      "wrong_comparator",
+      "wrong_design",
+      "wrong_intervention",
+      "wrong_outcome",
+      "wrong_population",
+      "wrong_setting"
+    ],
+    "clause_ids": [
+      "I1",
+      "I2",
+      "I3",
+      "E1",
+      "E2"
+    ]
+  },
+  "policy": {
+    "two_stage": "title/abstract -> full text; full-text decision overrides when present",
+    "screening_order": "title/abstract -> full text; duplicates/versions merged before counting",
+    "conflict_policy": "Hard exclusion clauses (E1/E2) override inclusion clauses; if a record meets I1-I3 but an exclusion applies, it is excluded with the exclusion clause id. Ambiguous records stay maybe pending full text.",
+    "duplicate_rule": "DOI/arXiv/PMID or title+author/year match merged into one work for counting; all records still screened"
+  },
+  "counts": {
+    "schema_version": 1,
+    "case_id": "SYN-SLR-01",
+    "note": "PRISMA-style flow over the supplied finite snapshot only; no live database search was executed by this skill and no human double-screening is claimed.",
+    "records_identified": 7,
+    "records_duplicate_or_version_merged": 1,
+    "records_screened_title_abstract": 7,
+    "records_excluded_title_abstract": 2,
+    "records_advanced_to_fulltext": 5,
+    "records_assessed_fulltext": 5,
+    "records_excluded_fulltext": 1,
+    "records_included": 3,
+    "records_maybe": 1,
+    "works_included": 2,
+    "included_groups": [
+      "G004",
+      "G005"
+    ],
+    "title_abstract_exclusion_reasons": {
+      "E1": 2,
+      "not_primary": 1,
+      "wrong_population": 1
+    },
+    "fulltext_exclusion_reasons": {
+      "E1": 1,
+      "E2": 1,
+      "wrong_design": 1
+    },
+    "fulltext_decisions": {
+      "exclude": 1,
+      "include": 3,
+      "maybe": 1
+    },
+    "final_decisions": {
+      "exclude": 3,
+      "include": 3,
+      "maybe": 1
+    },
+    "merge_groups": 6,
+    "merged_groups": [
+      {
+        "group_id": "G004",
+        "canonical_record_id": "rct-1",
+        "member_record_ids": [
+          "rct-1",
+          "preprint-1"
+        ],
+        "members": [
+          {
+            "record_id": "rct-1",
+            "role": "primary",
+            "title": "Remote ischaemic conditioning after acute ischaemic stroke: a randomised sham-controlled trial",
+            "type": "journal-article",
+            "year": 2020
+          },
+          {
+            "record_id": "preprint-1",
+            "role": "preprint_version",
+            "title": "Remote ischaemic conditioning after acute ischaemic stroke: a randomised sham-controlled trial",
+            "type": "preprint",
+            "year": 2019
+          }
+        ],
+        "merge_basis": "identifiers + title/author/year rule"
+      }
+    ],
+    "ambiguities": []
+  },
+  "records": [
+    {
+      "record_id": "rct-1",
+      "title": "Remote ischaemic conditioning after acute ischaemic stroke: a randomised sham-controlled trial",
+      "year": 2020,
+      "venue": "Stroke Trials",
+      "publication_type": "journal-article",
+      "doi": "10.1000/slr.example.001",
+      "container": "search01",
+      "ta_decision": "include",
+      "ta_reason_codes": [
+        "in_scope"
+      ],
+      "ta_reason": "Adults with acute ischaemic stroke randomised to remote ischaemic conditioning or sham with 90-day modified Rankin Scale.",
+      "ta_evidence": {
+        "quote": "We randomly assigned 540 adults with acute ischaemic stroke to remote ischaemic conditioning or sham.",
+        "found": true,
+        "match_mode": "raw",
+        "locator": "sources/rct-1.txt#b0002"
+      },
+      "ft_decision": "include",
+      "ft_reason_codes": [
+        "included_via_ft"
+      ],
+      "ft_reason": "Full text confirms adequate allocation concealment, 90-day mRS and a randomised sham control.",
+      "ft_evidence": {
+        "quote": "The trial was single-centre and allocation concealment was adequate.",
+        "found": true,
+        "match_mode": "raw",
+        "locator": "sources/rct-1.txt#b0002"
+      },
+      "final_decision": "include",
+      "source_location": "searches[0].results",
+      "flags": [],
+      "missing_metadata": [],
+      "merge_group": "G004",
+      "is_canonical": true
+    },
+    {
+      "record_id": "preprint-1",
+      "title": "Remote ischaemic conditioning after acute ischaemic stroke: a randomised sham-controlled trial",
+      "year": 2019,
+      "venue": "medRxiv",
+      "publication_type": "preprint",
+      "doi": "10.1000/slr.example.001",
+      "container": "search01",
+      "ta_decision": "include",
+      "ta_reason_codes": [
+        "duplicate"
+      ],
+      "ta_reason": "Preprint version of rct-1 (same title, DOI, authors and results); same randomised trial.",
+      "ta_evidence": {
+        "quote": "We randomly assigned 540 adults with acute ischaemic stroke to remote ischaemic conditioning or sham.",
+        "found": true,
+        "match_mode": "raw",
+        "locator": "sources/rct-1.txt#b0002"
+      },
+      "ft_decision": "include",
+      "ft_reason_codes": [
+        "duplicate",
+        "included_via_ft"
+      ],
+      "ft_reason": "Same work as rct-1; merged into one group and not counted twice.",
+      "ft_evidence": {
+        "quote": "At 90 days, the modified Rankin Scale score was lower (common odds ratio 1.42, 95% CI 1.05 to 1.92).",
+        "found": true,
+        "match_mode": "raw",
+        "locator": "title/abstract"
+      },
+      "final_decision": "include",
+      "source_location": "searches[0].results",
+      "flags": [],
+      "missing_metadata": [],
+      "merge_group": "G004",
+      "is_canonical": false
+    },
+    {
+      "record_id": "rct-2",
+      "title": "Remote ischaemic conditioning in acute ischaemic stroke: a multicentre randomised trial",
+      "year": 2023,
+      "venue": "Neurology Evidence",
+      "publication_type": "journal-article",
+      "doi": "10.1000/slr.example.002",
+      "container": "search01",
+      "ta_decision": "include",
+      "ta_reason_codes": [
+        "in_scope"
+      ],
+      "ta_reason": "Multicentre randomised trial in adults with acute ischaemic stroke reporting 90-day modified Rankin Scale.",
+      "ta_evidence": {
+        "quote": "In this multicentre randomised trial, 1200 adults with acute ischaemic stroke received remote ischaemic conditioning or standard care.",
+        "found": true,
+        "match_mode": "raw",
+        "locator": "title/abstract"
+      },
+      "ft_decision": "include",
+      "ft_reason_codes": [
+        "included_via_ft"
+      ],
+      "ft_reason": "Full text confirms adult acute ischaemic stroke population, randomised comparison and 90-day mRS outcome.",
+      "ft_evidence": {
+        "quote": "At 90 days there was no significant difference in the modified Rankin Scale (common odds ratio 0.94, 95% CI 0.72 to 1.23).",
+        "found": true,
+        "match_mode": "raw",
+        "locator": "title/abstract"
+      },
+      "final_decision": "include",
+      "source_location": "searches[0].results",
+      "flags": [],
+      "missing_metadata": [],
+      "merge_group": "G005",
+      "is_canonical": true
+    },
+    {
+      "record_id": "review-1",
+      "title": "Remote ischaemic conditioning for stroke: a narrative review",
+      "year": 2021,
+      "venue": "Review Journal",
+      "publication_type": "review",
+      "doi": "10.1000/slr.example.003",
+      "container": "search01",
+      "ta_decision": "exclude",
+      "ta_reason_codes": [
+        "E1",
+        "not_primary"
+      ],
+      "ta_reason": "Narrative review, not a primary randomised trial; no patient-level effect estimate or 90-day disability outcome.",
+      "ta_evidence": {
+        "quote": "This narrative review summarises preclinical and clinical studies of remote ischaemic conditioning in stroke",
+        "found": true,
+        "match_mode": "raw",
+        "locator": "title/abstract"
+      },
+      "ft_decision": "",
+      "ft_reason_codes": [],
+      "ft_reason": "",
+      "ft_evidence": null,
+      "final_decision": "exclude",
+      "source_location": "searches[0].results",
+      "flags": [],
+      "missing_metadata": [],
+      "merge_group": "G006",
+      "is_canonical": true
+    },
+    {
+      "record_id": "animal-1",
+      "title": "Remote ischaemic conditioning reduces infarct volume in a rat model of stroke",
+      "year": 2018,
+      "venue": "Animal Stroke Models",
+      "publication_type": "journal-article",
+      "doi": "10.1000/slr.example.004",
+      "container": "search01",
+      "ta_decision": "exclude",
+      "ta_reason_codes": [
+        "E1",
+        "wrong_population"
+      ],
+      "ta_reason": "Rat model of stroke, not adults with acute ischaemic stroke; no human participants or disability outcome.",
+      "ta_evidence": {
+        "quote": "In male Sprague-Dawley rats subjected to middle cerebral artery occlusion, remote ischaemic conditioning reduced infarct volume by 31% compared with sham.",
+        "found": true,
+        "match_mode": "raw",
+        "locator": "title/abstract"
+      },
+      "ft_decision": "",
+      "ft_reason_codes": [],
+      "ft_reason": "",
+      "ft_evidence": null,
+      "final_decision": "exclude",
+      "source_location": "searches[0].results",
+      "flags": [],
+      "missing_metadata": [],
+      "merge_group": "G001",
+      "is_canonical": true
+    },
+    {
+      "record_id": "case-1",
+      "title": "Remote ischaemic conditioning for acute ischaemic stroke: a single-centre case series",
+      "year": 2017,
+      "venue": "Case Reports",
+      "publication_type": "journal-article",
+      "doi": "10.1000/slr.example.005",
+      "container": "search02",
+      "ta_decision": "include",
+      "ta_reason_codes": [
+        "in_scope"
+      ],
+      "ta_reason": "Title/abstract mention adults with acute ischaemic stroke receiving remote ischaemic conditioning; design and control need full-text check.",
+      "ta_evidence": {
+        "quote": "We report five adults with acute ischaemic stroke who received remote ischaemic conditioning.",
+        "found": true,
+        "match_mode": "raw",
+        "locator": "title/abstract"
+      },
+      "ft_decision": "exclude",
+      "ft_reason_codes": [
+        "E1",
+        "wrong_design",
+        "E2"
+      ],
+      "ft_reason": "Single-centre case series of five patients without a control group and with no comparator-based 90-day disability result.",
+      "ft_evidence": {
+        "quote": "no control group was included and disability was not compared.",
+        "found": true,
+        "match_mode": "raw",
+        "locator": "title/abstract"
+      },
+      "final_decision": "exclude",
+      "source_location": "searches[1].results",
+      "flags": [],
+      "missing_metadata": [],
+      "merge_group": "G002",
+      "is_canonical": true
+    },
+    {
+      "record_id": "noabs-1",
+      "title": "Remote ischaemic conditioning in acute ischaemic stroke: protocol for a pilot randomised study",
+      "year": 2022,
+      "venue": "Trials",
+      "publication_type": "journal-article",
+      "doi": "10.1000/slr.example.006",
+      "container": "search02",
+      "ta_decision": "maybe",
+      "ta_reason_codes": [
+        "no_abstract",
+        "E1"
+      ],
+      "ta_reason": "No abstract supplied; title says protocol for a pilot randomised study, so results and eligibility cannot be verified without full text.",
+      "ta_evidence": null,
+      "ft_decision": "maybe",
+      "ft_reason_codes": [
+        "no_abstract",
+        "abstract_only_unverifiable"
+      ],
+      "ft_reason": "Full text not available in the snapshot; design/protocol status ambiguous, so it remains pending human review (excluded from synthesis).",
+      "ft_evidence": null,
+      "final_decision": "maybe",
+      "source_location": "searches[1].results",
+      "flags": [],
+      "missing_metadata": [
+        "abstract"
+      ],
+      "merge_group": "G003",
+      "is_canonical": true
+    }
+  ]
+}

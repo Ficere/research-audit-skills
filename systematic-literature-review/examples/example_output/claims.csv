@@ -1,0 +1,4 @@
+claim_id,subquestion,type,strength,stance,claim,evidence_record_ids,evidence_ids,contradicting_record_ids,appraisal_levels
+C1,Q1,inference,weak,mixed,"Remote ischaemic conditioning may improve 90-day disability after acute ischaemic stroke in adults, but the direction of effect is inconsistent across the two included randomised trials.","[""rct-1""]","[""E1""]","[""rct-2""]","{""rct-1"": ""high""}"
+C2,Q1,fact,moderate,supports,"Both included trials enrolled adults with acute ischaemic stroke and measured 90-day modified Rankin Scale, so the population and outcome match the review question.","[""rct-1"", ""rct-2""]","[""E1"", ""E2""]",[],"{""rct-1"": ""high"", ""rct-2"": ""moderate""}"
+C3,Q2,inference,weak,supports,"The two trials differ in setting and comparator (single-centre sham versus multicentre standard care), which limits pooling without individual-patient data.","[""rct-1"", ""rct-2""]","[""E1"", ""E2""]",[],"{""rct-1"": ""high"", ""rct-2"": ""moderate""}"

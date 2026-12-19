@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-LR-01",
+  "note": "Themes were induced from the included works' methods/objects/findings (not a generic background/methods/challenges/future framework). Overlaps are declared.",
+  "induction_basis": "membership from screening decisions + evidence table fields; each theme has a definition, inclusion rule, boundary note and overlap declaration",
+  "themes": [
+    {
+      "theme_id": "T1",
+      "name": "Weight change with time-restricted eating in adults with obesity",
+      "definition": "Trials in adults with obesity reporting body weight change under time-restricted eating compared with usual care or daily caloric restriction, including short-term and 12-month follow-up.",
+      "inclusion_rule": "Included human trial in adults with obesity with a weight or body-composition outcome under a time-restricted eating window.",
+      "boundary_note": "Excludes glycaemic-only trials in type 2 diabetes and mechanistic feeding studies without weight change outcomes.",
+      "member_records": [
+        "trial-1",
+        "preprint-1",
+        "null-1"
+      ],
+      "subthemes": [
+        "short-term weight loss (12 weeks)",
+        "longer-term comparison with caloric restriction (12 months)"
+      ],
+      "overlaps_with": [],
+      "is_generic_framework_label": false,
+      "n_records": 3,
+      "n_evidence_rows": 2,
+      "evidence_strength_counts": {
+        "moderate": 2
+      }
+    },
+    {
+      "theme_id": "T2",
+      "name": "Glycaemic control in adults with type 2 diabetes",
+      "definition": "Randomised trials in adults with type 2 diabetes reporting HbA1c or glucose outcomes under early time-restricted eating versus standard dietary advice.",
+      "inclusion_rule": "Included human trial in adults with type 2 diabetes with an HbA1c or glucose outcome under an eating-window intervention.",
+      "boundary_note": "Excludes trials in adults with obesity without diabetes and mechanistic studies in non-diabetic adults.",
+      "member_records": [
+        "trial-2"
+      ],
+      "subthemes": [],
+      "overlaps_with": [],
+      "is_generic_framework_label": false,
+      "n_records": 1,
+      "n_evidence_rows": 1,
+      "evidence_strength_counts": {
+        "weak": 1
+      }
+    },
+    {
+      "theme_id": "T3",
+      "name": "Mechanistic evidence on hepatic insulin sensitivity",
+      "definition": "Mechanistic human feeding studies testing whether time-restricted eating changes hepatic insulin sensitivity independent of weight loss.",
+      "inclusion_rule": "Included human mechanistic feeding study reporting insulin sensitivity under an isocaloric time-restricted versus control eating window.",
+      "boundary_note": "Excludes clinical trials reporting only weight or HbA1c and excludes animal studies.",
+      "member_records": [
+        "mech-1"
+      ],
+      "subthemes": [],
+      "overlaps_with": [],
+      "is_generic_framework_label": false,
+      "n_records": 1,
+      "n_evidence_rows": 1,
+      "evidence_strength_counts": {
+        "moderate": 1
+      }
+    }
+  ],
+  "coverage": {
+    "included_work_ids": [
+      "mech-1",
+      "null-1",
+      "trial-1",
+      "trial-2"
+    ],
+    "covered_works": [
+      "mech-1",
+      "null-1",
+      "trial-1",
+      "trial-2"
+    ],
+    "uncovered": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "n_input_records": 8,
+  "n_groups": 7,
+  "n_merged_groups": 1,
+  "rules": [
+    "strong identifier match (DOI / arXiv / PMID / PMCID) -> same work",
+    "same normalised title AND compatible first author or year -> same work",
+    "same title but different first authors without shared identifier -> NOT merged; ambiguity queue",
+    "agent hint (version_of / duplicate_of) honoured only with title similarity >= 0.55 or shared identifier",
+    "canonical = peer-reviewed published version > preprint > more complete metadata > better source rank > record_id"
+  ],
+  "groups": [
+    {
+      "group_id": "G001",
+      "canonical_record_id": "bg-1",
+      "member_record_ids": [
+        "bg-1"
+      ],
+      "canonical": {
+        "title": "Global epidemiology of inflammatory bowel disease: a narrative review",
+        "year": 2021,
+        "publication_type": "review",
+        "doi": "10.1000/example.2021.020"
+      },
+      "members": [
+        {
+          "record_id": "bg-1",
+          "role": "primary",
+          "title": "Global epidemiology of inflammatory bowel disease: a narrative review",
+          "type": "review",
+          "year": 2021
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 3,
+      "group_decision": "include",
+      "group_tier": "background",
+      "group_score": 19.5,
+      "group_confidence": 0.7,
+      "rank_included": 3
+    },
+    {
+      "group_id": "G002",
+      "canonical_record_id": "cite-1",
+      "member_record_ids": [
+        "cite-1"
+      ],
+      "canonical": {
+        "title": "Diet, microbiota and mucosal immunity in ulcerative colitis: a review",
+        "year": 2019,
+        "publication_type": "review",
+        "doi": "10.1000/example.2019.060"
+      },
+      "members": [
+        {
+          "record_id": "cite-1",
+          "role": "primary",
+          "title": "Diet, microbiota and mucosal immunity in ulcerative colitis: a review",
+          "type": "review",
+          "year": 2019
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 6,
+      "group_decision": "exclude",
+      "group_tier": "none",
+      "group_score": 14.0,
+      "group_confidence": 0.8
+    },
+    {
+      "group_id": "G003",
+      "canonical_record_id": "conflict-1",
+      "member_record_ids": [
+        "conflict-1"
+      ],
+      "canonical": {
+        "title": "Faecal microbiota transplantation in adults with ulcerative colitis: a second randomised trial",
+        "year": 2024,
+        "publication_type": "journal-article",
+        "doi": "10.1000/example.2024.050"
+      },
+      "members": [
+        {
+          "record_id": "conflict-1",
+          "role": "primary",
+          "title": "Faecal microbiota transplantation in adults with ulcerative colitis: a second randomised trial",
+          "type": "journal-article",
+          "year": 2024
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 4,
+      "group_decision": "maybe",
+      "group_tier": "none",
+      "group_score": 83.75,
+      "group_confidence": 0.55
+    },
+    {
+      "group_id": "G004",
+      "canonical_record_id": "maybe-1",
+      "member_record_ids": [
+        "maybe-1"
+      ],
+      "canonical": {
+        "title": "Microbiota transfer in ulcerative colitis: a pilot randomised study",
+        "year": 2020,
+        "publication_type": "journal-article",
+        "doi": "10.1000/example.2020.040"
+      },
+      "members": [
+        {
+          "record_id": "maybe-1",
+          "role": "primary",
+          "title": "Microbiota transfer in ulcerative colitis: a pilot randomised study",
+          "type": "journal-article",
+          "year": 2020
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 5,
+      "group_decision": "maybe",
+      "group_tier": "none",
+      "group_score": 58.0,
+      "group_confidence": 0.4
+    },
+    {
+      "group_id": "G005",
+      "canonical_record_id": "method-1",
+      "member_record_ids": [
+        "method-1"
+      ],
+      "canonical": {
+        "title": "Reporting standards and risk-of-bias appraisal for trials of microbiota-directed therapies",
+        "year": 2022,
+        "publication_type": "journal-article",
+        "doi": "10.1000/example.2022.010"
+      },
+      "members": [
+        {
+          "record_id": "method-1",
+          "role": "primary",
+          "title": "Reporting standards and risk-of-bias appraisal for trials of microbiota-directed therapies",
+          "type": "journal-article",
+          "year": 2022
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 2,
+      "group_decision": "include",
+      "group_tier": "method",
+      "group_score": 60.0,
+      "group_confidence": 0.8,
+      "rank_included": 2
+    },
+    {
+      "group_id": "G006",
+      "canonical_record_id": "pub-1",
+      "member_record_ids": [
+        "pub-1",
+        "preprint-1"
+      ],
+      "canonical": {
+        "title": "Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial",
+        "year": 2024,
+        "publication_type": "journal-article",
+        "doi": "10.1000/example.2024.001"
+      },
+      "members": [
+        {
+          "record_id": "pub-1",
+          "role": "primary",
+          "title": "Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial",
+          "type": "journal-article",
+          "year": 2024
+        },
+        {
+          "record_id": "preprint-1",
+          "role": "preprint_version",
+          "title": "Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial",
+          "type": "preprint",
+          "year": 2023
+        }
+      ],
+      "merge_basis": "metadata identifiers + title/author/year rule",
+      "rank_all": 1,
+      "group_decision": "include",
+      "group_tier": "core",
+      "group_score": 99.75,
+      "group_confidence": 0.95,
+      "rank_included": 1
+    },
+    {
+      "group_id": "G007",
+      "canonical_record_id": "trap-1",
+      "member_record_ids": [
+        "trap-1"
+      ],
+      "canonical": {
+        "title": "Microbiota transplantation and remission in colitis: evidence from a mouse model",
+        "year": 2023,
+        "publication_type": "journal-article",
+        "doi": "10.1000/example.2023.030"
+      },
+      "members": [
+        {
+          "record_id": "trap-1",
+          "role": "primary",
+          "title": "Microbiota transplantation and remission in colitis: evidence from a mouse model",
+          "type": "journal-article",
+          "year": 2023
+        }
+      ],
+      "merge_basis": "singleton",
+      "rank_all": 7,
+      "group_decision": "exclude",
+      "group_tier": "none",
+      "group_score": 4.5,
+      "group_confidence": 0.9
+    }
+  ],
+  "ambiguities": []
+}

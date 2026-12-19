@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SLR-01",
+  "note": "PRISMA-style flow over the supplied finite snapshot only; no live database search was executed by this skill and no human double-screening is claimed.",
+  "records_identified": 7,
+  "records_duplicate_or_version_merged": 1,
+  "records_screened_title_abstract": 7,
+  "records_excluded_title_abstract": 2,
+  "records_advanced_to_fulltext": 5,
+  "records_assessed_fulltext": 5,
+  "records_excluded_fulltext": 1,
+  "records_included": 3,
+  "records_maybe": 1,
+  "works_included": 2,
+  "included_groups": [
+    "G004",
+    "G005"
+  ],
+  "title_abstract_exclusion_reasons": {
+    "E1": 2,
+    "not_primary": 1,
+    "wrong_population": 1
+  },
+  "fulltext_exclusion_reasons": {
+    "E1": 1,
+    "E2": 1,
+    "wrong_design": 1
+  },
+  "fulltext_decisions": {
+    "exclude": 1,
+    "include": 3,
+    "maybe": 1
+  },
+  "final_decisions": {
+    "exclude": 3,
+    "include": 3,
+    "maybe": 1
+  },
+  "merge_groups": 6,
+  "merged_groups": [
+    {
+      "group_id": "G004",
+      "canonical_record_id": "rct-1",
+      "member_record_ids": [
+        "rct-1",
+        "preprint-1"
+      ],
+      "members": [
+        {
+          "record_id": "rct-1",
+          "role": "primary",
+          "title": "Remote ischaemic conditioning after acute ischaemic stroke: a randomised sham-controlled trial",
+          "type": "journal-article",
+          "year": 2020
+        },
+        {
+          "record_id": "preprint-1",
+          "role": "preprint_version",
+          "title": "Remote ischaemic conditioning after acute ischaemic stroke: a randomised sham-controlled trial",
+          "type": "preprint",
+          "year": 2019
+        }
+      ],
+      "merge_basis": "identifiers + title/author/year rule"
+    }
+  ],
+  "ambiguities": []
+}

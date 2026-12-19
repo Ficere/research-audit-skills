@@ -1,0 +1,184 @@
+{
+  "screening_results": "screening.json",
+  "screening_table": "screening.csv",
+  "ranked_list": "ranking.json",
+  "evidence_log": "evidence_log.json",
+  "merge_log": "merge_report.json",
+  "conflict_queue": "conflicts.json",
+  "omission_notes": "omissions.json",
+  "report": "report.md",
+  "appendix": "appendix.json",
+  "case_id": "SYN-SELFCHECK-01",
+  "skill": {
+    "name": "literature-screening-ranking",
+    "version": "1.0.0"
+  },
+  "status": "ok",
+  "summary": "Screened all 8 input records: 4 include (2 core), 2 maybe, 2; ranked 7 groups with k=3; 1 merged groups; 1 conflict/review items.",
+  "research_question": "In adults with active ulcerative colitis, does faecal microbiota transplantation increase clinical remission compared with placebo or sham, in randomised controlled trials?",
+  "counts": {
+    "total_records": 8,
+    "by_decision": {
+      "include": 4,
+      "maybe": 2,
+      "exclude": 2
+    },
+    "by_tier": {
+      "core": 2,
+      "method": 1,
+      "background": 1,
+      "none": 4
+    },
+    "merged_groups": 1,
+    "needs_human_review": 1
+  },
+  "k": 3,
+  "ranked_ids": [
+    "pub-1",
+    "method-1",
+    "bg-1"
+  ],
+  "top_k": [
+    {
+      "rank": 1,
+      "canonical_record_id": "pub-1",
+      "group_id": "G006",
+      "score": 99.75,
+      "tier": "core",
+      "member_record_ids": [
+        "pub-1",
+        "preprint-1"
+      ]
+    },
+    {
+      "rank": 2,
+      "canonical_record_id": "method-1",
+      "group_id": "G005",
+      "score": 60.0,
+      "tier": "method",
+      "member_record_ids": [
+        "method-1"
+      ]
+    },
+    {
+      "rank": 3,
+      "canonical_record_id": "bg-1",
+      "group_id": "G001",
+      "score": 19.5,
+      "tier": "background",
+      "member_record_ids": [
+        "bg-1"
+      ]
+    }
+  ],
+  "outputs": {
+    "screening_json": "screening.json",
+    "screening_csv": "screening.csv",
+    "ranking_json": "ranking.json",
+    "ranking_csv": "ranking.csv",
+    "evidence_log_json": "evidence_log.json",
+    "merge_report_json": "merge_report.json",
+    "conflicts_json": "conflicts.json",
+    "omissions_json": "omissions.json",
+    "audit_report_md": "audit_report.md",
+    "report_md": "report.md"
+  },
+  "output_contract_fields": [
+    {
+      "field": "screening_results",
+      "target": "screening.json",
+      "canonical": "screening"
+    },
+    {
+      "field": "screening_table",
+      "target": "screening.csv",
+      "canonical": "screening"
+    },
+    {
+      "field": "ranked_list",
+      "target": "ranking.json",
+      "canonical": "ranking"
+    },
+    {
+      "field": "evidence_log",
+      "target": "evidence_log.json",
+      "canonical": "evidence_log"
+    },
+    {
+      "field": "merge_log",
+      "target": "merge_report.json",
+      "canonical": "merge_report"
+    },
+    {
+      "field": "conflict_queue",
+      "target": "conflicts.json",
+      "canonical": "conflicts"
+    },
+    {
+      "field": "omission_notes",
+      "target": "omissions.json",
+      "canonical": "omissions"
+    },
+    {
+      "field": "report",
+      "target": "report.md",
+      "canonical": "audit_report"
+    },
+    {
+      "field": "appendix",
+      "target": "appendix.json",
+      "canonical": "(pointer)"
+    }
+  ],
+  "uncertainty": {
+    "maybe_records": [
+      "maybe-1",
+      "conflict-1"
+    ],
+    "needs_human_review": [
+      "conflict-1"
+    ],
+    "missing_metadata_records": [
+      "maybe-1"
+    ],
+    "unresolved_version_links": [],
+    "scope": "finite supplied snapshot; no live database; no global recall; no fabricated human review"
+  },
+  "sources": {
+    "case_file": "work/_selfcheck/input/case.json",
+    "input_files": [
+      {
+        "path": "case.json",
+        "sha256": "7ad259fc418f5df2842982bb2deee4b08d45b2e32717f16ae8949317ea0edbc5",
+        "blocks": 8
+      },
+      {
+        "path": "sources/appraisal-guideline.md",
+        "sha256": "decbccd3cc8b6a5348e5753577cd274669636fcee292812526197bf8e8cc0e52",
+        "blocks": 2
+      },
+      {
+        "path": "sources/pub-1.txt",
+        "sha256": "6b69550793a7b8b730a6f4a8d4b8ff06b100530133305270e57c04765fbf3048",
+        "blocks": 3
+      }
+    ],
+    "record_count": 8
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "timestamp_utc": "2026-12-19T00:42:50Z",
+    "python": "3.14.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "scripts": [
+      "discover_input.py",
+      "extract_sources.py",
+      "make_worklist.py",
+      "screen_rank.py",
+      "assemble_outputs.py"
+    ],
+    "judgments_file": "work/judgments.jsonl",
+    "validation_ok": true,
+    "warnings": []
+  }
+}

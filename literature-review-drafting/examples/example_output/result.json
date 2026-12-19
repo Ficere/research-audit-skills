@@ -1,0 +1,207 @@
+{
+  "criteria": "criteria.json",
+  "screening_results": "screening.json",
+  "screening_csv": "screening.csv",
+  "themes": "themes.json",
+  "evidence_table": "evidence_table.json",
+  "evidence_csv": "evidence_table.csv",
+  "claims": "claims.json",
+  "paragraph_map": "paragraph_map.json",
+  "draft": "draft.md",
+  "conflicts": "conflicts.json",
+  "gaps": "gaps.json",
+  "report": "report.md",
+  "appendix": "appendix.json",
+  "case_id": "SYN-LR-01",
+  "skill": {
+    "name": "literature-review-drafting",
+    "version": "1.0.0"
+  },
+  "status": "ok",
+  "summary": "Screened 8 records: 5 included (4 works), 1 maybe, 2 excluded; induced 3 themes; 4 evidence rows; 5 grounded claims in 3 paragraphs; 1 conflicts; 2 gaps; rendered draft.md.",
+  "research_question": "In adults with obesity or type 2 diabetes, what are the effects of time-restricted eating on body weight, glycaemic control and cardiometabolic risk, and what mechanisms are supported by the supplied literature?",
+  "draft_title": "Time-restricted eating and cardiometabolic risk in adults: a structured review of the supplied evidence",
+  "counts": {
+    "records_screened": 8,
+    "include": 5,
+    "maybe": 1,
+    "exclude": 2,
+    "works_included": 4,
+    "included_work_ids": [
+      "mech-1",
+      "null-1",
+      "trial-1",
+      "trial-2"
+    ],
+    "duplicates_or_versions_merged": 1,
+    "merge_groups": 7,
+    "exclude_reason_counts": {
+      "E1": 2,
+      "not_primary": 1,
+      "wrong_population": 1
+    }
+  },
+  "included_work_ids": [
+    "mech-1",
+    "null-1",
+    "trial-1",
+    "trial-2"
+  ],
+  "theme_ids": [
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "claim_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "conflict_ids": [
+    "X1"
+  ],
+  "gap_ids": [
+    "P1",
+    "P2"
+  ],
+  "outputs": {
+    "criteria_json": "criteria.json",
+    "screening_json": "screening.json",
+    "screening_csv": "screening.csv",
+    "themes_json": "themes.json",
+    "themes_csv": "themes.csv",
+    "evidence_table_json": "evidence_table.json",
+    "evidence_table_csv": "evidence_table.csv",
+    "claims_json": "claims.json",
+    "claims_csv": "claims.csv",
+    "paragraph_map_json": "paragraph_map.json",
+    "conflicts_json": "conflicts.json",
+    "gaps_json": "gaps.json",
+    "uncertainty_json": "uncertainty.json",
+    "draft_md": "draft.md",
+    "audit_report_md": "audit_report.md",
+    "report_md": "report.md"
+  },
+  "output_contract_fields": [
+    {
+      "field": "criteria",
+      "target": "criteria.json",
+      "canonical": "criteria"
+    },
+    {
+      "field": "screening_results",
+      "target": "screening.json",
+      "canonical": "screening"
+    },
+    {
+      "field": "screening_csv",
+      "target": "screening.csv",
+      "canonical": "screening"
+    },
+    {
+      "field": "themes",
+      "target": "themes.json",
+      "canonical": "themes"
+    },
+    {
+      "field": "evidence_table",
+      "target": "evidence_table.json",
+      "canonical": "evidence_table"
+    },
+    {
+      "field": "evidence_csv",
+      "target": "evidence_table.csv",
+      "canonical": "evidence_table"
+    },
+    {
+      "field": "claims",
+      "target": "claims.json",
+      "canonical": "claims"
+    },
+    {
+      "field": "paragraph_map",
+      "target": "paragraph_map.json",
+      "canonical": "paragraph_map"
+    },
+    {
+      "field": "draft",
+      "target": "draft.md",
+      "canonical": "draft"
+    },
+    {
+      "field": "conflicts",
+      "target": "conflicts.json",
+      "canonical": "conflicts"
+    },
+    {
+      "field": "gaps",
+      "target": "gaps.json",
+      "canonical": "gaps"
+    },
+    {
+      "field": "report",
+      "target": "report.md",
+      "canonical": "audit_report"
+    },
+    {
+      "field": "appendix",
+      "target": "appendix.json",
+      "canonical": "(pointer)"
+    }
+  ],
+  "uncertainty": {
+    "records_maybe": [
+      "noabs-1"
+    ],
+    "unresolved_conflicts": [
+      "X1"
+    ],
+    "gaps": [
+      "P1",
+      "P2"
+    ],
+    "missing_metadata": [
+      {
+        "record_id": "noabs-1",
+        "missing": [
+          "abstract"
+        ]
+      }
+    ],
+    "scope": "Finite supplied literature set only; no live search, no global recall, no human review, no fabricated evidence."
+  },
+  "sources": {
+    "case_file": "work/_selfcheck/input/case.json",
+    "input_files": [
+      {
+        "path": "case.json",
+        "sha256": "5d524267ae111e88c9da80919323058733e6c2ff3d97e79fdacff31d5bf88cba",
+        "blocks": 9
+      },
+      {
+        "path": "sources/trial-1.txt",
+        "sha256": "d345b536854da46ce368ab9190858f32401b2e7cf9c341cbcc1f8f8283c58a82",
+        "blocks": 4
+      }
+    ],
+    "record_count": 8
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "timestamp_utc": "2026-12-19T00:53:23Z",
+    "python": "3.14.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "scripts": [
+      "discover_input.py",
+      "extract_sources.py",
+      "make_analysis.py",
+      "build_lr.py",
+      "assemble_outputs.py"
+    ],
+    "analysis_file": "work/analysis.json",
+    "validation_ok": true,
+    "warnings": []
+  }
+}

@@ -1,0 +1,11 @@
+stage,count
+records_identified,7
+records_duplicate_or_version_merged,1
+records_screened_title_abstract,7
+records_excluded_title_abstract,2
+records_advanced_to_fulltext,5
+records_assessed_fulltext,5
+records_excluded_fulltext,1
+records_included,3
+works_included,2
+records_maybe,1

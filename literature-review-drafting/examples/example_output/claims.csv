@@ -1,0 +1,6 @@
+claim_id,paragraph_id,theme_id,type,strength,stance,claim,evidence_record_ids,evidence_ids,contradicting_record_ids,evidence_strength_summary
+C1,P1,T1,inference,weak,mixed,"Time-restricted eating may reduce body weight over 12 weeks in adults with obesity compared with usual care, but the difference is not consistent with longer-term comparisons against daily caloric restriction.","[""trial-1""]","[""E1""]","[""null-1""]","{""moderate"": 1}"
+C2,P1,T1,fact,moderate,supports,"In adults with obesity, a 12-month randomised trial found no significant weight difference between time-restricted eating and daily caloric restriction.","[""null-1""]","[""E2""]",[],"{""moderate"": 1}"
+C3,P1,T1,unknown,insufficient,neutral,Whether time-restricted eating reduces cardiovascular events in adults is unknown from the supplied literature.,[],[],[],{}
+C4,P2,T2,inference,weak,supports,"In adults with type 2 diabetes, early time-restricted eating may produce a small reduction in HbA1c compared with standard dietary advice, although the confidence interval reaches zero.","[""trial-2""]","[""E3""]",[],"{""weak"": 1}"
+C5,P3,T3,inference,weak,supports,Mechanistic human feeding studies suggest that time-restricted eating improves hepatic insulin sensitivity independently of weight change.,"[""mech-1""]","[""E4""]",[],"{""moderate"": 1}"

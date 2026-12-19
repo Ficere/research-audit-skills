@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "case_id": "SYN-SELFCHECK-01",
+  "policy": "Conflicting supplied annotations/opinions and explicit agent review flags are escalated, never silently averaged. decision may stay 'maybe' pending human review; an 'include'/'exclude' override requires override_reason.",
+  "count": 1,
+  "items": [
+    {
+      "record_id": "conflict-1",
+      "title": "Faecal microbiota transplantation in adults with ulcerative colitis: a second randomised trial",
+      "container": "search09",
+      "flags": [],
+      "supplied_opinions": [
+        {
+          "reviewer": "R1",
+          "label": "include",
+          "note": "adult RCT, relevant population"
+        },
+        {
+          "reviewer": "R2",
+          "label": "exclude",
+          "note": "null result, out of scope"
+        }
+      ],
+      "conflict_detected": true,
+      "agent_decision": "maybe",
+      "agent_reason": "Relevant adult RCT with a null result; supplied reviewers disagree (include vs exclude) so it is escalated to human review instead of silently resolved.",
+      "needs_human_review": true,
+      "override_reason": "",
+      "queue": "human_review"
+    }
+  ]
+}

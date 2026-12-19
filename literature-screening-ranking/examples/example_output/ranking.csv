@@ -1,0 +1,8 @@
+rank_all,rank_included,group_id,canonical_record_id,group_decision,group_tier,group_score,group_confidence,member_record_ids,merge_basis,title,year,doi
+1,1,G006,pub-1,include,core,99.75,0.95,"[""pub-1"", ""preprint-1""]",metadata identifiers + title/author/year rule,Faecal microbiota transplantation for ulcerative colitis: a randomised sham-controlled trial,2024,10.1000/example.2024.001
+2,2,G005,method-1,include,method,60.0,0.8,"[""method-1""]",singleton,Reporting standards and risk-of-bias appraisal for trials of microbiota-directed therapies,2022,10.1000/example.2022.010
+3,3,G001,bg-1,include,background,19.5,0.7,"[""bg-1""]",singleton,Global epidemiology of inflammatory bowel disease: a narrative review,2021,10.1000/example.2021.020
+4,,G003,conflict-1,maybe,none,83.75,0.55,"[""conflict-1""]",singleton,Faecal microbiota transplantation in adults with ulcerative colitis: a second randomised trial,2024,10.1000/example.2024.050
+5,,G004,maybe-1,maybe,none,58.0,0.4,"[""maybe-1""]",singleton,Microbiota transfer in ulcerative colitis: a pilot randomised study,2020,10.1000/example.2020.040
+6,,G002,cite-1,exclude,none,14.0,0.8,"[""cite-1""]",singleton,"Diet, microbiota and mucosal immunity in ulcerative colitis: a review",2019,10.1000/example.2019.060
+7,,G007,trap-1,exclude,none,4.5,0.9,"[""trap-1""]",singleton,Microbiota transplantation and remission in colitis: evidence from a mouse model,2023,10.1000/example.2023.030
