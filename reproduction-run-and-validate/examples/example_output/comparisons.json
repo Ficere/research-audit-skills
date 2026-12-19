@@ -1,0 +1,118 @@
+{
+  "case_id": "SYN-REPRO-01",
+  "generated_at": "2026-12-19T00:42:12Z",
+  "comparisons": [
+    {
+      "comparison_id": "cmp_001",
+      "metric": "final_loss",
+      "unit": null,
+      "candidate_id": "A",
+      "run_id": "run_A",
+      "paper_value": 0.0316,
+      "paper_locator": "paper.md#b0018",
+      "observed": 0.031581549,
+      "delta": -1.8451e-05,
+      "rel_delta": -0.000583892405,
+      "tolerance": {
+        "raw": {
+          "abs": 0.005
+        },
+        "type": "abs",
+        "value": 0.005
+      },
+      "tolerance_type": "abs",
+      "tolerance_source": "case.json#claims[0].tolerance",
+      "predeclared": true,
+      "within_tolerance": true,
+      "status": "pass",
+      "note": null,
+      "abs_threshold": 0.005,
+      "rel_threshold": null
+    },
+    {
+      "comparison_id": "cmp_002",
+      "metric": "accuracy",
+      "unit": null,
+      "candidate_id": "A",
+      "run_id": "run_A",
+      "paper_value": 0.934,
+      "paper_locator": "paper.md#b0018",
+      "observed": 0.934209226,
+      "delta": 0.000209226,
+      "rel_delta": 0.000224010707,
+      "tolerance": {
+        "raw": {
+          "rel": 0.01
+        },
+        "type": "rel",
+        "value": 0.01
+      },
+      "tolerance_type": "rel",
+      "tolerance_source": "case.json#claims[1].tolerance",
+      "predeclared": true,
+      "within_tolerance": true,
+      "status": "pass",
+      "note": null,
+      "abs_threshold": null,
+      "rel_threshold": 0.01
+    },
+    {
+      "comparison_id": "cmp_003",
+      "metric": "final_loss",
+      "unit": null,
+      "candidate_id": "B",
+      "run_id": "run_B",
+      "paper_value": 0.0316,
+      "paper_locator": "paper.md#b0018",
+      "observed": 0.207909236,
+      "delta": 0.176309236,
+      "rel_delta": 5.579406202532,
+      "tolerance": {
+        "raw": {
+          "abs": 0.005
+        },
+        "type": "abs",
+        "value": 0.005
+      },
+      "tolerance_type": "abs",
+      "tolerance_source": "case.json#claims[0].tolerance",
+      "predeclared": true,
+      "within_tolerance": false,
+      "status": "fail",
+      "note": null,
+      "abs_threshold": 0.005,
+      "rel_threshold": null
+    },
+    {
+      "comparison_id": "cmp_004",
+      "metric": "accuracy",
+      "unit": null,
+      "candidate_id": "B",
+      "run_id": "run_B",
+      "paper_value": 0.934,
+      "paper_locator": "paper.md#b0018",
+      "observed": 0.846045382,
+      "delta": -0.087954618,
+      "rel_delta": -0.094169826552,
+      "tolerance": {
+        "raw": {
+          "rel": 0.01
+        },
+        "type": "rel",
+        "value": 0.01
+      },
+      "tolerance_type": "rel",
+      "tolerance_source": "case.json#claims[1].tolerance",
+      "predeclared": true,
+      "within_tolerance": false,
+      "status": "fail",
+      "note": null,
+      "abs_threshold": null,
+      "rel_threshold": 0.01
+    }
+  ],
+  "summary": {
+    "fail": 2,
+    "pass": 2
+  }
+}

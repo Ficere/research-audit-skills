@@ -1,0 +1,196 @@
+{
+  "case_id": "SYN-REPRO-01",
+  "status": "partial",
+  "generated_at": "2026-12-19T00:42:12Z",
+  "summary": {
+    "runs": 2,
+    "runs_ok": 2,
+    "comparisons": 4,
+    "pass": 2,
+    "fail": 2,
+    "unjudged": 0,
+    "verdicts": {
+      "A": "reproducible",
+      "B": "not_reproducible"
+    },
+    "attributions": 2,
+    "missing": [
+      "original author code repository (not provided; candidates are organizer-synthesized)",
+      "original data repository (not provided)"
+    ]
+  },
+  "verdicts": {
+    "A": {
+      "status": "reproducible",
+      "reasons": [
+        "Both metrics match the paper within the pre-declared tolerances using paper-declared parameters."
+      ]
+    },
+    "B": {
+      "status": "not_reproducible",
+      "reasons": [
+        "Both metrics fail; parameter default lr=0.05 vs paper lr=0.1 is evidence-linked.",
+        "Re-run with --lr 0.1 would separate parameter error from other causes."
+      ]
+    }
+  },
+  "comparisons_summary": {
+    "fail": 2,
+    "pass": 2
+  },
+  "attributions_summary": {
+    "total": 2,
+    "supported": 2,
+    "plausible": 0,
+    "unsupported": 0,
+    "categories": [
+      "parameter_discrepancy"
+    ]
+  },
+  "contract_fields": {
+    "reproduction_report": "reproduction_report.md",
+    "comparisons": "comparisons.json",
+    "attributions": "attributions.json",
+    "run_log": "run_log.json",
+    "provenance": "provenance.json",
+    "checklist": "checklist.json",
+    "result": "result.json"
+  },
+  "outputs": {
+    "attributions.json": {
+      "bytes": 1465,
+      "sha256": "061a225f17aaba50a88ee3939720f224518858b98839ed648c705c314e7c44f9"
+    },
+    "checklist.json": {
+      "bytes": 2494,
+      "sha256": "38274e3a3a03b577b83d39c706818937b2cd6fb0f44ee5dca5b5eacf17bf175c"
+    },
+    "comparisons.json": {
+      "bytes": 2903,
+      "sha256": "438fc185f73120f8fcac7b0bfad28d4ae3337eec6e4180144a2d4efa2524acfa"
+    },
+    "environment_snapshot.json": {
+      "bytes": 1566,
+      "sha256": "1701af8445d6e84c1e676a344c2cde3a9f9aed565573dce094a2a9694f3e7492"
+    },
+    "parameter_table.json": {
+      "bytes": 1195,
+      "sha256": "8ef186d99325c67df83b1e9fab2e45d76ec82ec459cfca5355d6d28ad4860bfb"
+    },
+    "provenance.json": {
+      "bytes": 6363,
+      "sha256": "a00e42ef3fd85596702a696aa633a8090f30b3a1121f176ce8eddb19e2023a43"
+    },
+    "reproduction_report.md": {
+      "bytes": 7524,
+      "sha256": "48c50f3d93316122b58dfdf1314c1ec9d3e8f0116dedf51e8a849fb5d6aa15f0"
+    },
+    "run_log.json": {
+      "bytes": 3046,
+      "sha256": "f005c526b8a0e8f7b57de432e61724f183ae8106abc3c6337388ba4beff40649"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "name": "paper.md",
+      "kind": "paper_excerpt",
+      "location": "paper.md",
+      "version": "provided copy",
+      "status": "present",
+      "evidence_ref": "paper.md#b0012"
+    },
+    {
+      "id": "S2",
+      "name": "candidate A",
+      "kind": "candidate_method",
+      "location": "candidates/candidate_a.py",
+      "version": "sha256:28b4843835aeb9b0",
+      "status": "present",
+      "evidence_ref": "candidates/candidate_a.py#L2"
+    },
+    {
+      "id": "S3",
+      "name": "candidate B",
+      "kind": "candidate_method",
+      "location": "candidates/candidate_b.py",
+      "version": "sha256:91bf3a3db29bed8b",
+      "status": "present",
+      "evidence_ref": "candidates/candidate_b.py#L2"
+    },
+    {
+      "id": "S4",
+      "name": "original author code repository",
+      "kind": "code",
+      "status": "missing",
+      "evidence_ref": "paper.md#b0020",
+      "notes": "not provided; candidates are organizer-synthesized"
+    },
+    {
+      "id": "S5",
+      "name": "original data repository",
+      "kind": "data",
+      "status": "missing",
+      "evidence_ref": "paper.md#b0020",
+      "notes": "not provided"
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "run_A",
+      "candidate_id": "A",
+      "status": "ok",
+      "exit_code": 0,
+      "duration_s": 0.021,
+      "command": [
+        "/Users/dp/.pixi/envs/python/bin/python3",
+        "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_A/stage/candidates/candidate_a.py"
+      ],
+      "stdout_file": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_A/stdout.txt",
+      "stderr_file": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_A/stderr.txt",
+      "observed_metrics": {
+        "final_loss": 0.031581549,
+        "accuracy": 0.934209226
+      }
+    },
+    {
+      "run_id": "run_B",
+      "candidate_id": "B",
+      "status": "ok",
+      "exit_code": 0,
+      "duration_s": 0.021,
+      "command": [
+        "/Users/dp/.pixi/envs/python/bin/python3",
+        "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_B/stage/candidates/candidate_b.py"
+      ],
+      "stdout_file": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_B/stdout.txt",
+      "stderr_file": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_B/stderr.txt",
+      "observed_metrics": {
+        "final_loss": 0.207909236,
+        "accuracy": 0.846045382
+      }
+    }
+  ],
+  "missing": [
+    "original author code repository (not provided; candidates are organizer-synthesized)",
+    "original data repository (not provided)"
+  ],
+  "limitations": [
+    "Synthetic self-check case; not an organizer case.",
+    "Candidate methods are re-implementations, not original author code.",
+    "本次只在当前运行环境执行了题包提供的材料/候选方法；隐藏案例、原始作者环境与外部仓库未在本地验证。",
+    "合成/组织方提供的试验不等同于原作者代码、物理实验或全量基准复现；结论仅限本包材料。"
+  ],
+  "checklist_summary": {
+    "materials_located": "warn",
+    "environment_recorded": "pass",
+    "parameters_recovered": "pass",
+    "methods_run": "pass",
+    "tolerance_predeclared": "pass",
+    "results_compared": "pass",
+    "differences_attributed": "pass",
+    "conclusion_graded": "pass",
+    "missing_registered": "pass",
+    "evidence_linked": "pass"
+  }
+}

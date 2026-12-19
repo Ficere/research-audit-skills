@@ -1,0 +1,51 @@
+{
+  "case_id": "SYN-REPRO-01",
+  "generated_at": "2026-12-19T00:42:12Z",
+  "attributions": [
+    {
+      "comparison_id": "cmp_003",
+      "candidate_id": "B",
+      "category": "parameter_discrepancy",
+      "claim": "candidate B's code default lr=0.05 conflicts with the paper-declared lr=0.1; the default run is therefore off-spec.",
+      "evidence_refs": [
+        "paper.md#b0016",
+        "candidates/candidate_b.py#L22"
+      ],
+      "confidence": "supported",
+      "next_check": "Re-run candidate B with --lr 0.1 and compare again under the same tolerances.",
+      "attribution_id": "att_001",
+      "auto": false
+    },
+    {
+      "comparison_id": "cmp_004",
+      "candidate_id": "B",
+      "category": "parameter_discrepancy",
+      "claim": "candidate B's code default lr=0.05 conflicts with the paper-declared lr=0.1; the default run is therefore off-spec.",
+      "evidence_refs": [
+        "paper.md#b0016",
+        "candidates/candidate_b.py#L22"
+      ],
+      "confidence": "supported",
+      "next_check": "Re-run candidate B with --lr 0.1 and compare again under the same tolerances.",
+      "attribution_id": "att_002",
+      "auto": false
+    }
+  ],
+  "by_comparison": {
+    "cmp_003": [
+      "parameter_discrepancy"
+    ],
+    "cmp_004": [
+      "parameter_discrepancy"
+    ]
+  },
+  "summary": {
+    "total": 2,
+    "supported": 2,
+    "plausible": 0,
+    "unsupported": 0,
+    "categories": [
+      "parameter_discrepancy"
+    ]
+  }
+}

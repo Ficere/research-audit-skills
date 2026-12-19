@@ -1,0 +1,103 @@
+{
+  "case_id": "SYN-REPRO-01",
+  "generated_at": "2026-12-19T00:42:12Z",
+  "items": [
+    {
+      "id": "materials_located",
+      "label": "材料与来源定位（含缺失登记）",
+      "status": "warn",
+      "evidence": [
+        "paper.md#b0012",
+        "candidates/candidate_a.py#L2",
+        "candidates/candidate_b.py#L2",
+        "paper.md#b0020",
+        "paper.md#b0020"
+      ]
+    },
+    {
+      "id": "environment_recorded",
+      "label": "环境快照与声明对照",
+      "status": "pass",
+      "evidence": [
+        "python 3.14.6"
+      ]
+    },
+    {
+      "id": "parameters_recovered",
+      "label": "参数复原（论文/代码默认/生效值）",
+      "status": "pass",
+      "evidence": [
+        "paper.md#b0016",
+        "paper.md#b0016",
+        "paper.md#b0016",
+        "paper.md#b0016"
+      ]
+    },
+    {
+      "id": "methods_run",
+      "label": "候选方法实际运行并留日志",
+      "status": "pass",
+      "evidence": [
+        "run_A",
+        "run_B"
+      ]
+    },
+    {
+      "id": "tolerance_predeclared",
+      "label": "事前容差（先声明后判定）",
+      "status": "pass",
+      "evidence": [
+        "case.json#claims[0].tolerance",
+        "case.json#claims[1].tolerance"
+      ]
+    },
+    {
+      "id": "results_compared",
+      "label": "结果比较（论文值 vs 实测）",
+      "status": "pass",
+      "evidence": [
+        "final_loss:pass",
+        "accuracy:pass",
+        "final_loss:fail",
+        "accuracy:fail"
+      ]
+    },
+    {
+      "id": "differences_attributed",
+      "label": "差异归因（证据链接）",
+      "status": "pass",
+      "evidence": [
+        "parameter_discrepancy"
+      ]
+    },
+    {
+      "id": "conclusion_graded",
+      "label": "分级复现结论（可复现/部分/不可/无法判断）",
+      "status": "pass",
+      "evidence": [
+        "A:reproducible",
+        "B:not_reproducible"
+      ]
+    },
+    {
+      "id": "missing_registered",
+      "label": "缺失/不可判断项显式登记",
+      "status": "pass",
+      "evidence": [
+        "original author code repository (not provided; candidates are organizer-synthesized)",
+        "original data repository (not provided)"
+      ]
+    },
+    {
+      "id": "evidence_linked",
+      "label": "结论可回到材料定位/运行记录",
+      "status": "pass",
+      "evidence": [
+        "paper.md#b0018",
+        "paper.md#b0018",
+        "paper.md#b0018",
+        "paper.md#b0018"
+      ]
+    }
+  ]
+}

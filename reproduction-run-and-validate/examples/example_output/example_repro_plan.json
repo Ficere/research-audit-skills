@@ -1,0 +1,242 @@
+{
+  "case_id": "SYN-REPRO-01",
+  "objective": "Run both synthetic candidates against the paper-reported final_loss/accuracy under pre-declared tolerances and attribute mismatches.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "paper.md",
+      "kind": "paper_excerpt",
+      "location": "paper.md",
+      "version": "provided copy",
+      "status": "present",
+      "evidence_ref": "paper.md#b0012"
+    },
+    {
+      "id": "S2",
+      "name": "candidate A",
+      "kind": "candidate_method",
+      "location": "candidates/candidate_a.py",
+      "version": "sha256:28b4843835aeb9b0",
+      "status": "present",
+      "evidence_ref": "candidates/candidate_a.py#L2"
+    },
+    {
+      "id": "S3",
+      "name": "candidate B",
+      "kind": "candidate_method",
+      "location": "candidates/candidate_b.py",
+      "version": "sha256:91bf3a3db29bed8b",
+      "status": "present",
+      "evidence_ref": "candidates/candidate_b.py#L2"
+    },
+    {
+      "id": "S4",
+      "name": "original author code repository",
+      "kind": "code",
+      "status": "missing",
+      "evidence_ref": "paper.md#b0020",
+      "notes": "not provided; candidates are organizer-synthesized"
+    },
+    {
+      "id": "S5",
+      "name": "original data repository",
+      "kind": "data",
+      "status": "missing",
+      "evidence_ref": "paper.md#b0020",
+      "notes": "not provided"
+    }
+  ],
+  "environment": {
+    "declared": {
+      "python": "3.x",
+      "precision": "float64"
+    },
+    "mismatches": []
+  },
+  "parameters": [
+    {
+      "name": "lr",
+      "candidate_id": "A",
+      "paper_value": 0.1,
+      "code_default": 0.1,
+      "effective_value": 0.1,
+      "origin": "paper_explicit",
+      "conflict": false,
+      "evidence_ref": "paper.md#b0016",
+      "code_locator": "candidates/candidate_a.py#L21"
+    },
+    {
+      "name": "lr",
+      "candidate_id": "B",
+      "paper_value": 0.1,
+      "code_default": 0.05,
+      "effective_value": 0.05,
+      "origin": "paper_explicit",
+      "conflict": true,
+      "evidence_ref": "paper.md#b0016",
+      "code_locator": "candidates/candidate_b.py#L22"
+    },
+    {
+      "name": "steps",
+      "candidate_id": null,
+      "paper_value": 8,
+      "code_default": 8,
+      "effective_value": 8,
+      "origin": "paper_explicit",
+      "conflict": false,
+      "evidence_ref": "paper.md#b0016"
+    },
+    {
+      "name": "seed",
+      "candidate_id": null,
+      "paper_value": 42,
+      "code_default": 42,
+      "effective_value": 42,
+      "origin": "paper_explicit",
+      "conflict": false,
+      "evidence_ref": "paper.md#b0016"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "A",
+      "name": "candidate A",
+      "entrypoint": "candidates/candidate_a.py",
+      "is_original_author_code": false,
+      "notes": "organizer-synthesized candidate",
+      "evidence_ref": "candidates/candidate_a.py#L2"
+    },
+    {
+      "candidate_id": "B",
+      "name": "candidate B",
+      "entrypoint": "candidates/candidate_b.py",
+      "is_original_author_code": false,
+      "notes": "organizer-synthesized candidate",
+      "evidence_ref": "candidates/candidate_b.py#L2"
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "run_A",
+      "candidate_id": "A",
+      "command": [
+        "/Users/dp/.pixi/envs/python/bin/python3",
+        "candidates/candidate_a.py"
+      ],
+      "cwd": "stage",
+      "seed": 42,
+      "timeout_s": 60
+    },
+    {
+      "run_id": "run_B",
+      "candidate_id": "B",
+      "command": [
+        "/Users/dp/.pixi/envs/python/bin/python3",
+        "candidates/candidate_b.py"
+      ],
+      "cwd": "stage",
+      "seed": 42,
+      "timeout_s": 60
+    }
+  ],
+  "metrics": [
+    {
+      "name": "final_loss",
+      "candidate_id": "A",
+      "paper_value": 0.0316,
+      "paper_locator": "paper.md#b0018",
+      "tolerance": {
+        "abs": 0.005
+      },
+      "tolerance_source": "case.json#claims[0].tolerance",
+      "predeclared": true,
+      "unit": null
+    },
+    {
+      "name": "accuracy",
+      "candidate_id": "A",
+      "paper_value": 0.934,
+      "paper_locator": "paper.md#b0018",
+      "tolerance": {
+        "rel": 0.01
+      },
+      "tolerance_source": "case.json#claims[1].tolerance",
+      "predeclared": true,
+      "unit": null
+    },
+    {
+      "name": "final_loss",
+      "candidate_id": "B",
+      "paper_value": 0.0316,
+      "paper_locator": "paper.md#b0018",
+      "tolerance": {
+        "abs": 0.005
+      },
+      "tolerance_source": "case.json#claims[0].tolerance",
+      "predeclared": true,
+      "unit": null
+    },
+    {
+      "name": "accuracy",
+      "candidate_id": "B",
+      "paper_value": 0.934,
+      "paper_locator": "paper.md#b0018",
+      "tolerance": {
+        "rel": 0.01
+      },
+      "tolerance_source": "case.json#claims[1].tolerance",
+      "predeclared": true,
+      "unit": null
+    }
+  ],
+  "attributions": [
+    {
+      "comparison_id": "cmp_003",
+      "candidate_id": "B",
+      "category": "parameter_discrepancy",
+      "claim": "candidate B's code default lr=0.05 conflicts with the paper-declared lr=0.1; the default run is therefore off-spec.",
+      "evidence_refs": [
+        "paper.md#b0016",
+        "candidates/candidate_b.py#L22"
+      ],
+      "confidence": "supported",
+      "next_check": "Re-run candidate B with --lr 0.1 and compare again under the same tolerances."
+    },
+    {
+      "comparison_id": "cmp_004",
+      "candidate_id": "B",
+      "category": "parameter_discrepancy",
+      "claim": "candidate B's code default lr=0.05 conflicts with the paper-declared lr=0.1; the default run is therefore off-spec.",
+      "evidence_refs": [
+        "paper.md#b0016",
+        "candidates/candidate_b.py#L22"
+      ],
+      "confidence": "supported",
+      "next_check": "Re-run candidate B with --lr 0.1 and compare again under the same tolerances."
+    }
+  ],
+  "verdicts": {
+    "A": {
+      "status": "reproducible",
+      "reasons": [
+        "Both metrics match the paper within the pre-declared tolerances using paper-declared parameters."
+      ]
+    },
+    "B": {
+      "status": "not_reproducible",
+      "reasons": [
+        "Both metrics fail; parameter default lr=0.05 vs paper lr=0.1 is evidence-linked.",
+        "Re-run with --lr 0.1 would separate parameter error from other causes."
+      ]
+    }
+  },
+  "missing": [
+    "original author code repository (not provided; candidates are organizer-synthesized)",
+    "original data repository (not provided)"
+  ],
+  "limitations": [
+    "Synthetic self-check case; not an organizer case.",
+    "Candidate methods are re-implementations, not original author code."
+  ],
+  "status": "partial"
+}

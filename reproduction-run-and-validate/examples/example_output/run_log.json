@@ -1,0 +1,92 @@
+{
+  "case_id": "SYN-REPRO-01",
+  "generated_at": "2026-12-19T00:42:12Z",
+  "runs": [
+    {
+      "run_id": "run_A",
+      "candidate_id": "A",
+      "command": [
+        "/Users/dp/.pixi/envs/python/bin/python3",
+        "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_A/stage/candidates/candidate_a.py"
+      ],
+      "cwd": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_A/stage",
+      "seed": 42,
+      "timeout_s": 60,
+      "started_at": null,
+      "duration_s": 0.021,
+      "exit_code": 0,
+      "status": "ok",
+      "timed_out": false,
+      "stdout_file": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_A/stdout.txt",
+      "stderr_file": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_A/stderr.txt",
+      "stdout_bytes": 53,
+      "stderr_bytes": 0,
+      "stdout_tail": "{\"final_loss\": 0.031581549, \"accuracy\": 0.934209226}\n",
+      "stderr_tail": "",
+      "artifacts": [],
+      "observed_metrics": {
+        "final_loss": 0.031581549,
+        "accuracy": 0.934209226
+      },
+      "metric_sources": [
+        {
+          "kind": "stdout_json",
+          "preview": "{\"final_loss\": 0.031581549, \"accuracy\": 0.934209226}"
+        }
+      ],
+      "env_overrides": {
+        "PYTHONHASHSEED": "42",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "MPLBACKEND": "Agg"
+      }
+    },
+    {
+      "run_id": "run_B",
+      "candidate_id": "B",
+      "command": [
+        "/Users/dp/.pixi/envs/python/bin/python3",
+        "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_B/stage/candidates/candidate_b.py"
+      ],
+      "cwd": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_B/stage",
+      "seed": 42,
+      "timeout_s": 60,
+      "started_at": null,
+      "duration_s": 0.021,
+      "exit_code": 0,
+      "status": "ok",
+      "timed_out": false,
+      "stdout_file": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_B/stdout.txt",
+      "stderr_file": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-da62e8d4/work/selfcheck/runs/run_B/stderr.txt",
+      "stdout_bytes": 53,
+      "stderr_bytes": 0,
+      "stdout_tail": "{\"final_loss\": 0.207909236, \"accuracy\": 0.846045382}\n",
+      "stderr_tail": "",
+      "artifacts": [],
+      "observed_metrics": {
+        "final_loss": 0.207909236,
+        "accuracy": 0.846045382
+      },
+      "metric_sources": [
+        {
+          "kind": "stdout_json",
+          "preview": "{\"final_loss\": 0.207909236, \"accuracy\": 0.846045382}"
+        }
+      ],
+      "env_overrides": {
+        "PYTHONHASHSEED": "42",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "MPLBACKEND": "Agg"
+      }
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "runs": 2,
+    "ok": 2,
+    "failed": 0
+  }
+}

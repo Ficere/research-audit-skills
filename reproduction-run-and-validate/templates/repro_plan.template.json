@@ -1,0 +1,38 @@
+{
+  "case_id": "REPLACE-WITH-CASE-ID",
+  "objective": "One sentence: which paper claim / numerical method is being run and judged.",
+  "sources": [
+    {"id": "S1", "name": "paper / appendix", "kind": "paper", "location": "paper.md",
+     "version": "provided copy", "status": "present", "evidence_ref": "paper.md#b0001", "notes": ""}
+  ],
+  "environment": {
+    "declared": {},
+    "mismatches": []
+  },
+  "parameters": [
+    {"name": "param", "candidate_id": null, "paper_value": null, "code_default": null,
+     "effective_value": null, "origin": "unresolved", "conflict": false,
+     "evidence_ref": "paper.md#b0001", "code_locator": "candidate.py#L1", "note": ""}
+  ],
+  "candidates": [
+    {"candidate_id": "A", "name": "candidate A", "entrypoint": "candidates/a.py",
+     "is_original_author_code": false, "notes": "organizer-synthesized candidate",
+     "evidence_ref": "candidates/a.py#L1"}
+  ],
+  "runs": [
+    {"run_id": "run_A", "candidate_id": "A", "command": ["python3", "candidates/a.py"],
+     "cwd": "stage", "seed": 0, "timeout_s": 120, "env": {}}
+  ],
+  "metrics": [
+    {"name": "metric_name", "candidate_id": "A", "unit": null,
+     "paper_value": null, "paper_locator": "paper.md#b0001",
+     "tolerance": {"abs": null}, "tolerance_source": "",
+     "predeclared": false, "note": "Fill only from an existing tolerance declaration"}
+  ],
+  "attributions": [],
+  "verdicts": {},
+  "acknowledged_unresolved": [],
+  "missing": [],
+  "limitations": [],
+  "status": "partial"
+}

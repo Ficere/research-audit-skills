@@ -1,0 +1,50 @@
+{
+  "case_id": "SYN-REPRO-01",
+  "generated_at": "2026-12-19T00:42:12Z",
+  "parameters": [
+    {
+      "name": "lr",
+      "paper_value": 0.1,
+      "code_default": 0.1,
+      "effective_value": 0.1,
+      "origin": "paper_explicit",
+      "conflict": false,
+      "evidence_ref": "paper.md#b0016",
+      "code_locator": "candidates/candidate_a.py#L21",
+      "note": null
+    },
+    {
+      "name": "lr",
+      "paper_value": 0.1,
+      "code_default": 0.05,
+      "effective_value": 0.05,
+      "origin": "paper_explicit",
+      "conflict": true,
+      "evidence_ref": "paper.md#b0016",
+      "code_locator": "candidates/candidate_b.py#L22",
+      "note": null
+    },
+    {
+      "name": "steps",
+      "paper_value": 8,
+      "code_default": 8,
+      "effective_value": 8,
+      "origin": "paper_explicit",
+      "conflict": false,
+      "evidence_ref": "paper.md#b0016",
+      "code_locator": null,
+      "note": null
+    },
+    {
+      "name": "seed",
+      "paper_value": 42,
+      "code_default": 42,
+      "effective_value": 42,
+      "origin": "paper_explicit",
+      "conflict": false,
+      "evidence_ref": "paper.md#b0016",
+      "code_locator": null,
+      "note": null
+    }
+  ]
+}

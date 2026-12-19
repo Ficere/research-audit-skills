@@ -1,0 +1,56 @@
+{
+  "case_id": "SYN-REPRO-01",
+  "paper": {
+    "title": "Synthetic Paper: Quadratic Minimization by Fixed-Step Gradient Descent",
+    "seed": 42,
+    "seed_locator": "paper.md#b0016"
+  },
+  "task": "Run both candidate methods, compare final_loss and accuracy against the paper values under the pre-declared tolerances, and attribute any mismatch with evidence.",
+  "claims": [
+    {
+      "metric": "final_loss",
+      "value": 0.0316,
+      "tolerance": {
+        "abs": 0.005
+      },
+      "tolerance_source": "case.json#claims[0].tolerance",
+      "paper_locator": "paper.md#b0018"
+    },
+    {
+      "metric": "accuracy",
+      "value": 0.934,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "tolerance_source": "case.json#claims[1].tolerance",
+      "paper_locator": "paper.md#b0018"
+    }
+  ],
+  "candidate_methods": [
+    {
+      "candidate_id": "A",
+      "entrypoint": "candidates/candidate_a.py",
+      "is_original_author_code": false,
+      "notes": "organizer-synthesized candidate; code default lr=0.1 matches paper"
+    },
+    {
+      "candidate_id": "B",
+      "entrypoint": "candidates/candidate_b.py",
+      "is_original_author_code": false,
+      "notes": "organizer-synthesized candidate; code default lr=0.05 conflicts with paper"
+    }
+  ],
+  "declared_environment": {
+    "python": "3.x",
+    "precision": "float64"
+  },
+  "output_contract": {
+    "reproduction_report": "reproduction_report.md",
+    "comparisons": "comparisons.json",
+    "attributions": "attributions.json",
+    "run_log": "run_log.json",
+    "provenance": "provenance.json",
+    "checklist": "checklist.json",
+    "result": "result.json"
+  }
+}

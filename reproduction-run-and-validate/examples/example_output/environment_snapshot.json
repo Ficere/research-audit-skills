@@ -1,0 +1,68 @@
+{
+  "case_id": "SYN-REPRO-01",
+  "generated_at": "2026-12-19T00:42:12Z",
+  "observed": {
+    "captured_at": "2026-12-19T00:42:12Z",
+    "python": {
+      "version": "3.14.6",
+      "executable": "/Users/dp/.pixi/envs/python/bin/python3",
+      "implementation": "CPython"
+    },
+    "platform": {
+      "system": "Darwin",
+      "release": "27.2.0",
+      "machine": "arm64",
+      "processor": "arm",
+      "mac_ver": "27.2.1"
+    },
+    "cpu_count": 10,
+    "gpu": null,
+    "tools": {
+      "python3": "/Users/dp/.pixi/envs/python/bin/python3",
+      "pip3": "/Users/dp/.local/bin/pip3",
+      "pdftotext": null,
+      "pandoc": null,
+      "Rscript": null,
+      "julia": null,
+      "octave": null,
+      "git": "/usr/bin/git"
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": null,
+      "pandas": null,
+      "scikit-learn": null,
+      "statsmodels": null,
+      "matplotlib": null,
+      "sympy": null,
+      "torch": null,
+      "jax": null,
+      "numba": null,
+      "pytest": null
+    },
+    "env": {
+      "PYTHONHASHSEED": null,
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "CUDA_VISIBLE_DEVICES": null,
+      "MPLBACKEND": null,
+      "LC_ALL": null,
+      "TZ": null
+    },
+    "git_commit": null,
+    "case_declarations": {
+      "declared_environment": {
+        "python": "3.x",
+        "precision": "float64"
+      },
+      "declared_tolerances": null,
+      "notes": []
+    }
+  },
+  "declared": {
+    "python": "3.x",
+    "precision": "float64"
+  },
+  "mismatches": []
+}
