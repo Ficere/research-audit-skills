@@ -1,0 +1,217 @@
+{
+  "generated_at": "2026-12-19T01:16:18Z",
+  "by_canonical": {
+    "": [
+      {
+        "seq": 1,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "",
+        "action": "source_collected",
+        "field": "",
+        "old_value": null,
+        "new_value": null,
+        "source": "sources/source_a_bibliography.json",
+        "detail": "sha256=dfb1d56a40d78b60f568276708309b07ca371854ae96508fa8bd220fe975e1d3; bytes=838"
+      },
+      {
+        "seq": 2,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "",
+        "action": "source_collected",
+        "field": "",
+        "old_value": null,
+        "new_value": null,
+        "source": "sources/source_b_table.csv",
+        "detail": "sha256=1f778d64e3399b877e655b844aa2af11e334256eb24aeb05e0619b92c19a21ca; bytes=639"
+      },
+      {
+        "seq": 3,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "",
+        "action": "source_collected",
+        "field": "",
+        "old_value": null,
+        "new_value": null,
+        "source": "sources/source_c_page.html",
+        "detail": "sha256=467708e3ac94e722cf6afe0a65d1ce26243d6e6b3de5e3272918d8b240c9a016; bytes=1264"
+      },
+      {
+        "seq": 11,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "",
+        "action": "aliases",
+        "field": "",
+        "old_value": null,
+        "new_value": null,
+        "source": "curation.json",
+        "detail": "23 aliases added into record_aliases"
+      },
+      {
+        "seq": 15,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "",
+        "action": "aliases",
+        "field": "",
+        "old_value": null,
+        "new_value": null,
+        "source": "curation.json",
+        "detail": "0 aliases added into record_aliases"
+      },
+      {
+        "seq": 18,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "",
+        "action": "aliases",
+        "field": "",
+        "old_value": null,
+        "new_value": null,
+        "source": "curation.json",
+        "detail": "0 aliases added into record_aliases"
+      }
+    ],
+    "R002": [
+      {
+        "seq": 4,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R002",
+        "action": "conflict_resolved",
+        "field": "title",
+        "old_value": "Conflicting title from target",
+        "new_value": "Graph Neural Networks for Molecular Property Prediction.",
+        "source": "S1-001,S2-001",
+        "detail": "record_overwrite"
+      },
+      {
+        "seq": 5,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R002",
+        "action": "conflict_resolved",
+        "field": "authors",
+        "old_value": "Old, Author",
+        "new_value": "Zhang, Wei; Liu, Yan",
+        "source": "S1-001,S2-001",
+        "detail": "record_overwrite"
+      },
+      {
+        "seq": 6,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R002",
+        "action": "conflict_resolved",
+        "field": "year",
+        "old_value": "2020",
+        "new_value": "2022",
+        "source": "S1-001,S2-001",
+        "detail": "record_overwrite"
+      },
+      {
+        "seq": 7,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R002",
+        "action": "conflict_resolved",
+        "field": "venue",
+        "old_value": "Target Journal",
+        "new_value": "Journal of Chemical Information and Modeling",
+        "source": "S1-001,S2-001",
+        "detail": "record_overwrite"
+      },
+      {
+        "seq": 8,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R002",
+        "action": "conflict_resolved",
+        "field": "abstract",
+        "old_value": "Existing target abstract",
+        "new_value": "We study message-passing graph neural networks for molecular property prediction.",
+        "source": "S1-001,S2-001",
+        "detail": "record_overwrite"
+      },
+      {
+        "seq": 9,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R002",
+        "action": "update",
+        "field": "title,authors,year,venue,abstract",
+        "old_value": null,
+        "new_value": "{\"title\": \"Graph Neural Networks for Molecular Property Prediction.\", \"authors\": \"Zhang, Wei; Liu, Yan\", \"year\": 2022, \"venue\": \"Journal of Chemical Information and Modeling\", \"abstract\": \"We study message-passing graph neural networks for molecular property prediction.\"}",
+        "source": "S1-001,S2-001",
+        "detail": "fields updated"
+      }
+    ],
+    "R004": [
+      {
+        "seq": 10,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R004",
+        "action": "insert",
+        "field": "",
+        "old_value": null,
+        "new_value": "{\"title\": \"Benchmarking graph neural networks in drug discovery\", \"authors\": \"Kumar, Amit\", \"year\": 2021, \"doi\": \"10.1039/d1sc00001a\", \"venue\": \"Chem Sci\", \"abstract\": \"A benchmark of graph neural network architectures.\", \"status\": \"migrated\", \"source\": \"S1\", \"created_at\": \"2026-12-19T01:16:18Z\", \"updated_at\": \"2026-12-19T01:16:18Z\"}",
+        "source": "S1-002",
+        "detail": "new record inserted"
+      }
+    ],
+    "R003": [
+      {
+        "seq": 12,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R003",
+        "action": "conflict_kept",
+        "field": "abstract",
+        "old_value": "Existing abstract",
+        "new_value": "Methods for causal inference in observational data.",
+        "source": "S1-003,S2-003",
+        "detail": "target value preserved"
+      },
+      {
+        "seq": 13,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R003",
+        "action": "noop",
+        "field": "",
+        "old_value": null,
+        "new_value": null,
+        "source": "S1-003,S2-003",
+        "detail": "already up to date"
+      }
+    ],
+    "R005": [
+      {
+        "seq": 14,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R005",
+        "action": "insert",
+        "field": "",
+        "old_value": null,
+        "new_value": "{\"title\": \"Deep learning for protein structure prediction\", \"authors\": \"Gamma, Delta\", \"year\": 2020, \"doi\": \"10.1038/s41586-020-0001-x\", \"venue\": \"Nature\", \"abstract\": \"Deep learning methods predict protein structure from sequence.\", \"status\": \"migrated\", \"source\": \"S2;S3\", \"created_at\": \"2026-12-19T01:16:18Z\", \"updated_at\": \"2026-12-19T01:16:18Z\"}",
+        "source": "S2-002,S3-002,S3-003",
+        "detail": "new record inserted"
+      }
+    ],
+    "R006": [
+      {
+        "seq": 16,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R006",
+        "action": "insert",
+        "field": "",
+        "old_value": null,
+        "new_value": "{\"title\": \"Graph neural networks for molecular property prediction\", \"authors\": \"Chen, Mei\", \"year\": 2018, \"doi\": \"10.5555/old.2018.1\", \"venue\": \"Workshop on Graph Learning\", \"abstract\": \"An early workshop paper with a similar title.\", \"status\": \"migrated\", \"source\": \"S3\", \"created_at\": \"2026-12-19T01:16:18Z\", \"updated_at\": \"2026-12-19T01:16:18Z\"}",
+        "source": "S3-001",
+        "detail": "new record inserted"
+      }
+    ],
+    "R007": [
+      {
+        "seq": 17,
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R007",
+        "action": "insert",
+        "field": "",
+        "old_value": null,
+        "new_value": "{\"title\": \"Deep learning for protein structure predictions\", \"authors\": \"Gamma, Delta\", \"year\": 2020, \"doi\": \"10.1038/s41586-020-0001-y\", \"venue\": \"Nature\", \"abstract\": \"A near-duplicate title with a different DOI.\", \"status\": \"migrated\", \"source\": \"S3\", \"created_at\": \"2026-12-19T01:16:18Z\", \"updated_at\": \"2026-12-19T01:16:18Z\"}",
+        "source": "S3-004",
+        "detail": "new record inserted"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+article_title,creator,publication_year,DOI,journal,abstract
+Graph Neural Networks for Molecular Property Prediction.,Wei Zhang; Yan Liu,2022,https://doi.org/10.1021/acs.jcim.1c01234,Journal of Chemical Information and Modeling,Graph neural networks are evaluated on molecular property benchmarks.
+Deep learning for protein structure prediction,"Alpha, Beta; Gamma, Delta",2020,10.1038/s41586-020-0001-x,Nature,Deep learning methods predict protein structure from sequence.
+Causal inference for observational studies in epidemiology,John Smith,2019/03/15,10.1000/EPI.2019.001,Epidemiology,Causal inference methods and sensitivity analysis.

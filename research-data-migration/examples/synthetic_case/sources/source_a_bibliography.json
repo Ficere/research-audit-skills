@@ -1,0 +1,26 @@
+[
+  {
+    "Title": "Graph neural networks for molecular property prediction",
+    "Authors": "Zhang, Wei; Liu, Yan",
+    "Year": 2022,
+    "DOI": "10.1021/acs.jcim.1c01234",
+    "Journal": "J Chem Inf Model",
+    "Abstract": "We study message-passing graph neural networks for molecular property prediction."
+  },
+  {
+    "Title": "Benchmarking graph neural networks in drug discovery",
+    "Authors": "Kumar, Amit",
+    "Year": 2021,
+    "DOI": "10.1039/D1SC00001A",
+    "Journal": "Chem Sci",
+    "Abstract": "A benchmark of graph neural network architectures."
+  },
+  {
+    "Title": "Causal inference for observational studies in epidemiology",
+    "Authors": "Smith, John",
+    "Year": 2019,
+    "DOI": "10.1000/epi.2019.001",
+    "Journal": "Epidemiology",
+    "Abstract": "Methods for causal inference in observational data."
+  }
+]

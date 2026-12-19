@@ -1,0 +1,266 @@
+{
+  "generated_at": "2026-12-19T01:16:18Z",
+  "db": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-71c94fb7/work/selfcheck/input/target.sqlite",
+  "table": "records",
+  "pre": {
+    "rows": 3,
+    "db_sha256": "ed1b68b3a5cc5fc1f1155e14dce7b44b2a68bd5c635f6105e453485b976a998a"
+  },
+  "post": {
+    "rows": 7,
+    "db_sha256": "6f76884474593340987db2ffb0f9f824acae28cab0c4ab2817f5cadeea2981d5"
+  },
+  "operations": {
+    "inserted": 4,
+    "updated": 1,
+    "filled_fields": 0,
+    "noop": 1,
+    "conflict_kept": 1,
+    "conflict_resolved": 5,
+    "aliases_added": 23
+  },
+  "record_counts": {
+    "extracted_source_records": 10,
+    "canonical_records": 6,
+    "target_rows_after": 7,
+    "unique_dois": 7
+  },
+  "aliases": {
+    "rows": 23,
+    "orphans": []
+  },
+  "field_coverage": {
+    "source_fields": 11,
+    "mapped": 11,
+    "unmappable": 0
+  },
+  "checks": [
+    {
+      "id": "I01",
+      "name": "row_equation",
+      "ok": true,
+      "detail": "before=3 + inserted=4 == after=7"
+    },
+    {
+      "id": "I02",
+      "name": "all_canonical_records_present",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "id": "I03",
+      "name": "no_orphan_aliases",
+      "ok": true,
+      "detail": "orphans=[]"
+    },
+    {
+      "id": "I04",
+      "name": "no_duplicate_doi_in_target",
+      "ok": true,
+      "detail": "duplicate_dois={}"
+    },
+    {
+      "id": "I05",
+      "name": "source_copies_sha_match",
+      "ok": true,
+      "detail": "3 sources copied"
+    },
+    {
+      "id": "I06",
+      "name": "all_sources_extracted",
+      "ok": true,
+      "detail": "3/3 sources yielded records"
+    }
+  ],
+  "expected_differences": {
+    "new_records": 4,
+    "updated_records": 1,
+    "filled_fields": 0,
+    "resolved_conflicts": 5,
+    "note": "inserts/fills/resolved conflicts are expected; order-sensitive comparisons of full tables should sort by the id column"
+  },
+  "defects": [],
+  "status": "pass",
+  "expected_fields_sample": [
+    {
+      "canonical_id": "R002",
+      "field": "title",
+      "value": "Graph Neural Networks for Molecular Property Prediction."
+    },
+    {
+      "canonical_id": "R002",
+      "field": "authors",
+      "value": "Zhang, Wei; Liu, Yan"
+    },
+    {
+      "canonical_id": "R002",
+      "field": "year",
+      "value": 2022
+    },
+    {
+      "canonical_id": "R002",
+      "field": "doi",
+      "value": "10.1021/acs.jcim.1c01234"
+    },
+    {
+      "canonical_id": "R002",
+      "field": "venue",
+      "value": "Journal of Chemical Information and Modeling"
+    },
+    {
+      "canonical_id": "R002",
+      "field": "abstract",
+      "value": "We study message-passing graph neural networks for molecular property prediction."
+    },
+    {
+      "canonical_id": "R004",
+      "field": "title",
+      "value": "Benchmarking graph neural networks in drug discovery"
+    },
+    {
+      "canonical_id": "R004",
+      "field": "authors",
+      "value": "Kumar, Amit"
+    },
+    {
+      "canonical_id": "R004",
+      "field": "year",
+      "value": 2021
+    },
+    {
+      "canonical_id": "R004",
+      "field": "doi",
+      "value": "10.1039/d1sc00001a"
+    },
+    {
+      "canonical_id": "R004",
+      "field": "venue",
+      "value": "Chem Sci"
+    },
+    {
+      "canonical_id": "R004",
+      "field": "abstract",
+      "value": "A benchmark of graph neural network architectures."
+    },
+    {
+      "canonical_id": "R003",
+      "field": "title",
+      "value": "Causal inference for observational studies in epidemiology"
+    },
+    {
+      "canonical_id": "R003",
+      "field": "authors",
+      "value": "Smith, John"
+    },
+    {
+      "canonical_id": "R003",
+      "field": "year",
+      "value": 2019
+    },
+    {
+      "canonical_id": "R003",
+      "field": "doi",
+      "value": "10.1000/epi.2019.001"
+    },
+    {
+      "canonical_id": "R003",
+      "field": "venue",
+      "value": "Epidemiology"
+    },
+    {
+      "canonical_id": "R003",
+      "field": "abstract",
+      "value": "Methods for causal inference in observational data."
+    },
+    {
+      "canonical_id": "R005",
+      "field": "title",
+      "value": "Deep learning for protein structure prediction"
+    },
+    {
+      "canonical_id": "R005",
+      "field": "authors",
+      "value": "Gamma, Delta"
+    },
+    {
+      "canonical_id": "R005",
+      "field": "year",
+      "value": 2020
+    },
+    {
+      "canonical_id": "R005",
+      "field": "doi",
+      "value": "10.1038/s41586-020-0001-x"
+    },
+    {
+      "canonical_id": "R005",
+      "field": "venue",
+      "value": "Nature"
+    },
+    {
+      "canonical_id": "R005",
+      "field": "abstract",
+      "value": "Deep learning methods predict protein structure from sequence."
+    },
+    {
+      "canonical_id": "R006",
+      "field": "title",
+      "value": "Graph neural networks for molecular property prediction"
+    },
+    {
+      "canonical_id": "R006",
+      "field": "authors",
+      "value": "Chen, Mei"
+    },
+    {
+      "canonical_id": "R006",
+      "field": "year",
+      "value": 2018
+    },
+    {
+      "canonical_id": "R006",
+      "field": "doi",
+      "value": "10.5555/old.2018.1"
+    },
+    {
+      "canonical_id": "R006",
+      "field": "venue",
+      "value": "Workshop on Graph Learning"
+    },
+    {
+      "canonical_id": "R006",
+      "field": "abstract",
+      "value": "An early workshop paper with a similar title."
+    },
+    {
+      "canonical_id": "R007",
+      "field": "title",
+      "value": "Deep learning for protein structure predictions"
+    },
+    {
+      "canonical_id": "R007",
+      "field": "authors",
+      "value": "Gamma, Delta"
+    },
+    {
+      "canonical_id": "R007",
+      "field": "year",
+      "value": 2020
+    },
+    {
+      "canonical_id": "R007",
+      "field": "doi",
+      "value": "10.1038/s41586-020-0001-y"
+    },
+    {
+      "canonical_id": "R007",
+      "field": "venue",
+      "value": "Nature"
+    },
+    {
+      "canonical_id": "R007",
+      "field": "abstract",
+      "value": "A near-duplicate title with a different DOI."
+    }
+  ]
+}

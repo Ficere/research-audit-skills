@@ -1,0 +1,34 @@
+{
+  "copied": [
+    {
+      "source_id": "S1",
+      "input_path": "sources/source_a_bibliography.json",
+      "output_path": "sources/S1_source_a_bibliography.json",
+      "sha256": "dfb1d56a40d78b60f568276708309b07ca371854ae96508fa8bd220fe975e1d3",
+      "bytes": 838,
+      "copied": true,
+      "sha_matches": true,
+      "attribution": "source_a_bibliography.json"
+    },
+    {
+      "source_id": "S2",
+      "input_path": "sources/source_b_table.csv",
+      "output_path": "sources/S2_source_b_table.csv",
+      "sha256": "1f778d64e3399b877e655b844aa2af11e334256eb24aeb05e0619b92c19a21ca",
+      "bytes": 639,
+      "copied": true,
+      "sha_matches": true,
+      "attribution": "source_b_table.csv"
+    },
+    {
+      "source_id": "S3",
+      "input_path": "sources/source_c_page.html",
+      "output_path": "sources/S3_source_c_page.html",
+      "sha256": "467708e3ac94e722cf6afe0a65d1ce26243d6e6b3de5e3272918d8b240c9a016",
+      "bytes": 1264,
+      "copied": true,
+      "sha_matches": true,
+      "attribution": "source_c_page.html"
+    }
+  ]
+}

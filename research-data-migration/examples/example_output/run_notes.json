@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-19T01:16:18Z",
+  "skill": "research-data-collection-migration",
+  "skill_version": "1.0.0",
+  "python": "3.14.6",
+  "case_id": "SYN-MIG-001",
+  "status": "ok",
+  "extraction_warnings": [],
+  "limitations": [
+    "records extracted from unstructured text rely on 'field: value' heuristics; see extraction_report.json",
+    "timestamp/status/source auto-fill columns are listed in field_mapping.json",
+    "no network enrichment; only /input files and the provided SQLite target are used"
+  ],
+  "unresolved_conflicts": 1
+}

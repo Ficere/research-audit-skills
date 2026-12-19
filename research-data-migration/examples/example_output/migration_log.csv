@@ -1,0 +1,19 @@
+seq,ts,canonical_id,action,field,old_value,new_value,source,detail
+1,2026-12-19T01:16:18Z,,source_collected,,,,sources/source_a_bibliography.json,sha256=dfb1d56a40d78b60f568276708309b07ca371854ae96508fa8bd220fe975e1d3; bytes=838
+2,2026-12-19T01:16:18Z,,source_collected,,,,sources/source_b_table.csv,sha256=1f778d64e3399b877e655b844aa2af11e334256eb24aeb05e0619b92c19a21ca; bytes=639
+3,2026-12-19T01:16:18Z,,source_collected,,,,sources/source_c_page.html,sha256=467708e3ac94e722cf6afe0a65d1ce26243d6e6b3de5e3272918d8b240c9a016; bytes=1264
+4,2026-12-19T01:16:18Z,R002,conflict_resolved,title,Conflicting title from target,Graph Neural Networks for Molecular Property Prediction.,"S1-001,S2-001",record_overwrite
+5,2026-12-19T01:16:18Z,R002,conflict_resolved,authors,"Old, Author","Zhang, Wei; Liu, Yan","S1-001,S2-001",record_overwrite
+6,2026-12-19T01:16:18Z,R002,conflict_resolved,year,2020,2022,"S1-001,S2-001",record_overwrite
+7,2026-12-19T01:16:18Z,R002,conflict_resolved,venue,Target Journal,Journal of Chemical Information and Modeling,"S1-001,S2-001",record_overwrite
+8,2026-12-19T01:16:18Z,R002,conflict_resolved,abstract,Existing target abstract,We study message-passing graph neural networks for molecular property prediction.,"S1-001,S2-001",record_overwrite
+9,2026-12-19T01:16:18Z,R002,update,"title,authors,year,venue,abstract",,"{""title"": ""Graph Neural Networks for Molecular Property Prediction."", ""authors"": ""Zhang, Wei; Liu, Yan"", ""year"": 2022, ""venue"": ""Journal of Chemical Information and Modeling"", ""abstract"": ""We study message-passing graph neural networks for molecular property prediction.""}","S1-001,S2-001",fields updated
+10,2026-12-19T01:16:18Z,R004,insert,,,"{""title"": ""Benchmarking graph neural networks in drug discovery"", ""authors"": ""Kumar, Amit"", ""year"": 2021, ""doi"": ""10.1039/d1sc00001a"", ""venue"": ""Chem Sci"", ""abstract"": ""A benchmark of graph neural network architectures."", ""status"": ""migrated"", ""source"": ""S1"", ""created_at"": ""2026-12-19T01:16:18Z"", ""updated_at"": ""2026-12-19T01:16:18Z""}",S1-002,new record inserted
+11,2026-12-19T01:16:18Z,,aliases,,,,curation.json,23 aliases added into record_aliases
+12,2026-12-19T01:16:18Z,R003,conflict_kept,abstract,Existing abstract,Methods for causal inference in observational data.,"S1-003,S2-003",target value preserved
+13,2026-12-19T01:16:18Z,R003,noop,,,,"S1-003,S2-003",already up to date
+14,2026-12-19T01:16:18Z,R005,insert,,,"{""title"": ""Deep learning for protein structure prediction"", ""authors"": ""Gamma, Delta"", ""year"": 2020, ""doi"": ""10.1038/s41586-020-0001-x"", ""venue"": ""Nature"", ""abstract"": ""Deep learning methods predict protein structure from sequence."", ""status"": ""migrated"", ""source"": ""S2;S3"", ""created_at"": ""2026-12-19T01:16:18Z"", ""updated_at"": ""2026-12-19T01:16:18Z""}","S2-002,S3-002,S3-003",new record inserted
+15,2026-12-19T01:16:18Z,,aliases,,,,curation.json,0 aliases added into record_aliases
+16,2026-12-19T01:16:18Z,R006,insert,,,"{""title"": ""Graph neural networks for molecular property prediction"", ""authors"": ""Chen, Mei"", ""year"": 2018, ""doi"": ""10.5555/old.2018.1"", ""venue"": ""Workshop on Graph Learning"", ""abstract"": ""An early workshop paper with a similar title."", ""status"": ""migrated"", ""source"": ""S3"", ""created_at"": ""2026-12-19T01:16:18Z"", ""updated_at"": ""2026-12-19T01:16:18Z""}",S3-001,new record inserted
+17,2026-12-19T01:16:18Z,R007,insert,,,"{""title"": ""Deep learning for protein structure predictions"", ""authors"": ""Gamma, Delta"", ""year"": 2020, ""doi"": ""10.1038/s41586-020-0001-y"", ""venue"": ""Nature"", ""abstract"": ""A near-duplicate title with a different DOI."", ""status"": ""migrated"", ""source"": ""S3"", ""created_at"": ""2026-12-19T01:16:18Z"", ""updated_at"": ""2026-12-19T01:16:18Z""}",S3-004,new record inserted
+18,2026-12-19T01:16:18Z,,aliases,,,,curation.json,0 aliases added into record_aliases

@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-19T01:16:18Z",
+  "case_id": "SYN-MIG-001",
+  "sources": [
+    {
+      "source_id": "S1",
+      "path": "sources/source_a_bibliography.json",
+      "kind": "json",
+      "bytes": 838,
+      "sha256": "dfb1d56a40d78b60f568276708309b07ca371854ae96508fa8bd220fe975e1d3",
+      "attribution": "source_a_bibliography.json",
+      "title": "source_a_bibliography",
+      "records_extracted": 3,
+      "text_blocks": 0,
+      "output_copy": "sources/S1_source_a_bibliography.json",
+      "copy_sha_matches": true,
+      "extraction": {
+        "source_id": "S1",
+        "path": "sources/source_a_bibliography.json",
+        "kind": "json",
+        "records": 3,
+        "document_blocks": 0,
+        "route": "native",
+        "sha256": "dfb1d56a40d78b60f568276708309b07ca371854ae96508fa8bd220fe975e1d3",
+        "bytes": 838,
+        "title": "source_a_bibliography"
+      }
+    },
+    {
+      "source_id": "S2",
+      "path": "sources/source_b_table.csv",
+      "kind": "csv",
+      "bytes": 639,
+      "sha256": "1f778d64e3399b877e655b844aa2af11e334256eb24aeb05e0619b92c19a21ca",
+      "attribution": "source_b_table.csv",
+      "title": "source_b_table",
+      "records_extracted": 3,
+      "text_blocks": 0,
+      "output_copy": "sources/S2_source_b_table.csv",
+      "copy_sha_matches": true,
+      "extraction": {
+        "source_id": "S2",
+        "path": "sources/source_b_table.csv",
+        "kind": "csv",
+        "records": 3,
+        "document_blocks": 0,
+        "route": "native",
+        "sha256": "1f778d64e3399b877e655b844aa2af11e334256eb24aeb05e0619b92c19a21ca",
+        "bytes": 639,
+        "title": "source_b_table"
+      }
+    },
+    {
+      "source_id": "S3",
+      "path": "sources/source_c_page.html",
+      "kind": "html",
+      "bytes": 1264,
+      "sha256": "467708e3ac94e722cf6afe0a65d1ce26243d6e6b3de5e3272918d8b240c9a016",
+      "attribution": "source_c_page.html",
+      "title": "Saved search results",
+      "records_extracted": 4,
+      "text_blocks": 38,
+      "output_copy": "sources/S3_source_c_page.html",
+      "copy_sha_matches": true,
+      "extraction": {
+        "source_id": "S3",
+        "path": "sources/source_c_page.html",
+        "kind": "html",
+        "records": 4,
+        "document_blocks": 38,
+        "route": "native",
+        "sha256": "467708e3ac94e722cf6afe0a65d1ce26243d6e6b3de5e3272918d8b240c9a016",
+        "bytes": 1264,
+        "title": "Saved search results"
+      }
+    }
+  ],
+  "attribution_rule": "each record keeps source_id + source_path + source_sha256; output copies under sources/"
+}

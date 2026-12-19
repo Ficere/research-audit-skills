@@ -1,0 +1,99 @@
+{
+  "case_id": "SYN-MIG-001",
+  "status": "ok",
+  "summary": {
+    "sources": 3,
+    "extracted_records": 10,
+    "canonical_records": 6,
+    "merged_clusters": 3,
+    "inserted": 4,
+    "updated": 1,
+    "conflicts_total": 6,
+    "conflicts_unresolved": 1,
+    "integrity": "pass"
+  },
+  "target": {
+    "db": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-71c94fb7/work/selfcheck/input/target.sqlite",
+    "db_name": "target.sqlite",
+    "table": "records",
+    "id_column": "id",
+    "alias_table": "",
+    "alias_columns": [],
+    "create_missing_tables": true
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "path": "sources/source_a_bibliography.json",
+      "copy": "sources/S1_source_a_bibliography.json",
+      "sha256": "dfb1d56a40d78b60f568276708309b07ca371854ae96508fa8bd220fe975e1d3"
+    },
+    {
+      "source_id": "S2",
+      "path": "sources/source_b_table.csv",
+      "copy": "sources/S2_source_b_table.csv",
+      "sha256": "1f778d64e3399b877e655b844aa2af11e334256eb24aeb05e0619b92c19a21ca"
+    },
+    {
+      "source_id": "S3",
+      "path": "sources/source_c_page.html",
+      "copy": "sources/S3_source_c_page.html",
+      "sha256": "467708e3ac94e722cf6afe0a65d1ce26243d6e6b3de5e3272918d8b240c9a016"
+    }
+  ],
+  "operations": [
+    "collect",
+    "migrat",
+    "identity",
+    "alias",
+    "dedup",
+    "restor",
+    "recover",
+    "conflict",
+    "integrity",
+    "transaction"
+  ],
+  "uncertainty": {
+    "unresolved_conflicts": [
+      {
+        "ts": "2026-12-19T01:16:18Z",
+        "canonical_id": "R003",
+        "field": "abstract",
+        "existing_value": "Existing abstract",
+        "incoming_value": "Methods for causal inference in observational data.",
+        "resolved_value": "Existing abstract",
+        "resolution": "kept_target",
+        "rule": "default_preserve_target",
+        "evidence": "no apply=true in curation for this field"
+      }
+    ],
+    "extraction_warnings": []
+  },
+  "limitations": [
+    "records extracted from unstructured text rely on 'field: value' heuristics; see extraction_report.json",
+    "timestamp/status/source auto-fill columns are listed in field_mapping.json",
+    "no network enrichment; only /input files and the provided SQLite target are used"
+  ],
+  "run": {
+    "generated_at": "2026-12-19T01:16:18Z",
+    "skill_version": "1.0.0",
+    "scripts": [
+      "probe_env.py",
+      "discover_input.py",
+      "extract_sources.py",
+      "draft_curation.py",
+      "migrate.py",
+      "validate_migration.py",
+      "assemble_outputs.py"
+    ]
+  },
+  "migration_report": "migration_report.md",
+  "field_mapping": "field_mapping.json",
+  "dedupe_report": "dedupe_report.json",
+  "alias_map": "alias_map.json",
+  "migration_log": "migration_log.json",
+  "conflicts": "conflicts.json",
+  "integrity_report": "integrity_report.json",
+  "recovery_log": "recovery_log.json",
+  "result": "result.json"
+}

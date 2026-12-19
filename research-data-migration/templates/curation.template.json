@@ -1,0 +1,27 @@
+{
+  "target": {"db": "/input/target.sqlite", "table": "records", "id_column": "id",
+             "alias_table": "", "create_missing_tables": true},
+  "field_mapping": [
+    {"source_field": "article_title", "target_field": "title", "transform": "whitespace",
+     "status": "mapped", "confidence": "high", "rule": "synonym:title"},
+    {"source_field": "notes_raw", "target_field": "", "transform": "",
+     "status": "unmappable", "confidence": "low", "rule": "no synonym"}
+  ],
+  "auto_fill": [{"target_field": "source", "rule": "source_ids", "reason": "provenance column"}],
+  "identities": [
+    {"cluster_id": "C1", "canonical_id": "R001", "record_ids": ["S1-001"],
+     "keys": {"doi": [], "pmid": []}, "match_basis": ["unique"],
+     "merge_confidence": "low", "decision": "single", "reason": "no duplicate signal",
+     "suspected_duplicates": []}
+  ],
+  "records": [
+    {"canonical_id": "R001", "record_ids": ["S1-001"],
+     "fields": {"title": "…", "year": 2024},
+     "field_conflicts": [], "action": "update_if_exists_else_insert", "overwrite": false}
+  ],
+  "aliases": [
+    {"alias": "record:S1-001", "canonical_id": "R001", "kind": "source_record"}
+  ],
+  "same_name_different_work": [],
+  "unresolved": []
+}

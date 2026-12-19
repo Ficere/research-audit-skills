@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-19T01:16:18Z",
+  "target": {
+    "db": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-71c94fb7/work/selfcheck/input/target.sqlite",
+    "db_name": "target.sqlite",
+    "table": "records",
+    "id_column": "id",
+    "alias_table": "",
+    "alias_columns": [],
+    "create_missing_tables": true
+  },
+  "mapping": [
+    {
+      "source_field": "Title",
+      "target_field": "title",
+      "transform": "whitespace",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "exact_column_name",
+      "occurrences": 1,
+      "target_type": "TEXT"
+    },
+    {
+      "source_field": "Authors",
+      "target_field": "authors",
+      "transform": "authors_split",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "exact_column_name",
+      "occurrences": 1,
+      "target_type": "TEXT"
+    },
+    {
+      "source_field": "Year",
+      "target_field": "year",
+      "transform": "year_int",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "exact_column_name",
+      "occurrences": 1,
+      "target_type": "INTEGER"
+    },
+    {
+      "source_field": "DOI",
+      "target_field": "doi",
+      "transform": "doi_norm",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "exact_column_name",
+      "occurrences": 1,
+      "target_type": "TEXT"
+    },
+    {
+      "source_field": "Journal",
+      "target_field": "venue",
+      "transform": "trim",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "synonym:venue",
+      "occurrences": 1,
+      "target_type": "TEXT"
+    },
+    {
+      "source_field": "Abstract",
+      "target_field": "abstract",
+      "transform": "whitespace",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "exact_column_name",
+      "occurrences": 1,
+      "target_type": "TEXT"
+    },
+    {
+      "source_field": "article_title",
+      "target_field": "title",
+      "transform": "whitespace",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "synonym:title",
+      "occurrences": 1,
+      "target_type": "TEXT"
+    },
+    {
+      "source_field": "creator",
+      "target_field": "authors",
+      "transform": "authors_split",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "synonym:authors",
+      "occurrences": 1,
+      "target_type": "TEXT"
+    },
+    {
+      "source_field": "publication_year",
+      "target_field": "year",
+      "transform": "year_int",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "synonym:year",
+      "occurrences": 1,
+      "target_type": "INTEGER"
+    },
+    {
+      "source_field": "journal",
+      "target_field": "venue",
+      "transform": "trim",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "synonym:venue",
+      "occurrences": 1,
+      "target_type": "TEXT"
+    },
+    {
+      "source_field": "abstract",
+      "target_field": "abstract",
+      "transform": "whitespace",
+      "status": "mapped",
+      "confidence": "high",
+      "rule": "exact_column_name",
+      "occurrences": 1,
+      "target_type": "TEXT"
+    }
+  ],
+  "auto_fill": [
+    {
+      "target_field": "status",
+      "rule": "constant:migrated",
+      "reason": "status column without a source field"
+    },
+    {
+      "target_field": "source",
+      "rule": "source_ids",
+      "reason": "provenance column without a source field"
+    },
+    {
+      "target_field": "created_at",
+      "rule": "run_timestamp",
+      "reason": "audit timestamp column"
+    },
+    {
+      "target_field": "updated_at",
+      "rule": "run_timestamp",
+      "reason": "audit timestamp column"
+    }
+  ],
+  "summary": {
+    "source_fields": 11,
+    "mapped": 11,
+    "unmappable": 0
+  }
+}

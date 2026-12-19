@@ -1,0 +1,9 @@
+{
+  "note": "Initial SQLite target used to build target.sqlite at selfcheck runtime (binary DBs are never shipped in the skill package).",
+  "schema": "CREATE TABLE records (id TEXT PRIMARY KEY, title TEXT NOT NULL, authors TEXT, year INTEGER, doi TEXT, venue TEXT, abstract TEXT, status TEXT NOT NULL DEFAULT 'active', source TEXT, created_at TEXT, updated_at TEXT)",
+  "rows": [
+    {"id": "R001", "title": "Prior work on graph neural networks", "authors": "Existing, Author", "year": 2019, "doi": "10.2222/prior.1", "venue": "Prior Journal", "abstract": "Seed abstract", "status": "active", "source": "seed", "created_at": "2026-01-01T00:00:00Z", "updated_at": "2026-01-01T00:00:00Z"},
+    {"id": "R002", "title": "Conflicting title from target", "authors": "Old, Author", "year": 2020, "doi": "10.1021/acs.jcim.1c01234", "venue": "Target Journal", "abstract": "Existing target abstract", "status": "active", "source": "seed", "created_at": "2026-01-01T00:00:00Z", "updated_at": "2026-01-01T00:00:00Z"},
+    {"id": "R003", "title": "Causal inference for observational studies in epidemiology", "authors": "Smith, John", "year": 2019, "doi": "10.1000/epi.2019.001", "venue": "Epidemiology", "abstract": "Existing abstract", "status": "active", "source": "seed", "created_at": "2026-01-01T00:00:00Z", "updated_at": "2026-01-01T00:00:00Z"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "<case_id from case.json>",
+  "status": "ok | partial",
+  "summary": {
+    "sources": 0,
+    "extracted_records": 0,
+    "canonical_records": 0,
+    "merged_clusters": 0,
+    "inserted": 0,
+    "updated": 0,
+    "conflicts_total": 0,
+    "conflicts_unresolved": 0,
+    "integrity": "pass | fail"
+  },
+  "target": {"db": "/input/target.sqlite", "table": "records", "id_column": "id"},
+  "sources": [{"source_id": "S1", "path": "…", "copy": "sources/S1_…", "sha256": "…"}],
+  "operations": ["collect", "migrate", "identity_alias", "integrity"],
+  "uncertainty": {"unresolved_conflicts": [], "extraction_warnings": []},
+  "limitations": ["…"],
+  "run": {"generated_at": "…", "skill_version": "1.0.0"},
+  "<output_contract key>": "<relative path in /app/output>"
+}

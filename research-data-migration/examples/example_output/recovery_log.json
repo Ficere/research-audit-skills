@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-19T01:16:18Z",
+  "backup": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-71c94fb7/work/selfcheck/work/backup/target.before-20261219T011618114569Z.sqlite",
+  "restore_points": [
+    {
+      "backup": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-71c94fb7/work/selfcheck/work/backup/target.before-20261219T011618114569Z.sqlite",
+      "db": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-71c94fb7/work/selfcheck/input/target.sqlite",
+      "created_at": "2026-12-19T01:16:18Z",
+      "run_id": "20261219T011618114569Z",
+      "sha256": "ed1b68b3a5cc5fc1f1155e14dce7b44b2a68bd5c635f6105e453485b976a998a",
+      "rows_before": 3
+    }
+  ],
+  "restore_events": [],
+  "transaction_events": [
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "event": "batch_committed",
+      "batch": "8596b0bf3f14",
+      "start": 0,
+      "n_ops": 2,
+      "last_record": "R004"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "event": "batch_committed",
+      "batch": "06df115229c0",
+      "start": 2,
+      "n_ops": 2,
+      "last_record": "R005"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "event": "batch_committed",
+      "batch": "173e06dd2d85",
+      "start": 4,
+      "n_ops": 2,
+      "last_record": "R007"
+    }
+  ],
+  "checkpoint_table": "migration_checkpoint",
+  "resume_command": "python3 scripts/migrate.py --work /Users/dp/Coding/Arena/batch/harbor_sweep/challenge-71c94fb7/work/selfcheck/work --resume",
+  "restore_command": "python3 scripts/migrate.py --work /Users/dp/Coding/Arena/batch/harbor_sweep/challenge-71c94fb7/work/selfcheck/work --restore latest",
+  "idempotency": "rerun migrate.py: unchanged fields are noop; aliases INSERT OR IGNORE; rows never duplicated because canonical_id is the primary key",
+  "policies": {
+    "transaction": "one transaction per batch (BEGIN IMMEDIATE ... COMMIT); failure rolls back the whole batch",
+    "checkpoint": "committed batches recorded in migration_checkpoint; --resume skips them",
+    "restore": "pre-migration backup under work/backup and restore_points.json; --restore latest copies it back and verifies sha256"
+  }
+}

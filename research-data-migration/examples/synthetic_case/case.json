@@ -1,0 +1,20 @@
+{
+  "case_id": "SYN-MIG-001",
+  "title": "Synthetic research bibliography migration (self-check fixture, not a formal case)",
+  "target_db": "target.sqlite",
+  "target_table": "records",
+  "output_contract": {
+    "migration_report": "migration_report.md",
+    "field_mapping": "field_mapping.json",
+    "dedupe_report": "dedupe_report.json",
+    "alias_map": "alias_map.json",
+    "migration_log": "migration_log.json",
+    "conflicts": "conflicts.json",
+    "integrity_report": "integrity_report.json",
+    "recovery_log": "recovery_log.json",
+    "result": "result.json"
+  },
+  "required_operations": ["collect", "field_mapping", "identity_alias", "migration",
+                          "conflict", "restore", "recovery", "integrity"],
+  "notes": "3 synthetic sources (JSON/CSV/HTML) + an initial SQLite target with 2 seed rows; one seed row shares the DOI of incoming record A1 (target-side conflict), one has an abstract conflict. Used by selfcheck.py only."
+}

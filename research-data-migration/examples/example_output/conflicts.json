@@ -1,0 +1,483 @@
+{
+  "generated_at": "2026-12-19T01:16:18Z",
+  "curation_conflicts": [
+    {
+      "field": "title",
+      "values": [
+        {
+          "value": "Graph neural networks for molecular property prediction",
+          "record_id": "S1-001"
+        },
+        {
+          "value": "Graph Neural Networks for Molecular Property Prediction.",
+          "record_id": "S2-001"
+        }
+      ],
+      "distinct": [
+        "Graph Neural Networks for Molecular Property Prediction.",
+        "Graph neural networks for molecular property prediction"
+      ],
+      "resolved": "Graph Neural Networks for Molecular Property Prediction.",
+      "rule": "most_frequent_then_most_complete",
+      "apply": true,
+      "scope": "source"
+    },
+    {
+      "field": "authors",
+      "values": [
+        {
+          "value": "Zhang, Wei; Liu, Yan",
+          "record_id": "S1-001"
+        },
+        {
+          "value": "Wei Zhang; Yan Liu",
+          "record_id": "S2-001"
+        }
+      ],
+      "distinct": [
+        "Wei Zhang; Yan Liu",
+        "Zhang, Wei; Liu, Yan"
+      ],
+      "resolved": "Zhang, Wei; Liu, Yan",
+      "rule": "most_frequent_then_most_complete",
+      "apply": true,
+      "scope": "source"
+    },
+    {
+      "field": "venue",
+      "values": [
+        {
+          "value": "J Chem Inf Model",
+          "record_id": "S1-001"
+        },
+        {
+          "value": "Journal of Chemical Information and Modeling",
+          "record_id": "S2-001"
+        }
+      ],
+      "distinct": [
+        "J Chem Inf Model",
+        "Journal of Chemical Information and Modeling"
+      ],
+      "resolved": "Journal of Chemical Information and Modeling",
+      "rule": "most_frequent_then_most_complete",
+      "apply": true,
+      "scope": "source"
+    },
+    {
+      "field": "abstract",
+      "values": [
+        {
+          "value": "We study message-passing graph neural networks for molecular property prediction.",
+          "record_id": "S1-001"
+        },
+        {
+          "value": "Graph neural networks are evaluated on molecular property benchmarks.",
+          "record_id": "S2-001"
+        }
+      ],
+      "distinct": [
+        "Graph neural networks are evaluated on molecular property benchmarks.",
+        "We study message-passing graph neural networks for molecular property prediction."
+      ],
+      "resolved": "We study message-passing graph neural networks for molecular property prediction.",
+      "rule": "most_frequent_then_most_complete",
+      "apply": true,
+      "scope": "source"
+    },
+    {
+      "field": "title",
+      "values": [
+        {
+          "value": "Conflicting title from target",
+          "record_id": "target:R002"
+        },
+        {
+          "value": "Graph Neural Networks for Molecular Property Prediction.",
+          "record_id": "S1-001,S2-001"
+        }
+      ],
+      "distinct": [
+        "Conflicting title from target",
+        "Graph Neural Networks for Molecular Property Prediction."
+      ],
+      "resolved": "Conflicting title from target",
+      "incoming": "Graph Neural Networks for Molecular Property Prediction.",
+      "rule": "keep_target_default",
+      "apply": false,
+      "scope": "target",
+      "note": "default keeps the existing target value; set apply=true and resolved=<incoming value> only when the source should win"
+    },
+    {
+      "field": "authors",
+      "values": [
+        {
+          "value": "Old, Author",
+          "record_id": "target:R002"
+        },
+        {
+          "value": "Zhang, Wei; Liu, Yan",
+          "record_id": "S1-001,S2-001"
+        }
+      ],
+      "distinct": [
+        "Old, Author",
+        "Zhang, Wei; Liu, Yan"
+      ],
+      "resolved": "Old, Author",
+      "incoming": "Zhang, Wei; Liu, Yan",
+      "rule": "keep_target_default",
+      "apply": false,
+      "scope": "target",
+      "note": "default keeps the existing target value; set apply=true and resolved=<incoming value> only when the source should win"
+    },
+    {
+      "field": "year",
+      "values": [
+        {
+          "value": 2020,
+          "record_id": "target:R002"
+        },
+        {
+          "value": 2022,
+          "record_id": "S1-001,S2-001"
+        }
+      ],
+      "distinct": [
+        "2020",
+        "2022"
+      ],
+      "resolved": 2020,
+      "incoming": 2022,
+      "rule": "keep_target_default",
+      "apply": false,
+      "scope": "target",
+      "note": "default keeps the existing target value; set apply=true and resolved=<incoming value> only when the source should win"
+    },
+    {
+      "field": "venue",
+      "values": [
+        {
+          "value": "Target Journal",
+          "record_id": "target:R002"
+        },
+        {
+          "value": "Journal of Chemical Information and Modeling",
+          "record_id": "S1-001,S2-001"
+        }
+      ],
+      "distinct": [
+        "Journal of Chemical Information and Modeling",
+        "Target Journal"
+      ],
+      "resolved": "Target Journal",
+      "incoming": "Journal of Chemical Information and Modeling",
+      "rule": "keep_target_default",
+      "apply": false,
+      "scope": "target",
+      "note": "default keeps the existing target value; set apply=true and resolved=<incoming value> only when the source should win"
+    },
+    {
+      "field": "abstract",
+      "values": [
+        {
+          "value": "Existing target abstract",
+          "record_id": "target:R002"
+        },
+        {
+          "value": "We study message-passing graph neural networks for molecular property prediction.",
+          "record_id": "S1-001,S2-001"
+        }
+      ],
+      "distinct": [
+        "Existing target abstract",
+        "We study message-passing graph neural networks for molecular property prediction."
+      ],
+      "resolved": "Existing target abstract",
+      "incoming": "We study message-passing graph neural networks for molecular property prediction.",
+      "rule": "keep_target_default",
+      "apply": false,
+      "scope": "target",
+      "note": "default keeps the existing target value; set apply=true and resolved=<incoming value> only when the source should win"
+    },
+    {
+      "field": "authors",
+      "values": [
+        {
+          "value": "Smith, John",
+          "record_id": "S1-003"
+        },
+        {
+          "value": "John Smith",
+          "record_id": "S2-003"
+        }
+      ],
+      "distinct": [
+        "John Smith",
+        "Smith, John"
+      ],
+      "resolved": "Smith, John",
+      "rule": "most_frequent_then_most_complete",
+      "apply": true,
+      "scope": "source"
+    },
+    {
+      "field": "abstract",
+      "values": [
+        {
+          "value": "Methods for causal inference in observational data.",
+          "record_id": "S1-003"
+        },
+        {
+          "value": "Causal inference methods and sensitivity analysis.",
+          "record_id": "S2-003"
+        }
+      ],
+      "distinct": [
+        "Causal inference methods and sensitivity analysis.",
+        "Methods for causal inference in observational data."
+      ],
+      "resolved": "Methods for causal inference in observational data.",
+      "rule": "most_frequent_then_most_complete",
+      "apply": true,
+      "scope": "source"
+    },
+    {
+      "field": "abstract",
+      "values": [
+        {
+          "value": "Existing abstract",
+          "record_id": "target:R003"
+        },
+        {
+          "value": "Methods for causal inference in observational data.",
+          "record_id": "S1-003,S2-003"
+        }
+      ],
+      "distinct": [
+        "Existing abstract",
+        "Methods for causal inference in observational data."
+      ],
+      "resolved": "Existing abstract",
+      "incoming": "Methods for causal inference in observational data.",
+      "rule": "keep_target_default",
+      "apply": false,
+      "scope": "target",
+      "note": "default keeps the existing target value; set apply=true and resolved=<incoming value> only when the source should win"
+    },
+    {
+      "field": "title",
+      "values": [
+        {
+          "value": "Deep learning for protein structure prediction",
+          "record_id": "S2-002"
+        },
+        {
+          "value": "Deep learning for protein structure prediction",
+          "record_id": "S3-002"
+        },
+        {
+          "value": "Protein structure prediction",
+          "record_id": "S3-003"
+        }
+      ],
+      "distinct": [
+        "Deep learning for protein structure prediction",
+        "Protein structure prediction"
+      ],
+      "resolved": "Deep learning for protein structure prediction",
+      "rule": "most_frequent_then_most_complete",
+      "apply": true,
+      "scope": "source"
+    },
+    {
+      "field": "authors",
+      "values": [
+        {
+          "value": "Alpha, Beta; Gamma, Delta",
+          "record_id": "S2-002"
+        },
+        {
+          "value": "Gamma, Delta",
+          "record_id": "S3-002"
+        },
+        {
+          "value": "Gamma, Delta",
+          "record_id": "S3-003"
+        }
+      ],
+      "distinct": [
+        "Alpha, Beta; Gamma, Delta",
+        "Gamma, Delta"
+      ],
+      "resolved": "Gamma, Delta",
+      "rule": "most_frequent_then_most_complete",
+      "apply": true,
+      "scope": "source"
+    },
+    {
+      "field": "abstract",
+      "values": [
+        {
+          "value": "Deep learning methods predict protein structure from sequence.",
+          "record_id": "S2-002"
+        },
+        {
+          "value": "Deep learning methods predict protein structure from sequence.",
+          "record_id": "S3-002"
+        },
+        {
+          "value": "Methods for structure prediction.",
+          "record_id": "S3-003"
+        }
+      ],
+      "distinct": [
+        "Deep learning methods predict protein structure from sequence.",
+        "Methods for structure prediction."
+      ],
+      "resolved": "Deep learning methods predict protein structure from sequence.",
+      "rule": "most_frequent_then_most_complete",
+      "apply": true,
+      "scope": "source"
+    }
+  ],
+  "migration_conflicts": [
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R002",
+      "field": "title",
+      "existing_value": "Conflicting title from target",
+      "incoming_value": "Graph Neural Networks for Molecular Property Prediction.",
+      "resolved_value": "Graph Neural Networks for Molecular Property Prediction.",
+      "resolution": "source_wins",
+      "rule": "record_overwrite",
+      "evidence": "overwrite=true"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R002",
+      "field": "authors",
+      "existing_value": "Old, Author",
+      "incoming_value": "Zhang, Wei; Liu, Yan",
+      "resolved_value": "Zhang, Wei; Liu, Yan",
+      "resolution": "source_wins",
+      "rule": "record_overwrite",
+      "evidence": "overwrite=true"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R002",
+      "field": "year",
+      "existing_value": "2020",
+      "incoming_value": "2022",
+      "resolved_value": "2022",
+      "resolution": "source_wins",
+      "rule": "record_overwrite",
+      "evidence": "overwrite=true"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R002",
+      "field": "venue",
+      "existing_value": "Target Journal",
+      "incoming_value": "Journal of Chemical Information and Modeling",
+      "resolved_value": "Journal of Chemical Information and Modeling",
+      "resolution": "source_wins",
+      "rule": "record_overwrite",
+      "evidence": "overwrite=true"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R002",
+      "field": "abstract",
+      "existing_value": "Existing target abstract",
+      "incoming_value": "We study message-passing graph neural networks for molecular property prediction.",
+      "resolved_value": "We study message-passing graph neural networks for molecular property prediction.",
+      "resolution": "source_wins",
+      "rule": "record_overwrite",
+      "evidence": "overwrite=true"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R003",
+      "field": "abstract",
+      "existing_value": "Existing abstract",
+      "incoming_value": "Methods for causal inference in observational data.",
+      "resolved_value": "Existing abstract",
+      "resolution": "kept_target",
+      "rule": "default_preserve_target",
+      "evidence": "no apply=true in curation for this field"
+    }
+  ],
+  "unresolved": [
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R003",
+      "field": "abstract",
+      "existing_value": "Existing abstract",
+      "incoming_value": "Methods for causal inference in observational data.",
+      "resolved_value": "Existing abstract",
+      "resolution": "kept_target",
+      "rule": "default_preserve_target",
+      "evidence": "no apply=true in curation for this field"
+    }
+  ],
+  "resolved": [
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R002",
+      "field": "title",
+      "existing_value": "Conflicting title from target",
+      "incoming_value": "Graph Neural Networks for Molecular Property Prediction.",
+      "resolved_value": "Graph Neural Networks for Molecular Property Prediction.",
+      "resolution": "source_wins",
+      "rule": "record_overwrite",
+      "evidence": "overwrite=true"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R002",
+      "field": "authors",
+      "existing_value": "Old, Author",
+      "incoming_value": "Zhang, Wei; Liu, Yan",
+      "resolved_value": "Zhang, Wei; Liu, Yan",
+      "resolution": "source_wins",
+      "rule": "record_overwrite",
+      "evidence": "overwrite=true"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R002",
+      "field": "year",
+      "existing_value": "2020",
+      "incoming_value": "2022",
+      "resolved_value": "2022",
+      "resolution": "source_wins",
+      "rule": "record_overwrite",
+      "evidence": "overwrite=true"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R002",
+      "field": "venue",
+      "existing_value": "Target Journal",
+      "incoming_value": "Journal of Chemical Information and Modeling",
+      "resolved_value": "Journal of Chemical Information and Modeling",
+      "resolution": "source_wins",
+      "rule": "record_overwrite",
+      "evidence": "overwrite=true"
+    },
+    {
+      "ts": "2026-12-19T01:16:18Z",
+      "canonical_id": "R002",
+      "field": "abstract",
+      "existing_value": "Existing target abstract",
+      "incoming_value": "We study message-passing graph neural networks for molecular property prediction.",
+      "resolved_value": "We study message-passing graph neural networks for molecular property prediction.",
+      "resolution": "source_wins",
+      "rule": "record_overwrite",
+      "evidence": "overwrite=true"
+    }
+  ],
+  "policy": "source conflicts resolved by curation rule (frequency/completeness); target conflicts kept by default and listed in migration_conflicts"
+}

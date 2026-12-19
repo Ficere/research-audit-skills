@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-12-19T01:16:18Z",
+  "method": {
+    "identity_keys": [
+      "doi",
+      "pmid",
+      "normalized title + year + first author"
+    ],
+    "merge_policy": "merge only on shared DOI/PMID or title+year (and first author when known); same title different year/author stays separate; high-similarity titles are flagged as suspected, not merged",
+    "conflict_policy": "target values are preserved by default; overwrite only after reviewed apply=true / overwrite=true"
+  },
+  "identities": [
+    {
+      "cluster_id": "C1",
+      "canonical_id": "R002",
+      "record_ids": [
+        "S1-001",
+        "S2-001"
+      ],
+      "keys": {
+        "doi": [
+          "10.1021/acs.jcim.1c01234"
+        ],
+        "pmid": []
+      },
+      "match_basis": [
+        "doi",
+        "title+year"
+      ],
+      "merge_confidence": "high",
+      "decision": "merge",
+      "reason": "same DOI/PMID",
+      "suspected_duplicates": []
+    },
+    {
+      "cluster_id": "C2",
+      "canonical_id": "R004",
+      "record_ids": [
+        "S1-002"
+      ],
+      "keys": {
+        "doi": [
+          "10.1039/d1sc00001a"
+        ],
+        "pmid": []
+      },
+      "match_basis": [
+        "unique"
+      ],
+      "merge_confidence": "low",
+      "decision": "single",
+      "reason": "no duplicate signal",
+      "suspected_duplicates": []
+    },
+    {
+      "cluster_id": "C3",
+      "canonical_id": "R003",
+      "record_ids": [
+        "S1-003",
+        "S2-003"
+      ],
+      "keys": {
+        "doi": [
+          "10.1000/epi.2019.001"
+        ],
+        "pmid": []
+      },
+      "match_basis": [
+        "doi",
+        "title+year"
+      ],
+      "merge_confidence": "high",
+      "decision": "merge",
+      "reason": "same DOI/PMID",
+      "suspected_duplicates": []
+    },
+    {
+      "cluster_id": "C4",
+      "canonical_id": "R005",
+      "record_ids": [
+        "S2-002",
+        "S3-002",
+        "S3-003"
+      ],
+      "keys": {
+        "doi": [
+          "10.1038/s41586-020-0001-x"
+        ],
+        "pmid": []
+      },
+      "match_basis": [
+        "doi",
+        "title+year"
+      ],
+      "merge_confidence": "high",
+      "decision": "merge",
+      "reason": "same DOI/PMID",
+      "suspected_duplicates": [
+        {
+          "record_id": "S3-004",
+          "similarity": 0.988,
+          "title": "Deep learning for protein structure predictions",
+          "year": 2020,
+          "doi_differs": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "C5",
+      "canonical_id": "R006",
+      "record_ids": [
+        "S3-001"
+      ],
+      "keys": {
+        "doi": [
+          "10.5555/old.2018.1"
+        ],
+        "pmid": []
+      },
+      "match_basis": [
+        "unique"
+      ],
+      "merge_confidence": "low",
+      "decision": "single",
+      "reason": "no duplicate signal",
+      "suspected_duplicates": []
+    },
+    {
+      "cluster_id": "C6",
+      "canonical_id": "R007",
+      "record_ids": [
+        "S3-004"
+      ],
+      "keys": {
+        "doi": [
+          "10.1038/s41586-020-0001-y"
+        ],
+        "pmid": []
+      },
+      "match_basis": [
+        "unique"
+      ],
+      "merge_confidence": "low",
+      "decision": "single",
+      "reason": "no duplicate signal",
+      "suspected_duplicates": [
+        {
+          "record_id": "S3-002",
+          "similarity": 0.988,
+          "title": "Deep learning for protein structure prediction",
+          "year": 2020,
+          "doi_differs": true
+        }
+      ]
+    }
+  ],
+  "same_name_different_work": [
+    {
+      "title_key": "graphneuralnetworksformolecularpropertyprediction",
+      "record_ids": [
+        "S1-001",
+        "S2-001",
+        "S3-001"
+      ],
+      "decision": "keep_separate",
+      "reason": "records share a title but were not merged (year/author/DOI differ)"
+    }
+  ],
+  "suspected_duplicates": [
+    {
+      "canonical_id": "R005",
+      "record_id": "S3-004",
+      "similarity": 0.988,
+      "title": "Deep learning for protein structure predictions",
+      "year": 2020,
+      "doi_differs": true
+    },
+    {
+      "canonical_id": "R007",
+      "record_id": "S3-002",
+      "similarity": 0.988,
+      "title": "Deep learning for protein structure prediction",
+      "year": 2020,
+      "doi_differs": true
+    }
+  ],
+  "summary": {
+    "clusters": 6,
+    "merged": 3,
+    "needs_review": 0,
+    "suspected": 2,
+    "same_name_different_work": 1
+  }
+}
