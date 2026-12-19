@@ -1,0 +1,78 @@
+{
+  "case_id": "SYN-CITE-01",
+  "status": "ok",
+  "summary": "Seed 'Graph Neural Networks for Molecular Property Prediction' (doi:10.5555/seed.2019): 10 works in set (backward 4, forward 3, related 2), 16 citation edges; 2/2 requested paths resolved; 1 identity ambiguity group(s); 1 undirected link record(s) excluded.",
+  "seed": {
+    "work_id": "wk_ad6cc0d3a1",
+    "primary_id": "doi:10.5555/seed.2019",
+    "title": "Graph Neural Networks for Molecular Property Prediction",
+    "authors": [
+      "Ada Lovelace",
+      "Lin Zhou"
+    ],
+    "year": 2019,
+    "ids": {
+      "doi": [
+        "10.5555/seed.2019"
+      ]
+    }
+  },
+  "counts": {
+    "total": 10,
+    "by_relation": {
+      "seed": 1,
+      "backward": 4,
+      "forward": 3,
+      "related": 2
+    },
+    "traced_backward": 4,
+    "traced_forward": 3
+  },
+  "paths": "citations/paths.json",
+  "contract": {
+    "citation_set": "citations/candidate_set.json",
+    "edge_table": "citations/edges.json",
+    "identity_report": "citations/identity.json",
+    "paths": "citations/paths.json",
+    "report": "citations/report.md"
+  },
+  "files": [
+    "citation_edges.json",
+    "citations/candidate_set.json",
+    "citations/edges.json",
+    "citations/identity.json",
+    "citations/paths.json",
+    "citations/report.md",
+    "evidence_log.json",
+    "gaps.json",
+    "identity_clusters.json",
+    "literature_set.csv",
+    "literature_set.json",
+    "paths.json",
+    "result.json",
+    "trace_report.md"
+  ],
+  "limitations": [
+    "Only the retained snapshot in /input was analysed; no live database coverage is claimed.",
+    "Citation direction follows the source field semantics of the retained records; 1 undirected link record(s) were excluded from traversal.",
+    "Absence from the snapshot is not evidence that a citation does not exist."
+  ],
+  "run": {
+    "skill": "citation-graph-tracing",
+    "generated_at": "2026-12-19T00:13:51Z",
+    "workflow": [
+      "probe_env.py",
+      "read_case.py",
+      "make_request.py",
+      "collect_sources.py",
+      "resolve_identity.py",
+      "trace_graph.py",
+      "assemble_outputs.py",
+      "validate_output.py"
+    ]
+  },
+  "citation_set": "citations/candidate_set.json",
+  "edge_table": "citations/edges.json",
+  "identity_report": "citations/identity.json",
+  "report": "citations/report.md"
+}

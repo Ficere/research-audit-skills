@@ -1,0 +1,228 @@
+{
+  "schema": "citation-evidence-log/1.0",
+  "case_id": "SYN-CITE-01",
+  "generated_at": "2026-12-19T00:13:51Z",
+  "relevance_terms": [
+    "which",
+    "works",
+    "form",
+    "data",
+    "lineage",
+    "graph",
+    "neural",
+    "networks",
+    "molecular",
+    "property",
+    "prediction",
+    "parallel",
+    "kernel",
+    "line",
+    "closely",
+    "related"
+  ],
+  "inputs": [
+    {
+      "file": "arxiv_preprint.json",
+      "kind": "json",
+      "sha256": "787a4d5f8ffacd416f6013e5b669dbad8674924a436a6a4389c1fb67cbfb98a5",
+      "bytes": 313,
+      "top": [
+        "source",
+        "records"
+      ],
+      "works_added": 1,
+      "edges_added": 0
+    },
+    {
+      "file": "case.json",
+      "kind": "json",
+      "sha256": "b63d7d2d272466b72511b1b0cccf75a8383d0d3cfd4985f9065e53cefe265294",
+      "bytes": 741,
+      "top": [
+        "case_id",
+        "title",
+        "question",
+        "seed",
+        "depth",
+        "targets",
+        "output_contract"
+      ],
+      "works_added": 0,
+      "edges_added": 0
+    },
+    {
+      "file": "crossref_backward.json",
+      "kind": "json",
+      "sha256": "e35242002da7f57bb8add13b620b67a716fd9fc6a502db3235239f4341da8924",
+      "bytes": 3869,
+      "top": [
+        "message"
+      ],
+      "works_added": 12,
+      "edges_added": 7
+    },
+    {
+      "file": "europepmc_forward.json",
+      "kind": "json",
+      "sha256": "a0aa7f44da6d36a2173658ea6a54da2dcfa8e22f42e4a035498d37b4a5fa9c55",
+      "bytes": 2987,
+      "top": [
+        "source",
+        "queries"
+      ],
+      "works_added": 14,
+      "edges_added": 9
+    },
+    {
+      "file": "extra_export.csv",
+      "kind": "csv",
+      "sha256": "c36020bbf57d350c794993db34578cb165326937eaaf97a7865d2df39753db08",
+      "bytes": 172,
+      "columns": [
+        "doi",
+        "title",
+        "authors",
+        "year",
+        "venue",
+        "type"
+      ],
+      "works_added": 1,
+      "edges_added": 0
+    }
+  ],
+  "queries": [
+    {
+      "file": "europepmc_forward.json",
+      "pointer": "/queries/0",
+      "query": "graph neural networks molecular property prediction",
+      "query_id": "q1",
+      "source": "EuropePMC"
+    }
+  ],
+  "traversal": {
+    "backward": {
+      "requested_depth": 2,
+      "reached_depth": 2,
+      "nodes": 5,
+      "reason": "no_more_neighbors",
+      "budget": 80,
+      "max_branch": 12
+    },
+    "forward": {
+      "requested_depth": 2,
+      "reached_depth": 2,
+      "nodes": 4,
+      "reason": "no_more_neighbors",
+      "budget": 80,
+      "max_branch": 12
+    },
+    "related": {
+      "evaluated": 2,
+      "included": 2,
+      "max_related": 25,
+      "cutoff_score": 4.625,
+      "criterion": "score>=1.0 and (shared reference/citer/author/citation link OR topic overlap>=0.5)"
+    }
+  },
+  "identity_merge_log": [
+    {
+      "a": "r_249b9dbae2",
+      "b": "r_2f0592fe65",
+      "reason": "shared strong identifier doi:10.5555/mpnn.2017"
+    },
+    {
+      "a": "r_ee1a879326",
+      "b": "r_2955275e66",
+      "reason": "shared strong identifier doi:10.5555/bench.2018"
+    },
+    {
+      "a": "r_7a714207fb",
+      "b": "r_2f0592fe65",
+      "reason": "shared strong identifier doi:10.5555/mpnn.2017"
+    },
+    {
+      "a": "r_ad85b8206a",
+      "b": "r_5492889343",
+      "reason": "shared strong identifier doi:10.5555/attn.2018"
+    },
+    {
+      "a": "r_0c2f464807",
+      "b": "r_5492889343",
+      "reason": "shared strong identifier doi:10.5555/attn.2018"
+    },
+    {
+      "a": "r_8495b701b7",
+      "b": "r_2f0592fe65",
+      "reason": "shared strong identifier doi:10.5555/mpnn.2017"
+    },
+    {
+      "a": "r_9a029a3469",
+      "b": "r_52f6a86ec6",
+      "reason": "shared strong identifier doi:10.5555/early.2014"
+    },
+    {
+      "a": "s_81fb401baf",
+      "b": "r_d72b753b89",
+      "reason": "shared strong identifier doi:10.5555/seed.2019"
+    },
+    {
+      "a": "s_8948c50ca1",
+      "b": "r_2f0592fe65",
+      "reason": "shared strong identifier doi:10.5555/mpnn.2017"
+    },
+    {
+      "a": "s_f007916f62",
+      "b": "r_ed39998363",
+      "reason": "shared strong identifier doi:10.5555/f1.2021"
+    },
+    {
+      "a": "r_c6548575f7",
+      "b": "s_ab0a82abb8",
+      "reason": "shared strong identifier doi:10.5555/p1.2020"
+    },
+    {
+      "a": "s_a8cee57c1d",
+      "b": "r_2955275e66",
+      "reason": "shared strong identifier doi:10.5555/bench.2018"
+    },
+    {
+      "a": "s_e5cf4605b2",
+      "b": "r_b940edba17",
+      "reason": "shared strong identifier doi:10.5555/f2.2022"
+    },
+    {
+      "a": "s_a240811b51",
+      "b": "r_5492889343",
+      "reason": "shared strong identifier doi:10.5555/attn.2018"
+    },
+    {
+      "a": "r_1d99c20095",
+      "b": "r_b940edba17",
+      "reason": "shared strong identifier doi:10.5555/f2.2022"
+    },
+    {
+      "a": "r_fc0317bbbd",
+      "b": "r_ed39998363",
+      "reason": "same title core + first author 'smith' + compatible years (2022/2021)"
+    }
+  ],
+  "unknown_direction_links": [
+    {
+      "kind": "undirected-link",
+      "field": "related_works",
+      "work": "r_c6548575f7",
+      "other": "s_e5cf4605b2",
+      "file": "europepmc_forward.json",
+      "pointer": "/queries/0/results/3/related_works/0",
+      "source": "EuropePMC",
+      "note": "field carries no citation direction; excluded from directed traversal"
+    }
+  ],
+  "seed_candidates": [
+    {
+      "work_id": "wk_ad6cc0d3a1",
+      "score": 3.0,
+      "how": "doi:10.5555/seed.2019"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source": "arxiv",
+  "records": [
+    {
+      "arxiv_id": "2101.00001",
+      "title": "Graph Transformers for Molecular Property Prediction: Extended Preprint",
+      "authors": [
+        "A. Smith",
+        "L. Zhou"
+      ],
+      "year": 2022,
+      "type": "preprint",
+      "venue": "arXiv"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "source": "europepmc",
+  "queries": [
+    {
+      "query_id": "q1",
+      "query": "graph neural networks molecular property prediction",
+      "results": [
+        {
+          "doi": "10.5555/f1.2021",
+          "title": "Graph Transformers for Molecular Property Prediction",
+          "authors": [
+            "A. Smith",
+            "L. Zhou"
+          ],
+          "pubYear": "2021",
+          "journalTitle": "Journal of Synthetic Chemistry",
+          "pubType": "journal article",
+          "references": [
+            "10.5555/seed.2019",
+            "10.5555/mpnn.2017",
+            "10.5555/p1.2020"
+          ]
+        },
+        {
+          "doi": "10.5555/f2.2022",
+          "title": "Uncertainty-Aware Graph Networks for Molecular Property Prediction",
+          "authors": [
+            "C. Wu"
+          ],
+          "pubYear": "2022",
+          "journalTitle": "Journal of Synthetic Chemistry",
+          "pubType": "journal article",
+          "references": [
+            "10.5555/f1.2021"
+          ]
+        },
+        {
+          "doi": "10.5555/f3.2021",
+          "title": "Benchmarking Graph Neural Networks for Molecules",
+          "authors": [
+            "D. Patel"
+          ],
+          "pubYear": "2021",
+          "journalTitle": "Benchmark Letters",
+          "pubType": "journal article",
+          "references": [
+            "10.5555/seed.2019"
+          ],
+          "is_retracted": true
+        },
+        {
+          "doi": "10.5555/p1.2020",
+          "title": "Graph Kernel Methods for Molecular Property Prediction",
+          "authors": [
+            "E. Rossi"
+          ],
+          "pubYear": "2020",
+          "journalTitle": "Kernel Workshop",
+          "pubType": "journal article",
+          "references": [
+            "10.5555/mpnn.2017",
+            "10.5555/bench.2018"
+          ],
+          "related_works": [
+            {
+              "doi": "10.5555/f2.2022"
+            }
+          ]
+        },
+        {
+          "doi": "10.5555/p2.2020",
+          "title": "Attention-Based Molecular Representation Learning",
+          "authors": [
+            "M. Kapoor",
+            "T. Nakamura"
+          ],
+          "pubYear": "2020",
+          "journalTitle": "Kernel Workshop",
+          "pubType": "journal article",
+          "references": [
+            "10.5555/bench.2018",
+            "10.5555/attn.2018"
+          ]
+        },
+        {
+          "doi": "10.5555/survey.smith",
+          "title": "A Survey of Graph Neural Networks",
+          "authors": [
+            "A. Smith"
+          ],
+          "pubYear": "2020",
+          "journalTitle": "Trends in ML",
+          "pubType": "journal article"
+        },
+        {
+          "doi": "10.5555/survey.chen",
+          "title": "A Survey of Graph Neural Networks",
+          "authors": [
+            "B. Chen"
+          ],
+          "pubYear": "2020",
+          "journalTitle": "Trends in ML",
+          "pubType": "journal article"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "message": {
+    "items": [
+      {
+        "DOI": "10.5555/seed.2019",
+        "title": [
+          "Graph Neural Networks for Molecular Property Prediction"
+        ],
+        "author": [
+          {
+            "given": "Ada",
+            "family": "Lovelace"
+          },
+          {
+            "given": "Lin",
+            "family": "Zhou"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2019
+            ]
+          ]
+        },
+        "container-title": [
+          "Journal of Synthetic Chemistry"
+        ],
+        "type": "journal-article",
+        "reference": [
+          {
+            "key": "r0",
+            "DOI": "10.5555/mpnn.2017",
+            "article-title": "Message Passing Neural Networks",
+            "year": "2017"
+          },
+          {
+            "key": "r1",
+            "DOI": "10.5555/bench.2018",
+            "article-title": "Molecular Graph Datasets Benchmark",
+            "year": "2018"
+          },
+          {
+            "key": "r2",
+            "DOI": "10.5555/attn.2018",
+            "article-title": "Attention over Molecular Graphs",
+            "year": "2018"
+          }
+        ]
+      },
+      {
+        "DOI": "10.5555/mpnn.2017",
+        "title": [
+          "Message Passing Neural Networks"
+        ],
+        "author": [
+          {
+            "given": "J.",
+            "family": "Smith"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2017
+            ]
+          ]
+        },
+        "container-title": [
+          "Neural Computing"
+        ],
+        "type": "journal-article",
+        "reference": [
+          {
+            "key": "r0",
+            "DOI": "10.5555/early.2014",
+            "article-title": "Early Message Passing for Graphs",
+            "year": "2014"
+          }
+        ]
+      },
+      {
+        "DOI": "10.5555/bench.2018",
+        "title": [
+          "Molecular Graph Datasets Benchmark"
+        ],
+        "author": [
+          {
+            "given": "B.",
+            "family": "Chen"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2018
+            ]
+          ]
+        },
+        "container-title": [
+          "Benchmark Letters"
+        ],
+        "type": "journal-article",
+        "reference": [
+          {
+            "key": "r0",
+            "DOI": "10.5555/mpnn.2017",
+            "article-title": "Message Passing Neural Networks",
+            "year": "2017"
+          },
+          {
+            "key": "r1",
+            "DOI": "10.5555/attn.2018",
+            "article-title": "Attention over Molecular Graphs",
+            "year": "2018"
+          }
+        ]
+      },
+      {
+        "DOI": "10.5555/attn.2018",
+        "title": [
+          "Attention over Molecular Graphs"
+        ],
+        "author": [
+          {
+            "given": "M.",
+            "family": "Kapoor"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2018
+            ]
+          ]
+        },
+        "container-title": [
+          "Neural Computing"
+        ],
+        "type": "journal-article",
+        "reference": [
+          {
+            "key": "r0",
+            "DOI": "10.5555/mpnn.2017",
+            "article-title": "Message Passing Neural Networks",
+            "year": "2017"
+          }
+        ]
+      },
+      {
+        "DOI": "10.5555/early.2014",
+        "title": [
+          "Early Message Passing for Graphs"
+        ],
+        "author": [
+          {
+            "given": "J.",
+            "family": "Smith"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2014
+            ]
+          ]
+        },
+        "container-title": [
+          "Neural Computing"
+        ],
+        "type": "journal-article"
+      }
+    ]
+  }
+}

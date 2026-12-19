@@ -1,0 +1,317 @@
+{
+  "schema": "citation-edges/1.0",
+  "case_id": "SYN-CITE-01",
+  "described": "every edge is citing -> cited (citing cites cited)",
+  "n_edges": 16,
+  "edges": [
+    {
+      "edge_id": "e_95e4fb6ee0",
+      "citing": "wk_2c49631ada",
+      "cited": "wk_74acf267ad",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "Crossref",
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/2/reference/1",
+          "query": "",
+          "query_id": "",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_89d0dc1401",
+      "citing": "wk_2c49631ada",
+      "cited": "wk_edab031434",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "Crossref",
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/2/reference/0",
+          "query": "",
+          "query_id": "",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_e9855c358e",
+      "citing": "wk_5af9ce9b14",
+      "cited": "wk_8a5c0c561a",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "EuropePMC",
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/1/references/0",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_89f5684811",
+      "citing": "wk_71ae0c8860",
+      "cited": "wk_ad6cc0d3a1",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "EuropePMC",
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/2/references/0",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_cab5c294ad",
+      "citing": "wk_74acf267ad",
+      "cited": "wk_edab031434",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "Crossref",
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/3/reference/0",
+          "query": "",
+          "query_id": "",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_b8cba9a96d",
+      "citing": "wk_8a5c0c561a",
+      "cited": "wk_ad6cc0d3a1",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "EuropePMC",
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/0/references/0",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_d83165e083",
+      "citing": "wk_8a5c0c561a",
+      "cited": "wk_d3c8974113",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "EuropePMC",
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/0/references/2",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_a87434eb7a",
+      "citing": "wk_8a5c0c561a",
+      "cited": "wk_edab031434",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "EuropePMC",
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/0/references/1",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_959402b794",
+      "citing": "wk_ad6cc0d3a1",
+      "cited": "wk_2c49631ada",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "Crossref",
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/0/reference/1",
+          "query": "",
+          "query_id": "",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_ba34e9f96a",
+      "citing": "wk_ad6cc0d3a1",
+      "cited": "wk_74acf267ad",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "Crossref",
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/0/reference/2",
+          "query": "",
+          "query_id": "",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_e8851acc6d",
+      "citing": "wk_ad6cc0d3a1",
+      "cited": "wk_edab031434",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "Crossref",
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/0/reference/0",
+          "query": "",
+          "query_id": "",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_39ae6e0451",
+      "citing": "wk_af9f68d7d3",
+      "cited": "wk_2c49631ada",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "EuropePMC",
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/4/references/0",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_07ccd7127b",
+      "citing": "wk_af9f68d7d3",
+      "cited": "wk_74acf267ad",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "EuropePMC",
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/4/references/1",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_053012c38b",
+      "citing": "wk_d3c8974113",
+      "cited": "wk_2c49631ada",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "EuropePMC",
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/3/references/1",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_f1b299d726",
+      "citing": "wk_d3c8974113",
+      "cited": "wk_edab031434",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "EuropePMC",
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/3/references/0",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    },
+    {
+      "edge_id": "e_63e647e538",
+      "citing": "wk_edab031434",
+      "cited": "wk_8616cb018e",
+      "relation": "cites",
+      "evidence": [
+        {
+          "source": "Crossref",
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/1/reference/0",
+          "query": "",
+          "query_id": "",
+          "semantics": "citing->cited"
+        }
+      ],
+      "n_sources": 1,
+      "n_evidence": 1,
+      "strength": 1.5
+    }
+  ],
+  "excluded": {
+    "self_loops_dropped": 0,
+    "edges_with_unknown_cluster": 0,
+    "unknown_direction_links": 1
+  }
+}

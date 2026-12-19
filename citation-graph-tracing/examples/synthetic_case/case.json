@@ -1,0 +1,27 @@
+{
+  "case_id": "SYN-CITE-01",
+  "title": "Synthetic citation-graph selfcheck (not a real benchmark case)",
+  "question": "Which works form the method and data lineage of graph neural networks for molecular property prediction, and which parallel graph kernel line is closely related?",
+  "seed": {
+    "doi": "10.5555/seed.2019"
+  },
+  "depth": {
+    "backward": 2,
+    "forward": 2
+  },
+  "targets": [
+    {
+      "doi": "10.5555/f2.2022"
+    },
+    {
+      "doi": "10.5555/p2.2020"
+    }
+  ],
+  "output_contract": {
+    "citation_set": "citations/candidate_set.json",
+    "edge_table": "citations/edges.json",
+    "identity_report": "citations/identity.json",
+    "paths": "citations/paths.json",
+    "report": "citations/report.md"
+  }
+}

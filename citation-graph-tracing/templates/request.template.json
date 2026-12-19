@@ -1,0 +1,16 @@
+{
+  "case_id": "replace-with-case-id",
+  "question": "research question / tracing goal in one sentence (from task.md)",
+  "seed": {
+    "doi": "10.5555/seed.2019"
+  },
+  "directions": ["backward", "forward"],
+  "depth": {"backward": 2, "forward": 1},
+  "max_nodes": 80,
+  "max_branch": 12,
+  "targets": [
+    {"doi": "10.5555/target.2022"}
+  ],
+  "query_terms": ["graph", "neural", "network", "molecular", "property"],
+  "max_related": 25
+}

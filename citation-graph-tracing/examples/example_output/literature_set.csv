@@ -1,0 +1,11 @@
+work_id,primary_id,title,authors,year,venue,type,relation,backward_hop,forward_hop,tier,score,retracted,flags,evidence_count
+wk_ad6cc0d3a1,doi:10.5555/seed.2019,Graph Neural Networks for Molecular Property Prediction,Ada Lovelace; Lin Zhou,2019,Journal of Synthetic Chemistry,journal-article,seed,0,0,seed,10.0,false,version_variants,3
+wk_2c49631ada,doi:10.5555/bench.2018,Molecular Graph Datasets Benchmark,B. Chen,2018,Benchmark Letters,journal-article,backward,1,,core,1.25,false,version_variants,2
+wk_edab031434,doi:10.5555/mpnn.2017,Message Passing Neural Networks,J. Smith,2017,Neural Computing,journal-article,backward,1,,core,1.25,false,version_variants,2
+wk_74acf267ad,doi:10.5555/attn.2018,Attention over Molecular Graphs,M. Kapoor,2018,Neural Computing,journal-article,backward,1,,core,1.125,false,version_variants,2
+wk_8616cb018e,doi:10.5555/early.2014,Early Message Passing for Graphs,J. Smith,2014,Neural Computing,journal-article,backward,2,,relevant,0.5,false,version_variants,2
+wk_8a5c0c561a,doi:10.5555/f1.2021,Graph Transformers for Molecular Property Prediction,A. Smith; L. Zhou,2021,Journal of Synthetic Chemistry,preprint,forward,,1,core,1.5,false,version_variants,2
+wk_71ae0c8860,doi:10.5555/f3.2021,Benchmarking Graph Neural Networks for Molecules,D. Patel,2021,Benchmark Letters,,forward,,1,core,1.375,true,retracted,1
+wk_5af9ce9b14,doi:10.5555/f2.2022,Uncertainty Aware Graph Networks for Molecular Property Prediction,C. Wu,2022,Conference on Synthetic ML,conference-paper,forward,,2,relevant,1.125,false,version_variants,2
+wk_d3c8974113,doi:10.5555/p1.2020,Graph Kernel Methods for Molecular Property Prediction,E. Rossi,2020,Kernel Workshop,,related,,,relevant,7.375,false,version_variants,6
+wk_af9f68d7d3,doi:10.5555/p2.2020,Attention-Based Molecular Representation Learning,M. Kapoor; T. Nakamura,2020,Kernel Workshop,,related,,,relevant,4.625,false,,4

@@ -1,0 +1,903 @@
+{
+  "schema": "identity-clusters/1.0",
+  "case_id": "SYN-CITE-01",
+  "n_raw": 28,
+  "n_clusters": 12,
+  "n_merged_clusters": 8,
+  "merged_clusters": {
+    "wk_74acf267ad": {
+      "work_id": "wk_74acf267ad",
+      "raw_ids": [
+        "r_0c2f464807",
+        "r_5492889343",
+        "r_ad85b8206a",
+        "s_a240811b51"
+      ],
+      "ids": {
+        "doi": [
+          "10.5555/attn.2018"
+        ]
+      },
+      "primary_id": "doi:10.5555/attn.2018",
+      "title": "Attention over Molecular Graphs",
+      "authors": [
+        "M. Kapoor"
+      ],
+      "year": 2018,
+      "year_min": 2018,
+      "year_max": 2018,
+      "venue": "Neural Computing",
+      "type": "journal-article",
+      "type_class": "journal",
+      "abstract": "",
+      "retracted": false,
+      "corrections": [],
+      "versions": [
+        {
+          "raw_id": "r_0c2f464807",
+          "type": "journal-article",
+          "type_class": "journal",
+          "venue": "Neural Computing",
+          "year": 2018,
+          "ids": {
+            "doi": "10.5555/attn.2018"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "r_5492889343",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": 2018,
+          "ids": {
+            "doi": "10.5555/attn.2018"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "r_ad85b8206a",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": 2018,
+          "ids": {
+            "doi": "10.5555/attn.2018"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "s_a240811b51",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": null,
+          "ids": {
+            "doi": "10.5555/attn.2018"
+          },
+          "is_stub": true
+        }
+      ],
+      "sources": [
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/3",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/0/reference/2",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/2/reference/1",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/4/references/1",
+          "source": "EuropePMC",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1"
+        }
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_5492889343",
+            "r_ad85b8206a"
+          ],
+          "reason": "shared strong identifier doi:10.5555/attn.2018"
+        },
+        {
+          "raw_ids": [
+            "r_0c2f464807",
+            "r_5492889343"
+          ],
+          "reason": "shared strong identifier doi:10.5555/attn.2018"
+        },
+        {
+          "raw_ids": [
+            "r_5492889343",
+            "s_a240811b51"
+          ],
+          "reason": "shared strong identifier doi:10.5555/attn.2018"
+        }
+      ],
+      "flags": [
+        "version_variants"
+      ],
+      "is_stub": false,
+      "n_sources": 2
+    },
+    "wk_5af9ce9b14": {
+      "work_id": "wk_5af9ce9b14",
+      "raw_ids": [
+        "r_1d99c20095",
+        "r_b940edba17",
+        "s_e5cf4605b2"
+      ],
+      "ids": {
+        "doi": [
+          "10.5555/f2.2022"
+        ]
+      },
+      "primary_id": "doi:10.5555/f2.2022",
+      "title": "Uncertainty Aware Graph Networks for Molecular Property Prediction",
+      "authors": [
+        "C. Wu"
+      ],
+      "year": 2022,
+      "year_min": 2022,
+      "year_max": 2022,
+      "venue": "Conference on Synthetic ML",
+      "type": "conference-paper",
+      "type_class": "conference",
+      "abstract": "",
+      "retracted": false,
+      "corrections": [],
+      "versions": [
+        {
+          "raw_id": "r_1d99c20095",
+          "type": "conference-paper",
+          "type_class": "conference",
+          "venue": "Conference on Synthetic ML",
+          "year": 2022,
+          "ids": {
+            "doi": "10.5555/f2.2022"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "r_b940edba17",
+          "type": "",
+          "type_class": "",
+          "venue": "Journal of Synthetic Chemistry",
+          "year": 2022,
+          "ids": {
+            "doi": "10.5555/f2.2022"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "s_e5cf4605b2",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": null,
+          "ids": {
+            "doi": "10.5555/f2.2022"
+          },
+          "is_stub": true
+        }
+      ],
+      "sources": [
+        {
+          "file": "extra_export.csv",
+          "pointer": "row:0",
+          "source": "extra_export",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/1",
+          "source": "EuropePMC",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1"
+        },
+        {
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/3/related_works/0",
+          "source": "EuropePMC",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1"
+        }
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_b940edba17",
+            "s_e5cf4605b2"
+          ],
+          "reason": "shared strong identifier doi:10.5555/f2.2022"
+        },
+        {
+          "raw_ids": [
+            "r_1d99c20095",
+            "r_b940edba17"
+          ],
+          "reason": "shared strong identifier doi:10.5555/f2.2022"
+        }
+      ],
+      "flags": [
+        "version_variants"
+      ],
+      "is_stub": false,
+      "n_sources": 2
+    },
+    "wk_edab031434": {
+      "work_id": "wk_edab031434",
+      "raw_ids": [
+        "r_249b9dbae2",
+        "r_2f0592fe65",
+        "r_7a714207fb",
+        "r_8495b701b7",
+        "s_8948c50ca1"
+      ],
+      "ids": {
+        "doi": [
+          "10.5555/mpnn.2017"
+        ]
+      },
+      "primary_id": "doi:10.5555/mpnn.2017",
+      "title": "Message Passing Neural Networks",
+      "authors": [
+        "J. Smith"
+      ],
+      "year": 2017,
+      "year_min": 2017,
+      "year_max": 2017,
+      "venue": "Neural Computing",
+      "type": "journal-article",
+      "type_class": "journal",
+      "abstract": "",
+      "retracted": false,
+      "corrections": [],
+      "versions": [
+        {
+          "raw_id": "r_249b9dbae2",
+          "type": "journal-article",
+          "type_class": "journal",
+          "venue": "Neural Computing",
+          "year": 2017,
+          "ids": {
+            "doi": "10.5555/mpnn.2017"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "r_2f0592fe65",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": 2017,
+          "ids": {
+            "doi": "10.5555/mpnn.2017"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "r_7a714207fb",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": 2017,
+          "ids": {
+            "doi": "10.5555/mpnn.2017"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "r_8495b701b7",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": 2017,
+          "ids": {
+            "doi": "10.5555/mpnn.2017"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "s_8948c50ca1",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": null,
+          "ids": {
+            "doi": "10.5555/mpnn.2017"
+          },
+          "is_stub": true
+        }
+      ],
+      "sources": [
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/1",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/0/reference/0",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/2/reference/0",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/3/reference/0",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/0/references/1",
+          "source": "EuropePMC",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1"
+        }
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_249b9dbae2",
+            "r_2f0592fe65"
+          ],
+          "reason": "shared strong identifier doi:10.5555/mpnn.2017"
+        },
+        {
+          "raw_ids": [
+            "r_2f0592fe65",
+            "r_7a714207fb"
+          ],
+          "reason": "shared strong identifier doi:10.5555/mpnn.2017"
+        },
+        {
+          "raw_ids": [
+            "r_2f0592fe65",
+            "r_8495b701b7"
+          ],
+          "reason": "shared strong identifier doi:10.5555/mpnn.2017"
+        },
+        {
+          "raw_ids": [
+            "r_2f0592fe65",
+            "s_8948c50ca1"
+          ],
+          "reason": "shared strong identifier doi:10.5555/mpnn.2017"
+        }
+      ],
+      "flags": [
+        "version_variants"
+      ],
+      "is_stub": false,
+      "n_sources": 2
+    },
+    "wk_2c49631ada": {
+      "work_id": "wk_2c49631ada",
+      "raw_ids": [
+        "r_2955275e66",
+        "r_ee1a879326",
+        "s_a8cee57c1d"
+      ],
+      "ids": {
+        "doi": [
+          "10.5555/bench.2018"
+        ]
+      },
+      "primary_id": "doi:10.5555/bench.2018",
+      "title": "Molecular Graph Datasets Benchmark",
+      "authors": [
+        "B. Chen"
+      ],
+      "year": 2018,
+      "year_min": 2018,
+      "year_max": 2018,
+      "venue": "Benchmark Letters",
+      "type": "journal-article",
+      "type_class": "journal",
+      "abstract": "",
+      "retracted": false,
+      "corrections": [],
+      "versions": [
+        {
+          "raw_id": "r_2955275e66",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": 2018,
+          "ids": {
+            "doi": "10.5555/bench.2018"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "r_ee1a879326",
+          "type": "journal-article",
+          "type_class": "journal",
+          "venue": "Benchmark Letters",
+          "year": 2018,
+          "ids": {
+            "doi": "10.5555/bench.2018"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "s_a8cee57c1d",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": null,
+          "ids": {
+            "doi": "10.5555/bench.2018"
+          },
+          "is_stub": true
+        }
+      ],
+      "sources": [
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/0/reference/1",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/2",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/3/references/1",
+          "source": "EuropePMC",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1"
+        }
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_2955275e66",
+            "r_ee1a879326"
+          ],
+          "reason": "shared strong identifier doi:10.5555/bench.2018"
+        },
+        {
+          "raw_ids": [
+            "r_2955275e66",
+            "s_a8cee57c1d"
+          ],
+          "reason": "shared strong identifier doi:10.5555/bench.2018"
+        }
+      ],
+      "flags": [
+        "version_variants"
+      ],
+      "is_stub": false,
+      "n_sources": 2
+    },
+    "wk_8616cb018e": {
+      "work_id": "wk_8616cb018e",
+      "raw_ids": [
+        "r_52f6a86ec6",
+        "r_9a029a3469"
+      ],
+      "ids": {
+        "doi": [
+          "10.5555/early.2014"
+        ]
+      },
+      "primary_id": "doi:10.5555/early.2014",
+      "title": "Early Message Passing for Graphs",
+      "authors": [
+        "J. Smith"
+      ],
+      "year": 2014,
+      "year_min": 2014,
+      "year_max": 2014,
+      "venue": "Neural Computing",
+      "type": "journal-article",
+      "type_class": "journal",
+      "abstract": "",
+      "retracted": false,
+      "corrections": [],
+      "versions": [
+        {
+          "raw_id": "r_52f6a86ec6",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": 2014,
+          "ids": {
+            "doi": "10.5555/early.2014"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "r_9a029a3469",
+          "type": "journal-article",
+          "type_class": "journal",
+          "venue": "Neural Computing",
+          "year": 2014,
+          "ids": {
+            "doi": "10.5555/early.2014"
+          },
+          "is_stub": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/1/reference/0",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/4",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        }
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_52f6a86ec6",
+            "r_9a029a3469"
+          ],
+          "reason": "shared strong identifier doi:10.5555/early.2014"
+        }
+      ],
+      "flags": [
+        "version_variants"
+      ],
+      "is_stub": false,
+      "n_sources": 1
+    },
+    "wk_d3c8974113": {
+      "work_id": "wk_d3c8974113",
+      "raw_ids": [
+        "r_c6548575f7",
+        "s_ab0a82abb8"
+      ],
+      "ids": {
+        "doi": [
+          "10.5555/p1.2020"
+        ]
+      },
+      "primary_id": "doi:10.5555/p1.2020",
+      "title": "Graph Kernel Methods for Molecular Property Prediction",
+      "authors": [
+        "E. Rossi"
+      ],
+      "year": 2020,
+      "year_min": 2020,
+      "year_max": 2020,
+      "venue": "Kernel Workshop",
+      "type": "",
+      "type_class": "",
+      "abstract": "",
+      "retracted": false,
+      "corrections": [],
+      "versions": [
+        {
+          "raw_id": "r_c6548575f7",
+          "type": "",
+          "type_class": "",
+          "venue": "Kernel Workshop",
+          "year": 2020,
+          "ids": {
+            "doi": "10.5555/p1.2020"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "s_ab0a82abb8",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": null,
+          "ids": {
+            "doi": "10.5555/p1.2020"
+          },
+          "is_stub": true
+        }
+      ],
+      "sources": [
+        {
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/3",
+          "source": "EuropePMC",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1"
+        },
+        {
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/0/references/2",
+          "source": "EuropePMC",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1"
+        }
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_c6548575f7",
+            "s_ab0a82abb8"
+          ],
+          "reason": "shared strong identifier doi:10.5555/p1.2020"
+        }
+      ],
+      "flags": [
+        "version_variants"
+      ],
+      "is_stub": false,
+      "n_sources": 1
+    },
+    "wk_ad6cc0d3a1": {
+      "work_id": "wk_ad6cc0d3a1",
+      "raw_ids": [
+        "r_d72b753b89",
+        "s_81fb401baf"
+      ],
+      "ids": {
+        "doi": [
+          "10.5555/seed.2019"
+        ]
+      },
+      "primary_id": "doi:10.5555/seed.2019",
+      "title": "Graph Neural Networks for Molecular Property Prediction",
+      "authors": [
+        "Ada Lovelace",
+        "Lin Zhou"
+      ],
+      "year": 2019,
+      "year_min": 2019,
+      "year_max": 2019,
+      "venue": "Journal of Synthetic Chemistry",
+      "type": "journal-article",
+      "type_class": "journal",
+      "abstract": "",
+      "retracted": false,
+      "corrections": [],
+      "versions": [
+        {
+          "raw_id": "r_d72b753b89",
+          "type": "journal-article",
+          "type_class": "journal",
+          "venue": "Journal of Synthetic Chemistry",
+          "year": 2019,
+          "ids": {
+            "doi": "10.5555/seed.2019"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "s_81fb401baf",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": null,
+          "ids": {
+            "doi": "10.5555/seed.2019"
+          },
+          "is_stub": true
+        }
+      ],
+      "sources": [
+        {
+          "file": "crossref_backward.json",
+          "pointer": "/message/items/0",
+          "source": "Crossref",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/0/references/0",
+          "source": "EuropePMC",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1"
+        }
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_d72b753b89",
+            "s_81fb401baf"
+          ],
+          "reason": "shared strong identifier doi:10.5555/seed.2019"
+        }
+      ],
+      "flags": [
+        "version_variants"
+      ],
+      "is_stub": false,
+      "n_sources": 2
+    },
+    "wk_8a5c0c561a": {
+      "work_id": "wk_8a5c0c561a",
+      "raw_ids": [
+        "r_ed39998363",
+        "r_fc0317bbbd",
+        "s_f007916f62"
+      ],
+      "ids": {
+        "doi": [
+          "10.5555/f1.2021"
+        ],
+        "arxiv": [
+          "2101.00001"
+        ]
+      },
+      "primary_id": "doi:10.5555/f1.2021",
+      "title": "Graph Transformers for Molecular Property Prediction",
+      "authors": [
+        "A. Smith",
+        "L. Zhou"
+      ],
+      "year": 2021,
+      "year_min": 2021,
+      "year_max": 2022,
+      "venue": "Journal of Synthetic Chemistry",
+      "type": "preprint",
+      "type_class": "preprint",
+      "abstract": "",
+      "retracted": false,
+      "corrections": [],
+      "versions": [
+        {
+          "raw_id": "r_ed39998363",
+          "type": "",
+          "type_class": "",
+          "venue": "Journal of Synthetic Chemistry",
+          "year": 2021,
+          "ids": {
+            "doi": "10.5555/f1.2021"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "r_fc0317bbbd",
+          "type": "preprint",
+          "type_class": "preprint",
+          "venue": "arXiv",
+          "year": 2022,
+          "ids": {
+            "arxiv": "2101.00001"
+          },
+          "is_stub": false
+        },
+        {
+          "raw_id": "s_f007916f62",
+          "type": "",
+          "type_class": "",
+          "venue": "",
+          "year": null,
+          "ids": {
+            "doi": "10.5555/f1.2021"
+          },
+          "is_stub": true
+        }
+      ],
+      "sources": [
+        {
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/0",
+          "source": "EuropePMC",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1"
+        },
+        {
+          "file": "arxiv_preprint.json",
+          "pointer": "/records/0",
+          "source": "arXiv",
+          "query": "",
+          "query_id": ""
+        },
+        {
+          "file": "europepmc_forward.json",
+          "pointer": "/queries/0/results/1/references/0",
+          "source": "EuropePMC",
+          "query": "graph neural networks molecular property prediction",
+          "query_id": "q1"
+        }
+      ],
+      "merge_evidence": [
+        {
+          "raw_ids": [
+            "r_ed39998363",
+            "s_f007916f62"
+          ],
+          "reason": "shared strong identifier doi:10.5555/f1.2021"
+        },
+        {
+          "raw_ids": [
+            "r_ed39998363",
+            "r_fc0317bbbd"
+          ],
+          "reason": "same title core + first author 'smith' + compatible years (2022/2021)"
+        }
+      ],
+      "flags": [
+        "version_variants"
+      ],
+      "is_stub": false,
+      "n_sources": 2
+    }
+  },
+  "ambiguities": [
+    {
+      "title": "A Survey of Graph Neural Networks",
+      "title_core_key": "a survey of graph neural networks",
+      "reason": "same title, different first author",
+      "action": "kept separate (no strong shared identifier)",
+      "candidates": [
+        {
+          "raw_ids": [
+            "r_6ab34d3576"
+          ],
+          "authors": [
+            "B. Chen"
+          ],
+          "year": 2020,
+          "ids": {
+            "doi": "10.5555/survey.chen"
+          },
+          "work_ids": [
+            "wk_ec31c55d47"
+          ]
+        },
+        {
+          "raw_ids": [
+            "r_43afeedbfb"
+          ],
+          "authors": [
+            "A. Smith"
+          ],
+          "year": 2020,
+          "ids": {
+            "doi": "10.5555/survey.smith"
+          },
+          "work_ids": [
+            "wk_0f9d551ad2"
+          ]
+        }
+      ]
+    }
+  ],
+  "merge_rules": "shared strong identifier; or same title core + same first author + year diff<=1 (<=2 with a preprint); same title + different first author never merged"
+}

@@ -1,0 +1,127 @@
+{
+  "schema": "citation-gaps/1.0",
+  "case_id": "SYN-CITE-01",
+  "coverage": {
+    "files_scanned": 5,
+    "n_raw_works": 28,
+    "n_clusters": 12,
+    "n_edges": 16,
+    "self_loop_edges_dropped": 0,
+    "edges_with_unknown_cluster": 0,
+    "n_queries": 1,
+    "sources": [
+      "Crossref",
+      "EuropePMC",
+      "arXiv",
+      "extra_export"
+    ],
+    "has_reference_lists": true,
+    "has_forward_records": true,
+    "unknown_direction_links": 1,
+    "ambiguous_identities": 1,
+    "n_traced": 8,
+    "n_related_included": 2
+  },
+  "stopping": {
+    "backward": {
+      "requested_depth": 2,
+      "reached_depth": 2,
+      "nodes": 5,
+      "reason": "no_more_neighbors",
+      "budget": 80,
+      "max_branch": 12
+    },
+    "forward": {
+      "requested_depth": 2,
+      "reached_depth": 2,
+      "nodes": 4,
+      "reason": "no_more_neighbors",
+      "budget": 80,
+      "max_branch": 12
+    },
+    "related": {
+      "evaluated": 2,
+      "included": 2,
+      "max_related": 25,
+      "cutoff_score": 4.625,
+      "criterion": "score>=1.0 and (shared reference/citer/author/citation link OR topic overlap>=0.5)"
+    }
+  },
+  "gaps": {
+    "unresolved_targets": [],
+    "frontier": [],
+    "pruned_edges": [],
+    "pruned_total": 0,
+    "ambiguous_identities": [
+      {
+        "title": "A Survey of Graph Neural Networks",
+        "title_core_key": "a survey of graph neural networks",
+        "reason": "same title, different first author",
+        "action": "kept separate (no strong shared identifier)",
+        "candidates": [
+          {
+            "raw_ids": [
+              "r_6ab34d3576"
+            ],
+            "authors": [
+              "B. Chen"
+            ],
+            "year": 2020,
+            "ids": {
+              "doi": "10.5555/survey.chen"
+            },
+            "work_ids": [
+              "wk_ec31c55d47"
+            ]
+          },
+          {
+            "raw_ids": [
+              "r_43afeedbfb"
+            ],
+            "authors": [
+              "A. Smith"
+            ],
+            "year": 2020,
+            "ids": {
+              "doi": "10.5555/survey.smith"
+            },
+            "work_ids": [
+              "wk_0f9d551ad2"
+            ]
+          }
+        ]
+      }
+    ],
+    "retracted_or_corrected": [
+      {
+        "work_id": "wk_71ae0c8860",
+        "title": "Benchmarking Graph Neural Networks for Molecules",
+        "relation": "forward",
+        "flags": [
+          "retracted"
+        ]
+      }
+    ],
+    "missing_metadata": [],
+    "sources_without_records": [
+      "case.json"
+    ],
+    "unknown_direction_links": [
+      {
+        "kind": "undirected-link",
+        "field": "related_works",
+        "work": "r_c6548575f7",
+        "other": "s_e5cf4605b2",
+        "file": "europepmc_forward.json",
+        "pointer": "/queries/0/results/3/related_works/0",
+        "source": "EuropePMC",
+        "note": "field carries no citation direction; excluded from directed traversal"
+      }
+    ],
+    "limitations": [
+      "Only the retained snapshot in /input was analysed; no live database coverage is claimed.",
+      "Citation direction follows the source field semantics of the retained records; 1 undirected link record(s) were excluded from traversal.",
+      "Absence from the snapshot is not evidence that a citation does not exist."
+    ]
+  }
+}

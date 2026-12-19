@@ -1,0 +1,121 @@
+{
+  "schema": "citation-paths/1.0",
+  "case_id": "SYN-CITE-01",
+  "seed": {
+    "work_id": "wk_ad6cc0d3a1",
+    "primary_id": "doi:10.5555/seed.2019",
+    "title": "Graph Neural Networks for Molecular Property Prediction",
+    "authors": [
+      "Ada Lovelace",
+      "Lin Zhou"
+    ],
+    "year": 2019,
+    "ids": {
+      "doi": [
+        "10.5555/seed.2019"
+      ]
+    }
+  },
+  "requested": [
+    {
+      "target": {
+        "doi": "10.5555/f2.2022"
+      },
+      "status": "found",
+      "target_work_id": "wk_5af9ce9b14",
+      "target_title": "Uncertainty Aware Graph Networks for Molecular Property Prediction",
+      "target_primary_id": "doi:10.5555/f2.2022",
+      "n_hops": 2,
+      "path_type": "forward-chain",
+      "connected": true,
+      "hops": [
+        {
+          "from": "wk_ad6cc0d3a1",
+          "to": "wk_8a5c0c561a",
+          "from_title": "Graph Neural Networks for Molecular Property Prediction",
+          "to_title": "Graph Transformers for Molecular Property Prediction",
+          "cites": "to cites from",
+          "edge_relation": "cites",
+          "strength": 1,
+          "sources": [
+            {
+              "source": "EuropePMC",
+              "file": "europepmc_forward.json",
+              "pointer": "/queries/0/results/0/references/0",
+              "context": "graph neural networks molecular property prediction"
+            }
+          ]
+        },
+        {
+          "from": "wk_8a5c0c561a",
+          "to": "wk_5af9ce9b14",
+          "from_title": "Graph Transformers for Molecular Property Prediction",
+          "to_title": "Uncertainty Aware Graph Networks for Molecular Property Prediction",
+          "cites": "to cites from",
+          "edge_relation": "cites",
+          "strength": 1,
+          "sources": [
+            {
+              "source": "EuropePMC",
+              "file": "europepmc_forward.json",
+              "pointer": "/queries/0/results/1/references/0",
+              "context": "graph neural networks molecular property prediction"
+            }
+          ]
+        }
+      ],
+      "explanation": "seed is cited by target through 2 citation hop(s) (forward-chain)"
+    },
+    {
+      "target": {
+        "doi": "10.5555/p2.2020"
+      },
+      "status": "found",
+      "target_work_id": "wk_af9f68d7d3",
+      "target_title": "Attention-Based Molecular Representation Learning",
+      "target_primary_id": "doi:10.5555/p2.2020",
+      "n_hops": 2,
+      "path_type": "mixed-chain",
+      "connected": true,
+      "hops": [
+        {
+          "from": "wk_ad6cc0d3a1",
+          "to": "wk_2c49631ada",
+          "from_title": "Graph Neural Networks for Molecular Property Prediction",
+          "to_title": "Molecular Graph Datasets Benchmark",
+          "cites": "from cites to",
+          "edge_relation": "cites",
+          "strength": 1,
+          "sources": [
+            {
+              "source": "Crossref",
+              "file": "crossref_backward.json",
+              "pointer": "/message/items/0/reference/1",
+              "context": ""
+            }
+          ]
+        },
+        {
+          "from": "wk_2c49631ada",
+          "to": "wk_af9f68d7d3",
+          "from_title": "Molecular Graph Datasets Benchmark",
+          "to_title": "Attention-Based Molecular Representation Learning",
+          "cites": "to cites from",
+          "edge_relation": "cites",
+          "strength": 1,
+          "sources": [
+            {
+              "source": "EuropePMC",
+              "file": "europepmc_forward.json",
+              "pointer": "/queries/0/results/4/references/0",
+              "context": "graph neural networks molecular property prediction"
+            }
+          ]
+        }
+      ],
+      "explanation": "seed is linked to target through 2 citation hop(s) (mixed-chain)"
+    }
+  ],
+  "n_requested": 2,
+  "n_found": 2
+}
