@@ -1,0 +1,39 @@
+{
+  "_note": "Shape of one current-paper citation record. Values are filled from real input only; every valued field carries evidence. Delete _note in produced files.",
+  "page_id": "P1",
+  "label": "paper",
+  "source_path": "/input/publisher.html",
+  "source_sha256": "<sha256>",
+  "title": {
+    "value": "<current paper title>",
+    "source": "meta[citation_title]",
+    "confidence": "high",
+    "evidence": {
+      "locator": "P1:meta[citation_title]",
+      "quote": "<verbatim meta content>",
+      "source_type": "meta",
+      "page_id": "P1",
+      "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(2)"
+    }
+  },
+  "authors": {
+    "value": [{"family": "Family", "given": "Given", "full": "Given Family"}],
+    "source": "meta[citation_author]",
+    "confidence": "high",
+    "evidence": {"locator": "P1:meta[citation_author]", "quote": "Family, Given", "source_type": "meta"}
+  },
+  "journal": {"value": null},
+  "year": {"value": null},
+  "volume": {"value": null},
+  "issue": {"value": null},
+  "pages": {"value": null},
+  "doi": {"value": null},
+  "abstract": {"value": null},
+  "keywords": [],
+  "conflicts": [],
+  "title_checks": {
+    "chosen_is_reference_like": false,
+    "excluded_candidates": [],
+    "note": "current-paper fields never come from the reference list; excluded candidates are recorded here"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "SELF-BROWSER-01",
+  "status": "ok",
+  "warnings": [],
+  "violations": [],
+  "limitations": [
+    "静态 HTML 解析看不到 JS 动态渲染/Shadow DOM；动态站点必须用实时浏览器捕获或由运行时浏览器工具保存 DOM 后重跑。",
+    "当前论文的启发式字段只取 main 区；若页面把正文放在无标记的容器里，main 区可能选错，此时应结合实时浏览器定位并人工核对。",
+    "参考文献条目的结构化解析是尽力而为（parse_confidence 标注）；出处永远保留原文 raw 与定位器。",
+    "未联网核对 Crossref/PubMed/DOI 解析；DOI 只做语法（及数字后缀 mod-11）校验。",
+    "未做加载/不加载 Skill 的对照评分（由平台在隐藏案例上产生）。"
+  ],
+  "failures": [
+    {
+      "kind": "cross_origin_iframe",
+      "page_id": "P1",
+      "detail": "https://ads.example.net/widget.html not readable from top document",
+      "scope": "frame"
+    },
+    {
+      "kind": "locator_not_found",
+      "target": "Figure 9",
+      "detail": "not found in main text / reference entries / PDF blocks. Do not fabricate a location; report target_not_found and offer headings/sections that do exist.",
+      "scope": "locator"
+    }
+  ],
+  "recovery": [
+    {
+      "failure": "cross_origin_iframe",
+      "page_id": "P1",
+      "action": "excluded from main fields; request optional host permission for that origin or record inaccessible; never invent frame content",
+      "manual_takeover": "user confirms whether frame content is required"
+    }
+  ],
+  "routes": [
+    "source_snapshot"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "browser_usable": false,
+    "tools": {
+      "pdftotext": false,
+      "pdfinfo": false,
+      "node": true,
+      "npm": true,
+      "npx": true,
+      "chromium": false,
+      "curl": true
+    }
+  }
+}

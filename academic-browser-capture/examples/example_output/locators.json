@@ -1,0 +1,284 @@
+{
+  "queries": [
+    {
+      "target": "Figure 2",
+      "kind": "figure",
+      "status": "matched",
+      "best": {
+        "score": 100,
+        "source_type": "html_block",
+        "source_id": "P1",
+        "page": 1,
+        "block_id": "b0012",
+        "anchor": "P1:b0012@0-116",
+        "quote": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light conditions. Bars show means with 95% CI.",
+        "section": "2. Methods",
+        "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#methods > figure#fig2 > figcaption:nth-of-type(1)",
+        "zone": "main",
+        "context_fingerprint": {
+          "prefix": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light cond",
+          "tokens": 20,
+          "sha1": "8162f6c261411d1d",
+          "chars": 116
+        },
+        "block_chars": 116,
+        "label": "publisher",
+        "reopen_check": {
+          "anchor": "P1:b0012@0-116",
+          "quote": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light conditions. Bars show means with 95% CI.",
+          "fingerprint": {
+            "prefix": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light cond",
+            "sha1": "8162f6c261411d1d"
+          }
+        }
+      },
+      "candidates": [
+        {
+          "score": 100,
+          "source_type": "html_block",
+          "source_id": "P1",
+          "page": 1,
+          "block_id": "b0012",
+          "anchor": "P1:b0012@0-116",
+          "quote": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light conditions. Bars show means with 95% CI.",
+          "section": "2. Methods",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#methods > figure#fig2 > figcaption:nth-of-type(1)",
+          "zone": "main",
+          "context_fingerprint": {
+            "prefix": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light cond",
+            "tokens": 20,
+            "sha1": "8162f6c261411d1d",
+            "chars": 116
+          },
+          "block_chars": 116,
+          "label": "publisher",
+          "reopen_check": {
+            "anchor": "P1:b0012@0-116",
+            "quote": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light conditions. Bars show means with 95% CI.",
+            "fingerprint": {
+              "prefix": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light cond",
+              "sha1": "8162f6c261411d1d"
+            }
+          }
+        }
+      ],
+      "note": "located; quote is an exact substring of the anchored block"
+    },
+    {
+      "target": "Table 1",
+      "kind": "table",
+      "status": "matched",
+      "best": {
+        "score": 100,
+        "source_type": "html_block",
+        "source_id": "P1",
+        "page": 1,
+        "block_id": "b0016",
+        "anchor": "P1:b0016@0-68",
+        "quote": "Table 1. Baseline characteristics of the 64 randomized participants.",
+        "section": "3. Results",
+        "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#results > table#tab1 > caption:nth-of-type(1)",
+        "zone": "main",
+        "context_fingerprint": {
+          "prefix": "Table 1. Baseline characteristics of the 64 randomized participants.",
+          "tokens": 9,
+          "sha1": "357d2cdc174ca96c",
+          "chars": 68
+        },
+        "block_chars": 68,
+        "label": "publisher",
+        "reopen_check": {
+          "anchor": "P1:b0016@0-68",
+          "quote": "Table 1. Baseline characteristics of the 64 randomized participants.",
+          "fingerprint": {
+            "prefix": "Table 1. Baseline characteristics of the 64 randomized participants.",
+            "sha1": "357d2cdc174ca96c"
+          }
+        }
+      },
+      "candidates": [
+        {
+          "score": 100,
+          "source_type": "html_block",
+          "source_id": "P1",
+          "page": 1,
+          "block_id": "b0016",
+          "anchor": "P1:b0016@0-68",
+          "quote": "Table 1. Baseline characteristics of the 64 randomized participants.",
+          "section": "3. Results",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#results > table#tab1 > caption:nth-of-type(1)",
+          "zone": "main",
+          "context_fingerprint": {
+            "prefix": "Table 1. Baseline characteristics of the 64 randomized participants.",
+            "tokens": 9,
+            "sha1": "357d2cdc174ca96c",
+            "chars": 68
+          },
+          "block_chars": 68,
+          "label": "publisher",
+          "reopen_check": {
+            "anchor": "P1:b0016@0-68",
+            "quote": "Table 1. Baseline characteristics of the 64 randomized participants.",
+            "fingerprint": {
+              "prefix": "Table 1. Baseline characteristics of the 64 randomized participants.",
+              "sha1": "357d2cdc174ca96c"
+            }
+          }
+        }
+      ],
+      "note": "located; quote is an exact substring of the anchored block"
+    },
+    {
+      "target": "Methods",
+      "kind": "section",
+      "status": "matched",
+      "best": {
+        "score": 99,
+        "source_type": "html_block",
+        "source_id": "P1",
+        "page": 1,
+        "block_id": "b0009",
+        "anchor": "P1:b0009@0-10",
+        "quote": "2. Methods",
+        "section": "2. Methods",
+        "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#methods > h2:nth-of-type(1)",
+        "zone": "main",
+        "context_fingerprint": {
+          "prefix": "2. Methods",
+          "tokens": 2,
+          "sha1": "694e5ca5bd050ee5",
+          "chars": 10
+        },
+        "block_chars": 10,
+        "label": "publisher",
+        "reopen_check": {
+          "anchor": "P1:b0009@0-10",
+          "quote": "2. Methods",
+          "fingerprint": {
+            "prefix": "2. Methods",
+            "sha1": "694e5ca5bd050ee5"
+          }
+        }
+      },
+      "candidates": [
+        {
+          "score": 99,
+          "source_type": "html_block",
+          "source_id": "P1",
+          "page": 1,
+          "block_id": "b0009",
+          "anchor": "P1:b0009@0-10",
+          "quote": "2. Methods",
+          "section": "2. Methods",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#methods > h2:nth-of-type(1)",
+          "zone": "main",
+          "context_fingerprint": {
+            "prefix": "2. Methods",
+            "tokens": 2,
+            "sha1": "694e5ca5bd050ee5",
+            "chars": 10
+          },
+          "block_chars": 10,
+          "label": "publisher",
+          "reopen_check": {
+            "anchor": "P1:b0009@0-10",
+            "quote": "2. Methods",
+            "fingerprint": {
+              "prefix": "2. Methods",
+              "sha1": "694e5ca5bd050ee5"
+            }
+          }
+        }
+      ],
+      "note": "located; quote is an exact substring of the anchored block"
+    },
+    {
+      "target": "The response rate was 82.4%",
+      "kind": "text",
+      "status": "matched",
+      "best": {
+        "score": 92,
+        "source_type": "html_block",
+        "source_id": "P1",
+        "page": 1,
+        "block_id": "b0014",
+        "anchor": "P1:b0014@51-78",
+        "quote": "The response rate was 82.4%",
+        "section": "3. Results",
+        "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#results > p:nth-of-type(1)",
+        "zone": "main",
+        "context_fingerprint": {
+          "prefix": "Sixty-four participants completed both conditions. The response rate was 82.4% (",
+          "tokens": 17,
+          "sha1": "942e1cd1d853e54f",
+          "chars": 123
+        },
+        "block_chars": 123,
+        "label": "publisher",
+        "reopen_check": {
+          "anchor": "P1:b0014@51-78",
+          "quote": "The response rate was 82.4%",
+          "fingerprint": {
+            "prefix": "Sixty-four participants completed both conditions. The response rate was 82.4% (",
+            "sha1": "942e1cd1d853e54f"
+          }
+        }
+      },
+      "candidates": [
+        {
+          "score": 92,
+          "source_type": "html_block",
+          "source_id": "P1",
+          "page": 1,
+          "block_id": "b0014",
+          "anchor": "P1:b0014@51-78",
+          "quote": "The response rate was 82.4%",
+          "section": "3. Results",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#results > p:nth-of-type(1)",
+          "zone": "main",
+          "context_fingerprint": {
+            "prefix": "Sixty-four participants completed both conditions. The response rate was 82.4% (",
+            "tokens": 17,
+            "sha1": "942e1cd1d853e54f",
+            "chars": 123
+          },
+          "block_chars": 123,
+          "label": "publisher",
+          "reopen_check": {
+            "anchor": "P1:b0014@51-78",
+            "quote": "The response rate was 82.4%",
+            "fingerprint": {
+              "prefix": "Sixty-four participants completed both conditions. The response rate was 82.4% (",
+              "sha1": "942e1cd1d853e54f"
+            }
+          }
+        }
+      ],
+      "note": "located; quote is an exact substring of the anchored block"
+    },
+    {
+      "target": "Figure 9",
+      "kind": "figure",
+      "status": "not_found",
+      "best": null,
+      "candidates": [],
+      "available_headings": [
+        "1. Introduction",
+        "2. Methods",
+        "3. Results",
+        "4. Discussion",
+        "Abstract",
+        "Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial"
+      ],
+      "note": "not found in main text / reference entries / PDF blocks. Do not fabricate a location; report target_not_found and offer headings/sections that do exist."
+    }
+  ],
+  "n_targets": 5,
+  "counts": {
+    "matched": 4,
+    "ambiguous": 0,
+    "not_found": 1
+  },
+  "units_searched": 30,
+  "note": "Anchors are reproducible: block ids, char ranges, DOM paths and context fingerprints. Re-run after reopening the same HTML/PDF to verify them (verify_evidence.py --locators)."
+}

@@ -1,0 +1,71 @@
+{
+  "principle": "least privilege, requested when the user triggers a capture — never all_urls at install",
+  "minimal_set": [
+    {
+      "permission": "activeTab",
+      "why": "read the page the user is looking at when they invoke capture",
+      "when": "on user action (popup/command), not at install"
+    },
+    {
+      "permission": "scripting",
+      "why": "inject the extractor into the active tab after the user trigger",
+      "when": "on user action"
+    },
+    {
+      "permission": "storage",
+      "why": "persist collected citation/reference entries and per-site state",
+      "when": "first write to the library"
+    }
+  ],
+  "optional_host_permissions": {
+    "sites": [
+      "journal.example.org"
+    ],
+    "why": "only if the workflow must fetch PDFs or cross-origin frames automatically; prefer activeTab for the current page",
+    "avoid": [
+      "<all_urls>",
+      "tabs",
+      "webRequest",
+      "cookies",
+      "history",
+      "downloads (unless saving PDF)"
+    ]
+  },
+  "requested_in_case": {},
+  "not_requested": [
+    "cookies",
+    "webRequest",
+    "history",
+    "clipboard (unless exporting)"
+  ],
+  "state": "not_requested (snapshot parsing)",
+  "blocked_or_restricted": [
+    {
+      "kind": "cross_origin_iframe",
+      "detail": "frame src=https://ads.example.net/widget.html cannot be read from the top document by a content script; content not included in current-paper fields",
+      "handling": "list frame separately; if the case requires its content, request that origin as an optional host permission or report inaccessible; never substitute content"
+    }
+  ],
+  "cross_origin_frames": [
+    {
+      "page_id": "P1",
+      "src": "https://ads.example.net/widget.html",
+      "title": "Third-party advertisement",
+      "same_origin_likely": false,
+      "access_note": "cross-origin: content not readable from parent DOM; must be fetched separately or reported as inaccessible"
+    },
+    {
+      "page_id": "P1",
+      "src": "/widgets/citation.html",
+      "title": "Citation widget",
+      "same_origin_likely": true,
+      "access_note": "same-origin/srcdoc: readable from parent page"
+    }
+  ],
+  "access_signals": [],
+  "timing_policy": [
+    "Install: no host permissions requested beyond what the user explicitly granted.",
+    "Capture: user clicks 'Capture current paper' → activeTab covers the current tab; request optional origin permission only when a PDF/frame fetch is actually needed, with the reason shown.",
+    "Library write: request storage once; if write conflicts, keep both records and report a merge decision instead of overwriting."
+  ]
+}

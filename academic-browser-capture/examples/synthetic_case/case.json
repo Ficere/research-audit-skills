@@ -1,0 +1,27 @@
+{
+  "case_id": "SELF-BROWSER-01",
+  "task_instruction": "Synthetic self-check case (not a hidden/organizer case). Capture the current paper's citation metadata from the supplied publisher page, locate Figure 2, Table 1, the Methods section and the response-rate sentence, and collect the reference list into the library. Never treat the reference list or the related-articles sidebar as the current paper.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "status": "ok|partial|failed",
+    "citation": "当前论文的规范引文记录（字段 + 来源 + 证据）",
+    "references": "去重后的参考文献条目（原文 + 解析字段 + 来源）",
+    "locators": "定位目标的锚点、引文与候选",
+    "operations": "操作轨迹（路由、页面版本、步骤、状态变化）",
+    "permissions": "最小权限、申请时机、阻塞与降级",
+    "evidence": "逐字证据与定位器",
+    "uncertainties": "不确定项、失败与人工接管"
+  },
+  "targets": [
+    {"target": "Figure 2", "kind": "figure"},
+    {"target": "Table 1", "kind": "table"},
+    {"target": "Methods", "kind": "section"},
+    {"target": "The response rate was 82.4%", "kind": "text"},
+    {"target": "Figure 9", "kind": "figure"}
+  ],
+  "source": {
+    "url": "https://journal.example.org/articles/10.5555/jsyn.2024.001",
+    "html": "publisher.html",
+    "synthetic": true
+  }
+}

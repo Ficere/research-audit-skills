@@ -1,0 +1,162 @@
+{
+  "collected_from": [
+    "P1"
+  ],
+  "n_raw": 5,
+  "n_deduped": 4,
+  "n_duplicates_merged": 1,
+  "entries": [
+    {
+      "raw": "Alvarez, J., & Patel, R. (2021). Light exposure timing and sleep architecture. Sleep Medicine Reviews, 56, 101-112. https://doi.org/10.5555/smr.2021.056",
+      "doi": "10.5555/smr.2021.056",
+      "year": 2021,
+      "authors": [
+        "Alvarez, J",
+        "Patel, R. (2021)"
+      ],
+      "title": "Light exposure timing and sleep architecture",
+      "journal": "Sleep Medicine Reviews",
+      "volume": "56",
+      "issue": null,
+      "pages": "101-112",
+      "parse_style": "author-year",
+      "parse_confidence": "medium",
+      "unparsed_fields": [],
+      "index": 1,
+      "source": "P1:references",
+      "locator": "P1:ref#1",
+      "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(1)",
+      "container": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references",
+      "in_reference_list": true,
+      "provenance": [
+        {
+          "page_id": "P1",
+          "path": "work/_selfcheck/case/publisher.html",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(1)"
+        }
+      ],
+      "dedupe_id": "doi:10.5555/smr.2021.056",
+      "duplicate_sources": [
+        {
+          "raw": "Alvarez J, Patel R. Light exposure timing and sleep architecture. Sleep Med Rev. 2021;56:101-112. doi:10.5555/smr.2021.056",
+          "source": "P1:references",
+          "locator": "P1:ref#3"
+        }
+      ],
+      "duplicate_of": [],
+      "ref_id": "R001"
+    },
+    {
+      "raw": "Chen, W. (2022). Circadian phase shifting in shift workers. Journal of Sleep, 15(2), 88-97.",
+      "doi": null,
+      "year": 2022,
+      "authors": [
+        "Chen, W. (2022)"
+      ],
+      "title": "Circadian phase shifting in shift workers",
+      "journal": "Journal of Sleep",
+      "volume": "15",
+      "issue": "2",
+      "pages": "88-97",
+      "parse_style": "author-year",
+      "parse_confidence": "low",
+      "unparsed_fields": [
+        "doi"
+      ],
+      "index": 2,
+      "source": "P1:references",
+      "locator": "P1:ref#2",
+      "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(2)",
+      "container": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references",
+      "in_reference_list": true,
+      "provenance": [
+        {
+          "page_id": "P1",
+          "path": "work/_selfcheck/case/publisher.html",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(2)"
+        }
+      ],
+      "dedupe_id": "title:circadian phase shifting in shift workers:2022",
+      "duplicate_sources": [],
+      "ref_id": "R002"
+    },
+    {
+      "raw": "Kim, S., & Lee, H. (2020). Blue light filters and insomnia: a meta-analysis. Sleep, 43(4), e100-e115. https://doi.org/10.5555/sleep.2020.043",
+      "doi": "10.5555/sleep.2020.043",
+      "year": 2020,
+      "authors": [
+        "Kim, S",
+        "Lee, H. (2020)"
+      ],
+      "title": "Blue light filters and insomnia: a meta-analysis",
+      "journal": "Sleep",
+      "volume": "43",
+      "issue": "4",
+      "pages": "e100-e115",
+      "parse_style": "author-year",
+      "parse_confidence": "medium",
+      "unparsed_fields": [],
+      "index": 4,
+      "source": "P1:references",
+      "locator": "P1:ref#4",
+      "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(4)",
+      "container": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references",
+      "in_reference_list": true,
+      "provenance": [
+        {
+          "page_id": "P1",
+          "path": "work/_selfcheck/case/publisher.html",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(4)"
+        }
+      ],
+      "dedupe_id": "doi:10.5555/sleep.2020.043",
+      "duplicate_sources": [],
+      "ref_id": "R003"
+    },
+    {
+      "raw": "Trial registration: ClinicalTrials.gov NCT00000000. (2023).",
+      "doi": null,
+      "year": 2023,
+      "authors": [
+        "Trial registration: ClinicalTrials.gov NCT00000000. (2023)"
+      ],
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "parse_style": "author-year",
+      "parse_confidence": "low",
+      "unparsed_fields": [
+        "doi",
+        "title",
+        "journal"
+      ],
+      "index": 5,
+      "source": "P1:references",
+      "locator": "P1:ref#5",
+      "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(5)",
+      "container": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references",
+      "in_reference_list": true,
+      "provenance": [
+        {
+          "page_id": "P1",
+          "path": "work/_selfcheck/case/publisher.html",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(5)"
+        }
+      ],
+      "dedupe_id": "title:trial registration clinicaltrials gov nct00000000 2023:2023",
+      "duplicate_sources": [],
+      "ref_id": "R004"
+    }
+  ],
+  "duplicates_merged": [
+    {
+      "raw": "Alvarez J, Patel R. Light exposure timing and sleep architecture. Sleep Med Rev. 2021;56:101-112. doi:10.5555/smr.2021.056",
+      "merged_into": "doi:10.5555/smr.2021.056",
+      "match": "doi",
+      "source": "P1:references"
+    }
+  ],
+  "note": "Reference entries are parsed from the source's reference list; parsed fields are best-effort and marked with parse_confidence. Current-paper metadata never comes from these entries."
+}

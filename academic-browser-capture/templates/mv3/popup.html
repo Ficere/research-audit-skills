@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Research Capture</title>
+  <style>
+    body { font: 13px/1.45 -apple-system, system-ui, sans-serif; margin: 12px; width: 360px; }
+    button { padding: 6px 10px; margin-right: 6px; }
+    pre { background: #f6f6f6; padding: 8px; max-height: 280px; overflow: auto; white-space: pre-wrap; }
+    .muted { color: #666; }
+  </style>
+</head>
+<body>
+  <h3>Research Capture</h3>
+  <p class="muted">Captures the current paper only after you click. Reference-list and sidebar
+     entries are kept separately, never used as the current paper.</p>
+  <button id="capture">Capture current paper</button>
+  <button id="save">Save to library</button>
+  <pre id="out">No capture yet.</pre>
+  <script src="popup.js"></script>
+</body>
+</html>

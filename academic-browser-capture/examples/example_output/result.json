@@ -1,0 +1,1469 @@
+{
+  "case_id": "SELF-BROWSER-01",
+  "status": "ok",
+  "status_actual": "ok",
+  "summary": {
+    "citation_title": "Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial",
+    "citation_doi": "10.5555/jsyn.2024.001",
+    "citation_authors": "Wei Chen; Maria Garcia",
+    "pages": 1,
+    "article_pages": 1,
+    "references_raw": 5,
+    "references_deduped": 4,
+    "references_duplicates_merged": 1,
+    "targets_total": 5,
+    "targets_matched": 4,
+    "targets_ambiguous": 0,
+    "targets_not_found": 1,
+    "failures": 2,
+    "validation": "PASS",
+    "routes": [
+      "source_snapshot"
+    ]
+  },
+  "primary_citation": {
+    "page_id": "P1",
+    "label": "publisher",
+    "source_path": "work/_selfcheck/case/publisher.html",
+    "source_sha256": "fa34fa43ed4abab0f1220238a7c2ac5e6e2f41211f0d5c00a2ce03767bc21ee6",
+    "title": {
+      "value": "Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial",
+      "source": "meta[citation_title]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_title]",
+        "quote": "Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(2)"
+      },
+      "conflicts": [
+        {
+          "value": "Effects of Rhythmic Light on Sleep Onset in Adults",
+          "source": "title_tag",
+          "evidence": {
+            "locator": "P1:title",
+            "quote": "Effects of Rhythmic Light on Sleep Onset in Adults | Journal of Synthetic Sleep Research",
+            "source_type": "title_tag",
+            "page_id": "P1",
+            "dom_path": "title"
+          },
+          "confidence": "low"
+        }
+      ],
+      "conflict_note": "Sources disagree; chosen value follows field priority (publisher meta > schema.org JSON-LD > visible main text; conflicts kept)."
+    },
+    "authors": {
+      "value": [
+        {
+          "family": "Chen",
+          "given": "Wei",
+          "full": "Wei Chen"
+        },
+        {
+          "family": "Garcia",
+          "given": "Maria",
+          "full": "Maria Garcia"
+        }
+      ],
+      "source": "meta[citation_author]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_author]",
+        "quote": "Chen, Wei",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(3)"
+      }
+    },
+    "journal": {
+      "value": "Journal of Synthetic Sleep Research",
+      "source": "meta[citation_journal_title]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_journal_title]",
+        "quote": "Journal of Synthetic Sleep Research",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(5)"
+      }
+    },
+    "year": {
+      "value": 2024,
+      "source": "meta[citation_publication_date]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_publication_date]",
+        "quote": "2024/03/15",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(6)"
+      },
+      "raw_date": "2024/03/15"
+    },
+    "publication_date": {
+      "value": "2024/03/15",
+      "source": "meta[citation_publication_date]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_publication_date]",
+        "quote": "2024/03/15",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(6)"
+      }
+    },
+    "volume": {
+      "value": "12",
+      "source": "meta[citation_volume]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_volume]",
+        "quote": "12",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(7)"
+      }
+    },
+    "issue": {
+      "value": "3",
+      "source": "meta[citation_issue]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_issue]",
+        "quote": "3",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(8)"
+      }
+    },
+    "pages": {
+      "value": "210-224",
+      "source": "meta[citation_firstpage/citation_lastpage]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_firstpage]",
+        "quote": "210",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(9)"
+      }
+    },
+    "doi": {
+      "value": "10.5555/jsyn.2024.001",
+      "source": "meta[citation_doi]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_doi]",
+        "quote": "10.5555/jsyn.2024.001",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(11)"
+      },
+      "checks": {
+        "value": "10.5555/jsyn.2024.001",
+        "syntax_valid": true,
+        "checksum": "not_applicable"
+      }
+    },
+    "abstract": {
+      "value": "We tested whether rhythmic light exposure shortens sleep onset latency in healthy adults in a randomized crossover trial (n=64).",
+      "source": "meta[citation_abstract]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_abstract]",
+        "quote": "We tested whether rhythmic light exposure shortens sleep onset latency in healthy adults in a randomized crossover trial (n=64).",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(12)"
+      }
+    },
+    "keywords": [
+      "sleep onset",
+      "rhythmic light",
+      "randomized crossover"
+    ],
+    "issn": null,
+    "pmid": null,
+    "pmcid": null,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "url": "https://journal.example.org/articles/10.5555/jsyn.2024.001",
+    "language": "en",
+    "title_checks": {
+      "chosen_is_reference_like": false,
+      "excluded_candidates": [],
+      "note": "current-paper fields are taken only from meta/JSON-LD/main-zone blocks; reference-list and sidebar candidates are excluded and recorded"
+    },
+    "sources_priority": "publisher meta > schema.org JSON-LD > visible main text; conflicts kept",
+    "reference_count_on_page": 5
+  },
+  "citation": {
+    "page_id": "P1",
+    "label": "publisher",
+    "source_path": "work/_selfcheck/case/publisher.html",
+    "source_sha256": "fa34fa43ed4abab0f1220238a7c2ac5e6e2f41211f0d5c00a2ce03767bc21ee6",
+    "title": {
+      "value": "Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial",
+      "source": "meta[citation_title]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_title]",
+        "quote": "Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(2)"
+      },
+      "conflicts": [
+        {
+          "value": "Effects of Rhythmic Light on Sleep Onset in Adults",
+          "source": "title_tag",
+          "evidence": {
+            "locator": "P1:title",
+            "quote": "Effects of Rhythmic Light on Sleep Onset in Adults | Journal of Synthetic Sleep Research",
+            "source_type": "title_tag",
+            "page_id": "P1",
+            "dom_path": "title"
+          },
+          "confidence": "low"
+        }
+      ],
+      "conflict_note": "Sources disagree; chosen value follows field priority (publisher meta > schema.org JSON-LD > visible main text; conflicts kept)."
+    },
+    "authors": {
+      "value": [
+        {
+          "family": "Chen",
+          "given": "Wei",
+          "full": "Wei Chen"
+        },
+        {
+          "family": "Garcia",
+          "given": "Maria",
+          "full": "Maria Garcia"
+        }
+      ],
+      "source": "meta[citation_author]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_author]",
+        "quote": "Chen, Wei",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(3)"
+      }
+    },
+    "journal": {
+      "value": "Journal of Synthetic Sleep Research",
+      "source": "meta[citation_journal_title]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_journal_title]",
+        "quote": "Journal of Synthetic Sleep Research",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(5)"
+      }
+    },
+    "year": {
+      "value": 2024,
+      "source": "meta[citation_publication_date]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_publication_date]",
+        "quote": "2024/03/15",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(6)"
+      },
+      "raw_date": "2024/03/15"
+    },
+    "publication_date": {
+      "value": "2024/03/15",
+      "source": "meta[citation_publication_date]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_publication_date]",
+        "quote": "2024/03/15",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(6)"
+      }
+    },
+    "volume": {
+      "value": "12",
+      "source": "meta[citation_volume]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_volume]",
+        "quote": "12",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(7)"
+      }
+    },
+    "issue": {
+      "value": "3",
+      "source": "meta[citation_issue]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_issue]",
+        "quote": "3",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(8)"
+      }
+    },
+    "pages": {
+      "value": "210-224",
+      "source": "meta[citation_firstpage/citation_lastpage]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_firstpage]",
+        "quote": "210",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(9)"
+      }
+    },
+    "doi": {
+      "value": "10.5555/jsyn.2024.001",
+      "source": "meta[citation_doi]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_doi]",
+        "quote": "10.5555/jsyn.2024.001",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(11)"
+      },
+      "checks": {
+        "value": "10.5555/jsyn.2024.001",
+        "syntax_valid": true,
+        "checksum": "not_applicable"
+      }
+    },
+    "abstract": {
+      "value": "We tested whether rhythmic light exposure shortens sleep onset latency in healthy adults in a randomized crossover trial (n=64).",
+      "source": "meta[citation_abstract]",
+      "confidence": "high",
+      "evidence": {
+        "locator": "P1:meta[citation_abstract]",
+        "quote": "We tested whether rhythmic light exposure shortens sleep onset latency in healthy adults in a randomized crossover trial (n=64).",
+        "source_type": "meta",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(12)"
+      }
+    },
+    "keywords": [
+      "sleep onset",
+      "rhythmic light",
+      "randomized crossover"
+    ],
+    "issn": null,
+    "pmid": null,
+    "pmcid": null,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "url": "https://journal.example.org/articles/10.5555/jsyn.2024.001",
+    "language": "en",
+    "title_checks": {
+      "chosen_is_reference_like": false,
+      "excluded_candidates": [],
+      "note": "current-paper fields are taken only from meta/JSON-LD/main-zone blocks; reference-list and sidebar candidates are excluded and recorded"
+    },
+    "sources_priority": "publisher meta > schema.org JSON-LD > visible main text; conflicts kept",
+    "reference_count_on_page": 5
+  },
+  "citations": [
+    {
+      "page_id": "P1",
+      "label": "publisher",
+      "source_path": "work/_selfcheck/case/publisher.html",
+      "source_sha256": "fa34fa43ed4abab0f1220238a7c2ac5e6e2f41211f0d5c00a2ce03767bc21ee6",
+      "title": {
+        "value": "Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial",
+        "source": "meta[citation_title]",
+        "confidence": "high",
+        "evidence": {
+          "locator": "P1:meta[citation_title]",
+          "quote": "Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial",
+          "source_type": "meta",
+          "page_id": "P1",
+          "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(2)"
+        },
+        "conflicts": [
+          {
+            "value": "Effects of Rhythmic Light on Sleep Onset in Adults",
+            "source": "title_tag",
+            "evidence": {
+              "locator": "P1:title",
+              "quote": "Effects of Rhythmic Light on Sleep Onset in Adults | Journal of Synthetic Sleep Research",
+              "source_type": "title_tag",
+              "page_id": "P1",
+              "dom_path": "title"
+            },
+            "confidence": "low"
+          }
+        ],
+        "conflict_note": "Sources disagree; chosen value follows field priority (publisher meta > schema.org JSON-LD > visible main text; conflicts kept)."
+      },
+      "authors": {
+        "value": [
+          {
+            "family": "Chen",
+            "given": "Wei",
+            "full": "Wei Chen"
+          },
+          {
+            "family": "Garcia",
+            "given": "Maria",
+            "full": "Maria Garcia"
+          }
+        ],
+        "source": "meta[citation_author]",
+        "confidence": "high",
+        "evidence": {
+          "locator": "P1:meta[citation_author]",
+          "quote": "Chen, Wei",
+          "source_type": "meta",
+          "page_id": "P1",
+          "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(3)"
+        }
+      },
+      "journal": {
+        "value": "Journal of Synthetic Sleep Research",
+        "source": "meta[citation_journal_title]",
+        "confidence": "high",
+        "evidence": {
+          "locator": "P1:meta[citation_journal_title]",
+          "quote": "Journal of Synthetic Sleep Research",
+          "source_type": "meta",
+          "page_id": "P1",
+          "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(5)"
+        }
+      },
+      "year": {
+        "value": 2024,
+        "source": "meta[citation_publication_date]",
+        "confidence": "high",
+        "evidence": {
+          "locator": "P1:meta[citation_publication_date]",
+          "quote": "2024/03/15",
+          "source_type": "meta",
+          "page_id": "P1",
+          "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(6)"
+        },
+        "raw_date": "2024/03/15"
+      },
+      "publication_date": {
+        "value": "2024/03/15",
+        "source": "meta[citation_publication_date]",
+        "confidence": "high",
+        "evidence": {
+          "locator": "P1:meta[citation_publication_date]",
+          "quote": "2024/03/15",
+          "source_type": "meta",
+          "page_id": "P1",
+          "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(6)"
+        }
+      },
+      "volume": {
+        "value": "12",
+        "source": "meta[citation_volume]",
+        "confidence": "high",
+        "evidence": {
+          "locator": "P1:meta[citation_volume]",
+          "quote": "12",
+          "source_type": "meta",
+          "page_id": "P1",
+          "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(7)"
+        }
+      },
+      "issue": {
+        "value": "3",
+        "source": "meta[citation_issue]",
+        "confidence": "high",
+        "evidence": {
+          "locator": "P1:meta[citation_issue]",
+          "quote": "3",
+          "source_type": "meta",
+          "page_id": "P1",
+          "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(8)"
+        }
+      },
+      "pages": {
+        "value": "210-224",
+        "source": "meta[citation_firstpage/citation_lastpage]",
+        "confidence": "high",
+        "evidence": {
+          "locator": "P1:meta[citation_firstpage]",
+          "quote": "210",
+          "source_type": "meta",
+          "page_id": "P1",
+          "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(9)"
+        }
+      },
+      "doi": {
+        "value": "10.5555/jsyn.2024.001",
+        "source": "meta[citation_doi]",
+        "confidence": "high",
+        "evidence": {
+          "locator": "P1:meta[citation_doi]",
+          "quote": "10.5555/jsyn.2024.001",
+          "source_type": "meta",
+          "page_id": "P1",
+          "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(11)"
+        },
+        "checks": {
+          "value": "10.5555/jsyn.2024.001",
+          "syntax_valid": true,
+          "checksum": "not_applicable"
+        }
+      },
+      "abstract": {
+        "value": "We tested whether rhythmic light exposure shortens sleep onset latency in healthy adults in a randomized crossover trial (n=64).",
+        "source": "meta[citation_abstract]",
+        "confidence": "high",
+        "evidence": {
+          "locator": "P1:meta[citation_abstract]",
+          "quote": "We tested whether rhythmic light exposure shortens sleep onset latency in healthy adults in a randomized crossover trial (n=64).",
+          "source_type": "meta",
+          "page_id": "P1",
+          "dom_path": "html:nth-of-type(1) > head:nth-of-type(1) > meta:nth-of-type(12)"
+        }
+      },
+      "keywords": [
+        "sleep onset",
+        "rhythmic light",
+        "randomized crossover"
+      ],
+      "issn": null,
+      "pmid": null,
+      "pmcid": null,
+      "arxiv_id": null,
+      "pdf_url": "",
+      "url": "https://journal.example.org/articles/10.5555/jsyn.2024.001",
+      "language": "en",
+      "title_checks": {
+        "chosen_is_reference_like": false,
+        "excluded_candidates": [],
+        "note": "current-paper fields are taken only from meta/JSON-LD/main-zone blocks; reference-list and sidebar candidates are excluded and recorded"
+      },
+      "sources_priority": "publisher meta > schema.org JSON-LD > visible main text; conflicts kept",
+      "reference_count_on_page": 5
+    }
+  ],
+  "references": {
+    "collected_from": [
+      "P1"
+    ],
+    "n_raw": 5,
+    "n_deduped": 4,
+    "n_duplicates_merged": 1,
+    "entries": [
+      {
+        "raw": "Alvarez, J., & Patel, R. (2021). Light exposure timing and sleep architecture. Sleep Medicine Reviews, 56, 101-112. https://doi.org/10.5555/smr.2021.056",
+        "doi": "10.5555/smr.2021.056",
+        "year": 2021,
+        "authors": [
+          "Alvarez, J",
+          "Patel, R. (2021)"
+        ],
+        "title": "Light exposure timing and sleep architecture",
+        "journal": "Sleep Medicine Reviews",
+        "volume": "56",
+        "issue": null,
+        "pages": "101-112",
+        "parse_style": "author-year",
+        "parse_confidence": "medium",
+        "unparsed_fields": [],
+        "index": 1,
+        "source": "P1:references",
+        "locator": "P1:ref#1",
+        "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(1)",
+        "container": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references",
+        "in_reference_list": true,
+        "provenance": [
+          {
+            "page_id": "P1",
+            "path": "work/_selfcheck/case/publisher.html",
+            "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(1)"
+          }
+        ],
+        "dedupe_id": "doi:10.5555/smr.2021.056",
+        "duplicate_sources": [
+          {
+            "raw": "Alvarez J, Patel R. Light exposure timing and sleep architecture. Sleep Med Rev. 2021;56:101-112. doi:10.5555/smr.2021.056",
+            "source": "P1:references",
+            "locator": "P1:ref#3"
+          }
+        ],
+        "duplicate_of": [],
+        "ref_id": "R001"
+      },
+      {
+        "raw": "Chen, W. (2022). Circadian phase shifting in shift workers. Journal of Sleep, 15(2), 88-97.",
+        "doi": null,
+        "year": 2022,
+        "authors": [
+          "Chen, W. (2022)"
+        ],
+        "title": "Circadian phase shifting in shift workers",
+        "journal": "Journal of Sleep",
+        "volume": "15",
+        "issue": "2",
+        "pages": "88-97",
+        "parse_style": "author-year",
+        "parse_confidence": "low",
+        "unparsed_fields": [
+          "doi"
+        ],
+        "index": 2,
+        "source": "P1:references",
+        "locator": "P1:ref#2",
+        "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(2)",
+        "container": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references",
+        "in_reference_list": true,
+        "provenance": [
+          {
+            "page_id": "P1",
+            "path": "work/_selfcheck/case/publisher.html",
+            "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(2)"
+          }
+        ],
+        "dedupe_id": "title:circadian phase shifting in shift workers:2022",
+        "duplicate_sources": [],
+        "ref_id": "R002"
+      },
+      {
+        "raw": "Kim, S., & Lee, H. (2020). Blue light filters and insomnia: a meta-analysis. Sleep, 43(4), e100-e115. https://doi.org/10.5555/sleep.2020.043",
+        "doi": "10.5555/sleep.2020.043",
+        "year": 2020,
+        "authors": [
+          "Kim, S",
+          "Lee, H. (2020)"
+        ],
+        "title": "Blue light filters and insomnia: a meta-analysis",
+        "journal": "Sleep",
+        "volume": "43",
+        "issue": "4",
+        "pages": "e100-e115",
+        "parse_style": "author-year",
+        "parse_confidence": "medium",
+        "unparsed_fields": [],
+        "index": 4,
+        "source": "P1:references",
+        "locator": "P1:ref#4",
+        "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(4)",
+        "container": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references",
+        "in_reference_list": true,
+        "provenance": [
+          {
+            "page_id": "P1",
+            "path": "work/_selfcheck/case/publisher.html",
+            "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(4)"
+          }
+        ],
+        "dedupe_id": "doi:10.5555/sleep.2020.043",
+        "duplicate_sources": [],
+        "ref_id": "R003"
+      },
+      {
+        "raw": "Trial registration: ClinicalTrials.gov NCT00000000. (2023).",
+        "doi": null,
+        "year": 2023,
+        "authors": [
+          "Trial registration: ClinicalTrials.gov NCT00000000. (2023)"
+        ],
+        "title": null,
+        "journal": null,
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "parse_style": "author-year",
+        "parse_confidence": "low",
+        "unparsed_fields": [
+          "doi",
+          "title",
+          "journal"
+        ],
+        "index": 5,
+        "source": "P1:references",
+        "locator": "P1:ref#5",
+        "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(5)",
+        "container": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references",
+        "in_reference_list": true,
+        "provenance": [
+          {
+            "page_id": "P1",
+            "path": "work/_selfcheck/case/publisher.html",
+            "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#references > ol:nth-of-type(1) > li:nth-of-type(5)"
+          }
+        ],
+        "dedupe_id": "title:trial registration clinicaltrials gov nct00000000 2023:2023",
+        "duplicate_sources": [],
+        "ref_id": "R004"
+      }
+    ],
+    "duplicates_merged": [
+      {
+        "raw": "Alvarez J, Patel R. Light exposure timing and sleep architecture. Sleep Med Rev. 2021;56:101-112. doi:10.5555/smr.2021.056",
+        "merged_into": "doi:10.5555/smr.2021.056",
+        "match": "doi",
+        "source": "P1:references"
+      }
+    ],
+    "note": "Reference entries are parsed from the source's reference list; parsed fields are best-effort and marked with parse_confidence. Current-paper metadata never comes from these entries."
+  },
+  "locators": {
+    "queries": [
+      {
+        "target": "Figure 2",
+        "kind": "figure",
+        "status": "matched",
+        "best": {
+          "score": 100,
+          "source_type": "html_block",
+          "source_id": "P1",
+          "page": 1,
+          "block_id": "b0012",
+          "anchor": "P1:b0012@0-116",
+          "quote": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light conditions. Bars show means with 95% CI.",
+          "section": "2. Methods",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#methods > figure#fig2 > figcaption:nth-of-type(1)",
+          "zone": "main",
+          "context_fingerprint": {
+            "prefix": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light cond",
+            "tokens": 20,
+            "sha1": "8162f6c261411d1d",
+            "chars": 116
+          },
+          "block_chars": 116,
+          "label": "publisher",
+          "reopen_check": {
+            "anchor": "P1:b0012@0-116",
+            "quote": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light conditions. Bars show means with 95% CI.",
+            "fingerprint": {
+              "prefix": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light cond",
+              "sha1": "8162f6c261411d1d"
+            }
+          }
+        },
+        "candidates": [
+          {
+            "score": 100,
+            "source_type": "html_block",
+            "source_id": "P1",
+            "page": 1,
+            "block_id": "b0012",
+            "anchor": "P1:b0012@0-116",
+            "quote": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light conditions. Bars show means with 95% CI.",
+            "section": "2. Methods",
+            "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#methods > figure#fig2 > figcaption:nth-of-type(1)",
+            "zone": "main",
+            "context_fingerprint": {
+              "prefix": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light cond",
+              "tokens": 20,
+              "sha1": "8162f6c261411d1d",
+              "chars": 116
+            },
+            "block_chars": 116,
+            "label": "publisher",
+            "reopen_check": {
+              "anchor": "P1:b0012@0-116",
+              "quote": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light conditions. Bars show means with 95% CI.",
+              "fingerprint": {
+                "prefix": "Figure 2. Sleep onset latency (minutes) in the rhythmic light and dim light cond",
+                "sha1": "8162f6c261411d1d"
+              }
+            }
+          }
+        ],
+        "note": "located; quote is an exact substring of the anchored block"
+      },
+      {
+        "target": "Table 1",
+        "kind": "table",
+        "status": "matched",
+        "best": {
+          "score": 100,
+          "source_type": "html_block",
+          "source_id": "P1",
+          "page": 1,
+          "block_id": "b0016",
+          "anchor": "P1:b0016@0-68",
+          "quote": "Table 1. Baseline characteristics of the 64 randomized participants.",
+          "section": "3. Results",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#results > table#tab1 > caption:nth-of-type(1)",
+          "zone": "main",
+          "context_fingerprint": {
+            "prefix": "Table 1. Baseline characteristics of the 64 randomized participants.",
+            "tokens": 9,
+            "sha1": "357d2cdc174ca96c",
+            "chars": 68
+          },
+          "block_chars": 68,
+          "label": "publisher",
+          "reopen_check": {
+            "anchor": "P1:b0016@0-68",
+            "quote": "Table 1. Baseline characteristics of the 64 randomized participants.",
+            "fingerprint": {
+              "prefix": "Table 1. Baseline characteristics of the 64 randomized participants.",
+              "sha1": "357d2cdc174ca96c"
+            }
+          }
+        },
+        "candidates": [
+          {
+            "score": 100,
+            "source_type": "html_block",
+            "source_id": "P1",
+            "page": 1,
+            "block_id": "b0016",
+            "anchor": "P1:b0016@0-68",
+            "quote": "Table 1. Baseline characteristics of the 64 randomized participants.",
+            "section": "3. Results",
+            "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#results > table#tab1 > caption:nth-of-type(1)",
+            "zone": "main",
+            "context_fingerprint": {
+              "prefix": "Table 1. Baseline characteristics of the 64 randomized participants.",
+              "tokens": 9,
+              "sha1": "357d2cdc174ca96c",
+              "chars": 68
+            },
+            "block_chars": 68,
+            "label": "publisher",
+            "reopen_check": {
+              "anchor": "P1:b0016@0-68",
+              "quote": "Table 1. Baseline characteristics of the 64 randomized participants.",
+              "fingerprint": {
+                "prefix": "Table 1. Baseline characteristics of the 64 randomized participants.",
+                "sha1": "357d2cdc174ca96c"
+              }
+            }
+          }
+        ],
+        "note": "located; quote is an exact substring of the anchored block"
+      },
+      {
+        "target": "Methods",
+        "kind": "section",
+        "status": "matched",
+        "best": {
+          "score": 99,
+          "source_type": "html_block",
+          "source_id": "P1",
+          "page": 1,
+          "block_id": "b0009",
+          "anchor": "P1:b0009@0-10",
+          "quote": "2. Methods",
+          "section": "2. Methods",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#methods > h2:nth-of-type(1)",
+          "zone": "main",
+          "context_fingerprint": {
+            "prefix": "2. Methods",
+            "tokens": 2,
+            "sha1": "694e5ca5bd050ee5",
+            "chars": 10
+          },
+          "block_chars": 10,
+          "label": "publisher",
+          "reopen_check": {
+            "anchor": "P1:b0009@0-10",
+            "quote": "2. Methods",
+            "fingerprint": {
+              "prefix": "2. Methods",
+              "sha1": "694e5ca5bd050ee5"
+            }
+          }
+        },
+        "candidates": [
+          {
+            "score": 99,
+            "source_type": "html_block",
+            "source_id": "P1",
+            "page": 1,
+            "block_id": "b0009",
+            "anchor": "P1:b0009@0-10",
+            "quote": "2. Methods",
+            "section": "2. Methods",
+            "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#methods > h2:nth-of-type(1)",
+            "zone": "main",
+            "context_fingerprint": {
+              "prefix": "2. Methods",
+              "tokens": 2,
+              "sha1": "694e5ca5bd050ee5",
+              "chars": 10
+            },
+            "block_chars": 10,
+            "label": "publisher",
+            "reopen_check": {
+              "anchor": "P1:b0009@0-10",
+              "quote": "2. Methods",
+              "fingerprint": {
+                "prefix": "2. Methods",
+                "sha1": "694e5ca5bd050ee5"
+              }
+            }
+          }
+        ],
+        "note": "located; quote is an exact substring of the anchored block"
+      },
+      {
+        "target": "The response rate was 82.4%",
+        "kind": "text",
+        "status": "matched",
+        "best": {
+          "score": 92,
+          "source_type": "html_block",
+          "source_id": "P1",
+          "page": 1,
+          "block_id": "b0014",
+          "anchor": "P1:b0014@51-78",
+          "quote": "The response rate was 82.4%",
+          "section": "3. Results",
+          "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#results > p:nth-of-type(1)",
+          "zone": "main",
+          "context_fingerprint": {
+            "prefix": "Sixty-four participants completed both conditions. The response rate was 82.4% (",
+            "tokens": 17,
+            "sha1": "942e1cd1d853e54f",
+            "chars": 123
+          },
+          "block_chars": 123,
+          "label": "publisher",
+          "reopen_check": {
+            "anchor": "P1:b0014@51-78",
+            "quote": "The response rate was 82.4%",
+            "fingerprint": {
+              "prefix": "Sixty-four participants completed both conditions. The response rate was 82.4% (",
+              "sha1": "942e1cd1d853e54f"
+            }
+          }
+        },
+        "candidates": [
+          {
+            "score": 92,
+            "source_type": "html_block",
+            "source_id": "P1",
+            "page": 1,
+            "block_id": "b0014",
+            "anchor": "P1:b0014@51-78",
+            "quote": "The response rate was 82.4%",
+            "section": "3. Results",
+            "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1) > section#results > p:nth-of-type(1)",
+            "zone": "main",
+            "context_fingerprint": {
+              "prefix": "Sixty-four participants completed both conditions. The response rate was 82.4% (",
+              "tokens": 17,
+              "sha1": "942e1cd1d853e54f",
+              "chars": 123
+            },
+            "block_chars": 123,
+            "label": "publisher",
+            "reopen_check": {
+              "anchor": "P1:b0014@51-78",
+              "quote": "The response rate was 82.4%",
+              "fingerprint": {
+                "prefix": "Sixty-four participants completed both conditions. The response rate was 82.4% (",
+                "sha1": "942e1cd1d853e54f"
+              }
+            }
+          }
+        ],
+        "note": "located; quote is an exact substring of the anchored block"
+      },
+      {
+        "target": "Figure 9",
+        "kind": "figure",
+        "status": "not_found",
+        "best": null,
+        "candidates": [],
+        "available_headings": [
+          "1. Introduction",
+          "2. Methods",
+          "3. Results",
+          "4. Discussion",
+          "Abstract",
+          "Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial"
+        ],
+        "note": "not found in main text / reference entries / PDF blocks. Do not fabricate a location; report target_not_found and offer headings/sections that do exist."
+      }
+    ],
+    "n_targets": 5,
+    "counts": {
+      "matched": 4,
+      "ambiguous": 0,
+      "not_found": 1
+    },
+    "units_searched": 30,
+    "note": "Anchors are reproducible: block ids, char ranges, DOM paths and context fingerprints. Re-run after reopening the same HTML/PDF to verify them (verify_evidence.py --locators)."
+  },
+  "operations": {
+    "case_id": "SELF-BROWSER-01",
+    "n_steps": 14,
+    "steps": [
+      {
+        "step": 1,
+        "action": "environment_probe",
+        "status": "done",
+        "detail": "python 3.14.6; browser usable=False; tools={'pdftotext': False, 'pdfinfo': False, 'node': True, 'npm': True, 'npx': True, 'chromium': False, 'curl': True}",
+        "timestamp": "2026-12-19T00:46:37Z"
+      },
+      {
+        "step": 2,
+        "action": "discover_input",
+        "status": "done",
+        "detail": "case_id=SELF-BROWSER-01 files=2 contract_keys=['case_id', 'status', 'citation', 'references', 'locators', 'operations', 'permissions', 'evidence', 'uncertainties']",
+        "timestamp": "2026-12-19T00:46:37Z"
+      },
+      {
+        "step": 3,
+        "action": "capture_page",
+        "status": "done",
+        "detail": "route=source_snapshot url=work/_selfcheck/case/publisher.html status=None html_sha256=fa34fa43ed4abab0 frames=0",
+        "timestamp": "2026-12-19T00:46:37Z",
+        "route": "source_snapshot",
+        "url": "work/_selfcheck/case/publisher.html",
+        "browser": null,
+        "notes": [
+          "Parsed from the unchanged source HTML supplied with the case; no live publisher page was visited. Source-snapshot HTTP vs live publisher are kept separate in operation_log.json."
+        ]
+      },
+      {
+        "step": 4,
+        "action": "parse_page",
+        "status": "done",
+        "detail": "page=P1 label=publisher sha256=fa34fa43ed4abab0 main_tag=article blocks=25 refs=5 figures=['Figure 2'] tables=['Table 1'] forms=0 signals=['ok']",
+        "timestamp": "2026-12-19T00:46:37Z",
+        "page_id": "P1",
+        "dom_path": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main#primary > article:nth-of-type(1)",
+        "sha256": "fa34fa43ed4abab0f1220238a7c2ac5e6e2f41211f0d5c00a2ce03767bc21ee6"
+      },
+      {
+        "step": 5,
+        "action": "extract_citation",
+        "status": "done",
+        "detail": "primary title='Effects of Rhythmic Light on Sleep Onset in Adults: A Randomized Crossover Trial' doi='10.5555/jsyn.2024.001' article_pages=1",
+        "timestamp": "2026-12-19T00:46:37Z",
+        "excluded_candidates": []
+      },
+      {
+        "step": 6,
+        "action": "collect_references",
+        "status": "done",
+        "detail": "raw=5 deduped=4 duplicates_merged=1",
+        "timestamp": "2026-12-19T00:46:37Z",
+        "source_pages": [
+          "P1"
+        ]
+      },
+      {
+        "step": 7,
+        "action": "locate_target",
+        "status": "done",
+        "detail": "target='Figure 2' kind=figure -> matched anchor=P1:b0012@0-116 score=100",
+        "timestamp": "2026-12-19T00:46:37Z",
+        "target": "Figure 2",
+        "anchor": "P1:b0012@0-116"
+      },
+      {
+        "step": 8,
+        "action": "locate_target",
+        "status": "done",
+        "detail": "target='Table 1' kind=table -> matched anchor=P1:b0016@0-68 score=100",
+        "timestamp": "2026-12-19T00:46:37Z",
+        "target": "Table 1",
+        "anchor": "P1:b0016@0-68"
+      },
+      {
+        "step": 9,
+        "action": "locate_target",
+        "status": "done",
+        "detail": "target='Methods' kind=section -> matched anchor=P1:b0009@0-10 score=99",
+        "timestamp": "2026-12-19T00:46:37Z",
+        "target": "Methods",
+        "anchor": "P1:b0009@0-10"
+      },
+      {
+        "step": 10,
+        "action": "locate_target",
+        "status": "done",
+        "detail": "target='The response rate was 82.4%' kind=text -> matched anchor=P1:b0014@51-78 score=92",
+        "timestamp": "2026-12-19T00:46:37Z",
+        "target": "The response rate was 82.4%",
+        "anchor": "P1:b0014@51-78"
+      },
+      {
+        "step": 11,
+        "action": "locate_target",
+        "status": "not_found",
+        "detail": "target='Figure 9' kind=figure -> not_found",
+        "timestamp": "2026-12-19T00:46:37Z",
+        "target": "Figure 9",
+        "anchor": null
+      },
+      {
+        "step": 12,
+        "action": "verify_evidence",
+        "status": "PASS",
+        "detail": "passed=27 violations=0 warnings=0",
+        "timestamp": "2026-12-19T00:46:37Z"
+      },
+      {
+        "step": 13,
+        "action": "assemble_outputs",
+        "status": "done",
+        "detail": "wrote citation/references/locators/evidence/operation_log/permissions/report/result",
+        "timestamp": "2026-12-19T00:46:37Z"
+      },
+      {
+        "action": "user_confirmed",
+        "status": "done",
+        "detail": "synthetic self-check: confirmed capture route is source_snapshot",
+        "timestamp": "2026-12-19T00:46:37Z",
+        "source": "agent_recorded",
+        "refs": {},
+        "step": 14
+      }
+    ],
+    "routes": [
+      "source_snapshot"
+    ],
+    "page_versions": [
+      {
+        "page_id": "P1",
+        "label": "publisher",
+        "sha256": "fa34fa43ed4abab0f1220238a7c2ac5e6e2f41211f0d5c00a2ce03767bc21ee6",
+        "path": "work/_selfcheck/case/publisher.html",
+        "canonical": "https://journal.example.org/articles/10.5555/jsyn.2024.001"
+      }
+    ],
+    "state_changes": [
+      {
+        "from": "no_citation",
+        "to": "citation_extracted",
+        "evidence": "citation.json"
+      }
+    ],
+    "note": "Operations are recorded from actual tool runs in this session; source-snapshot and live-browser routes are labeled separately. No network calls were made by the scripts."
+  },
+  "permissions": {
+    "principle": "least privilege, requested when the user triggers a capture — never all_urls at install",
+    "minimal_set": [
+      {
+        "permission": "activeTab",
+        "why": "read the page the user is looking at when they invoke capture",
+        "when": "on user action (popup/command), not at install"
+      },
+      {
+        "permission": "scripting",
+        "why": "inject the extractor into the active tab after the user trigger",
+        "when": "on user action"
+      },
+      {
+        "permission": "storage",
+        "why": "persist collected citation/reference entries and per-site state",
+        "when": "first write to the library"
+      }
+    ],
+    "optional_host_permissions": {
+      "sites": [
+        "journal.example.org"
+      ],
+      "why": "only if the workflow must fetch PDFs or cross-origin frames automatically; prefer activeTab for the current page",
+      "avoid": [
+        "<all_urls>",
+        "tabs",
+        "webRequest",
+        "cookies",
+        "history",
+        "downloads (unless saving PDF)"
+      ]
+    },
+    "requested_in_case": {},
+    "not_requested": [
+      "cookies",
+      "webRequest",
+      "history",
+      "clipboard (unless exporting)"
+    ],
+    "state": "not_requested (snapshot parsing)",
+    "blocked_or_restricted": [
+      {
+        "kind": "cross_origin_iframe",
+        "detail": "frame src=https://ads.example.net/widget.html cannot be read from the top document by a content script; content not included in current-paper fields",
+        "handling": "list frame separately; if the case requires its content, request that origin as an optional host permission or report inaccessible; never substitute content"
+      }
+    ],
+    "cross_origin_frames": [
+      {
+        "page_id": "P1",
+        "src": "https://ads.example.net/widget.html",
+        "title": "Third-party advertisement",
+        "same_origin_likely": false,
+        "access_note": "cross-origin: content not readable from parent DOM; must be fetched separately or reported as inaccessible"
+      },
+      {
+        "page_id": "P1",
+        "src": "/widgets/citation.html",
+        "title": "Citation widget",
+        "same_origin_likely": true,
+        "access_note": "same-origin/srcdoc: readable from parent page"
+      }
+    ],
+    "access_signals": [],
+    "timing_policy": [
+      "Install: no host permissions requested beyond what the user explicitly granted.",
+      "Capture: user clicks 'Capture current paper' → activeTab covers the current tab; request optional origin permission only when a PDF/frame fetch is actually needed, with the reason shown.",
+      "Library write: request storage once; if write conflicts, keep both records and report a merge decision instead of overwriting."
+    ]
+  },
+  "failures": [
+    {
+      "kind": "cross_origin_iframe",
+      "page_id": "P1",
+      "detail": "https://ads.example.net/widget.html not readable from top document",
+      "scope": "frame"
+    },
+    {
+      "kind": "locator_not_found",
+      "target": "Figure 9",
+      "detail": "not found in main text / reference entries / PDF blocks. Do not fabricate a location; report target_not_found and offer headings/sections that do exist.",
+      "scope": "locator"
+    }
+  ],
+  "recovery": [
+    {
+      "failure": "cross_origin_iframe",
+      "page_id": "P1",
+      "action": "excluded from main fields; request optional host permission for that origin or record inaccessible; never invent frame content",
+      "manual_takeover": "user confirms whether frame content is required"
+    }
+  ],
+  "evidence": {
+    "file": "evidence.json",
+    "n": 18
+  },
+  "uncertainties": [
+    "https://ads.example.net/widget.html not readable from top document",
+    "not found in main text / reference entries / PDF blocks. Do not fabricate a location; report target_not_found and offer headings/sections that do exist."
+  ],
+  "limitations": [
+    "静态 HTML 解析看不到 JS 动态渲染/Shadow DOM；动态站点必须用实时浏览器捕获或由运行时浏览器工具保存 DOM 后重跑。",
+    "当前论文的启发式字段只取 main 区；若页面把正文放在无标记的容器里，main 区可能选错，此时应结合实时浏览器定位并人工核对。",
+    "参考文献条目的结构化解析是尽力而为（parse_confidence 标注）；出处永远保留原文 raw 与定位器。",
+    "未联网核对 Crossref/PubMed/DOI 解析；DOI 只做语法（及数字后缀 mod-11）校验。",
+    "未做加载/不加载 Skill 的对照评分（由平台在隐藏案例上产生）。"
+  ],
+  "sources": [
+    {
+      "path": "case.json",
+      "bytes": 1398,
+      "sha256": "bfede817be9667cc"
+    },
+    {
+      "path": "publisher.html",
+      "bytes": 7249,
+      "sha256": "fa34fa43ed4abab0"
+    }
+  ],
+  "page_versions": [
+    {
+      "page_id": "P1",
+      "label": "publisher",
+      "sha256": "fa34fa43ed4abab0f1220238a7c2ac5e6e2f41211f0d5c00a2ce03767bc21ee6",
+      "path": "work/_selfcheck/case/publisher.html",
+      "canonical": "https://journal.example.org/articles/10.5555/jsyn.2024.001"
+    }
+  ],
+  "files": [
+    "capture_report.md",
+    "citation.json",
+    "citations.json",
+    "evidence.json",
+    "extension/background.js",
+    "extension/content.js",
+    "extension/manifest.json",
+    "extension/popup.html",
+    "extension/popup.js",
+    "library.bib",
+    "library.ris",
+    "locators.json",
+    "operation_log.json",
+    "permissions.json",
+    "references.json",
+    "result.json",
+    "run_notes.json"
+  ],
+  "deliverables": {
+    "result.json": "机器可读主结果：case_id、status、output_contract 字段、主引文、定位、操作轨迹、权限、失败与恢复、证据与校验",
+    "citation.json": "当前论文的规范引文记录：字段值 + 来源 + 逐字证据 + 冲突 + 排除的参考文献候选",
+    "citations.json": "本批所有文章型页面的引文记录（批量引用收集）",
+    "references.json": "参考文献条目：原文、解析字段、置信度、去重合并记录、来源定位",
+    "locators.json": "定位目标 → 锚点（块/字符区间/DOM 路径/指纹）+ 候选 + 未命中记录",
+    "evidence.json": "所有引文字段与定位的逐字证据与定位器",
+    "operation_log.json": "操作轨迹：捕获路由、页面版本、解析/抽取/定位/校验步骤、状态变化",
+    "permissions.json": "最小站点权限、申请时机、跨域 iframe/登录墙/付费墙等阻塞与降级",
+    "capture_report.md": "人类可读报告：主引文表、参考文献、定位结果、失败与处置、限制",
+    "run_notes.json": "运行状态、警告、不确定项、限制、恢复路径",
+    "library.ris": "可导入文献库的 RIS（主论文 + 去重后的参考文献）",
+    "library.bib": "可导入文献库的 BibTeX（主论文 + 去重后的参考文献）"
+  },
+  "output_contract": {
+    "case_id": "原样保留",
+    "status": "ok|partial|failed",
+    "citation": "当前论文的规范引文记录（字段 + 来源 + 证据）",
+    "references": "去重后的参考文献条目（原文 + 解析字段 + 来源）",
+    "locators": "定位目标的锚点、引文与候选",
+    "operations": "操作轨迹（路由、页面版本、步骤、状态变化）",
+    "permissions": "最小权限、申请时机、阻塞与降级",
+    "evidence": "逐字证据与定位器",
+    "uncertainties": "不确定项、失败与人工接管"
+  },
+  "validation": {
+    "status": "PASS",
+    "n_passed": 27,
+    "n_violations": 0,
+    "violations": [],
+    "warnings": [],
+    "passed": [
+      "locator:Figure 2: anchor + quote verified (matched)",
+      "locator:Table 1: anchor + quote verified (matched)",
+      "locator:Methods: anchor + quote verified (matched)",
+      "locator:The response rate was 82.4%: anchor + quote verified (matched)",
+      "locator:Figure 9: honest not_found",
+      "citation:P1:title: evidence quote verified",
+      "citation:P1:authors: evidence quote verified",
+      "citation:P1:journal: evidence quote verified",
+      "citation:P1:year: evidence quote verified",
+      "citation:P1:publication_date: evidence quote verified",
+      "citation:P1:volume: evidence quote verified",
+      "citation:P1:issue: evidence quote verified",
+      "citation:P1:pages: evidence quote verified",
+      "citation:P1:doi: evidence quote verified",
+      "citation:P1:abstract: evidence quote verified",
+      "citation:P1:title: evidence quote verified",
+      "citation:P1:authors: evidence quote verified",
+      "citation:P1:journal: evidence quote verified",
+      "citation:P1:year: evidence quote verified",
+      "citation:P1:publication_date: evidence quote verified",
+      "citation:P1:volume: evidence quote verified",
+      "citation:P1:issue: evidence quote verified",
+      "citation:P1:pages: evidence quote verified",
+      "citation:P1:doi: evidence quote verified",
+      "citation:P1:abstract: evidence quote verified",
+      "citation fields: all valued fields carry verified evidence",
+      "references: 4 entries verified against source list"
+    ],
+    "locators_checked": 5,
+    "note": "Gate checks quotes/locators/field provenance/reference provenance only; it does not replace reading the page for scientific correctness."
+  },
+  "run": {
+    "generated_at": "2026-12-19T00:46:37Z",
+    "python": "3.14.6",
+    "environment": {
+      "playwright_python": false,
+      "playwright_node": "",
+      "node_version": "v26.5.1",
+      "playwright_browsers_dir": "/Users/dp/.cache/ms-playwright",
+      "usable": false
+    },
+    "self_check": {
+      "command": "python3 scripts/verify_evidence.py --work /app/work",
+      "status": "PASS",
+      "n_passed": 27
+    },
+    "budget": "platform-recorded; scripts do not call the network"
+  },
+  "extension": {
+    "generated": true,
+    "out_dir": "work/_selfcheck/work/extension",
+    "manifest": {
+      "manifest_version": 3,
+      "name": "Research Capture (Arena skill template)",
+      "version": "1.0.0",
+      "description": "User-triggered capture of the current paper's citation metadata, main-text locators and reference list. Least-privilege: activeTab + scripting + storage only.",
+      "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+      ],
+      "action": {
+        "default_title": "Capture current paper",
+        "default_popup": "popup.html"
+      },
+      "background": {
+        "service_worker": "background.js"
+      },
+      "minimum_chrome_version": "116"
+    },
+    "permissions": [
+      "activeTab",
+      "scripting",
+      "storage"
+    ],
+    "files": [
+      {
+        "name": "background.js",
+        "bytes": 1698,
+        "sha256": "ff10a16025fa45fc"
+      },
+      {
+        "name": "content.js",
+        "bytes": 6312,
+        "sha256": "37eabfa7971f3242"
+      },
+      {
+        "name": "manifest.json",
+        "bytes": 533,
+        "sha256": "a258897cb7ee247c"
+      },
+      {
+        "name": "popup.html",
+        "bytes": 798,
+        "sha256": "642d9e2000bd8de9"
+      },
+      {
+        "name": "popup.js",
+        "bytes": 1791,
+        "sha256": "80320fec0f0d8947"
+      }
+    ],
+    "js_checks": [
+      {
+        "file": "background.js",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "file": "content.js",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "file": "popup.js",
+        "ok": true,
+        "error": ""
+      }
+    ],
+    "validation": {
+      "status": "PASS",
+      "problems": []
+    },
+    "loading": "Open chrome://extensions → Developer mode → Load unpacked → select this directory; or launch Chromium with --load-extension=<dir> in the runtime browser tool.",
+    "runtime_note": "Each capture is user-triggered; the popup reports failure instead of reusing a stale capture. The service worker keeps both versions on key collision and records a conflict marker instead of overwriting."
+  },
+  "contract_field_map": {
+    "case_id": "result.json#case_id",
+    "status": "result.json#status",
+    "citation": "result.json#citation",
+    "references": "result.json#references",
+    "locators": "result.json#locators",
+    "operations": "result.json#operations",
+    "permissions": "result.json#permissions",
+    "evidence": "result.json#evidence",
+    "uncertainties": "result.json#uncertainties"
+  }
+}
