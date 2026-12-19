@@ -3,7 +3,7 @@
 **状态**：成功（ok）— all 6 candidates judged, evidence located, validation passed
 
 - 原稿：`C99_合成示例.docx`
-- SHA-256：`0cd33971ace9d094935b701af3907241d987fe9a70c53160c40fadde4af14810`
+- SHA-256：`1ad465bf1233c894d92787e2133f025ccb5d6733dcfa66473d2ba4fe1ed0157e`
 - 候选：6；应修改 2；应保留 4
 
 ## 作者范围与锁定要求（原稿证据，按原文理解）

@@ -1,5 +1,5 @@
 # Candidate context cards — C99
-- document: C99_合成示例.docx (sha256 0cd33971ace9d094…)
+- document: C99_合成示例.docx (sha256 1ad465bf1233c894…)
 - candidates: 6  warnings: 0
 
 ## Author scope / lock statements (raw evidence; interpret before judging)
@@ -22,7 +22,7 @@
 - comment[102] 合成作者: C99-2 形式特征：比较/程度排序；请结合上下文判断。
 - highlight: yellow
 - surface hints (form only, NOT a verdict): EMPHASIS=强调/提示语
-- script-listed features: [['强调提示语']]
+- script-listed features: ['强调提示语']
 
 ## C99-2
 - anchor: «显著高于»  (¶3, highlight, source=comment,doc_table)
@@ -37,7 +37,7 @@
 - comment[101] 合成作者: C99-1 形式特征：强调提示语；请判断是否构成编辑问题。
 - highlight: yellow
 - surface hints (form only, NOT a verdict): COMPARATIVE=比较/程度排序
-- script-listed features: [['比较/程度排序']]
+- script-listed features: ['比较/程度排序']
 
 ## C99-3
 - anchor: «综上所述»  (¶6, highlight, source=comment,doc_table)
@@ -51,7 +51,7 @@
 - comment[103] 合成作者: C99-3 形式特征：总结收束语；请判断是否只是重述。
 - highlight: yellow
 - surface hints (form only, NOT a verdict): CONNECTIVE=连接/过渡语; SUMMARY=总结/收束语
-- script-listed features: [['总结收束语']]
+- script-listed features: ['总结收束语']
 - nearby scope statements: ¶7:【锁定】本段为作者原稿锁定内容，不得改动：本研究的结果为进一步机制研究提供了重要依据。
 
 ## C99-4
@@ -66,7 +66,7 @@
 - comment[104] 合成作者: C99-4 形式特征：条件/适用范围；请保护边界限定。
 - highlight: yellow
 - surface hints (form only, NOT a verdict): SCOPE_CONDITION=条件/适用范围
-- script-listed features: [['条件/适用范围']]
+- script-listed features: ['条件/适用范围']
 
 ## C99-5
 - anchor: «提供了重要依据»  (¶7, highlight, source=comment,doc_table)
@@ -80,7 +80,7 @@
 - comment[105] 合成作者: C99-5 形式特征：价值/评价性表述；本段锁定，不得修改。
 - highlight: yellow
 - surface hints (form only, NOT a verdict): CLAIM_VERB=结论/断言动词
-- script-listed features: [['价值/评价性表述']]
+- script-listed features: ['价值/评价性表述']
 - lock marker: 【锁定】本段为作者原稿锁定内容，不得改动：本研究的结果为进一步机制研究提供了重要依据。
 - nearby scope statements: ¶7:【锁定】本段为作者原稿锁定内容，不得改动：本研究的结果为进一步机制研究提供了重要依据。
 
@@ -95,5 +95,5 @@
 - prev paragraph: 在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。
 - next paragraph: 结果提示，上述关联仅适用于轮班工作者，尚不能推广至一般人群。
 - surface hints (form only, NOT a verdict): ORDINAL_START=段首/句首序数; ORDINAL_INLINE=段内序数枚举
-- script-listed features: [['段内序数枚举']]
+- script-listed features: ['段内序数枚举']
 
