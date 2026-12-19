@@ -1,0 +1,113 @@
+{
+  "errors": [],
+  "warnings": [
+    "P11: renderer status=unavailable (no LibreOffice/soffice renderer found; structural HTML preview written from deck_plan.json; install LibreOffice for real); structural preview used"
+  ],
+  "checks": [
+    {
+      "id": "P01",
+      "ok": true,
+      "message": "plan structure: 5 slides, roles=['closing', 'content', 'limitations', 'title']",
+      "severity": "error"
+    },
+    {
+      "id": "P02",
+      "ok": true,
+      "message": "slide count 5 (required=5)",
+      "severity": "error"
+    },
+    {
+      "id": "P03",
+      "ok": true,
+      "message": "speaking time estimate 5.58 min for 8 min target (per slide: [0.67, 1.26, 1.32, 1.24, 1.09])",
+      "severity": "error"
+    },
+    {
+      "id": "P03b",
+      "ok": true,
+      "message": "plan duration matches case",
+      "severity": "error"
+    },
+    {
+      "id": "P04",
+      "ok": true,
+      "message": "bullets readable (<=8 per slide, <=300 chars)",
+      "severity": "error"
+    },
+    {
+      "id": "P05",
+      "ok": true,
+      "message": "evidence on 3 content slides: 5 quotes located (exact=5, normalized=0)",
+      "severity": "error"
+    },
+    {
+      "id": "P06",
+      "ok": true,
+      "message": "key numbers appear in linked quotes",
+      "severity": "error"
+    },
+    {
+      "id": "P07",
+      "ok": true,
+      "message": "uncertainty rules: limitations list + limitations slide + per-content uncertainty",
+      "severity": "error"
+    },
+    {
+      "id": "P08",
+      "ok": true,
+      "message": "sources accounted: 1 cited / 1 materials",
+      "severity": "error"
+    },
+    {
+      "id": "P09",
+      "ok": true,
+      "message": "layouts resolve against 11 template layouts",
+      "severity": "error"
+    },
+    {
+      "id": "P10",
+      "ok": true,
+      "message": "built deck deck_final.pptx matches plan (slides/titles/notes/footers)",
+      "severity": "error"
+    },
+    {
+      "id": "P11",
+      "ok": true,
+      "message": "render manifest: status=unavailable",
+      "severity": "error"
+    }
+  ],
+  "ok": true,
+  "stats": {
+    "slides": 5,
+    "content_slides": 3,
+    "evidence_rows": 6,
+    "quote_modes": {
+      "slide2.e1": "exact",
+      "slide2.e2": "exact",
+      "slide3.e1": "exact",
+      "slide3.e2": "exact",
+      "slide4.e1": "exact"
+    },
+    "time_estimate_min": 5.58,
+    "time_per_slide": [
+      0.67,
+      1.26,
+      1.32,
+      1.24,
+      1.09
+    ],
+    "roles": [
+      "closing",
+      "content",
+      "limitations",
+      "title"
+    ],
+    "sources_used": [
+      "S1"
+    ],
+    "deck": "/Users/dp/Coding/Arena/batch/harbor_sweep/ppt-9508e25f/work/selfcheck_ppt/output/deck_final.pptx",
+    "render_status": "unavailable",
+    "renderer": ""
+  }
+}

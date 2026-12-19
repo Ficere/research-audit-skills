@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-12-19T01:27:48Z",
+  "mode": "adapt",
+  "base": "/Users/dp/Coding/Arena/batch/harbor_sweep/ppt-9508e25f/work/selfcheck_ppt/input/starting_deck.pptx",
+  "template": "template.pptx",
+  "starting_deck": "/Users/dp/Coding/Arena/batch/harbor_sweep/ppt-9508e25f/work/selfcheck_ppt/input/starting_deck.pptx",
+  "deleted_starting_slides": [],
+  "reused_slides": [
+    {
+      "slide_no": 1,
+      "layout": "Title Slide"
+    },
+    {
+      "slide_no": 2,
+      "layout": "Title and Content"
+    },
+    {
+      "slide_no": 3,
+      "layout": "Two Content"
+    }
+  ],
+  "created_slides": [
+    {
+      "slide_no": 4,
+      "layout": "Title and Content"
+    },
+    {
+      "slide_no": 5,
+      "layout": "Title and Content"
+    }
+  ],
+  "recreated_slides": [],
+  "removed_empty_placeholders": 0,
+  "notes": []
+}

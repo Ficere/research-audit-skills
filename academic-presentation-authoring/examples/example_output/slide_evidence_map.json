@@ -1,0 +1,185 @@
+{
+  "generated_at": "2026-12-19T01:27:49Z",
+  "case_id": "SYN-PPT-001",
+  "slides": [
+    {
+      "slide_no": 1,
+      "role": "title",
+      "title": "Spaced Retrieval Practice in Undergraduate Biology",
+      "layout": "Title Slide",
+      "bullets": [],
+      "left_bullets": [],
+      "right_bullets": [],
+      "notes": "This eight-minute talk reviews one quasi-experimental study of spaced retrieval in an undergraduate biology course, published in 2021 by Chen and Okafor. The question is practical for course coordinators: is it worth asking students to spread retrieval practice across the term instead of massing their study? I will cover the research question and design, the intervention and outcomes, and then the limitations that bound what we can recommend. The evidence comes from a single course, so the framing throughout is cautious and tied to a 30-day retention window.",
+      "notes_chars": 564,
+      "time_estimate_min": 0.67,
+      "uncertainty": "",
+      "evidence": [],
+      "source_line": ""
+    },
+    {
+      "slide_no": 2,
+      "role": "content",
+      "title": "Research question and design",
+      "layout": "Title and Content",
+      "bullets": [
+        "Does spaced retrieval improve 30-day retention versus massed study?",
+        "Quasi-experimental comparison in one undergraduate biology course",
+        "214 students across three sections, 30-day follow-up"
+      ],
+      "left_bullets": [],
+      "right_bullets": [],
+      "notes": "The research question asks whether spaced retrieval practice produces better 30-day retention than massed study in an authentic undergraduate biology course. The authors compared sections using spaced retrieval, delivered as three short quizzes per week, with massed study sessions matched for total time on task. The study included 214 students across three sections and followed them for 30 days. Retention was measured at 30 days, and the reported difference was 18 percentage points in favour of spaced retrieval. Because sections were not randomly assigned, this is a quasi-experimental comparison, not a randomized trial. That design detail matters for how strongly we phrase the finding: the result is consistent with a spacing benefit, but students who chose or were placed in spaced sections may differ in other ways that also affect retention. For course planning, the study is still useful because it was run inside a real course with real assessments, so it speaks directly to the question of whether a small scheduling change could be worth evaluating locally.",
+      "notes_chars": 1073,
+      "time_estimate_min": 1.26,
+      "uncertainty": "Single course, quasi-experimental design; no randomized assignment.",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "locator": {
+            "type": "page",
+            "value": 1
+          },
+          "locator_text": "p.1",
+          "quote": "Spaced retrieval practice improved 30-day retention by 18 percentage points compared with massed practice.",
+          "quote_match": "exact",
+          "supports": "The study reports an 18 percentage-point 30-day retention advantage for spaced retrieval.",
+          "paraphrase": ""
+        },
+        {
+          "source_id": "S1",
+          "locator": {
+            "type": "page",
+            "value": 1
+          },
+          "locator_text": "p.1",
+          "quote": "The study included 214 students across three sections.",
+          "quote_match": "exact",
+          "supports": "The sample is 214 students in three sections.",
+          "paraphrase": ""
+        }
+      ],
+      "source_line": ""
+    },
+    {
+      "slide_no": 3,
+      "role": "content",
+      "title": "Intervention and outcomes",
+      "layout": "Two Content",
+      "bullets": [],
+      "left_bullets": [
+        "Three short retrieval quizzes per week",
+        "Six-week intervention embedded in the course",
+        "Massed sessions matched for total time on task"
+      ],
+      "right_bullets": [
+        "30-day retention: +18 percentage points",
+        "Final follow-up ended at 30 days",
+        "No long-term or transfer outcomes reported"
+      ],
+      "notes": "On the left is the intervention as implemented in the course. Students in the spaced condition completed three short retrieval quizzes per week for six weeks, and massed study sessions were matched for total time on task so that the comparison was not simply about spending more time. On the right is what the study measured. Retention was assessed at 30 days, and the spaced condition was 18 percentage points higher. The follow-up ended at 30 days, so this study cannot tell us about retention after a semester, about transfer to new problems, or about later course performance. It also cannot separate the effect of spacing from other features of the quizzes, such as the act of retrieval itself or the feedback students received. The practical takeaway from the design is modest and concrete: three short quizzes per week for six weeks is a feasible schedule inside an existing term, and it produced a sizeable difference in 30-day retention in this setting, but the estimate comes from a single course and a quasi-experimental design.",
+      "notes_chars": 1039,
+      "time_estimate_min": 1.32,
+      "uncertainty": "Dose and schedule are specific to this course; effects beyond 30 days are untested.",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "locator": {
+            "type": "page",
+            "value": 1
+          },
+          "locator_text": "p.1",
+          "quote": "Students in the spaced condition completed three short retrieval quizzes per week for six weeks.",
+          "quote_match": "exact",
+          "supports": "The intervention was three short quizzes per week for six weeks.",
+          "paraphrase": ""
+        },
+        {
+          "source_id": "S1",
+          "locator": {
+            "type": "page",
+            "value": 1
+          },
+          "locator_text": "p.1",
+          "quote": "Massed study sessions were matched for total time on task.",
+          "quote_match": "exact",
+          "supports": "Spaced and massed conditions were matched on total time.",
+          "paraphrase": ""
+        }
+      ],
+      "source_line": ""
+    },
+    {
+      "slide_no": 4,
+      "role": "limitations",
+      "title": "Limitations and uncertainty",
+      "layout": "Title and Content",
+      "bullets": [
+        "Follow-up ends at 30 days; long-term durability is unknown",
+        "Single course and quasi-experimental design limit generalization",
+        "Outcome is retention, not transfer or later course performance"
+      ],
+      "left_bullets": [],
+      "right_bullets": [],
+      "notes": "There are three limitations to keep on the table. First, the study followed students for 30 days only and did not measure performance beyond the end of the semester, so we should not promise long-term benefits or durability across later courses. Second, this was one biology course with no random assignment, so the 18-point difference may partly reflect differences between students who chose each strategy, prior preparation, or how sections were taught. Third, the outcome is retention of course material, not transfer to new contexts and not downstream course performance. These limitations do not erase the signal, but they set the boundaries for the recommendation: the evidence supports trying a small, evaluated schedule change in a similar course, not a claim that spacing works everywhere or for every time window. We should also be careful about the direction of causality when we talk to colleagues, and present the result as an association from one quasi-experimental study rather than a proven causal effect.",
+      "notes_chars": 1022,
+      "time_estimate_min": 1.24,
+      "uncertainty": "No evidence beyond 30 days or in other STEM disciplines.",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "locator": {
+            "type": "page",
+            "value": 1
+          },
+          "locator_text": "p.1",
+          "quote": "The study followed students for 30 days only and did not measure performance beyond the end of the semester.",
+          "quote_match": "exact",
+          "supports": "The study did not measure retention beyond 30 days.",
+          "paraphrase": ""
+        }
+      ],
+      "source_line": ""
+    },
+    {
+      "slide_no": 5,
+      "role": "closing",
+      "title": "Takeaways for course design",
+      "layout": "Title and Content",
+      "bullets": [
+        "Spaced retrieval is associated with better 30-day retention in this course",
+        "Implementation: three short quizzes per week for six weeks",
+        "Next step: a randomized comparison with a longer follow-up before scaling"
+      ],
+      "left_bullets": [],
+      "right_bullets": [],
+      "notes": "To summarize: in this course, spaced retrieval was associated with an 18 percentage-point advantage in 30-day retention, achieved with three short quizzes per week for six weeks and matched time on task. For course design, that is a low-cost practice worth a small, carefully evaluated pilot in an existing section, while being explicit that the evidence comes from one quasi-experimental study and ends at 30 days. The next step should be a randomized comparison with a longer follow-up and ideally more than one course or discipline, because this study cannot establish causality or durability. If we run a pilot, we should decide in advance how we will measure retention and what result would make us stop or scale. Thank you; I am happy to take questions about the design, the implementation schedule, or the limitations we should keep in view when making a decision.",
+      "notes_chars": 871,
+      "time_estimate_min": 1.09,
+      "uncertainty": "Causal claims require a randomized design; no claim beyond 30 days.",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "locator": {
+            "type": "page",
+            "value": 1
+          },
+          "locator_text": "p.1",
+          "quote": "Spaced retrieval practice improved 30-day retention by 18 percentage points compared with massed practice.",
+          "quote_match": "exact",
+          "supports": "The takeaway repeats the reported 30-day advantage.",
+          "paraphrase": ""
+        }
+      ],
+      "source_line": ""
+    }
+  ],
+  "summary": {
+    "slides": 5,
+    "content_slides": 3,
+    "evidence_rows": 6,
+    "exact_quotes": 6,
+    "normalized_quotes": 0,
+    "uncertainty_slides": 4
+  }
+}

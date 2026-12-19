@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-19T01:27:49Z",
+  "sources": [
+    {
+      "source_id": "S1",
+      "path": "materials/paper.pdf",
+      "kind": "pdf",
+      "bytes": 1357,
+      "sha256": "519902167140995acaa33eb5cd04fcb0b11dd1730ad9e9b33f26a4238e12874d",
+      "title": "paper",
+      "blocks": 4,
+      "pages": 1,
+      "slides_used": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "quotes": [
+        "Spaced retrieval practice improved 30-day retention by 18 percentage points compared with massed practice.",
+        "The study included 214 students across three sections.",
+        "Students in the spaced condition completed three short retrieval quizzes per week for six weeks.",
+        "Massed study sessions were matched for total time on task.",
+        "The study followed students for 30 days only and did not measure performance beyond the end of the semester.",
+        "Spaced retrieval practice improved 30-day retention by 18 percentage points compared with massed practice."
+      ]
+    }
+  ],
+  "not_used": [],
+  "attribution_rule": "every slide evidence row carries source_id + locator + verbatim quote"
+}

@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-19T01:27:49Z",
+  "skill": "academic-presentation-authoring",
+  "skill_version": "1.0.0",
+  "case_id": "SYN-PPT-001",
+  "status": "partial",
+  "python": "3.12.14",
+  "python_pptx": true,
+  "render": {
+    "status": "unavailable",
+    "renderer": "",
+    "preview_mode": "structural_html",
+    "notes": "no LibreOffice/soffice renderer found; structural HTML preview written from deck_plan.json; install LibreOffice for real PDF/PNG previews"
+  },
+  "limitations": [
+    "Evidence comes from a single quasi-experimental study in one undergraduate biology course.",
+    "Retention was measured only at 30 days; no long-term or transfer outcomes were reported.",
+    "Students were not randomly assigned, so the 18-point difference may partly reflect self-selection.",
+    "speaker-note duration is an estimate (CJK 220 chars/min + English 130 words/min); rehearse to confirm",
+    "real PDF/PNG rendering unavailable in this runtime; structural HTML preview only"
+  ]
+}

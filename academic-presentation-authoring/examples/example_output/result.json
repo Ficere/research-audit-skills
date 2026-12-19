@@ -1,0 +1,94 @@
+{
+  "case_id": "SYN-PPT-001",
+  "status": "partial",
+  "deck": "deck_final.pptx",
+  "deck_path": "deck_final.pptx",
+  "audience": "Undergraduate biology course coordinators and teaching fellows",
+  "duration_min": 8,
+  "slide_count": 5,
+  "title": "Spaced Retrieval Practice in Undergraduate Biology",
+  "summary": {
+    "slides": 5,
+    "content_slides": 3,
+    "evidence_rows": 6,
+    "exact_quotes": 6,
+    "normalized_quotes": 0,
+    "sources": 1,
+    "time_estimate_min": 5.58,
+    "render_status": "unavailable",
+    "preview_mode": "structural_html",
+    "validation": "pass"
+  },
+  "template": {
+    "template": "template.pptx",
+    "starting_deck": "starting_deck.pptx",
+    "mode": "adapt"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "path": "materials/paper.pdf",
+      "sha256": "519902167140995acaa33eb5cd04fcb0b11dd1730ad9e9b33f26a4238e12874d"
+    }
+  ],
+  "uncertainty": {
+    "limitations": [
+      "Evidence comes from a single quasi-experimental study in one undergraduate biology course.",
+      "Retention was measured only at 30 days; no long-term or transfer outcomes were reported.",
+      "Students were not randomly assigned, so the 18-point difference may partly reflect self-selection."
+    ],
+    "per_slide": [
+      {
+        "slide_no": 2,
+        "uncertainty": "Single course, quasi-experimental design; no randomized assignment."
+      },
+      {
+        "slide_no": 3,
+        "uncertainty": "Dose and schedule are specific to this course; effects beyond 30 days are untested."
+      },
+      {
+        "slide_no": 4,
+        "uncertainty": "No evidence beyond 30 days or in other STEM disciplines."
+      },
+      {
+        "slide_no": 5,
+        "uncertainty": "Causal claims require a randomized design; no claim beyond 30 days."
+      }
+    ],
+    "sources_not_used": [],
+    "preview": {
+      "status": "unavailable",
+      "preview_mode": "structural_html",
+      "notes": "no LibreOffice/soffice renderer found; structural HTML preview written from deck_plan.json; install LibreOffice for real PDF/PNG previews"
+    }
+  },
+  "limitations": [
+    "Evidence comes from a single quasi-experimental study in one undergraduate biology course.",
+    "Retention was measured only at 30 days; no long-term or transfer outcomes were reported.",
+    "Students were not randomly assigned, so the 18-point difference may partly reflect self-selection.",
+    "speaker-note duration is an estimate (CJK 220 chars/min + English 130 words/min); rehearse to confirm",
+    "real PDF/PNG rendering unavailable in this runtime; structural HTML preview only"
+  ],
+  "run": {
+    "generated_at": "2026-12-19T01:27:49Z",
+    "skill_version": "1.0.0",
+    "scripts": [
+      "probe_env.py",
+      "read_case.py",
+      "extract_sources.py",
+      "inspect_template.py",
+      "validate_deck.py",
+      "build_deck.py",
+      "render_preview.py",
+      "assemble_outputs.py"
+    ]
+  },
+  "presentation": "deck_final.pptx",
+  "speaker_notes": "speaker_notes.md",
+  "slide_evidence_map": "slide_evidence_map.json",
+  "source_map": "source_map.json",
+  "template_report": "template_report.json",
+  "render_manifest": "render_manifest.json",
+  "presentation_report": "presentation_report.md",
+  "result": "result.json"
+}

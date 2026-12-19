@@ -1,0 +1,30 @@
+{
+  "case_id": "SYN-PPT-001",
+  "title": "Spaced retrieval practice in undergraduate biology",
+  "topic": "Spaced retrieval practice and 30-day retention",
+  "audience": "Undergraduate biology course coordinators and teaching fellows",
+  "duration_min": 8,
+  "slide_count": 5,
+  "template_file": "template.pptx",
+  "starting_deck": "starting_deck.pptx",
+  "rules": [
+    "template master/layouts must be reused; slides must stay editable",
+    "every content slide keeps a source locator and a verbatim quote",
+    "state limitations and uncertainty explicitly"
+  ],
+  "constraints": [
+    "use the provided template (master/layout based)",
+    "keep the talk within 8 minutes and 5 slides",
+    "do not claim outcomes beyond the 30-day window or outside this course"
+  ],
+  "output_contract": {
+    "presentation": "deck_final.pptx",
+    "speaker_notes": "speaker_notes.md",
+    "slide_evidence_map": "slide_evidence_map.json",
+    "source_map": "source_map.json",
+    "template_report": "template_report.json",
+    "render_manifest": "render_manifest.json",
+    "presentation_report": "presentation_report.md",
+    "result": "result.json"
+  }
+}

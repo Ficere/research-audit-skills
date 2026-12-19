@@ -1,0 +1,11 @@
+Spaced Retrieval Practice in Undergraduate Biology: A Quasi-Experimental Study
+Chen, Mei; Okafor, Daniel (2021)
+
+Abstract
+We compared spaced retrieval practice with massed study in an undergraduate biology course. Spaced retrieval practice improved 30-day retention by 18 percentage points compared with massed practice. The study included 214 students across three sections.
+
+Methods
+Students in the spaced condition completed three short retrieval quizzes per week for six weeks. Massed study sessions were matched for total time on task.
+
+Limitations
+The study followed students for 30 days only and did not measure performance beyond the end of the semester. Students were not randomly assigned to conditions.
