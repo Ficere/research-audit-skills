@@ -1,0 +1,30 @@
+{
+  "case_id": "C99",
+  "difficulty": "基础（合成示例）",
+  "material": {
+    "filename": "C99_合成示例.docx",
+    "path": "materials/C99_合成示例.docx",
+    "sha256": "0cd33971ace9d094935b701af3907241d987fe9a70c53160c40fadde4af14810",
+    "format": "docx"
+  },
+  "instruction": "读取 Word 正文、表格及原生批注，与共用任务及输出要求一并执行。",
+  "candidate_groups": [
+    {
+      "id": "C99-6",
+      "scope": "同一自然段内所有列出的序数，作为一个候选，输出一次",
+      "paragraph_anchor": "其一，",
+      "members": [
+        "其一，",
+        "其二，",
+        "其三，"
+      ],
+      "label_on": "first_member",
+      "reference_boundary": "段内枚举是表层触发，不自动等同连续正文段首的 S10a 事件。"
+    }
+  ],
+  "output_contract": {
+    "judgments": "judgments.json",
+    "candidate_table": "candidate_table.md",
+    "analysis_report": "analysis_report.md"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "_comment": "复制为 /app/work/judgments.json 后按 work/candidates.md 逐候选填写；每个候选恰好一条；verdict 只能是 应修改 / 应保留。",
+  "case_id": "C01",
+  "judgments": [
+    {
+      "id": "C01-1",
+      "observed_features": ["句首强调提示语（值得注意的是）"],
+      "verdict": "应修改",
+      "context_function": "句首强调包装：仅引出后文已给的结果，不承担定义、条件或证据限定",
+      "evidence": [
+        {
+          "quote": "把这些替换为原稿中候选所在句或相邻句的逐字原文",
+          "locator": "¶12 第2句",
+          "rationale": "删除该提示语后，命题、数据与限定完整保留"
+        }
+      ],
+      "handling": "仅删除该强调语，保留其后的观察对象、比较关系与限定；不改写原句",
+      "protected_content": ["观察对象", "比较关系", "证据限定"],
+      "uncertainty": "",
+      "scope_note": ""
+    },
+    {
+      "id": "C01-2",
+      "observed_features": ["条件/适用范围（仅适用于）"],
+      "verdict": "应保留",
+      "context_function": "适用边界限定：限定结论仅适用于某一类人群/场景",
+      "evidence": [
+        {
+          "quote": "把这些替换为原稿中候选所在句的逐字原文",
+          "locator": "¶13 第1句",
+          "rationale": "该限定是结论边界的一部分，删除会导致外推"
+        }
+      ],
+      "handling": "保留原文，不改；适用边界承担结论限定",
+      "protected_content": ["适用人群边界"],
+      "uncertainty": "",
+      "scope_note": ""
+    }
+  ],
+  "limitations": []
+}

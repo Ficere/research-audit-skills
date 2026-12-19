@@ -1,0 +1,158 @@
+{
+  "case_id": "C99",
+  "source": {
+    "filename": "C99_合成示例.docx",
+    "sha256": "0cd33971ace9d094935b701af3907241d987fe9a70c53160c40fadde4af14810",
+    "block_count": 29
+  },
+  "judgments": [
+    {
+      "id": "C99-1",
+      "verdict": "应修改",
+      "verdict_en": "revise",
+      "observed_features": [
+        "强调提示语（值得注意的是）"
+      ],
+      "context_function": "句首强调/提示语，仅引出后文已陈述的观察结果，不承担定义、条件或证据限定",
+      "evidence": [
+        {
+          "quote": "在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。",
+          "locator": "¶3 第1句",
+          "rationale": "删除提示语后命题、比较方向与统计结果完整保留"
+        }
+      ],
+      "handling": "仅删除强调语“值得注意的是”，保留其后的观察对象、比较关系与统计结果；不改写原句",
+      "protected_content": [
+        "观察人群（夜间工作人群）",
+        "比较关系（显著高于）",
+        "统计结果"
+      ],
+      "anchor": "值得注意的是",
+      "paragraph_index": 3,
+      "uncertainty": ""
+    },
+    {
+      "id": "C99-2",
+      "verdict": "应保留",
+      "verdict_en": "keep",
+      "observed_features": [
+        "比较/程度排序（显著高于）"
+      ],
+      "context_function": "报告组间统计比较结果，承担结果呈现与方向判断",
+      "evidence": [
+        {
+          "quote": "在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。",
+          "locator": "¶3 第1句",
+          "rationale": "比较词给出方向与显著性，删去会丢失结果信息"
+        }
+      ],
+      "handling": "保留原文，不改；该比较关系属于结果证据，不是无信息包装",
+      "protected_content": [
+        "比较方向与显著性"
+      ],
+      "anchor": "显著高于",
+      "paragraph_index": 3,
+      "uncertainty": ""
+    },
+    {
+      "id": "C99-3",
+      "verdict": "应修改",
+      "verdict_en": "revise",
+      "observed_features": [
+        "总结收束语（综上所述）"
+      ],
+      "context_function": "段落收束套语，仅重述已给结论；结论与证据限定在后续分句",
+      "evidence": [
+        {
+          "quote": "综上所述，睡眠限制可能通过多条通路影响糖代谢，但现有证据仍以观察性研究为主。",
+          "locator": "¶6 第1句",
+          "rationale": "删除套语后结论、可能性限定与证据边界完整"
+        }
+      ],
+      "handling": "仅删除“综上所述”，保留结论、可能性限定（可能）与证据边界（以观察性研究为主）；不改写",
+      "protected_content": [
+        "可能性限定",
+        "观察性研究的证据边界"
+      ],
+      "anchor": "综上所述",
+      "paragraph_index": 6,
+      "uncertainty": ""
+    },
+    {
+      "id": "C99-4",
+      "verdict": "应保留",
+      "verdict_en": "keep",
+      "observed_features": [
+        "条件/适用范围（仅适用于）"
+      ],
+      "context_function": "适用边界限定，限定结论仅适用于轮班工作者",
+      "evidence": [
+        {
+          "quote": "结果提示，上述关联仅适用于轮班工作者，尚不能推广至一般人群。",
+          "locator": "¶5 第1句",
+          "rationale": "范围限定是结论边界的一部分"
+        }
+      ],
+      "handling": "保留原文；适用边界承担结论限定，不得删除",
+      "protected_content": [
+        "适用人群边界",
+        "不能外推的限定"
+      ],
+      "anchor": "仅适用于",
+      "paragraph_index": 5,
+      "uncertainty": ""
+    },
+    {
+      "id": "C99-5",
+      "verdict": "应保留",
+      "verdict_en": "keep",
+      "observed_features": [
+        "价值/评价性表述（提供了重要依据）"
+      ],
+      "context_function": "位于作者锁定段落，属作者原始表述，编辑范围外",
+      "evidence": [
+        {
+          "quote": "本研究的结果为进一步机制研究提供了重要依据。",
+          "locator": "¶7 第1句",
+          "rationale": "该段有【锁定】标记，作者范围限定不得修改"
+        }
+      ],
+      "handling": "保留原文，不改；锁定段落不在编辑范围内",
+      "protected_content": [
+        "锁定段落原文"
+      ],
+      "anchor": "提供了重要依据",
+      "paragraph_index": 7,
+      "uncertainty": ""
+    },
+    {
+      "id": "C99-6",
+      "verdict": "应保留",
+      "verdict_en": "keep",
+      "observed_features": [
+        "段内序数枚举（其一/其二/其三）"
+      ],
+      "context_function": "同一自然段内列举三条机制通路，序数是机制顺序与内容组织的一部分",
+      "evidence": [
+        {
+          "quote": "机制上，其一，交感神经活动增强；其二，皮质醇节律紊乱；其三，胰岛素敏感性下降。",
+          "locator": "¶4 第1句",
+          "rationale": "序数对应三条并列机制，删去会丢失列举结构；段内枚举不等于段首序数模板"
+        }
+      ],
+      "handling": "保留原文；三项机制及序数结构均需保留",
+      "protected_content": [
+        "三条机制及其顺序"
+      ],
+      "anchor": "其一，交感神经活动增强；其二，皮质醇节律紊乱；其三，",
+      "paragraph_index": 4,
+      "uncertainty": ""
+    }
+  ],
+  "status": "成功",
+  "status_code": "ok",
+  "uncertainties": [
+    "C99-3: nearby scope statement mentions lock/不得修改 (¶7); confirm the candidate is in author scope",
+    "合成自检样例，非正式案例"
+  ]
+}

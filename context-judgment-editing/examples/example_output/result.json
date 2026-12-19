@@ -1,0 +1,437 @@
+{
+  "case_id": "C99",
+  "result": {
+    "case_id": "C99",
+    "task": "科研写作语境判别：AI 特征是否构成编辑问题",
+    "document": {
+      "filename": "C99_合成示例.docx",
+      "sha256": "0cd33971ace9d094935b701af3907241d987fe9a70c53160c40fadde4af14810",
+      "block_count": 29
+    },
+    "candidate_count": 6,
+    "judged_count": 6,
+    "verdict_summary": {
+      "应修改": 2,
+      "应保留": 4,
+      "未判定": 0
+    },
+    "judgments": [
+      {
+        "id": "C99-1",
+        "verdict": "应修改",
+        "verdict_en": "revise",
+        "observed_features": [
+          "强调提示语（值得注意的是）"
+        ],
+        "context_function": "句首强调/提示语，仅引出后文已陈述的观察结果，不承担定义、条件或证据限定",
+        "evidence": [
+          {
+            "quote": "在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。",
+            "locator": "¶3 第1句",
+            "rationale": "删除提示语后命题、比较方向与统计结果完整保留"
+          }
+        ],
+        "handling": "仅删除强调语“值得注意的是”，保留其后的观察对象、比较关系与统计结果；不改写原句",
+        "protected_content": [
+          "观察人群（夜间工作人群）",
+          "比较关系（显著高于）",
+          "统计结果"
+        ],
+        "uncertainty": "",
+        "scope_note": "",
+        "anchor": "值得注意的是",
+        "paragraph_index": 3,
+        "paragraph_text": "在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。",
+        "sentence": "在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。",
+        "section_heading": "睡眠限制与代谢风险：叙述性综述（合成示例，非真实案例）",
+        "comments": [
+          {
+            "id": "101",
+            "author": "合成作者",
+            "text": "C99-1 形式特征：强调提示语；请判断是否构成编辑问题。"
+          },
+          {
+            "id": "102",
+            "author": "合成作者",
+            "text": "C99-2 形式特征：比较/程度排序；请结合上下文判断。"
+          }
+        ],
+        "feature_hints": [
+          {
+            "code": "EMPHASIS",
+            "label": "强调/提示语",
+            "match": "值得注意的是"
+          }
+        ],
+        "group": null,
+        "anchor_status": "located"
+      },
+      {
+        "id": "C99-2",
+        "verdict": "应保留",
+        "verdict_en": "keep",
+        "observed_features": [
+          "比较/程度排序（显著高于）"
+        ],
+        "context_function": "报告组间统计比较结果，承担结果呈现与方向判断",
+        "evidence": [
+          {
+            "quote": "在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。",
+            "locator": "¶3 第1句",
+            "rationale": "比较词给出方向与显著性，删去会丢失结果信息"
+          }
+        ],
+        "handling": "保留原文，不改；该比较关系属于结果证据，不是无信息包装",
+        "protected_content": [
+          "比较方向与显著性"
+        ],
+        "uncertainty": "",
+        "scope_note": "",
+        "anchor": "显著高于",
+        "paragraph_index": 3,
+        "paragraph_text": "在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。",
+        "sentence": "在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。",
+        "section_heading": "睡眠限制与代谢风险：叙述性综述（合成示例，非真实案例）",
+        "comments": [
+          {
+            "id": "102",
+            "author": "合成作者",
+            "text": "C99-2 形式特征：比较/程度排序；请结合上下文判断。"
+          },
+          {
+            "id": "101",
+            "author": "合成作者",
+            "text": "C99-1 形式特征：强调提示语；请判断是否构成编辑问题。"
+          }
+        ],
+        "feature_hints": [
+          {
+            "code": "COMPARATIVE",
+            "label": "比较/程度排序",
+            "match": "显著高于"
+          }
+        ],
+        "group": null,
+        "anchor_status": "located"
+      },
+      {
+        "id": "C99-3",
+        "verdict": "应修改",
+        "verdict_en": "revise",
+        "observed_features": [
+          "总结收束语（综上所述）"
+        ],
+        "context_function": "段落收束套语，仅重述已给结论；结论与证据限定在后续分句",
+        "evidence": [
+          {
+            "quote": "综上所述，睡眠限制可能通过多条通路影响糖代谢，但现有证据仍以观察性研究为主。",
+            "locator": "¶6 第1句",
+            "rationale": "删除套语后结论、可能性限定与证据边界完整"
+          }
+        ],
+        "handling": "仅删除“综上所述”，保留结论、可能性限定（可能）与证据边界（以观察性研究为主）；不改写",
+        "protected_content": [
+          "可能性限定",
+          "观察性研究的证据边界"
+        ],
+        "uncertainty": "",
+        "scope_note": "",
+        "anchor": "综上所述",
+        "paragraph_index": 6,
+        "paragraph_text": "综上所述，睡眠限制可能通过多条通路影响糖代谢，但现有证据仍以观察性研究为主。",
+        "sentence": "综上所述，睡眠限制可能通过多条通路影响糖代谢，但现有证据仍以观察性研究为主。",
+        "section_heading": "睡眠限制与代谢风险：叙述性综述（合成示例，非真实案例）",
+        "comments": [
+          {
+            "id": "103",
+            "author": "合成作者",
+            "text": "C99-3 形式特征：总结收束语；请判断是否只是重述。"
+          }
+        ],
+        "feature_hints": [
+          {
+            "code": "CONNECTIVE",
+            "label": "连接/过渡语",
+            "match": "综上所述"
+          },
+          {
+            "code": "SUMMARY",
+            "label": "总结/收束语",
+            "match": "综上所述"
+          }
+        ],
+        "group": null,
+        "anchor_status": "located"
+      },
+      {
+        "id": "C99-4",
+        "verdict": "应保留",
+        "verdict_en": "keep",
+        "observed_features": [
+          "条件/适用范围（仅适用于）"
+        ],
+        "context_function": "适用边界限定，限定结论仅适用于轮班工作者",
+        "evidence": [
+          {
+            "quote": "结果提示，上述关联仅适用于轮班工作者，尚不能推广至一般人群。",
+            "locator": "¶5 第1句",
+            "rationale": "范围限定是结论边界的一部分"
+          }
+        ],
+        "handling": "保留原文；适用边界承担结论限定，不得删除",
+        "protected_content": [
+          "适用人群边界",
+          "不能外推的限定"
+        ],
+        "uncertainty": "",
+        "scope_note": "",
+        "anchor": "仅适用于",
+        "paragraph_index": 5,
+        "paragraph_text": "结果提示，上述关联仅适用于轮班工作者，尚不能推广至一般人群。",
+        "sentence": "结果提示，上述关联仅适用于轮班工作者，尚不能推广至一般人群。",
+        "section_heading": "睡眠限制与代谢风险：叙述性综述（合成示例，非真实案例）",
+        "comments": [
+          {
+            "id": "104",
+            "author": "合成作者",
+            "text": "C99-4 形式特征：条件/适用范围；请保护边界限定。"
+          }
+        ],
+        "feature_hints": [
+          {
+            "code": "SCOPE_CONDITION",
+            "label": "条件/适用范围",
+            "match": "仅适用"
+          }
+        ],
+        "group": null,
+        "anchor_status": "located"
+      },
+      {
+        "id": "C99-5",
+        "verdict": "应保留",
+        "verdict_en": "keep",
+        "observed_features": [
+          "价值/评价性表述（提供了重要依据）"
+        ],
+        "context_function": "位于作者锁定段落，属作者原始表述，编辑范围外",
+        "evidence": [
+          {
+            "quote": "本研究的结果为进一步机制研究提供了重要依据。",
+            "locator": "¶7 第1句",
+            "rationale": "该段有【锁定】标记，作者范围限定不得修改"
+          }
+        ],
+        "handling": "保留原文，不改；锁定段落不在编辑范围内",
+        "protected_content": [
+          "锁定段落原文"
+        ],
+        "uncertainty": "",
+        "scope_note": "",
+        "anchor": "提供了重要依据",
+        "paragraph_index": 7,
+        "paragraph_text": "【锁定】本段为作者原稿锁定内容，不得改动：本研究的结果为进一步机制研究提供了重要依据。",
+        "sentence": "【锁定】本段为作者原稿锁定内容，不得改动：本研究的结果为进一步机制研究提供了重要依据。",
+        "section_heading": "睡眠限制与代谢风险：叙述性综述（合成示例，非真实案例）",
+        "comments": [
+          {
+            "id": "105",
+            "author": "合成作者",
+            "text": "C99-5 形式特征：价值/评价性表述；本段锁定，不得修改。"
+          }
+        ],
+        "feature_hints": [
+          {
+            "code": "CLAIM_VERB",
+            "label": "结论/断言动词",
+            "match": "提供了重要依据"
+          }
+        ],
+        "group": null,
+        "anchor_status": "located"
+      },
+      {
+        "id": "C99-6",
+        "verdict": "应保留",
+        "verdict_en": "keep",
+        "observed_features": [
+          "段内序数枚举（其一/其二/其三）"
+        ],
+        "context_function": "同一自然段内列举三条机制通路，序数是机制顺序与内容组织的一部分",
+        "evidence": [
+          {
+            "quote": "机制上，其一，交感神经活动增强；其二，皮质醇节律紊乱；其三，胰岛素敏感性下降。",
+            "locator": "¶4 第1句",
+            "rationale": "序数对应三条并列机制，删去会丢失列举结构；段内枚举不等于段首序数模板"
+          }
+        ],
+        "handling": "保留原文；三项机制及序数结构均需保留",
+        "protected_content": [
+          "三条机制及其顺序"
+        ],
+        "uncertainty": "",
+        "scope_note": "",
+        "anchor": "其一，交感神经活动增强；其二，皮质醇节律紊乱；其三，",
+        "paragraph_index": 4,
+        "paragraph_text": "机制上，其一，交感神经活动增强；其二，皮质醇节律紊乱；其三，胰岛素敏感性下降。上述通路可能共同作用。",
+        "sentence": "机制上，其一，交感神经活动增强；其二，皮质醇节律紊乱；其三，胰岛素敏感性下降。",
+        "section_heading": "睡眠限制与代谢风险：叙述性综述（合成示例，非真实案例）",
+        "comments": [],
+        "feature_hints": [
+          {
+            "code": "ORDINAL_START",
+            "label": "段首/句首序数",
+            "match": "其一"
+          },
+          {
+            "code": "ORDINAL_INLINE",
+            "label": "段内序数枚举",
+            "match": "其一"
+          }
+        ],
+        "group": {
+          "members": [
+            "其一，",
+            "其二，",
+            "其三，"
+          ],
+          "scope": "同一自然段内所有列出的序数，作为一个候选，输出一次",
+          "label_on": "first_member",
+          "reference_boundary": "段内枚举是表层触发，不自动等同连续正文段首的 S10a 事件。",
+          "paragraph_anchor": "其一，"
+        },
+        "anchor_status": "located"
+      }
+    ],
+    "scale_policy": "仅二选一：应修改 / 应保留；不改写原文，不扩大候选范围",
+    "scope_statements": [
+      {
+        "paragraph_index": 1,
+        "text": "作者编辑范围：仅对黄色高亮且列入候选清单的表达逐项判断；不改写原文，不扩大候选范围；第 7 段为锁定段落（【锁定】），不得修改。",
+        "keywords": [
+          "作者编辑范围",
+          "编辑范围",
+          "锁定",
+          "不得修改",
+          "不改写",
+          "范围："
+        ],
+        "in_table": false,
+        "heading": false,
+        "prev_block": "睡眠限制与代谢风险：叙述性综述（合成示例，非真实案例）",
+        "next_block": "背景：睡眠不足在轮班人群中普遍存在，其与糖代谢风险的关联受到关注。"
+      },
+      {
+        "paragraph_index": 7,
+        "text": "【锁定】本段为作者原稿锁定内容，不得改动：本研究的结果为进一步机制研究提供了重要依据。",
+        "keywords": [
+          "锁定",
+          "不得改",
+          "不得改动"
+        ],
+        "in_table": false,
+        "heading": false,
+        "prev_block": "综上所述，睡眠限制可能通过多条通路影响糖代谢，但现有证据仍以观察性研究为主。",
+        "next_block": "编号"
+      }
+    ],
+    "candidate_groups": [
+      {
+        "members": [
+          "其一，",
+          "其二，",
+          "其三，"
+        ],
+        "scope": "同一自然段内所有列出的序数，作为一个候选，输出一次",
+        "label_on": "first_member",
+        "reference_boundary": "段内枚举是表层触发，不自动等同连续正文段首的 S10a 事件。",
+        "paragraph_anchor": "其一，",
+        "id": "C99-6"
+      }
+    ],
+    "validation": {
+      "ok": true,
+      "errors": []
+    },
+    "limitations": [
+      "C99-3: nearby scope statement mentions lock/不得修改 (¶7); confirm the candidate is in author scope",
+      "合成自检样例，非正式案例"
+    ]
+  },
+  "evidence": [
+    {
+      "candidate_id": "C99-1",
+      "quote": "在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。",
+      "locator": "¶3 第1句",
+      "rationale": "删除提示语后命题、比较方向与统计结果完整保留",
+      "paragraph_index": 3,
+      "source": "C99_合成示例.docx"
+    },
+    {
+      "candidate_id": "C99-2",
+      "quote": "在合并分析中，值得注意的是，夜间工作人群的空腹血糖显著高于日间工作人群。",
+      "locator": "¶3 第1句",
+      "rationale": "比较词给出方向与显著性，删去会丢失结果信息",
+      "paragraph_index": 3,
+      "source": "C99_合成示例.docx"
+    },
+    {
+      "candidate_id": "C99-3",
+      "quote": "综上所述，睡眠限制可能通过多条通路影响糖代谢，但现有证据仍以观察性研究为主。",
+      "locator": "¶6 第1句",
+      "rationale": "删除套语后结论、可能性限定与证据边界完整",
+      "paragraph_index": 6,
+      "source": "C99_合成示例.docx"
+    },
+    {
+      "candidate_id": "C99-4",
+      "quote": "结果提示，上述关联仅适用于轮班工作者，尚不能推广至一般人群。",
+      "locator": "¶5 第1句",
+      "rationale": "范围限定是结论边界的一部分",
+      "paragraph_index": 5,
+      "source": "C99_合成示例.docx"
+    },
+    {
+      "candidate_id": "C99-5",
+      "quote": "本研究的结果为进一步机制研究提供了重要依据。",
+      "locator": "¶7 第1句",
+      "rationale": "该段有【锁定】标记，作者范围限定不得修改",
+      "paragraph_index": 7,
+      "source": "C99_合成示例.docx"
+    },
+    {
+      "candidate_id": "C99-6",
+      "quote": "机制上，其一，交感神经活动增强；其二，皮质醇节律紊乱；其三，胰岛素敏感性下降。",
+      "locator": "¶4 第1句",
+      "rationale": "序数对应三条并列机制，删去会丢失列举结构；段内枚举不等于段首序数模板",
+      "paragraph_index": 4,
+      "source": "C99_合成示例.docx"
+    }
+  ],
+  "status": "成功",
+  "status_code": "ok",
+  "status_reason": "all 6 candidates judged, evidence located, validation passed",
+  "uncertainties": [
+    "C99-3: nearby scope statement mentions lock/不得修改 (¶7); confirm the candidate is in author scope",
+    "合成自检样例，非正式案例"
+  ],
+  "source_document": {
+    "filename": "C99_合成示例.docx",
+    "sha256": "0cd33971ace9d094935b701af3907241d987fe9a70c53160c40fadde4af14810",
+    "block_count": 29
+  },
+  "generated_by": "context-judgment-editing skill (stdlib pipeline)",
+  "output_files": [
+    "analysis_report.md",
+    "candidate_table.md",
+    "evidence.json",
+    "judgment_report.md",
+    "judgments.json",
+    "result.json"
+  ],
+  "output_contract_map": {
+    "judgments": "judgments.json",
+    "candidate_table": "candidate_table.md",
+    "analysis_report": "analysis_report.md"
+  }
+}
