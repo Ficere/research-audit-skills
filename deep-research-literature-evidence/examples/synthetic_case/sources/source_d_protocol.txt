@@ -1,0 +1,5 @@
+Randomized trial of spaced practice
+
+A randomized trial with 96 undergraduates found no significant difference at 7 days (d = 0.05, p = 0.41).
+
+The trial tested a single 20-minute retrieval session and measured recall after one week.

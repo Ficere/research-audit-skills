@@ -1,0 +1,6 @@
+record_id,title,authors,year,venue,doi,source_id,decision,criterion,reason,stage
+R1,Spaced retrieval and long-term retention in undergraduate biology,"Chen, Mei; Okafor, Daniel",2021,Journal of Undergraduate STEM Education,10.5555/juse.2021.101,S1,include,IC1,primary classroom comparison of spaced retrieval with massed study; 30-day outcome reported,full_text
+R2,A two-semester cohort study of spaced retrieval,"Ibarra, Sofia; Park, Joon",2022,Learning and Instruction Quarterly,10.5555/liq.2022.204,S2,include,IC1,primary two-semester cohort study of spaced retrieval and final-exam outcomes,full_text
+R3,Review of retrieval practice studies,"Novak, Petra",2022,Educational Research Review Annual,10.5555/erra.2022.007,S3,include,IC1,systematic review of 23 retrieval-practice studies,full_text
+R4,Randomized trial of spaced practice,"Tanaka, Hiro; Silva, Ana",2020,Applied Cognitive Psychology Letters,10.5555/acpl.2020.311,S4,include,IC1,randomized trial of spaced practice with a 7-day retention outcome,full_text
+R5,Conference abstract: spaced retrieval in undergraduate biology,"Chen, Mei; Okafor, Daniel",2021,STEM Education Conference Abstracts,10.5555/stemconf.2021.55,S1,exclude,EC1,conference abstract reporting the same 214-student dataset as R1,title_abstract

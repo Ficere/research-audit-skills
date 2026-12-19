@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-19T01:22:03Z",
+  "search_plan": {
+    "protocol": {
+      "pre_registered": true,
+      "registration_note": "prospective protocol defined before screening the 5 identified records",
+      "screening_stage": "title_abstract_fulltext",
+      "date": "2026-01-15"
+    },
+    "queries": [
+      {
+        "id": "SQ1",
+        "subquestion_id": "Q1",
+        "query": "spaced retrieval retention undergraduate",
+        "scope": "provided sources S1-S4 (education/psychology literature)",
+        "order": 1,
+        "depends_on": [],
+        "stop_condition": "all identified records screened and Q1 has evidence or an explicit gap"
+      },
+      {
+        "id": "SQ2",
+        "subquestion_id": "Q2",
+        "query": "retention beyond 30 days spaced practice",
+        "scope": "provided sources S1-S4",
+        "order": 2,
+        "depends_on": [
+          "SQ1"
+        ],
+        "stop_condition": "stop when no further included source reports retention beyond 30 days"
+      },
+      {
+        "id": "SQ3",
+        "subquestion_id": "Q3",
+        "query": "engineering mathematics spaced retrieval",
+        "scope": "provided sources S1-S4",
+        "order": 2,
+        "depends_on": [
+          "SQ1"
+        ],
+        "stop_condition": "stop if no included study covers engineering or mathematics"
+      }
+    ]
+  },
+  "criteria": {
+    "inclusion": [
+      "IC1: primary study or systematic review comparing spaced retrieval with massed practice",
+      "IC2: undergraduate students in a STEM course",
+      "IC3: retention outcome measured at 7 days or longer"
+    ],
+    "exclusion": [
+      "EC1: duplicate or preliminary report of an already-included dataset",
+      "EC2: not an undergraduate STEM sample"
+    ]
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "research_question": "Does spaced retrieval practice improve retention compared with massed practice in undergraduate STEM courses, and for how long?",
+  "subquestions": [
+    {
+      "id": "Q1",
+      "text": "Does spaced retrieval practice improve retention compared with massed practice in undergraduate STEM courses?",
+      "type": "effect",
+      "depends_on": []
+    },
+    {
+      "id": "Q2",
+      "text": "How durable is the benefit beyond 30 days, and what limits the evidence?",
+      "type": "time",
+      "depends_on": [
+        "Q1"
+      ]
+    },
+    {
+      "id": "Q3",
+      "text": "Does the evidence generalize to engineering and mathematics courses?",
+      "type": "scope",
+      "depends_on": [
+        "Q1"
+      ]
+    }
+  ],
+  "search_plan": {
+    "protocol": {
+      "pre_registered": true,
+      "registration_note": "prospective protocol defined before screening the 5 identified records",
+      "screening_stage": "title_abstract_fulltext",
+      "date": "2026-01-15"
+    },
+    "queries": [
+      {
+        "id": "SQ1",
+        "subquestion_id": "Q1",
+        "query": "spaced retrieval retention undergraduate",
+        "scope": "provided sources S1-S4 (education/psychology literature)",
+        "order": 1,
+        "depends_on": [],
+        "stop_condition": "all identified records screened and Q1 has evidence or an explicit gap"
+      },
+      {
+        "id": "SQ2",
+        "subquestion_id": "Q2",
+        "query": "retention beyond 30 days spaced practice",
+        "scope": "provided sources S1-S4",
+        "order": 2,
+        "depends_on": [
+          "SQ1"
+        ],
+        "stop_condition": "stop when no further included source reports retention beyond 30 days"
+      },
+      {
+        "id": "SQ3",
+        "subquestion_id": "Q3",
+        "query": "engineering mathematics spaced retrieval",
+        "scope": "provided sources S1-S4",
+        "order": 2,
+        "depends_on": [
+          "SQ1"
+        ],
+        "stop_condition": "stop if no included study covers engineering or mathematics"
+      }
+    ]
+  },
+  "screening": {
+    "criteria": {
+      "inclusion": [
+        "IC1: primary study or systematic review comparing spaced retrieval with massed practice",
+        "IC2: undergraduate students in a STEM course",
+        "IC3: retention outcome measured at 7 days or longer"
+      ],
+      "exclusion": [
+        "EC1: duplicate or preliminary report of an already-included dataset",
+        "EC2: not an undergraduate STEM sample"
+      ]
+    },
+    "decisions": [
+      {
+        "record_id": "R1",
+        "decision": "include",
+        "criterion": "IC1",
+        "reason": "primary classroom comparison of spaced retrieval with massed study; 30-day outcome reported",
+        "stage": "full_text"
+      },
+      {
+        "record_id": "R2",
+        "decision": "include",
+        "criterion": "IC1",
+        "reason": "primary two-semester cohort study of spaced retrieval and final-exam outcomes",
+        "stage": "full_text"
+      },
+      {
+        "record_id": "R3",
+        "decision": "include",
+        "criterion": "IC1",
+        "reason": "systematic review of 23 retrieval-practice studies",
+        "stage": "full_text"
+      },
+      {
+        "record_id": "R4",
+        "decision": "include",
+        "criterion": "IC1",
+        "reason": "randomized trial of spaced practice with a 7-day retention outcome",
+        "stage": "full_text"
+      },
+      {
+        "record_id": "R5",
+        "decision": "exclude",
+        "criterion": "EC1",
+        "reason": "conference abstract reporting the same 214-student dataset as R1",
+        "stage": "title_abstract"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "claim_id": "C1",
+      "subquestion_id": "Q1",
+      "record_id": "R1",
+      "source_id": "S1",
+      "quote": "Spaced retrieval practice improved 30-day retention by 18 percentage points compared with massed practice.",
+      "locator": {
+        "type": "block",
+        "value": "b0002"
+      },
+      "paraphrase": "Classroom comparison reporting an 18 percentage-point 30-day retention advantage for spaced retrieval.",
+      "direction": "supports",
+      "evidence_type": "empirical",
+      "strength": "medium",
+      "applies_to": "undergraduate biology course, 214 students",
+      "limits": "quasi-experimental; 30-day follow-up only"
+    },
+    {
+      "evidence_id": "E2",
+      "claim_id": "C1",
+      "subquestion_id": "Q1",
+      "record_id": "R2",
+      "source_id": "S2",
+      "quote": "In a two-semester cohort study, students who used spaced retrieval scored 0.42 SD higher on the final exam (n=412).",
+      "locator": {
+        "type": "block",
+        "value": "b0002"
+      },
+      "paraphrase": "Cohort study reporting a 0.42 SD final-exam advantage for spaced retrieval (n=412).",
+      "direction": "supports",
+      "evidence_type": "empirical",
+      "strength": "medium",
+      "applies_to": "two-semester undergraduate cohort",
+      "limits": "students self-selected their study strategy"
+    },
+    {
+      "evidence_id": "E3",
+      "claim_id": "C2",
+      "subquestion_id": "Q2",
+      "record_id": "R3",
+      "source_id": "S3",
+      "quote": "The review of 23 studies found moderate evidence for spacing effects, but only 6 studies measured retention beyond 30 days.",
+      "locator": {
+        "type": "block",
+        "value": "b0002"
+      },
+      "paraphrase": "The review rates the evidence as moderate but notes only 6 of 23 studies measured retention beyond 30 days.",
+      "direction": "supports",
+      "evidence_type": "review",
+      "strength": "medium",
+      "applies_to": "23 studies in the review",
+      "limits": "review-level summary; no primary data"
+    },
+    {
+      "evidence_id": "E4",
+      "claim_id": "C3",
+      "subquestion_id": "Q1",
+      "record_id": "R4",
+      "source_id": "S4",
+      "quote": "A randomized trial with 96 undergraduates found no significant difference at 7 days (d = 0.05, p = 0.41).",
+      "locator": {
+        "type": "page",
+        "value": 1
+      },
+      "paraphrase": "A randomized 7-day trial (n=96) found no significant difference between conditions.",
+      "direction": "supports",
+      "evidence_type": "empirical",
+      "strength": "medium",
+      "applies_to": "single 20-minute retrieval session",
+      "limits": "only 7-day outcome; short single-session intervention"
+    },
+    {
+      "evidence_id": "E5",
+      "claim_id": "C4",
+      "subquestion_id": "Q3",
+      "record_id": "R3",
+      "source_id": "S3",
+      "quote": "Most included studies were conducted in psychology and biology courses; engineering and mathematics courses were rarely represented in the included studies.",
+      "locator": {
+        "type": "block",
+        "value": "b0003"
+      },
+      "paraphrase": "Included studies come mostly from psychology and biology; engineering and mathematics are rarely represented.",
+      "direction": "supports",
+      "evidence_type": "review",
+      "strength": "medium",
+      "applies_to": "scope of the 23 included studies",
+      "limits": "describes the evidence base, not effects"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "subquestion_id": "Q1",
+      "text": "Spaced retrieval is associated with higher retention than massed practice in undergraduate biology and psychology, with a 30-day advantage of 18 percentage points and a 0.42 SD final-exam advantage.",
+      "status": "supported",
+      "claim_type": "fact",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "conflict_ids": [
+        "X1"
+      ],
+      "key_numbers": [
+        "18",
+        "30",
+        "0.42"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "subquestion_id": "Q2",
+      "text": "Only 6 of 23 reviewed studies measured retention beyond 30 days.",
+      "status": "supported",
+      "claim_type": "fact",
+      "evidence_ids": [
+        "E3"
+      ],
+      "conflict_ids": [],
+      "key_numbers": [
+        "23",
+        "6",
+        "30"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "subquestion_id": "Q1",
+      "text": "A randomized 7-day trial found no significant difference between spaced and massed practice.",
+      "status": "supported",
+      "claim_type": "fact",
+      "evidence_ids": [
+        "E4"
+      ],
+      "conflict_ids": [
+        "X1"
+      ],
+      "key_numbers": [
+        "96",
+        "7",
+        "0.05",
+        "0.41"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "subquestion_id": "Q3",
+      "text": "The evidence base is concentrated in psychology and biology courses; engineering and mathematics are rarely represented.",
+      "status": "supported",
+      "claim_type": "fact",
+      "evidence_ids": [
+        "E5"
+      ],
+      "conflict_ids": [],
+      "key_numbers": []
+    }
+  ],
+  "synthesis": [
+    {
+      "subquestion_id": "Q1",
+      "status": "answered",
+      "text": "At 30 days and at final exam, spaced retrieval is associated with better retention in undergraduate biology/psychology, but a randomized 7-day trial found no short-term benefit; the effect depends on the retention window and study design.",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "gap_ids": []
+    },
+    {
+      "subquestion_id": "Q2",
+      "status": "partially_answered",
+      "text": "Evidence beyond 30 days is thin: only 6 of 23 reviewed studies followed retention beyond 30 days, and the included classroom study stopped at 30 days.",
+      "claim_ids": [
+        "C2"
+      ],
+      "gap_ids": [
+        "G1"
+      ]
+    },
+    {
+      "subquestion_id": "Q3",
+      "status": "partially_answered",
+      "text": "Generalization to engineering and mathematics is not established: the included studies come mainly from psychology and biology.",
+      "claim_ids": [
+        "C4"
+      ],
+      "gap_ids": [
+        "G2"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "X1",
+      "subquestion_id": "Q1",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "positions": [
+        {
+          "side": "supports",
+          "claim_id": "C1",
+          "summary": "A 30-day classroom study and a two-semester cohort report benefits of spaced retrieval."
+        },
+        {
+          "side": "contradicts",
+          "claim_id": "C3",
+          "summary": "A randomized 7-day trial with a single 20-minute session found no significant difference."
+        }
+      ],
+      "resolution": "reconciled_by_scope",
+      "resolution_text": "The two results refer to different retention windows and dose: the positive evidence is at 30 days or longer, while the null result is a single 20-minute session measured at 7 days. Keep the positive claim bounded to 30-day-or-longer outcomes and the null claim bounded to 7 days.",
+      "bounds": "7 days vs 30+ days; the 30-day evidence is quasi-experimental/cohort, not randomized."
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "G1",
+      "subquestion_id": "Q2",
+      "type": "evidence_gap",
+      "statement": "Few included studies measure retention beyond 30 days: only 6 of 23 reviewed studies.",
+      "basis": "E3 (R3) reports 6 of 23 studies beyond 30 days; S1 explicitly states its follow-up ended at 30 days.",
+      "linked_evidence_ids": [
+        "E3"
+      ],
+      "linked_query_ids": [
+        "SQ2"
+      ],
+      "linked_record_ids": [
+        "R3",
+        "R1"
+      ]
+    },
+    {
+      "gap_id": "G2",
+      "subquestion_id": "Q3",
+      "type": "search_gap",
+      "statement": "No included study covers engineering or mathematics courses; the search was limited to the four provided education/psychology sources.",
+      "basis": "Query SQ3 over S1-S4 returned no eligible engineering/mathematics study; E5 (R3) confirms rare representation.",
+      "linked_evidence_ids": [
+        "E5"
+      ],
+      "linked_query_ids": [
+        "SQ3"
+      ],
+      "linked_record_ids": [
+        "R3"
+      ]
+    }
+  ],
+  "proposal": {
+    "title": "Embed brief spaced retrieval quizzes in existing undergraduate course schedules",
+    "audience": "course coordinators in biology and psychology",
+    "actions": [
+      "add three short retrieval quizzes per week for six weeks within existing class time, reusing current cohorts",
+      "measure 30-day retention with the same outcome used in R1 so results are comparable",
+      "report 7-day and 30-day outcomes separately and do not extrapolate beyond 30 days"
+    ],
+    "evidence_claim_ids": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "constraints": [
+      {
+        "constraint": "proposal must use existing course cohorts only (no new randomized trial)",
+        "respected": true,
+        "how": "the plan embeds quizzes in existing sections, adds no new randomized trial, and uses current cohorts and routine assessments"
+      },
+      {
+        "constraint": "class time added must not exceed 8 weeks",
+        "respected": true,
+        "how": "the plan runs for six weeks, below the 8-week limit"
+      },
+      {
+        "constraint": "must not claim effects beyond the measured retention window",
+        "respected": true,
+        "how": "actions claim 30-day retention only and report 7-day outcomes separately without extrapolation"
+      }
+    ],
+    "bounded": true,
+    "not_claimed": [
+      "no claim that spacing works beyond 30 days",
+      "no claim for engineering or mathematics courses"
+    ],
+    "uncertainty": "The 30-day evidence is quasi-experimental/cohort (self-selection), and only 6 of 23 studies measured retention beyond 30 days."
+  },
+  "limitations": [
+    "Only the four provided sources were assessed; no external database search was performed.",
+    "The 30-day evidence is observational/quasi-experimental; self-selection limits causal inference.",
+    "Generalization to engineering and mathematics is not supported by the included sources."
+  ],
+  "sources_not_used": []
+}

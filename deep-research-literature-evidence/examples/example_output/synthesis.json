@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-19T01:22:03Z",
+  "research_question": "Does spaced retrieval practice improve retention compared with massed practice in undergraduate STEM courses, and for how long?",
+  "by_subquestion": [
+    {
+      "subquestion_id": "Q1",
+      "status": "answered",
+      "text": "At 30 days and at final exam, spaced retrieval is associated with better retention in undergraduate biology/psychology, but a randomized 7-day trial found no short-term benefit; the effect depends on the retention window and study design.",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "gap_ids": []
+    },
+    {
+      "subquestion_id": "Q2",
+      "status": "partially_answered",
+      "text": "Evidence beyond 30 days is thin: only 6 of 23 reviewed studies followed retention beyond 30 days, and the included classroom study stopped at 30 days.",
+      "claim_ids": [
+        "C2"
+      ],
+      "gap_ids": [
+        "G1"
+      ]
+    },
+    {
+      "subquestion_id": "Q3",
+      "status": "partially_answered",
+      "text": "Generalization to engineering and mathematics is not established: the included studies come mainly from psychology and biology.",
+      "claim_ids": [
+        "C4"
+      ],
+      "gap_ids": [
+        "G2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "subquestion_id": "Q1",
+      "text": "Spaced retrieval is associated with higher retention than massed practice in undergraduate biology and psychology, with a 30-day advantage of 18 percentage points and a 0.42 SD final-exam advantage.",
+      "status": "supported",
+      "claim_type": "fact",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "conflict_ids": [
+        "X1"
+      ],
+      "key_numbers": [
+        "18",
+        "30",
+        "0.42"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "subquestion_id": "Q2",
+      "text": "Only 6 of 23 reviewed studies measured retention beyond 30 days.",
+      "status": "supported",
+      "claim_type": "fact",
+      "evidence_ids": [
+        "E3"
+      ],
+      "conflict_ids": [],
+      "key_numbers": [
+        "23",
+        "6",
+        "30"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "subquestion_id": "Q1",
+      "text": "A randomized 7-day trial found no significant difference between spaced and massed practice.",
+      "status": "supported",
+      "claim_type": "fact",
+      "evidence_ids": [
+        "E4"
+      ],
+      "conflict_ids": [
+        "X1"
+      ],
+      "key_numbers": [
+        "96",
+        "7",
+        "0.05",
+        "0.41"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "subquestion_id": "Q3",
+      "text": "The evidence base is concentrated in psychology and biology courses; engineering and mathematics are rarely represented.",
+      "status": "supported",
+      "claim_type": "fact",
+      "evidence_ids": [
+        "E5"
+      ],
+      "conflict_ids": [],
+      "key_numbers": []
+    }
+  ]
+}

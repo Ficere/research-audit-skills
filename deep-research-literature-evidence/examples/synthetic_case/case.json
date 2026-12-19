@@ -1,0 +1,31 @@
+{
+  "case_id": "SYN-DR-001",
+  "research_question": "Does spaced retrieval practice improve retention compared with massed practice in undergraduate STEM courses, and for how long?",
+  "scope": "Undergraduate STEM courses; retention outcomes measured at 7 days or longer",
+  "inclusion_criteria": [
+    "IC1: primary study or systematic review comparing spaced retrieval with massed practice",
+    "IC2: undergraduate students in a STEM course",
+    "IC3: retention outcome measured at 7 days or longer"
+  ],
+  "exclusion_criteria": [
+    "EC1: duplicate or preliminary report of an already-included dataset",
+    "EC2: not an undergraduate STEM sample"
+  ],
+  "constraints": [
+    "proposal must use existing course cohorts only (no new randomized trial)",
+    "class time added must not exceed 8 weeks",
+    "must not claim effects beyond the measured retention window"
+  ],
+  "output_contract": {
+    "research_report": "research_report.md",
+    "subquestions": "subquestions.json",
+    "search_plan": "search_plan.json",
+    "screening_log": "screening_log.json",
+    "evidence_matrix": "evidence_matrix.json",
+    "claims": "claims.json",
+    "conflicts": "conflicts.json",
+    "gaps": "gaps.json",
+    "proposal": "proposal.json",
+    "result": "result.json"
+  }
+}

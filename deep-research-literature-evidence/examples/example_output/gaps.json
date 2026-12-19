@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-19T01:22:03Z",
+  "gaps": [
+    {
+      "gap_id": "G1",
+      "subquestion_id": "Q2",
+      "type": "evidence_gap",
+      "statement": "Few included studies measure retention beyond 30 days: only 6 of 23 reviewed studies.",
+      "basis": "E3 (R3) reports 6 of 23 studies beyond 30 days; S1 explicitly states its follow-up ended at 30 days.",
+      "linked_evidence_ids": [
+        "E3"
+      ],
+      "linked_query_ids": [
+        "SQ2"
+      ],
+      "linked_record_ids": [
+        "R3",
+        "R1"
+      ]
+    },
+    {
+      "gap_id": "G2",
+      "subquestion_id": "Q3",
+      "type": "search_gap",
+      "statement": "No included study covers engineering or mathematics courses; the search was limited to the four provided education/psychology sources.",
+      "basis": "Query SQ3 over S1-S4 returned no eligible engineering/mathematics study; E5 (R3) confirms rare representation.",
+      "linked_evidence_ids": [
+        "E5"
+      ],
+      "linked_query_ids": [
+        "SQ3"
+      ],
+      "linked_record_ids": [
+        "R3"
+      ]
+    }
+  ],
+  "policy": "search_gap = queries/sources could not cover; evidence_gap = included evidence is insufficient"
+}

@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-19T01:22:03Z",
+  "conflicts": [
+    {
+      "conflict_id": "X1",
+      "subquestion_id": "Q1",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "positions": [
+        {
+          "side": "supports",
+          "claim_id": "C1",
+          "summary": "A 30-day classroom study and a two-semester cohort report benefits of spaced retrieval."
+        },
+        {
+          "side": "contradicts",
+          "claim_id": "C3",
+          "summary": "A randomized 7-day trial with a single 20-minute session found no significant difference."
+        }
+      ],
+      "resolution": "reconciled_by_scope",
+      "resolution_text": "The two results refer to different retention windows and dose: the positive evidence is at 30 days or longer, while the null result is a single 20-minute session measured at 7 days. Keep the positive claim bounded to 30-day-or-longer outcomes and the null claim bounded to 7 days.",
+      "bounds": "7 days vs 30+ days; the 30-day evidence is quasi-experimental/cohort, not randomized."
+    }
+  ],
+  "policy": "each conflict lists both supporting and contradicting evidence and a bounded resolution with reasoning"
+}

@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-19T01:22:03Z",
+  "research_question": "Does spaced retrieval practice improve retention compared with massed practice in undergraduate STEM courses, and for how long?",
+  "subquestions": [
+    {
+      "id": "Q1",
+      "text": "Does spaced retrieval practice improve retention compared with massed practice in undergraduate STEM courses?",
+      "type": "effect",
+      "depends_on": []
+    },
+    {
+      "id": "Q2",
+      "text": "How durable is the benefit beyond 30 days, and what limits the evidence?",
+      "type": "time",
+      "depends_on": [
+        "Q1"
+      ]
+    },
+    {
+      "id": "Q3",
+      "text": "Does the evidence generalize to engineering and mathematics courses?",
+      "type": "scope",
+      "depends_on": [
+        "Q1"
+      ]
+    }
+  ],
+  "dependency_graph": {
+    "Q1": [],
+    "Q2": [
+      "Q1"
+    ],
+    "Q3": [
+      "Q1"
+    ]
+  }
+}

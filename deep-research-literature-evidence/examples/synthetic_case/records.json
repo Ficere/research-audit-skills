@@ -1,0 +1,7 @@
+[
+  {"record_id": "R1", "title": "Spaced retrieval and long-term retention in undergraduate biology", "authors": "Chen, Mei; Okafor, Daniel", "year": 2021, "venue": "Journal of Undergraduate STEM Education", "doi": "10.5555/juse.2021.101", "source_file": "source_a_classroom_study.txt"},
+  {"record_id": "R2", "title": "A two-semester cohort study of spaced retrieval", "authors": "Ibarra, Sofia; Park, Joon", "year": 2022, "venue": "Learning and Instruction Quarterly", "doi": "10.5555/liq.2022.204", "source_file": "source_b_cohort.md"},
+  {"record_id": "R3", "title": "Review of retrieval practice studies", "authors": "Novak, Petra", "year": 2022, "venue": "Educational Research Review Annual", "doi": "10.5555/erra.2022.007", "source_file": "source_c_review.html"},
+  {"record_id": "R4", "title": "Randomized trial of spaced practice", "authors": "Tanaka, Hiro; Silva, Ana", "year": 2020, "venue": "Applied Cognitive Psychology Letters", "doi": "10.5555/acpl.2020.311", "source_file": "source_d_protocol.pdf"},
+  {"record_id": "R5", "title": "Conference abstract: spaced retrieval in undergraduate biology", "authors": "Chen, Mei; Okafor, Daniel", "year": 2021, "venue": "STEM Education Conference Abstracts", "doi": "10.5555/stemconf.2021.55", "source_file": "source_a_classroom_study.txt"}
+]

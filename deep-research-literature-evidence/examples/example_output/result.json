@@ -1,0 +1,96 @@
+{
+  "case_id": "SYN-DR-001",
+  "status": "ok",
+  "research_question": "Does spaced retrieval practice improve retention compared with massed practice in undergraduate STEM courses, and for how long?",
+  "summary": {
+    "subquestions": 3,
+    "queries": 3,
+    "records_screened": 5,
+    "records_included": 4,
+    "records_excluded": 1,
+    "evidence": 5,
+    "claims": 4,
+    "conflicts": 1,
+    "gaps": 2,
+    "validation": "pass"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "path": "sources/source_a_classroom_study.txt",
+      "sha256": "700fa6b3f37aae43cadf66d6be86da819af25e9179cd128e48bc8dc71546d2f6"
+    },
+    {
+      "source_id": "S2",
+      "path": "sources/source_b_cohort.md",
+      "sha256": "56499ff2c06878a1e6a9df1e70475b5f9fbc25e84d91d36d565a9ea2f9feac55"
+    },
+    {
+      "source_id": "S3",
+      "path": "sources/source_c_review.html",
+      "sha256": "f922185ae53a58ac43375e87a4501ac0188f6edf16ee71f33b0e75dd281a1bdf"
+    },
+    {
+      "source_id": "S4",
+      "path": "sources/source_d_protocol.pdf",
+      "sha256": "debf2b1785c84a223455d1366ea8d4d47f54bc947170e0c3652e615298b245b5"
+    }
+  ],
+  "uncertainty": {
+    "conflicts": [
+      {
+        "conflict_id": "X1",
+        "resolution": "reconciled_by_scope",
+        "bounds": "7 days vs 30+ days; the 30-day evidence is quasi-experimental/cohort, not randomized."
+      }
+    ],
+    "gaps": [
+      {
+        "gap_id": "G1",
+        "type": "evidence_gap",
+        "statement": "Few included studies measure retention beyond 30 days: only 6 of 23 reviewed studies."
+      },
+      {
+        "gap_id": "G2",
+        "type": "search_gap",
+        "statement": "No included study covers engineering or mathematics courses; the search was limited to the four provided education/psychology sources."
+      }
+    ],
+    "limitations": [
+      "Only the four provided sources were assessed; no external database search was performed.",
+      "The 30-day evidence is observational/quasi-experimental; self-selection limits causal inference.",
+      "Generalization to engineering and mathematics is not supported by the included sources."
+    ],
+    "not_claimed": [
+      "no claim that spacing works beyond 30 days",
+      "no claim for engineering or mathematics courses"
+    ]
+  },
+  "limitations": [
+    "Only the four provided sources were assessed; no external database search was performed.",
+    "The 30-day evidence is observational/quasi-experimental; self-selection limits causal inference.",
+    "Generalization to engineering and mathematics is not supported by the included sources."
+  ],
+  "run": {
+    "generated_at": "2026-12-19T01:22:03Z",
+    "skill_version": "1.0.0",
+    "scripts": [
+      "probe_env.py",
+      "read_case.py",
+      "extract_sources.py",
+      "grep_sources.py",
+      "validate_evidence.py",
+      "assemble_outputs.py"
+    ]
+  },
+  "research_report": "research_report.md",
+  "subquestions": "subquestions.json",
+  "search_plan": "search_plan.json",
+  "screening_log": "screening_log.json",
+  "evidence_matrix": "evidence_matrix.json",
+  "claims": "claims.json",
+  "conflicts": "conflicts.json",
+  "gaps": "gaps.json",
+  "proposal": "proposal.json",
+  "result": "result.json"
+}

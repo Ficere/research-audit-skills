@@ -1,0 +1,51 @@
+{
+  "research_question": "<copy from case.json>",
+  "subquestions": [
+    {"id": "Q1", "text": "<retrievable sub-question>", "type": "effect", "depends_on": []},
+    {"id": "Q2", "text": "<durability / boundary sub-question>", "type": "time", "depends_on": ["Q1"]}
+  ],
+  "search_plan": {
+    "protocol": {"pre_registered": true, "screening_stage": "title_abstract_fulltext",
+                 "date": "2026-01-01", "registration_note": "defined before screening"},
+    "queries": [
+      {"id": "SQ1", "subquestion_id": "Q1", "query": "keywords or search string",
+       "scope": "provided sources S1-S4", "order": 1, "depends_on": [],
+       "stop_condition": "all records screened and each sub-question has evidence or a gap"}
+    ]
+  },
+  "screening": {
+    "criteria": {"inclusion": ["IC1: ..."], "exclusion": ["EC1: ..."]},
+    "decisions": [
+      {"record_id": "R1", "decision": "include", "criterion": "IC1",
+       "reason": "specific record-level reason", "stage": "full_text"}
+    ]
+  },
+  "evidence": [
+    {"evidence_id": "E1", "claim_id": "C1", "subquestion_id": "Q1", "record_id": "R1",
+     "source_id": "S1", "quote": "verbatim sentence from the located block",
+     "locator": {"type": "block", "value": "b0001"}, "paraphrase": "faithful paraphrase",
+     "direction": "supports", "evidence_type": "empirical", "strength": "medium",
+     "applies_to": "population / dose / window", "limits": "main limitation"}
+  ],
+  "claims": [
+    {"claim_id": "C1", "subquestion_id": "Q1", "text": "bounded conclusion sentence",
+     "status": "supported", "claim_type": "fact", "evidence_ids": ["E1"],
+     "conflict_ids": [], "key_numbers": []}
+  ],
+  "synthesis": [
+    {"subquestion_id": "Q1", "status": "answered", "text": "synthesis text",
+     "claim_ids": ["C1"], "gap_ids": []}
+  ],
+  "conflicts": [],
+  "gaps": [],
+  "proposal": {
+    "title": "bounded proposal", "audience": "who", "actions": ["concrete action"],
+    "evidence_claim_ids": ["C1"],
+    "constraints": [{"constraint": "<case constraint text>", "respected": true,
+                     "how": "how the action satisfies it"}],
+    "bounded": true, "not_claimed": ["what is not claimed"],
+    "uncertainty": "main uncertainty"
+  },
+  "limitations": ["scope limitation"],
+  "sources_not_used": []
+}

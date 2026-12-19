@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-19T01:22:03Z",
+  "rows": [
+    {
+      "evidence_id": "E1",
+      "subquestion_id": "Q1",
+      "claim_id": "C1",
+      "record_id": "R1",
+      "source_id": "S1",
+      "source_title": "Spaced retrieval and long-term retention in undergraduate biology",
+      "locator": {
+        "type": "block",
+        "value": "b0002"
+      },
+      "locator_text": "b0002",
+      "quote": "Spaced retrieval practice improved 30-day retention by 18 percentage points compared with massed practice.",
+      "quote_match": "exact",
+      "paraphrase": "Classroom comparison reporting an 18 percentage-point 30-day retention advantage for spaced retrieval.",
+      "direction": "supports",
+      "evidence_type": "empirical",
+      "strength": "medium",
+      "applies_to": "undergraduate biology course, 214 students",
+      "limits": "quasi-experimental; 30-day follow-up only"
+    },
+    {
+      "evidence_id": "E2",
+      "subquestion_id": "Q1",
+      "claim_id": "C1",
+      "record_id": "R2",
+      "source_id": "S2",
+      "source_title": "A two-semester cohort study of spaced retrieval",
+      "locator": {
+        "type": "block",
+        "value": "b0002"
+      },
+      "locator_text": "b0002",
+      "quote": "In a two-semester cohort study, students who used spaced retrieval scored 0.42 SD higher on the final exam (n=412).",
+      "quote_match": "exact",
+      "paraphrase": "Cohort study reporting a 0.42 SD final-exam advantage for spaced retrieval (n=412).",
+      "direction": "supports",
+      "evidence_type": "empirical",
+      "strength": "medium",
+      "applies_to": "two-semester undergraduate cohort",
+      "limits": "students self-selected their study strategy"
+    },
+    {
+      "evidence_id": "E3",
+      "subquestion_id": "Q2",
+      "claim_id": "C2",
+      "record_id": "R3",
+      "source_id": "S3",
+      "source_title": "Review of retrieval practice studies",
+      "locator": {
+        "type": "block",
+        "value": "b0002"
+      },
+      "locator_text": "b0002",
+      "quote": "The review of 23 studies found moderate evidence for spacing effects, but only 6 studies measured retention beyond 30 days.",
+      "quote_match": "exact",
+      "paraphrase": "The review rates the evidence as moderate but notes only 6 of 23 studies measured retention beyond 30 days.",
+      "direction": "supports",
+      "evidence_type": "review",
+      "strength": "medium",
+      "applies_to": "23 studies in the review",
+      "limits": "review-level summary; no primary data"
+    },
+    {
+      "evidence_id": "E4",
+      "subquestion_id": "Q1",
+      "claim_id": "C3",
+      "record_id": "R4",
+      "source_id": "S4",
+      "source_title": "Randomized trial of spaced practice",
+      "locator": {
+        "type": "page",
+        "value": 1
+      },
+      "locator_text": "p.1",
+      "quote": "A randomized trial with 96 undergraduates found no significant difference at 7 days (d = 0.05, p = 0.41).",
+      "quote_match": "exact",
+      "paraphrase": "A randomized 7-day trial (n=96) found no significant difference between conditions.",
+      "direction": "supports",
+      "evidence_type": "empirical",
+      "strength": "medium",
+      "applies_to": "single 20-minute retrieval session",
+      "limits": "only 7-day outcome; short single-session intervention"
+    },
+    {
+      "evidence_id": "E5",
+      "subquestion_id": "Q3",
+      "claim_id": "C4",
+      "record_id": "R3",
+      "source_id": "S3",
+      "source_title": "Review of retrieval practice studies",
+      "locator": {
+        "type": "block",
+        "value": "b0003"
+      },
+      "locator_text": "b0003",
+      "quote": "Most included studies were conducted in psychology and biology courses; engineering and mathematics courses were rarely represented in the included studies.",
+      "quote_match": "exact",
+      "paraphrase": "Included studies come mostly from psychology and biology; engineering and mathematics are rarely represented.",
+      "direction": "supports",
+      "evidence_type": "review",
+      "strength": "medium",
+      "applies_to": "scope of the 23 included studies",
+      "limits": "describes the evidence base, not effects"
+    }
+  ],
+  "summary": {
+    "evidence": 5,
+    "by_direction": {
+      "supports": 5,
+      "contradicts": 0,
+      "context": 0
+    },
+    "by_strength": {
+      "high": 0,
+      "medium": 5,
+      "low": 0
+    },
+    "exact_quotes": 5,
+    "normalized_quotes": 0
+  }
+}

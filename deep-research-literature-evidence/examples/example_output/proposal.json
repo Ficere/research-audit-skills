@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-19T01:22:03Z",
+  "proposal": {
+    "title": "Embed brief spaced retrieval quizzes in existing undergraduate course schedules",
+    "audience": "course coordinators in biology and psychology",
+    "actions": [
+      "add three short retrieval quizzes per week for six weeks within existing class time, reusing current cohorts",
+      "measure 30-day retention with the same outcome used in R1 so results are comparable",
+      "report 7-day and 30-day outcomes separately and do not extrapolate beyond 30 days"
+    ],
+    "evidence_claim_ids": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "constraints": [
+      {
+        "constraint": "proposal must use existing course cohorts only (no new randomized trial)",
+        "respected": true,
+        "how": "the plan embeds quizzes in existing sections, adds no new randomized trial, and uses current cohorts and routine assessments"
+      },
+      {
+        "constraint": "class time added must not exceed 8 weeks",
+        "respected": true,
+        "how": "the plan runs for six weeks, below the 8-week limit"
+      },
+      {
+        "constraint": "must not claim effects beyond the measured retention window",
+        "respected": true,
+        "how": "actions claim 30-day retention only and report 7-day outcomes separately without extrapolation"
+      }
+    ],
+    "bounded": true,
+    "not_claimed": [
+      "no claim that spacing works beyond 30 days",
+      "no claim for engineering or mathematics courses"
+    ],
+    "uncertainty": "The 30-day evidence is quasi-experimental/cohort (self-selection), and only 6 of 23 studies measured retention beyond 30 days."
+  },
+  "case_constraints": [
+    "proposal must use existing course cohorts only (no new randomized trial)",
+    "class time added must not exceed 8 weeks",
+    "must not claim effects beyond the measured retention window"
+  ]
+}

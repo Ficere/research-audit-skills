@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-12-19T01:22:03Z",
+  "protocol": {
+    "pre_registered": true,
+    "registration_note": "prospective protocol defined before screening the 5 identified records",
+    "screening_stage": "title_abstract_fulltext",
+    "date": "2026-01-15"
+  },
+  "criteria": {
+    "inclusion": [
+      "IC1: primary study or systematic review comparing spaced retrieval with massed practice",
+      "IC2: undergraduate students in a STEM course",
+      "IC3: retention outcome measured at 7 days or longer"
+    ],
+    "exclusion": [
+      "EC1: duplicate or preliminary report of an already-included dataset",
+      "EC2: not an undergraduate STEM sample"
+    ]
+  },
+  "summary": {
+    "identified": 5,
+    "screened": 5,
+    "included": 4,
+    "excluded": 1,
+    "exclusion_reasons": {
+      "EC1": 1
+    }
+  },
+  "decisions": [
+    {
+      "record_id": "R1",
+      "title": "Spaced retrieval and long-term retention in undergraduate biology",
+      "authors": "Chen, Mei; Okafor, Daniel",
+      "year": "2021",
+      "venue": "Journal of Undergraduate STEM Education",
+      "doi": "10.5555/juse.2021.101",
+      "source_id": "S1",
+      "decision": "include",
+      "criterion": "IC1",
+      "reason": "primary classroom comparison of spaced retrieval with massed study; 30-day outcome reported",
+      "stage": "full_text"
+    },
+    {
+      "record_id": "R2",
+      "title": "A two-semester cohort study of spaced retrieval",
+      "authors": "Ibarra, Sofia; Park, Joon",
+      "year": "2022",
+      "venue": "Learning and Instruction Quarterly",
+      "doi": "10.5555/liq.2022.204",
+      "source_id": "S2",
+      "decision": "include",
+      "criterion": "IC1",
+      "reason": "primary two-semester cohort study of spaced retrieval and final-exam outcomes",
+      "stage": "full_text"
+    },
+    {
+      "record_id": "R3",
+      "title": "Review of retrieval practice studies",
+      "authors": "Novak, Petra",
+      "year": "2022",
+      "venue": "Educational Research Review Annual",
+      "doi": "10.5555/erra.2022.007",
+      "source_id": "S3",
+      "decision": "include",
+      "criterion": "IC1",
+      "reason": "systematic review of 23 retrieval-practice studies",
+      "stage": "full_text"
+    },
+    {
+      "record_id": "R4",
+      "title": "Randomized trial of spaced practice",
+      "authors": "Tanaka, Hiro; Silva, Ana",
+      "year": "2020",
+      "venue": "Applied Cognitive Psychology Letters",
+      "doi": "10.5555/acpl.2020.311",
+      "source_id": "S4",
+      "decision": "include",
+      "criterion": "IC1",
+      "reason": "randomized trial of spaced practice with a 7-day retention outcome",
+      "stage": "full_text"
+    },
+    {
+      "record_id": "R5",
+      "title": "Conference abstract: spaced retrieval in undergraduate biology",
+      "authors": "Chen, Mei; Okafor, Daniel",
+      "year": "2021",
+      "venue": "STEM Education Conference Abstracts",
+      "doi": "10.5555/stemconf.2021.55",
+      "source_id": "S1",
+      "decision": "exclude",
+      "criterion": "EC1",
+      "reason": "conference abstract reporting the same 214-student dataset as R1",
+      "stage": "title_abstract"
+    }
+  ]
+}

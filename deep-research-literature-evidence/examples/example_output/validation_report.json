@@ -1,0 +1,116 @@
+{
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "id": "D01",
+      "ok": true,
+      "message": "analysis.json present with required keys (missing=[])",
+      "severity": "error"
+    },
+    {
+      "id": "D02",
+      "ok": true,
+      "message": "subquestions: 3 valid with acyclic dependencies",
+      "severity": "error"
+    },
+    {
+      "id": "D03",
+      "ok": true,
+      "message": "search plan: 3 queries cover 3 subquestions",
+      "severity": "error"
+    },
+    {
+      "id": "D04",
+      "ok": true,
+      "message": "screening: 5 decisions for 5 records, 4 included, 1 excluded",
+      "severity": "error"
+    },
+    {
+      "id": "D05",
+      "ok": true,
+      "message": "exact-source evidence: 5 quotes located (exact=5, normalized=0)",
+      "severity": "error"
+    },
+    {
+      "id": "D06",
+      "ok": true,
+      "message": "evidence linkage valid for 5 items",
+      "severity": "error"
+    },
+    {
+      "id": "D07",
+      "ok": true,
+      "message": "claims: 4 with valid evidence links and numbers",
+      "severity": "error"
+    },
+    {
+      "id": "D08",
+      "ok": true,
+      "message": "conflicts: 1 with both sides + bounded resolution",
+      "severity": "error"
+    },
+    {
+      "id": "D09",
+      "ok": true,
+      "message": "synthesis covers 3 subquestions",
+      "severity": "error"
+    },
+    {
+      "id": "D10",
+      "ok": true,
+      "message": "gaps: 2 grounded evidence/search gaps",
+      "severity": "error"
+    },
+    {
+      "id": "D11",
+      "ok": true,
+      "message": "proposal: bounded, 3 actions, 3 linked claims, 3 constraints addressed",
+      "severity": "error"
+    },
+    {
+      "id": "D12",
+      "ok": true,
+      "message": "every included record has evidence (unused=[])",
+      "severity": "error"
+    },
+    {
+      "id": "D13",
+      "ok": true,
+      "message": "sources accounted: 4 sources",
+      "severity": "error"
+    },
+    {
+      "id": "D14",
+      "ok": true,
+      "message": "honesty: research question matches case, limitations well-formed",
+      "severity": "error"
+    },
+    {
+      "id": "D15",
+      "ok": true,
+      "message": "output_contract keys: ['research_report', 'subquestions', 'search_plan', 'screening_log', 'evidence_matrix', 'claims', 'conflicts', 'gaps', 'proposal', 'result']",
+      "severity": "error"
+    }
+  ],
+  "ok": true,
+  "stats": {
+    "subquestions": 3,
+    "queries": 3,
+    "records": 5,
+    "included": 4,
+    "excluded": 1,
+    "evidence": 5,
+    "claims": 4,
+    "conflicts": 1,
+    "gaps": 2,
+    "quote_modes": {
+      "E1": "exact",
+      "E2": "exact",
+      "E3": "exact",
+      "E4": "exact",
+      "E5": "exact"
+    },
+    "sources": 4
+  }
+}

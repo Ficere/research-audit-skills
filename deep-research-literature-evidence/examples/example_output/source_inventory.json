@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-19T01:22:03Z",
+  "sources": [
+    {
+      "source_id": "S1",
+      "path": "sources/source_a_classroom_study.txt",
+      "kind": "text",
+      "bytes": 647,
+      "sha256": "700fa6b3f37aae43cadf66d6be86da819af25e9179cd128e48bc8dc71546d2f6",
+      "title": "Spaced Retrieval and Long-Term Retention in Undergraduate Biology",
+      "blocks": 4,
+      "pages": null,
+      "records": [
+        "R1",
+        "R5"
+      ],
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "source_id": "S2",
+      "path": "sources/source_b_cohort.md",
+      "kind": "text",
+      "bytes": 280,
+      "sha256": "56499ff2c06878a1e6a9df1e70475b5f9fbc25e84d91d36d565a9ea2f9feac55",
+      "title": "Two-semester cohort study",
+      "blocks": 3,
+      "pages": null,
+      "records": [
+        "R2"
+      ],
+      "evidence_ids": [
+        "E2"
+      ]
+    },
+    {
+      "source_id": "S3",
+      "path": "sources/source_c_review.html",
+      "kind": "html",
+      "bytes": 484,
+      "sha256": "f922185ae53a58ac43375e87a4501ac0188f6edf16ee71f33b0e75dd281a1bdf",
+      "title": "Review of retrieval practice studies",
+      "blocks": 3,
+      "pages": null,
+      "records": [
+        "R3"
+      ],
+      "evidence_ids": [
+        "E3",
+        "E5"
+      ]
+    },
+    {
+      "source_id": "S4",
+      "path": "sources/source_d_protocol.pdf",
+      "kind": "pdf",
+      "bytes": 834,
+      "sha256": "debf2b1785c84a223455d1366ea8d4d47f54bc947170e0c3652e615298b245b5",
+      "title": "source_d_protocol",
+      "blocks": 3,
+      "pages": 1,
+      "records": [
+        "R4"
+      ],
+      "evidence_ids": [
+        "E4"
+      ]
+    }
+  ],
+  "attribution_rule": "every evidence row carries source_id + record_id + block/page locator + verbatim quote"
+}

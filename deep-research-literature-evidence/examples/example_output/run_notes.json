@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-19T01:22:03Z",
+  "skill": "deep-research-literature-evidence",
+  "skill_version": "1.0.0",
+  "case_id": "SYN-DR-001",
+  "status": "ok",
+  "extraction": [],
+  "limitations": [
+    "Only the four provided sources were assessed; no external database search was performed.",
+    "The 30-day evidence is observational/quasi-experimental; self-selection limits causal inference.",
+    "Generalization to engineering and mathematics is not supported by the included sources."
+  ],
+  "stats": {
+    "subquestions": 3,
+    "queries": 3,
+    "records": 5,
+    "included": 4,
+    "excluded": 1,
+    "evidence": 5,
+    "claims": 4,
+    "conflicts": 1,
+    "gaps": 2,
+    "quote_modes": {
+      "E1": "exact",
+      "E2": "exact",
+      "E3": "exact",
+      "E4": "exact",
+      "E5": "exact"
+    },
+    "sources": 4
+  }
+}
